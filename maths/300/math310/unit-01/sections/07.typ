@@ -143,4 +143,14 @@
   Take the sphere. Specify one chart and its inverse. Name an omitted point and choose another chart that covers it. Write their transition. Explain why it is smooth on the overlap. Then give the metric formula in one of those charts and explain what additional information it supplies.
 
   The unit review that follows asks you to complete this chain of ideas. Exercise Book Section W7 adds practice with metric matrices and spaces of subspaces.
+
+  #panel([COMPUTER PRACTICE · LAB 4])[
+    #text(size: 10.7pt)[Represent the projective line as a space of rank-one orthogonal projectors. Opposite spanning vectors give the same stored projector. Lab 4 also converts a graph of a plane into a Grassmannian point.]
+    #block[
+      #set text(font: "DejaVu Sans Mono", size: 9.2pt)
+      #raw("from geomstats.geometry.grassmannian import Grassmannian\nlines = Grassmannian(n=2, p=1)\nz = gs.array([1., 2.]) / gs.sqrt(5.)\nprint(lines.belongs(gs.outer(z, z)))  # True", lang: "python", block: true)
+    ]
+    #text(size: 10.7pt)[See the Computer Book and the corresponding executed notebook.]
+  ]
+
 ]

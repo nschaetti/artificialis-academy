@@ -41,6 +41,33 @@
   Our manifolds have no boundary unless stated otherwise. We use the common convention that a topological manifold is Hausdorff and second countable, as well as locally Euclidean. Section 4 explains these requirements. This makes explicit two conditions that the source’s opening definition treats differently.
 ]
 
+#leaf([UNIT 1 / COMPUTING], [Use the Computer Book alongside this unit])[
+  The Computer Book supplies installation instructions, executable notebooks, Python scripts and computational exercises. Read the theory here, then run the corresponding lab. Its first instalment uses Geomstats 2.8.0 with the NumPy backend.
+
+  The “Computer practice” panels in this unit use the following common setup in a fresh Python process or restarted kernel:
+  #block[
+    #set text(font: "DejaVu Sans Mono", size: 9pt)
+    #raw("import os\nos.environ[\"GEOMSTATS_BACKEND\"] = \"numpy\"\nimport geomstats.backend as gs\nfrom geomstats.geometry.hypersphere import Hypersphere\nsphere = Hypersphere(dim=2)", lang: "python", block: true)
+  ]
+
+  The supplied module #raw("charts.py") implements the chart formulas derived in this unit. It is available from the notebooks in the Computer Book’s #raw("labs/") directory. The book identifies every course-written function and every call to the package.
+
+  #data-table(columns: (1fr, 1.7fr),
+    table.header([Course section], [Computational experiment]),
+    [1 · Measurements], [Lab 1 · Sphere distance and ambient chord length],
+    [2 · Charts], [Lab 2 · Principal angles and seams],
+    [3 · Surfaces], [Lab 2 · Parametrisation and reconstruction],
+    [4 · Topology], [Lab 1 · Membership tests and their scope],
+    [5 · Sphere atlas], [Lab 2 · Stereographic overlap checks],
+    [6 · Smoothness], [Lab 3 · Jacobians and numerical derivatives],
+    [7 · Intrinsic geometry], [Labs 3–4 · Metrics and subspace representations],
+  )
+
+  Geomstats’ spherical angle pair is polar angle followed by azimuth. The polar angle is $pi/2$ minus this unit’s latitude. Compare reconstructed ambient points when checking round trips, because angular labels can change by full turns.
+
+  The Computer Book ends with a Unit 1 project combining chart transitions, local velocities and numerical path lengths.
+]
+
 #include "sections/01.typ"
 #include "sections/02.typ"
 #include "sections/03.typ"

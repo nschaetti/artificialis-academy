@@ -141,4 +141,14 @@
   On a surface we need two coordinates, and the inverse map takes two numbers into three-dimensional space. We will construct those maps explicitly. Their derivatives will also tell us how coordinate steps translate into distances.
 
   Further practice is available in Exercise Book Section W2.
+
+  #panel([COMPUTER PRACTICE · LAB 2])[
+    #text(size: 10.7pt)[Observe the circle's principal-angle seam, then reconstruct the same two points. Explain the jump using the overlapping charts from this section.]
+    #block[
+      #set text(font: "DejaVu Sans Mono", size: 9.2pt)
+      #raw("circle = Hypersphere(dim=1)\nangles = gs.array([[3.1], [3.2]])\npoints = circle.angle_to_extrinsic(angles)\nprint(circle.extrinsic_to_angle(points))", lang: "python", block: true)
+    ]
+    #text(size: 10.7pt)[See the Computer Book and the corresponding executed notebook.]
+  ]
+
 ]

@@ -151,4 +151,14 @@
   The next section supplies the topology behind our repeated use of “open patch” and “continuous inverse”. This formal language will let us recognise a manifold without relying on a surrounding picture.
 
   Further practice is available in Exercise Book Section W3.
+
+  #panel([COMPUTER PRACTICE · LAB 2])[
+    #text(size: 10.7pt)[Use the course-written graph inverse from charts.py. Geomstats checks the resulting ambient point. Run this in the Lab 2 notebook or its labs directory.]
+    #block[
+      #set text(font: "DejaVu Sans Mono", size: 9.2pt)
+      #raw("from charts import upper_inverse\npoint = upper_inverse(gs.array([0.6, 0.0]))\nprint(point)  # [0.6, 0.0, 0.8]\nprint(sphere.belongs(point))", lang: "python", block: true)
+    ]
+    #text(size: 10.7pt)[See the Computer Book and the corresponding executed notebook.]
+  ]
+
 ]

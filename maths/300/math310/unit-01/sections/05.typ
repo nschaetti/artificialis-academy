@@ -149,4 +149,14 @@
   Begin with a line from $N$ to a surface point. Find where it meets $z=0$. Then solve the two projection equations together with the sphere equation. The factor $1-z$ must be non-zero, exactly matching the excluded pole. The geometry tells you when the algebraic division is justified.
 
   Further practice is available in Exercise Book Section W5.
+
+  #panel([COMPUTER PRACTICE · LAB 2])[
+    #text(size: 10.7pt)[Apply the chart formulas in charts.py to the same point. The transition must match the coordinates obtained directly from the south chart.]
+    #block[
+      #set text(font: "DejaVu Sans Mono", size: 9.2pt)
+      #raw("from charts import north_chart, south_chart, transition\npoint = gs.array([0.6, 0.0, 0.8])\nuv = north_chart(point)\nprint(gs.allclose(transition(uv), south_chart(point)))", lang: "python", block: true)
+    ]
+    #text(size: 10.7pt)[See the Computer Book and the corresponding executed notebook.]
+  ]
+
 ]
