@@ -141,4 +141,14 @@
   Explain why $z>0$ cuts out an open sphere patch and why $z>=0$ does not. State the coordinate image of the first patch. Then explain why a continuous inverse is needed before its coordinates can describe surface motion reliably.
 
   Further practice is available in Exercise Book Section W4.
+
+  #panel([COMPUTER PRACTICE · LAB 1])[
+    #text(size: 10.7pt)[Compare a valid point with an invalid ambient vector. The Boolean test checks the implemented sphere constraint with a numerical tolerance. Atlas coverage and continuity still require the arguments in this section.]
+    #block[
+      #set text(font: "DejaVu Sans Mono", size: 9.2pt)
+      #raw("points = gs.array([[1., 0., 0.], [2., 0., 0.]])\nprint(sphere.belongs(points))\n# [True, False]", lang: "python", block: true)
+    ]
+    #text(size: 10.7pt)[See the Computer Book and the corresponding executed notebook.]
+  ]
+
 ]

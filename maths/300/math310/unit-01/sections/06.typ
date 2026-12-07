@@ -143,4 +143,14 @@
   The next section combines topology, smoothness and measurement. It also shows why spaces whose points are lines or subspaces can enter differential geometry, even when a surface drawing is unavailable.
 
   Further practice is available in Exercise Book Section W6.
+
+  #panel([COMPUTER PRACTICE · LAB 3])[
+    #text(size: 10.7pt)[Evaluate the chart inverse's derivative, then compare it with central differences in Lab 3. A numerical match tests selected inputs; the smoothness proof uses the formula on its domain.]
+    #block[
+      #set text(font: "DejaVu Sans Mono", size: 9.2pt)
+      #raw("from charts import north_inverse, north_jacobian\nuv = gs.array([0.5, 0.25])\nJ = north_jacobian(uv)\nprint(J.shape)  # (3, 2)", lang: "python", block: true)
+    ]
+    #text(size: 10.7pt)[See the Computer Book and the corresponding executed notebook.]
+  ]
+
 ]

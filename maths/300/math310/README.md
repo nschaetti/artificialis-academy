@@ -13,13 +13,23 @@ You should be comfortable with linear algebra, dot products, Jacobian matrices, 
 
 ### Unit 1 · Maps, Coordinates and Curved Spaces
 
-- [Course text](unit-01/MATH310-Unit-01.pdf), 62 pages.
+- [Course text](unit-01/MATH310-Unit-01.pdf), 63 pages.
 - [Exercise book](unit-01/MATH310-Unit-01-Exercise-Book.pdf), 25 pages, with 32 further problems, hints and worked solutions.
 - Editable Typst [course source](unit-01/main.typ) and [exercise-book source](unit-01/workbook.typ).
 
 The seven sections cover maps and measurements, charts, parametrised surfaces, local topology, a stereographic sphere atlas, smooth structures and maps, and intrinsic versus extrinsic geometry. The final section introduces projective and Grassmannian charts through small explicit examples.
 
 We use Hausdorff, second-countable manifolds without boundary. The text states this convention and distinguishes it from the source's opening definitions. Curvature obstructions are identified as results to be proved later in the course.
+
+## Computer Book
+
+The [Computer Book](computer-book/MATH310-Computer-Book.pdf), 38 pages, introduces Geomstats 2.8.0 through four executed labs, 12 computational exercises with solutions, and a Unit 1 project. Each later course unit can extend this companion.
+
+- [Installation, lab guide and source documentation](computer-book/)
+- [Executed notebooks and paired Python scripts](computer-book/labs/)
+- [Editable Typst source](computer-book/main.typ)
+
+Unit 1 includes a computing guide and one computational practice panel per section. The Computer Book distinguishes the package API from the course-written chart formulas.
 
 ## Build
 
@@ -28,6 +38,7 @@ From the repository root, using Typst 0.14 or later:
 ```sh
 typst compile --root . maths/300/math310/unit-01/main.typ MATH310-Unit-01.pdf
 typst compile --root . maths/300/math310/unit-01/workbook.typ MATH310-Unit-01-Exercise-Book.pdf
+typst compile --root . maths/300/math310/computer-book/main.typ MATH310-Computer-Book.pdf
 ```
 
 The layout reuses the shared Academy template. Committed SVG diagrams build without Python or external Typst packages. Regenerating the figures requires NumPy and Matplotlib:

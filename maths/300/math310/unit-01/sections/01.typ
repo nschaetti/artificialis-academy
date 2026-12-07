@@ -140,4 +140,14 @@
   We have treated a coordinate map as a rule that assigns numbers. We now need to say where that rule is valid, how to recover a point, and why one rule often cannot cover an entire surface. A single formula without its domain can hide precisely the points where it stops being a useful coordinate system.
 
   Further practice is available in Exercise Book Section W1.
+
+  #panel([COMPUTER PRACTICE · LAB 1])[
+    #text(size: 10.7pt)[Reproduce the quarter-equator benchmark with the round sphere metric. Compare the result with the ambient chord length.]
+    #block[
+      #set text(font: "DejaVu Sans Mono", size: 9.2pt)
+      #raw("p = gs.array([1., 0., 0.])\nq = gs.array([0., 1., 0.])\nprint(sphere.metric.dist(p, q))  # pi/2\nprint(gs.linalg.norm(q - p))     # sqrt(2)", lang: "python", block: true)
+    ]
+    #text(size: 10.7pt)[See the Computer Book and the corresponding executed notebook.]
+  ]
+
 ]
