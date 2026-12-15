@@ -140,5 +140,86 @@
       #solution([3.18])[Take $1.41=141/100$ and $1.42=142/100$. Their squares lie strictly below and above two respectively. Hence $1.4<1.41<sqrt(2)<1.42<1.5$.]
     ]
 
+    // Section 4
+    #block(breakable: false)[
+      #solution([4.1])[The difference is still four. The factor is $14/10=7/5$, different from $3/2$. Reversing the comparison gives a cheese-to-vegetable ratio of $10:14$, or $5:7$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[There are ten equal parts. Blue to red is $7:3$, red to total is $3:10$ and the blue fraction is $7/10$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[Use millilitres to obtain $750:1250$. Dividing by $250$ gives $3:5$. Multiplying both entries by eight gives $24:40$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[Every exact order has a multiple of five sandwiches because $2:3$ is in lowest terms. The nearest multiples are $35$ and $40$. Choose $40$, with sixteen cheese and twenty-four vegetable sandwiches.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[Thirty minutes is half an hour. The elapsed time is $2.5$ h, so the overall average is $7.5/2.5=3$ km/h. The moving average is $7.5/2=3.75$ km/h.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[The prices are $4.50/0.75=6$ CHF/kg and $7.20/1.25=5.76$ CHF/kg. The larger packet has the lower unit price. The smaller packet meets the need for CHF 4.50, the lower immediate expense.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.7])[The rates are $45/90=0.5$ page/s and $90/45=2$ s/page. At this average rate the printer produces $30$ pages per minute. A prediction assumes the same rate continues, with no extra pause or delay.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[In one hour the distance is $2.5 times 3600=9000$ m, or $9$ km. In ten minutes we obtain $2.5 times 600=1500$ m or $9 times (1/6)=1.5$ km, as required.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[The times are $2$ s and $36$ s. In $50$ seconds the volume is $50/8=6.25$ L. With time as input the constant is $1/8$ L/s.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[The unit price is CHF $5.40/1.5=3.60$ per kg, giving CHF $3.60 times 2.25=8.10$. The mass factor is $2.25/1.5=1.5$, so the price is also CHF $5.40 times 1.5=8.10$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[The left side measures litres per minute and the right measures minutes per litre. Use $5/18=t/45$. Then $5 times 45=18t$, giving $12.5$ minutes, or twelve minutes and thirty seconds.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[Each observed rate is CHF 6 per crate. The model predicts CHF 60. Check whether a discount, delivery charge or quantity limit changes the rate for ten crates.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.13])[The shares are $12/4=3$, $12/10=1.2$ and $12/16=0.75$ litres. Exactly $12 div 0.8=15$ walkers can receive the minimum. A sixteenth would reduce the share below it.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.14])[The time lies between the two earlier times, so expect a speed between four and five. Two hours and forty minutes is $2+40/60=8/3$ hours. The speed is $12 div (8/3)=4.5$ km/h.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.15])[The left time doubles to four minutes and the right time halves to $1.5$ minutes. Filling zero litres requires zero time in the ideal model. At zero flow no positive volume can be delivered in any finite time.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.16])[At four and eight hours the products both equal $64$. At two hours the height is $20$ cm, giving $2 times 20=40$. Two matching products can occur by coincidence.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.17])[The route measures $3500 div 250=14$ cm. After enlargement it measures $28$ cm for the same distance. Each centimetre now represents $125$ m, giving $1:12 500$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.18])[Draw $4$ cm by $3$ cm. The enlarged drawing measures $12$ cm by $9$ cm. Its area increases from $12$ to $108$ square centimetres, a factor of nine. The room itself stays the same size.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.19])[The new fraction is $300/2000=3/20$. The water now measures $1700$ mL. To recover the ratio $1:4$ we need $1700/4=425$ mL of concentrate altogether. Add $125$ mL. Check that $425/2125=1/5$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.20])[Sandwiches increase from twelve to twenty-four and the drink from six to twelve litres. Total concentrate doubles from $1.2$ L to $2.4$ L. Each full jug uses the same recipe. The map distance and the walking time stay fixed for the same route and speed.]
+    ]
+
   ]
 ]

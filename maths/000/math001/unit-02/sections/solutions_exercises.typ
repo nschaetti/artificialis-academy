@@ -66,5 +66,36 @@
       + The rational $1.41$ and the irrational $sqrt(2)$ both work. In particular $1.4^2=1.96<2<2.0164=1.42^2$.]
     ]
 
+    // Section 4
+    #block(breakable: false)[
+      #solution([4.1])[+ Divide both counts by $18$ to obtain $2:3$. Pear pastries form $3/5$ of the total.
+      + Each of the five parts contains $125/5=25$. Bake $50$ apple and $75$ pear pastries.
+      + The new ratio is $46:64=23:32$. Since $23 times 3=69$ and $32 times 2=64$, this differs from $2:3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[+ The total time is $80/60=4/3$ hours. The overall average is $24 div (4/3)=18$ km/h. The moving time is one hour, giving $24$ km/h.
+      + Divide $18 000$ metres by $3600$ seconds to obtain $5$ m/s.
+      + The prices are $2.25/0.45=5$ and $3.45/0.75=4.60$ CHF/L. The larger bottle saves CHF 0.40 per litre.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[+ The rate is $15/6=2.5$ jars per minute. Under the four times write $0$, $5$, $15$ and $25$ jars.
+      + For $t$ minutes, $15/6=42/t$, hence $15t=252$. This gives $16.8$ minutes, or $16$ minutes $48$ seconds.
+      + Fifteen jars take ten minutes including cleaning. Thirty take sixteen minutes, less than twice ten. The cleaning time stays fixed.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[+ The times are $180/6=30$, $180/9=20$ and $180/15=12$ minutes. Flow times time always gives $180$ litres.
+      + Without the leak the rate is $180/24=7.5$ L/min.
+      + At incoming rates of six and nine the net rates are five and eight. Times are $36$ and $22.5$ minutes. The products with incoming flow are $216$ and $202.5$, so they differ. Time is inversely proportional to the net flow when it is positive.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[+ One centimetre represents five metres. The field measures $30$ m by $20$ m, giving $600$ square metres.
+      + Each drawn length doubles. The new area is $12 times 8=96$ square centimetres, four times the original $24$.
+      + The total is $60 times 250=15 000$ mL, or $15$ L. Nine parts make the drink. Concentrate accounts for $15 times 2/9=10/3$ L and water for $15 times 7/9=35/3$ L. Together they give $45/3=15$ L.]
+    ]
+
   ]
 ]
