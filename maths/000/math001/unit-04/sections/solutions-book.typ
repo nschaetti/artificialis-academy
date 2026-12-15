@@ -1,8 +1,8 @@
 #import "../../../../../template/exercise-book.typ": ex-h1, ex-h2, solution
 
-#ex-h1[Solutions for Unit 4]
-
 #block(breakable: false)[
+  #ex-h1[Solutions for Unit 4]
+
   #ex-h2[Section 1 — Understanding Equations]
 
   #solution("1.1")[

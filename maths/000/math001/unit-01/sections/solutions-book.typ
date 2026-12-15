@@ -1,8 +1,8 @@
 #import "../../../../../template/exercise-book.typ": ex-h1, ex-h2, solution
 
-#ex-h1[Solutions for Unit 1]
-
 #block(breakable: false)[
+  #ex-h1[Solutions for Unit 1]
+
   #ex-h2[Section 1 — Understanding Numbers]
 
   #solution("1.1")[
@@ -97,8 +97,6 @@
     Starting with $70$ gives two hundreds and remainder $22$. Bring down the five to get $225$, giving nine tens with remainder $9$. Bring down six to get $96$, giving four units. The zero was already included in the initial $70$. The quotient is $294$.
   ]
 ]
-
-#pagebreak(weak: true)
 
 #block(breakable: false)[
   #ex-h2[Section 4 — Factors, Multiples and Divisibility]

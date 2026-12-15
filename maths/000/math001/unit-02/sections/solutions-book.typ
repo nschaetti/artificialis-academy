@@ -1,8 +1,8 @@
 #import "../../../../../template/exercise-book.typ": ex-h1, ex-h2, solution
 
-#ex-h1[Solutions for Unit 2]
-
 #block(breakable: false)[
+  #ex-h1[Solutions for Unit 2]
+
   #ex-h2[Section 1 — Understanding Fractions]
 
   #solution("1.1")[
@@ -97,8 +97,6 @@
     The numbers are $-5$, $1$, $-1/8$ and an irrational positive root. Their smallest sets are respectively $ZZ$, $NN$, $QQ$ and $RR$. In order, $-5 < -1/8 < 1 < sqrt(2)$.
   ]
 ]
-
-#pagebreak(weak: true)
 
 #block(breakable: false)[
   #ex-h2[Section 4 — Ratios, Rates and Proportions]

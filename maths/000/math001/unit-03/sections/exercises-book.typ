@@ -1,8 +1,8 @@
 #import "../../../../../template/exercise-book.typ": ex-h1, ex-h2, exercise
 
-#ex-h1[Exercises for Unit 3]
-
 #block(breakable: false)[
+  #ex-h1[Exercises for Unit 3]
+
   #ex-h2[Section 1 — From Arithmetic to Algebra]
 
   #exercise("1.1")[
@@ -97,8 +97,6 @@
     Simplify $(2x-1)(x+4)-2(x+1)^2$. Before expanding, predict whether the result will contain an $x^2$ term.
   ]
 ]
-
-#pagebreak(weak: true)
 
 #block(breakable: false)[
   #ex-h2[Section 4 — Factorisation]

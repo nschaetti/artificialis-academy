@@ -1,8 +1,8 @@
 #import "../../../../../template/exercise-book.typ": ex-h1, ex-h2, exercise
 
-#ex-h1[Exercises for Unit 2]
-
 #block(breakable: false)[
+  #ex-h1[Exercises for Unit 2]
+
   #ex-h2[Section 1 — Understanding Fractions]
 
   #exercise("1.1")[
@@ -97,8 +97,6 @@
     Classify $-sqrt(25)$, $0.overline(9)$, $-0.125$ and $sqrt(2)$ by the smallest set containing each in $NN subset ZZ subset QQ subset RR$. Order them.
   ]
 ]
-
-#pagebreak(weak: true)
 
 #block(breakable: false)[
   #ex-h2[Section 4 — Ratios, Rates and Proportions]

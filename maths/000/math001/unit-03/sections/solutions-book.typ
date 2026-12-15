@@ -1,8 +1,8 @@
 #import "../../../../../template/exercise-book.typ": ex-h1, ex-h2, solution
 
-#ex-h1[Solutions for Unit 3]
-
 #block(breakable: false)[
+  #ex-h1[Solutions for Unit 3]
+
   #ex-h2[Section 1 — From Arithmetic to Algebra]
 
   #solution("1.1")[
@@ -97,8 +97,6 @@
     Both products have leading term $2x^2$, so subtraction cancels it. The difference is $(2x^2+7x-4)-(2x^2+4x+2)=3x-6$.
   ]
 ]
-
-#pagebreak(weak: true)
 
 #block(breakable: false)[
   #ex-h2[Section 4 — Factorisation]
