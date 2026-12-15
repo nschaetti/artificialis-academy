@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="163" font-family="DejaVu Sans" font-size="19" text-anchor="middle">
+<path d="M14 116H706 m-10 -6 l10 6 -10 6 M24 110l-10 6 10 6" fill="none" stroke="#253942" stroke-width="2"/>
+<path d="M42.0 108v16" stroke="#253942" stroke-width="2"/><text x="42.0" y="148" fill="#253942">−5</text>
+<path d="M105.6 108v16" stroke="#253942" stroke-width="2"/><text x="105.6" y="148" fill="#253942">−4</text>
+<path d="M169.2 108v16" stroke="#253942" stroke-width="2"/><text x="169.2" y="148" fill="#253942">−3</text>
+<path d="M232.8 108v16" stroke="#253942" stroke-width="2"/><text x="232.8" y="148" fill="#253942">−2</text>
+<path d="M296.4 108v16" stroke="#253942" stroke-width="2"/><text x="296.4" y="148" fill="#253942">−1</text>
+<path d="M360.0 108v16" stroke="#253942" stroke-width="2"/><text x="360.0" y="148" fill="#253942">0</text>
+<path d="M423.6 108v16" stroke="#253942" stroke-width="2"/><text x="423.6" y="148" fill="#253942">1</text>
+<path d="M487.2 108v16" stroke="#253942" stroke-width="2"/><text x="487.2" y="148" fill="#253942">2</text>
+<path d="M550.8 108v16" stroke="#253942" stroke-width="2"/><text x="550.8" y="148" fill="#253942">3</text>
+<path d="M614.4 108v16" stroke="#253942" stroke-width="2"/><text x="614.4" y="148" fill="#253942">4</text>
+<path d="M678.0 108v16" stroke="#253942" stroke-width="2"/><text x="678.0" y="148" fill="#253942">5</text>
+<path d="M360.0 107V34H105.6V107" stroke="#196247" stroke-dasharray="4 5" opacity=".6" fill="none"/><path d="M360.0 34H105.6m10 -6l-10 6 10 6" stroke="#196247" stroke-width="3" fill="none"/><text x="232.8" y="25" fill="#196247">4 steps left</text>
+<path d="M360.0 107V76H614.4V107" stroke="#a04420" stroke-dasharray="4 5" opacity=".6" fill="none"/><path d="M360.0 76H614.4m-10 -6l10 6 -10 6" stroke="#a04420" stroke-width="3" fill="none"/><text x="487.2" y="67" fill="#a04420">4 steps right</text>
+</svg>

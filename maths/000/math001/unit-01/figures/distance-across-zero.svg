@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="163" font-family="DejaVu Sans" font-size="19" text-anchor="middle">
+<path d="M14 116H706 m-10 -6 l10 6 -10 6 M24 110l-10 6 10 6" fill="none" stroke="#253942" stroke-width="2"/>
+<path d="M42.0 108v16" stroke="#253942" stroke-width="2"/><text x="42.0" y="148" fill="#253942">−6</text>
+<path d="M95.0 108v16" stroke="#253942" stroke-width="2"/><text x="95.0" y="148" fill="#253942">−5</text>
+<path d="M148.0 108v16" stroke="#253942" stroke-width="2"/><text x="148.0" y="148" fill="#253942">−4</text>
+<path d="M201.0 108v16" stroke="#253942" stroke-width="2"/><text x="201.0" y="148" fill="#253942">−3</text>
+<path d="M254.0 108v16" stroke="#253942" stroke-width="2"/><text x="254.0" y="148" fill="#253942">−2</text>
+<path d="M307.0 108v16" stroke="#253942" stroke-width="2"/><text x="307.0" y="148" fill="#253942">−1</text>
+<path d="M360.0 108v16" stroke="#253942" stroke-width="2"/><text x="360.0" y="148" fill="#253942">0</text>
+<path d="M413.0 108v16" stroke="#253942" stroke-width="2"/><text x="413.0" y="148" fill="#253942">1</text>
+<path d="M466.0 108v16" stroke="#253942" stroke-width="2"/><text x="466.0" y="148" fill="#253942">2</text>
+<path d="M519.0 108v16" stroke="#253942" stroke-width="2"/><text x="519.0" y="148" fill="#253942">3</text>
+<path d="M572.0 108v16" stroke="#253942" stroke-width="2"/><text x="572.0" y="148" fill="#253942">4</text>
+<path d="M625.0 108v16" stroke="#253942" stroke-width="2"/><text x="625.0" y="148" fill="#253942">5</text>
+<path d="M678.0 108v16" stroke="#253942" stroke-width="2"/><text x="678.0" y="148" fill="#253942">6</text>
+<path d="M95.0 107V34H360.0V107" stroke="#196247" stroke-dasharray="4 5" opacity=".6" fill="none"/><path d="M95.0 34H360.0m-10 -6l10 6 -10 6" stroke="#196247" stroke-width="3" fill="none"/><text x="227.5" y="25" fill="#196247">5 steps</text>
+<path d="M360.0 107V76H519.0V107" stroke="#a04420" stroke-dasharray="4 5" opacity=".6" fill="none"/><path d="M360.0 76H519.0m-10 -6l10 6 -10 6" stroke="#a04420" stroke-width="3" fill="none"/><text x="439.5" y="67" fill="#a04420">3 steps</text>
+</svg>

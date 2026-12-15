@@ -130,5 +130,37 @@
       + $100 = 12 times 8 + 4$, so the clock shows $12$.
       + An answer wrong by $9$ has the same digit sum as the right one, so it passes; the check detects only errors that change the remainder modulo $9$.
     ]
+
+    // Section 5
+    #solution([5.1])[
+      + The readings are $-3$ cm and $+5$ cm. The rise is $5-(-3)=8$ cm.
+      + The new zero is lower, so each reading increases by two. The readings become $-1$ cm and $+7$ cm. Their difference is still $7-(-1)=8$ cm.
+      + The same level lies $4+2=6$ cm above the new zero. The threshold is $+6$ cm.
+    ]
+
+    #solution([5.2])[
+      + Reflecting $-3$ gives $3$, so $-9 < -2 < 0 < 3 < 6$.
+      + The list becomes $9,2,0,-3,-6$, in decreasing order. Reflection swaps left and right.
+      + The candidates are $-3,-2,-1,0,1,2$. Only $-3$ has its opposite outside the range, leaving $-2,-1,0,1,2$.
+    ]
+
+    #solution([5.3])[
+      + The displacements are $4-(-7)=11$ and $-2-4=-6$.
+      + The distance is $11+6=17$ units. The displacement is $11+(-6)=5$ units, also $-2-(-7)=5$. The six units retraced count in both directions for distance and cancel for displacement.
+      + Move nine units each way from the endpoint. The possible starts are $-2-9=-11$ and $-2+9=7$.
+    ]
+
+    #solution([5.4])[
+      + The results are $-5,-23,-5,23$. The checks are $-5+(-9)=-14$ and $23+(-14)=9$.
+      + Removing the debit gives $-26-(-40)=14$. Removing the credit gives $14-12=2$. The corrected balance is CHF 2. Restoring the two entries gives $2-40+12=-26$.
+      + The calculation $-14-(-9)=-5$ is a counterexample. Subtracting a negative number always increases the starting number, which can still remain below zero.
+    ]
+
+    #solution([5.5])[
+      + Distribute in $0=(-6) times (8+(-8))=-48+(-6) times (-8)$. The only number that cancels $-48$ is $48$.
+      + At 9 am the time relative to noon is $-3$ hours. The reading was $-4+(-3) times (-3)=-4+9=5$ °C. At 5 pm it is $-4+5 times (-3)=-19$ °C.
+      + The proposed quotient gives $(-7) times (-12)=84$, the wrong sign. The quotient is $12$ since $(-7) times 12=-84$.
+      + The factor pairs of $15$ are $1,15$ and $3,5$. Both signs work for each divisor, so $k$ can be $-15,-5,-3,-1,1,3,5,15$. Every possible magnitude occurs in a factor pair, and zero is excluded.
+    ]
   ]
 ]

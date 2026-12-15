@@ -132,7 +132,78 @@
     + $1795$ is wrong by $9$ and has the same digit sum as $1786$, namely $22$, so the check passes. It is worth doing because it costs a moment and catches most errors, but it is a filter, not a proof.
   ]
 
+    // Section 5
+    #solution([5.1])[
+      Two steps left bring you to zero and three more to $-3$ °C. The second station lies two steps further left at $-5$ °C, so it is two degrees colder.
+    ]
 
+    #solution([5.2])[
+      After allowing CHF 20 towards the debt, CHF 15 is still uncovered. The balance is CHF $-15$. The gift brings the balance to zero. Before repayment you can hold CHF 35 and owe exactly CHF 35.
+    ]
+
+    #solution([5.3])[
+      The displacement is $-6$ floors. Four floors down reach ground level and two more reach floor $-2$.
+    ]
+
+    #solution([5.4])[
+      The negative ones are $-3,-2,-1$, the positive ones $1,2$, and zero belongs to neither group. From any integer you can step one place further left, so there is no smallest integer.
+    ]
+
+    #solution([5.5])[
+      $-8 < -6 < -1 < 0 < 3$. The missing mark between the first two is $-7$.
+    ]
+
+    #solution([5.6])[
+      The opposites are $-9$, $12$ and $0$. Choosing $a=-12$ makes $-a=12$, which is positive. Choosing $a=0$ gives zero.
+    ]
+
+    #solution([5.7])[
+      Five steps from zero gives two possibilities, $-5$ and $5$. Only zero has distance zero. A distance cannot be negative, so the last request has no solution.
+    ]
+
+    #solution([5.8])[
+      Four steps left give $-6$ with displacement $-4$. Four steps right give $2$ with displacement $+4$. Going from one endpoint to the other takes $4+4=8$ steps.
+    ]
+
+    #solution([5.9])[
+      The results are $-5$, $3$, $-3$, $-19$ and $-8$. For instance, starting at $-8$ and moving eleven places right takes eight steps to reach zero and leaves three steps to the right.
+    ]
+
+    #solution([5.10])[
+      The missing integers are $18$ and $-23$. Since $-(-6)=6$, its additive inverse is $-6$.
+    ]
+
+    #solution([5.11])[
+      The additions are $7+(-12)=-5$, $7+12=19$, $-7+(-12)=-19$ and $-7+12=5$. The checks give $-5+12=7$, $19+(-12)=7$, $-19+12=-7$ and $5+(-12)=-7$.
+    ]
+
+    #solution([5.12])[
+      The outward displacement is $-6-(-17)=11$ m. The return displacement is $-17-(-6)=-11$ m. They add to zero, but their absolute values add to $22$ m.
+    ]
+
+    #solution([5.13])[
+      Four changes give $(-7)+(-7)+(-7)+(-7)=-28$. Interchanging the factors gives $-28$ again. Zero changes give zero.
+    ]
+
+    #solution([5.14])[
+      Under $2,1,0,-1,-2,-3,-4$ write $-10,-5,0,5,10,15,20$. Removing one copy of $-5$ increases the product by five.
+    ]
+
+    #solution([5.15])[
+      The proposal gives $-28+(-28)=-56$, but the original expression equals $(-4) times 0=0$. The second product has to be $+28$ to restore the equality.
+    ]
+
+    #solution([5.16])[
+      Two negative factors give a positive product, $30$. Three give a negative product, $-30$. The zero factor makes the last product zero.
+    ]
+
+    #solution([5.17])[
+      $(-72) div 6=-12$, so each entry is a charge of CHF 12. Conversely, $(-72) div (-12)=6$ counts the entries. The check is $6 times (-12)=-72$.
+    ]
+
+    #solution([5.18])[
+      The first two give integers, $4$ and $0$, since $(-6) times 4=-24$ and $9 times 0=0$. The third is undefined because zero times any number gives zero. The fourth needs a fraction because $-9$ lies between consecutive multiples $-12$ and $-8$ of four.
+    ]
   ]
 
 ]
