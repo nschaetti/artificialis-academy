@@ -9,155 +9,26 @@
 
 #show: exercise-book
 
-#ex-h1[Exercises for Unit 1]
+#pagebreak(weak: true)
+#include "unit-01/sections/exercises-book.typ"
 
-#ex-h2[Section 1]
+#pagebreak(weak: true)
+#include "unit-02/sections/exercises-book.typ"
 
-#exercise("1.1")[
-  #lorem(50)
-]
+#pagebreak(weak: true)
+#include "unit-03/sections/exercises-book.typ"
 
-#ex-h2[Section 2]
+#pagebreak(weak: true)
+#include "unit-04/sections/exercises-book.typ"
 
-#exercise("2.1")[
-  #lorem(50)
-]
+#pagebreak(weak: true)
+#include "unit-01/sections/solutions-book.typ"
 
-#ex-h2[Section 3]
+#pagebreak(weak: true)
+#include "unit-02/sections/solutions-book.typ"
 
-#exercise("3.1")[
-  #lorem(50)
-]
+#pagebreak(weak: true)
+#include "unit-03/sections/solutions-book.typ"
 
-#ex-h2[Section 4]
-
-#exercise("3.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 5]
-
-#exercise("3.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 6]
-
-#exercise("3.1")[
-  #lorem(50)
-]
-
-#ex-h1[Exercises for Unit 2]
-
-#ex-h2[Section 1]
-
-#exercise("1.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 2]
-
-#exercise("1.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 3]
-
-#exercise("3.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 4]
-
-#exercise("3.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 5]
-
-#exercise("3.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 6]
-
-#exercise("3.1")[
-  #lorem(50)
-]
-
-#ex-h1[Solutions for Unit 1]
-
-#ex-h2[Section 1]
-
-#solution("1.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 2]
-
-#solution("2.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 3]
-
-#solution("3.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 4]
-
-#solution("3.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 5]
-
-#solution("3.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 6]
-
-#solution("3.1")[
-  #lorem(50)
-]
-
-#ex-h1[Exercises for Unit 2]
-
-#ex-h2[Section 1]
-
-#solution("1.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 2]
-
-#solution("1.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 3]
-
-#solution("3.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 4]
-
-#solution("3.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 5]
-
-#solution("3.1")[
-  #lorem(50)
-]
-
-#ex-h2[Section 6]
-
-#solution("3.1")[
-  #lorem(50)
-]
-
+#pagebreak(weak: true)
+#include "unit-04/sections/solutions-book.typ"
