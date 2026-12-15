@@ -434,4 +434,35 @@
 #let definition-title-size = 15pt
 #let definition-title-spacing = 0mm
 
+// =========================================================
+// EXERCISE BOOK LAYOUT
+// =========================================================
+
+// Page margins
+#let exercise-margin-x = 16mm
+#let exercise-margin-top = 12mm
+#let exercise-margin-bottom = 14mm
+
+// Columns
+#let exercise-columns = 2
+#let exercise-column-gap = 10mm
+
+// Heading sizes
+#let exercise-h1-size = 22pt
+#let exercise-h2-size = 16pt
+#let exercise-h3-size = 12pt
+
+// H1 — Exercises for Unit
+#let exercise-h1-spacing-before = 12mm
+#let exercise-h1-spacing-after = 8mm
+
+// H2 — Section
+#let exercise-h2-spacing-before = 6mm
+#let exercise-h2-spacing-after = 4mm
+
+// H3 — Exercise
+#let exercise-h3-spacing-before = 4mm
+#let exercise-h3-spacing-after = 2mm
+
+
 
