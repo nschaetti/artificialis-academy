@@ -162,5 +162,38 @@
       + The proposed quotient gives $(-7) times (-12)=84$, the wrong sign. The quotient is $12$ since $(-7) times 12=-84$.
       + The factor pairs of $15$ are $1,15$ and $3,5$. Both signs work for each divisor, so $k$ can be $-15,-5,-3,-1,1,3,5,15$. Every possible magnitude occurs in a factor pair, and zero is excluded.
     ]
+
+    // Section 6
+    #solution([6.1])[
+      + The expression $(5 times 12)-8$ ends with subtraction.
+      + Removing eight screws from one tray leaves four in it. Hence $4 times 12+4=48+4=52$.
+      + Write $5 times 12-8=60-8=52$. The original first equality claimed $60=52$.
+    ]
+
+    #solution([6.2])[
+      + First $72 div 6=12$, then $12 times 2=24$. The remaining calculation gives $24-5+3=19+3=22$.
+      + Grouping the factors gives $72 div (6 times 2)-5+3=6-5+3=4$.
+      + The inner difference is $3$, so the divisor is $8-3=5$. The result is $12-4=8$. Without the inner parentheses the divisor would be $8-5-2=1$.
+    ]
+
+    #solution([6.3])[
+      + Commutativity swaps $17$ and $4$. Associativity groups $25 times 4$, giving $100 times 17=1700$.
+      + The left side gives $40-9=31$. The right gives $28-3=25$. On the left the amount removed is three smaller than twelve. On the right three more are removed.
+      + Undo the subtraction to get $-3+9=6$, then halve to get $3$. Check $2 times 3-9=-3$.
+      + The additive identity is $0$ and the multiplicative identity is $1$, since $a+0=a$ and $a times 1=a$.
+    ]
+
+    #solution([6.4])[
+      + Swap the second pair of factors. Combining the products gives $37 times (48+52)=3700$.
+      + Group the signed addends to get $(84+16)+((-37)+(-13))=100-50=50$.
+      + Distributing on the left gives $4 times n+12-n$. Removing one copy of $n$ leaves $3 times n+12$. Distributing on the right gives that same expression for every integer.
+    ]
+
+    #solution([6.5])[
+      + The estimate is $50 times 200=10 000$. Both positive factors are below $60$ and $200$ respectively, giving a strict upper bound of $12 000$.
+      + The note is close to the estimate, but the order is $52 times 200-52 times 3=10 400-156=10 244$.
+      + The difference is $20$ pencils. Adding back gives $10 224+20=10 244$.
+      + From $10 224$ pencils, $400$ packs use $10 000$. Eight more use $200$, leaving $24$. Thus $408 times 25+24=10 224$. The remainder is smaller than $25$, so no further pack can be filled.
+    ]
   ]
 ]

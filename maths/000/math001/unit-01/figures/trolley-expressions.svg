@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="236" viewBox="0 0 720 236" font-family="DejaVu Sans" font-size="22" text-anchor="middle" fill="#183c32">
+<path d="M180 45 L242 103 M180 45 L118 103 M242 103 l-53 56 M242 103 l53 56" stroke="#588074" stroke-width="3" fill="none"/><circle cx="180" cy="45" r="21" fill="#b4dfc7"/><text x="180" y="52">+</text>
+<circle cx="242" cy="103" r="21" fill="#f9dcb6"/><text x="242" y="110">×</text>
+<circle cx="118" cy="103" r="21" fill="#edf3f0"/><text x="118" y="110">3</text>
+<circle cx="189" cy="159" r="21" fill="#edf3f0"/><text x="189" y="166">4</text>
+<circle cx="295" cy="159" r="21" fill="#edf3f0"/><text x="295" y="166">6</text>
+<text x="180" y="220">3 + (4 × 6) = 27</text><path d="M540 45 L478 103 M540 45 L602 103 M478 103 l-53 56 M478 103 l53 56" stroke="#588074" stroke-width="3" fill="none"/><circle cx="540" cy="45" r="21" fill="#b4dfc7"/><text x="540" y="52">×</text>
+<circle cx="478" cy="103" r="21" fill="#f9dcb6"/><text x="478" y="110">+</text>
+<circle cx="602" cy="103" r="21" fill="#edf3f0"/><text x="602" y="110">6</text>
+<circle cx="425" cy="159" r="21" fill="#edf3f0"/><text x="425" y="166">3</text>
+<circle cx="531" cy="159" r="21" fill="#edf3f0"/><text x="531" y="166">4</text>
+<text x="540" y="220">(3 + 4) × 6 = 42</text>
+</svg>

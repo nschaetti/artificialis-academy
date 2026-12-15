@@ -204,6 +204,87 @@
     #solution([5.18])[
       The first two give integers, $4$ and $0$, since $(-6) times 4=-24$ and $9 times 0=0$. The third is undefined because zero times any number gives zero. The fourth needs a fraction because $-9$ lies between consecutive multiples $-12$ and $-8$ of four.
     ]
+
+    // Section 6
+    #solution([6.1])[
+      The expression $(5 times 4)-2$ asks for multiplication followed by subtraction. Its value is $20-2=18$. Three rows of six cups give the same value, $3 times 6=18$, with a different arrangement.
+    ]
+
+    #solution([6.2])[
+      Closing the parenthesis gives $12-(5+2)=5$. In $12-(-5)$ the first sign requests subtraction and the second marks a negative number. The result is $17$. The third expression has correct syntax but asks for division by zero.
+    ]
+
+    #solution([6.3])[
+      Write $(30-6) div 4=24 div 4=6$. The division applies to the entire remainder. All three expressions now have value six.
+    ]
+
+    #solution([6.4])[
+      The first diagram joins $4$ and $2$ under addition, then subtracts their sum from $10$, giving $4$. The second joins $10$ and $4$ under subtraction, then adds $2$, giving $8$. Two payments require the first diagram.
+    ]
+
+    #solution([6.5])[
+      The usual reading is $15-(3 times 4)=3$. The alternative $(15-3) times 4$ gives $48$.
+    ]
+
+    #solution([6.6])[
+      The user calculated $36 div (6 times 3)=2$ and $20-(8+5)=7$. Left to right gives $6 times 3=18$ and $12+5=17$.
+    ]
+
+    #solution([6.7])[
+      The inner difference gives $4$, leaving $48 div (2 times 4)+(-5)$. Replace the entire product by $8$ before dropping its parentheses. Then $48 div 8+(-5)=6-5=1$.
+    ]
+
+    #solution([6.8])[
+      Try $6$ and $-6$. Both quotients are $-1$. A law must work for every allowed pair. For example, $8 div 2=4$ but $2 div 8$ cannot equal $4$, since $8 times 4$ is not $2$.
+    ]
+
+    #solution([6.9])[
+      $(18-6)-2=10$ but $18-(6-2)=14$. Also $(48 div 6) div 2=4$ but $48 div (6 div 2)=16$. One failure is enough to rule out a general law for each operation.
+    ]
+
+    #solution([6.10])[
+      The products are $140+21=161$ and $140-7=133$. Removing one from each of seven groups removes seven altogether. Removing one from the total gives $139$.
+    ]
+
+    #solution([6.11])[
+      The expression reduces to $-23$. Although $-23-0=-23$, we have $0-(-23)=23$. Zero only works on the right for subtraction.
+    ]
+
+    #solution([6.12])[
+      Divide $-27$ by $-3$ to obtain $9$, then subtract $4$ to recover $5$. Multiplying by zero gives the same output for every input, so no unique starting value can be recovered.
+    ]
+
+    #solution([6.13])[
+      The first order gives $6 times 7=42$ and the second $30+2=32$. Distributing gives $6 times n+12$ against $6 times n+2$. The second order is always ten short.
+    ]
+
+    #solution([6.14])[
+      Commutativity gives $18 times 43=43 times 18$. Distributing in reverse gives $43 times (28-18)=43 times 10=430$.
+    ]
+
+    #solution([6.15])[
+      Write $125+(-39)+(-25)+19$. Commutativity brings $-25$ next to $125$. Associativity gives $(125+(-25))+((-39)+19)=100+(-20)=80$.
+    ]
+
+    #solution([6.16])[
+      At $n=1$ both give $2$. At $n=2$ the two sides give $6$ and $5$. Distributing the first factor gives $n times n+n$ for every integer $n$.
+    ]
+
+    #solution([6.17])[
+      The first three results are $150$, $160$ and $-150$. Direct rounding gives $100$ because $149$ is below $150$. Rounding first to $150$ then to hundreds gives $200$. The intermediate rounding has moved the number onto a tie.
+    ]
+
+    #solution([6.18])[
+      The estimate $30 times 50=1500$ suggests $1488$. One factor decreased and the other increased, so the directions alone give no guarantee. The exact total is $30 times 48+48=1440+48=1488$.
+    ]
+
+    #solution([6.19])[
+      The cost lies between CHF 210 and CHF 280, so CHF 300 is sufficient. The bounds leave CHF 260 undecided. The exact cost is $40 times 7-2 times 7=266$, so CHF 260 falls short by CHF 6.
+    ]
+
+    #solution([6.20])[
+      Adding back gives $346+467=813$, ten too many. Reduce the proposed result by ten to get $336$, and check $336+467=803$. Both $346$ and $336$ round to $300$, consistent with $800-500=300$.
+    ]
   ]
 
 ]
