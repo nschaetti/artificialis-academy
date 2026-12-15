@@ -69,14 +69,13 @@
 // Unit introduction (unnumbered)
 #include "sections/introduction.typ"
 
-// Numbered sections
-#include "sections/01.typ"
-#include "sections/02.typ"
-#include "sections/03.typ"
-#include "sections/04.typ"
-#include "sections/05.typ"
-#include "sections/06.typ"
-#include "sections/07.typ"
+#include "sections/section01/main.typ"
+#include "sections/section02/main.typ"
+#include "sections/section03/main.typ"
+#include "sections/section04/main.typ"
+#include "sections/section05/main.typ"
+#include "sections/section06/main.typ"
+#include "sections/section07/main.typ"
 
-// Solutions to Exercises (unnumbered)
-// #include "sections/solutions.typ"
+#include "sections/solutions_activities.typ"
+#include "sections/solutions_exercises.typ"
