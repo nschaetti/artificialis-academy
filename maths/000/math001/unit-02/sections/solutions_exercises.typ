@@ -35,5 +35,36 @@
       + Two thirds remain, including $2/3 times 3/4=1/2$ litre of tomato juice.
       + The available volume is $2/3 times 9/4=3/2$ litres. It fills $3/2 div 2/5=15/4$ bowls, so three are full. The excess is $3/2-6/5=3/10$ litre. The check is $3/4+6/5+3/10=9/4$ litres.]
 
+    // Section 3
+    #block(breakable: false)[
+      #solution([3.1])[+ The expansion is $5+0/10+7/100+3/1000$.
+      + Counting thousandths gives $5037<5070<5073<5700$, hence $5.037<5.070<5.073<5.7$.
+      + Divide the interval into ten equal steps. The third mark after $5.07$ is $5.073$ and the fifth is $5.075$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[+ The count is $4080+735-1600=3215$, giving $3.215$.
+      + The product is $(45 times 6)/(1000 times 10)=270/10000=0.027$.
+      + In millilitres the quotient is $1200 div 75=16$. Indeed $16 times 0.075=1.2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[+ The first reduces to $1/4$. The last denominator is $5^3$. Both terminate. The middle denominator retains a factor three.
+      + Starting with two, the successive remainders are $6,4,5,1,3,2$. The quotient digits give $0.overline(285714)$.
+      + For $x=0.2 overline(45)$, subtract $10x$ from $1000x$. This gives $990x=245-2=243$, so $x=243/990=27/110$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[+ The squares are $1.999396$ and $2.002225$, on opposite sides of two.
+      + Any finite list of digits after the point can be followed by zeros to give a rational number with those same initial digits.
+      + An even numerator alone is possible, as in $2/3$. From $a^2=2b^2$ write $a=2k$. Then $b^2=2k^2$, so $b$ is also even. This contradicts lowest terms.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[+ The square root is $4$ in $NN$. The integer $-7$ first occurs in $ZZ$. The recurring decimal is $12/99$ in $QQ$. The irrational number $pi$ first occurs in $RR$.
+      + Reflecting $1.4<sqrt(2)<1.5$ gives $-3/2 < -sqrt(2)<-1.4$.
+      + The rational $1.41$ and the irrational $sqrt(2)$ both work. In particular $1.4^2=1.96<2<2.0164=1.42^2$.]
+    ]
+
   ]
 ]

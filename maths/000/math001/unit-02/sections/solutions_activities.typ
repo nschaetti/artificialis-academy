@@ -67,5 +67,78 @@
 
     #solution([2.19])[The quotient is $21/4 times 3/2=63/8=7 thin 7/8$. Seven bags use $14/3$ kg, leaving $63/12-56/12=7/12$ kg. Rounding gives eight bags, but the last one would lack $1/12$ kg.]
 
+    // Section 3
+    #block(breakable: false)[
+      #solution([3.1])[Keep a zero in the tenths place. The result is $4.062$, containing $4000+60+2=4062$ thousandths.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[In thousandths the counts are $405$, $450$, $400$ and $405$. Hence $0.4<0.405=0.4050<0.45$. Possible intermediate points are $0.401$ and $0.402$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[The count is $6025+800-1070=5755$, giving $5.755$ litres. Check that $5.755+1.070-0.800=6.025$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[The six hundredths become six tens in $3060$ and six ten-thousandths in $0.0306$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[A quarter of $0.3$ is $0.075$, so the answer must be slightly smaller. The exact product is $72/1000=0.072$. Multiplying by a positive factor below one cannot increase $0.24$ to $0.72$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[Scale both quantities by $100$ to obtain $31.5 div 7=4.5$. Scaling only the divisor gives $0.315 div 7=0.045$, one hundredth of the correct answer.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.7])[$13/20=65/100=0.65$. Also $1.125=1125/1000=9/8$ after dividing both entries by $125$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[The first reduces to $3/8$ and terminates despite the three in $24$. The second terminates since $40=2^3 times 5$. The third retains a factor three and cannot terminate.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[From $10=1 times 6+4$ and $40=6 times 6+4$, the four repeats. Only the six recurs. The digit one lies outside the bar. At the third decimal place $0.1666 dots$ has six whereas $0.1616 dots$ has one.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[We have $10x=1.666 dots$ and $100x=16.666 dots$. The tails agree, so $90x=15$ and $x=1/6$. The tails of $x$ and $10x$ start with different digits.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[Multiplying by $100$ gives $24+0.overline(9)=25$, so the original number is $0.25$. The finite truncation falls short by $0.0001$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[The displayed digits give $0.999999$ when multiplied by seven. The display could be a rounded version of $1/7$ or the exact fraction $142857/1000000$. The digits alone cannot identify the original number.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.13])[The squares are $1.9881$ and $2.0164$, giving $1.41<sqrt(2)<1.42$. Many fractions lie inside this interval. Bounds alone do not exclude them.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.14])[Squaring gives $m^2=4 times k^2$. An integer whose square was $18$ would have to be even, but $18$ is not divisible by four. No such integer exists.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.15])[Reduction had already removed every shared factor. The forced factor two makes the assumption impossible. For $sqrt(4)$, substituting $a=2k$ gives $k^2=b^2$, which does not force $b$ to be even. Indeed $sqrt(4)=2/1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.16])[The fraction $22/7$ is rational and therefore different from $pi$. Since $3 times 3=9$, the root $sqrt(9)=3$ is rational.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.17])[The smallest sets are $ZZ$, $NN$, $QQ$ and $RR$ respectively. The first number equals $-3$, so it belongs to $ZZ$, $QQ$ and $RR$. The recurring nines represent one.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.18])[Take $1.41=141/100$ and $1.42=142/100$. Their squares lie strictly below and above two respectively. Hence $1.4<1.41<sqrt(2)<1.42<1.5$.]
+    ]
+
   ]
 ]
