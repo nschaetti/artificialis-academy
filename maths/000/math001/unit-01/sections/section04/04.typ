@@ -326,7 +326,7 @@
     Decide whether $97$ is prime, testing as few numbers as possible, and justify why no further test is required.
   ]
 
-  #activity([4.1])[
+  #activity([4.2])[
     + Decide which of $51$, $57$, $91$ and $97$ are prime, stating for each which numbers you tested and why it was enough to test those.
     + Draw two different factor trees for $300$ and check that the leaves agree.
     + Explain why $2$ is the only even prime.

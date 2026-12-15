@@ -230,6 +230,25 @@
 
   The line also prepares the operations. To add $5$ to $3$, start at $3$ and walk five unit steps right; you arrive at $8$. To subtract $5$ from $8$, walk five steps left; you return to $3$. Addition is a displacement, and subtraction is the displacement that undoes it. This is not a metaphor: in Section 5 we shall walk left past $0$, and the same picture will remain correct, which is precisely why negative numbers are not a new arithmetic but the same arithmetic extended.
 
+  #example(
+    "1.9",
+    title: "Finding a meeting point",
+    solution: [
+      Start with a finger on each marker. Move both fingers one unit towards
+      each other at a time. The pairs of positions are $(2, 8)$, $(3, 7)$,
+      $(4, 6)$ and finally $(5, 5)$. Each finger has crossed three gaps,
+      so marker $5$ is equally far from both starting points.
+
+      On a larger drawing the gaps would be wider. Each finger would still
+      cross three gaps and reach the same marker.
+    ],
+  )[
+    A path has equally spaced markers numbered from $0$ to $10$.
+    Two walkers start at markers $2$ and $8$. Where can they meet so that
+    both walk the same distance? Would doubling the scale of your drawing
+    change the answer?
+  ]
+
   #activity([1.5])[
     + On a number line, mark $0$, $4$ and $9$. Locate the point exactly halfway between $4$ and $9$, and explain how you found it with distances rather than by guessing. 
     + Starting at $7$, walk three steps left, then two steps right. Where do you end, and what single displacement would have taken you there directly? 
@@ -256,7 +275,7 @@
 
   In Section 2 we combine quantities. The instrument is already in hand: a numeral is a sum of weighted digits, so adding two numbers means adding their column contributions and repairing any column that overflows. What remains is to say precisely what an overflow is, and why the repair is legitimate.
 
-  #h2(numbered: false)[Exercise for Section 1]
+  #h2(numbered: false)[Exercises for Section 1]
 
   #prompt([1.1])[
     A theatre has $312$ seats arranged in rows. Ushers must know whether the hall is full without counting the audience. Describe the procedure in terms of pairing, state exactly what would demonstrate that the hall is full, and explain why no numeral is needed for that decision.

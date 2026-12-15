@@ -60,12 +60,6 @@
 
 // =========================================================
 // CONTENT
-//
-// Sections 3 and 4 were rewritten while the text was being
-// migrated to the current example and activity API, and the
-// prose was written into adjacent part files. The parts are
-// included here in reading order; merging each section back
-// into a single file is pending.
 // =========================================================
 
 // Unit introduction (unnumbered)
@@ -74,15 +68,10 @@
 // Numbered sections
 #include "sections/section01/main.typ"
 #include "sections/section02/main.typ"
-
-// Section 3 — Multiplication and Division
-#include "sections/section03/main.typ"    // 3.1–3.3
-
-// Section 4 — Factors, Multiples and Divisibility
+#include "sections/section03/main.typ"
 #include "sections/section04/main.typ"
-
-#include "sections/05.typ"
-#include "sections/06.typ"
+#include "sections/section05/main.typ"
+#include "sections/section06/main.typ"
 
 // Solutions to the activities and exercises (unnumbered)
 #include "sections/solutions_activities.typ"
