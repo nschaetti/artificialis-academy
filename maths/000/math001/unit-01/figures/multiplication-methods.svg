@@ -1,0 +1,50 @@
+<svg viewBox="0 0 432 178" xmlns="http://www.w3.org/2000/svg" width="432" height="178">
+  <style>
+    .num   { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 13px; font-weight: bold; fill: #0E2318; text-anchor: end; }
+    .cell  { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 11px; fill: #0E2318; text-anchor: middle; }
+    .grid  { fill: #F0F7F3; stroke: #2D6A4F; stroke-width: 1; }
+    .inner { fill: none; stroke: #2D6A4F; stroke-width: 0.8; }
+    .rule  { fill: none; stroke: #5E6B63; stroke-width: 0.75; }
+    .note  { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 9px; fill: #5E6B63; }
+    .cap   { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 10px; fill: #5E6B63; text-anchor: middle; }
+    .head  { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 11px; fill: #2D6A4F; text-anchor: middle; }
+    .side  { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 11px; fill: #2D6A4F; text-anchor: end; }
+  </style>
+
+  <!-- left panel: column layout -->
+  <text class="cap" x="128" y="26">column layout</text>
+
+  <text class="num" x="148" y="48">47</text>
+  <text class="num" x="148" y="66">× 38</text>
+  <line class="rule" x1="104" y1="74" x2="148" y2="74"/>
+
+  <text class="num" x="148" y="92">376</text>
+  <text class="num" x="148" y="110">1410</text>
+  <line class="rule" x1="104" y1="118" x2="148" y2="118"/>
+
+  <text class="num" x="148" y="136">1786</text>
+
+  <text class="note" x="156" y="92">47 × 8</text>
+  <text class="note" x="156" y="110">47 × 30</text>
+
+  <text class="cap" x="128" y="158">two rows, four products</text>
+
+  <!-- right panel: area layout -->
+  <text class="cap" x="330" y="26">area layout</text>
+
+  <text class="head" x="305" y="56">30</text>
+  <text class="head" x="385" y="56">8</text>
+  <text class="side" x="258" y="88">40</text>
+  <text class="side" x="258" y="120">7</text>
+
+  <rect class="grid" x="265" y="66" width="160" height="64"/>
+  <line class="inner" x1="345" y1="66" x2="345" y2="130"/>
+  <line class="inner" x1="265" y1="98" x2="425" y2="98"/>
+
+  <text class="cell" x="305" y="86">1200</text>
+  <text class="cell" x="385" y="86">320</text>
+  <text class="cell" x="305" y="118">210</text>
+  <text class="cell" x="385" y="118">56</text>
+
+  <text class="cap" x="345" y="152">1200 + 320 + 210 + 56 = 1786</text>
+</svg>

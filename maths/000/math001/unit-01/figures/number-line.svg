@@ -1,0 +1,69 @@
+<svg viewBox="0 0 432 96" xmlns="http://www.w3.org/2000/svg" width="432" height="96">
+  <style>
+    .axis  { stroke: #2D6A4F; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .tick  { stroke: #2D6A4F; stroke-width: 1.2; stroke-linecap: round; }
+    .minor { stroke: #A9C9B6; stroke-width: 0.9; stroke-linecap: round; }
+    .brk   { stroke: #C08A3E; stroke-width: 1.2; fill: none; stroke-linecap: round; }
+    .lbl   { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 11px; fill: #0E2318; text-anchor: middle; }
+    .tag   { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 10.5px; fill: #C08A3E; text-anchor: middle; }
+    .note  { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 10px; fill: #5E6B63; text-anchor: middle; }
+  </style>
+
+  <!-- main axis -->
+  <line class="axis" x1="20" y1="60" x2="410" y2="60"/>
+  <line class="axis" x1="410" y1="60" x2="403" y2="56.5"/>
+  <line class="axis" x1="410" y1="60" x2="403" y2="63.5"/>
+
+  <!-- minor half-unit ticks -->
+  <g>
+    <line class="minor" x1="54" y1="58" x2="54" y2="62"/>
+    <line class="minor" x1="126" y1="58" x2="126" y2="62"/>
+    <line class="minor" x1="198" y1="58" x2="198" y2="62"/>
+    <line class="minor" x1="270" y1="58" x2="270" y2="62"/>
+    <line class="minor" x1="342" y1="58" x2="342" y2="62"/>
+  </g>
+
+  <!-- integer ticks: x(k) = 36 + 36k -->
+  <g>
+    <line class="tick" x1="36"  y1="53" x2="36"  y2="67"/>
+    <line class="tick" x1="72"  y1="53" x2="72"  y2="67"/>
+    <line class="tick" x1="108" y1="53" x2="108" y2="67"/>
+    <line class="tick" x1="144" y1="53" x2="144" y2="67"/>
+    <line class="tick" x1="180" y1="53" x2="180" y2="67"/>
+    <line class="tick" x1="216" y1="53" x2="216" y2="67"/>
+    <line class="tick" x1="252" y1="53" x2="252" y2="67"/>
+    <line class="tick" x1="288" y1="53" x2="288" y2="67"/>
+    <line class="tick" x1="324" y1="53" x2="324" y2="67"/>
+    <line class="tick" x1="360" y1="53" x2="360" y2="67"/>
+    <line class="tick" x1="396" y1="53" x2="396" y2="67"/>
+  </g>
+
+  <!-- labels -->
+  <g>
+    <text class="lbl" x="36"  y="82">0</text>
+    <text class="lbl" x="72"  y="82">1</text>
+    <text class="lbl" x="108" y="82">2</text>
+    <text class="lbl" x="144" y="82">3</text>
+    <text class="lbl" x="180" y="82">4</text>
+    <text class="lbl" x="216" y="82">5</text>
+    <text class="lbl" x="252" y="82">6</text>
+    <text class="lbl" x="288" y="82">7</text>
+    <text class="lbl" x="324" y="82">8</text>
+    <text class="lbl" x="360" y="82">9</text>
+    <text class="lbl" x="396" y="82">10</text>
+  </g>
+
+  <!-- distance bracket from 3 to 8 -->
+  <path class="brk" d="M 144 32 L 324 32"/>
+  <path class="brk" d="M 144 32 L 144 26"/>
+  <path class="brk" d="M 324 32 L 324 26"/>
+  <path class="brk" d="M 144 32 L 150 28.5"/>
+  <path class="brk" d="M 324 32 L 318 28.5"/>
+  <text class="tag" x="234" y="22">8 − 3 = 5 unit steps</text>
+
+  <!-- unit spacing note -->
+  <text class="note" x="36" y="94">unit</text>
+  <line class="brk" x1="36" y1="88" x2="72" y2="88"/>
+  <line class="brk" x1="36" y1="88" x2="36" y2="85.5"/>
+  <line class="brk" x1="72" y1="88" x2="72" y2="85.5"/>
+</svg>

@@ -1,7 +1,64 @@
 #import "../../../../template/unit.typ": *
-#import "layout.typ": *
-#show: book
-#cover()
+#import "../../../../template/cover.typ": unit-cover
+#import "../../../../template/front-page.typ": unit-front-page
+#import "../../../../template/license.typ": license-page
+#import "../../../../template/contents.typ": contents-page
+#import "../../../../template/headings.typ": h1, h2, h3
+
+// Import the MATH210 colour palette
+#import "../theme.typ": palette
+
+// =========================================================
+// UNIT METADATA
+// =========================================================
+
+// Unit information
+#let unit-info = (
+  course: "MATH210",
+  course-title: "Methods in mathematics for modelling",
+  title: "First- and second-order differential equations",
+  unit-number: 1,
+)
+
+
+// =========================================================
+// DOCUMENT TEMPLATE
+// =========================================================
+
+#show: unit.with(
+  ..unit-info,
+  palette: palette,
+)
+
+
+// =========================================================
+// COVER
+// =========================================================
+
+#unit-cover(
+  ..unit-info,
+  ..palette.cover,
+  artwork: read("figures/cover.png", encoding: none),
+)
+
+// =========================================================
+// INNER TITLE PAGE
+// =========================================================
+
+#unit-front-page(
+  course: unit-info.course,
+  course-title: unit-info.course-title,
+  unit-label: "Unit " + str(unit-info.unit-number),
+  title: unit-info.title,
+)
+
+#license-page()
+
+#contents-page(
+  palette: palette,
+  first-page: 3,
+) 
+
 
 #leaf([UNIT 1], [How to use this unit])[
   How could someone living on a curved world describe its shape using measurements made on that world? A globe gives an outside picture. A map gives coordinates. A ruler tells you how to convert a displacement on the map into a distance on the ground. These three pieces of information do different jobs.
@@ -19,7 +76,7 @@
   #sub[Contents]
   #outline(title: none, depth: 1)
 ]
-
+/*
 #leaf([UNIT 1], [Readiness check and notation])[
   You need differentiation of functions of several variables, dot products, the chain rule and comfort reading sets and functions. The topology needed for the unit is introduced in Section 4.
 
@@ -40,7 +97,7 @@
 
   Our manifolds have no boundary unless stated otherwise. We use the common convention that a topological manifold is Hausdorff and second countable, as well as locally Euclidean. Section 4 explains these requirements. This makes explicit two conditions that the source’s opening definition treats differently.
 ]
-
+*/
 #include "sections/01.typ"
 #include "sections/02.typ"
 #include "sections/03.typ"

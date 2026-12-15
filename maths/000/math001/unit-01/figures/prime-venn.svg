@@ -1,0 +1,25 @@
+<svg viewBox="0 0 432 205" xmlns="http://www.w3.org/2000/svg" width="432" height="205">
+  <style>
+    .left  { fill: #C7E7D5; fill-opacity: 0.55; stroke: #2D6A4F; stroke-width: 1.2; }
+    .right { fill: #F0DFC2; fill-opacity: 0.55; stroke: #C08A3E; stroke-width: 1.2; }
+    .title { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 10.5px; font-weight: bold; fill: #0E2318; text-anchor: middle; }
+    .in    { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 11px; font-weight: bold; fill: #0E2318; text-anchor: middle; }
+    .share { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 10px; fill: #2D6A4F; text-anchor: middle; }
+    .note  { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 9.5px; fill: #5E6B63; text-anchor: middle; }
+  </style>
+
+  <text class="title" x="132" y="20">84 = 2 × 2 × 3 × 7</text>
+  <text class="title" x="300" y="20">120 = 2 × 2 × 2 × 3 × 5</text>
+
+  <circle class="left"  cx="160" cy="104" r="70"/>
+  <circle class="right" cx="272" cy="104" r="70"/>
+
+  <text class="in"    x="112" y="108">7</text>
+  <text class="in"    x="216" y="108">2 · 2 · 3</text>
+  <text class="in"    x="322" y="108">2 · 5</text>
+
+  <text class="share" x="216" y="60">shared</text>
+
+  <text class="note" x="216" y="186">gcd is built from the shared primes: 2 × 2 × 3 = 12</text>
+  <text class="note" x="216" y="200">lcm is built from all of them, each taken as often as it occurs most: 2 × 2 × 2 × 3 × 5 × 7 = 840</text>
+</svg>

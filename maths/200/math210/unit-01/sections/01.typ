@@ -1,6 +1,9 @@
 #import "../../../../../template/unit.typ": *
-#let s = [01 / BUILDING A DIFFERENTIAL EQUATION]
-#start([Building a differential equation], number: "1")[
+#import "../../../../../template/headings.typ": h1, h2, h3
+
+#with-margin-notes(enabled: true)[
+  #h1[Building a differential equation]
+
   A mug of tea is at $80$ °C in a room at $20$ °C. Your first measurement tells you how hot it is. To predict when you can drink it, you need a second kind of information: how fast it loses heat at different temperatures. If the temperature gap doubles, suppose the cooling rate doubles too.
 
   Write $T(t)$ for the tea temperature in degrees Celsius at time $t$ measured in minutes. The proposed law is
@@ -12,9 +15,9 @@
   A differential equation relates an unknown function to its derivatives. The unknown here is the entire function $T(t)$. The value $T(0)=80$ selects a history from the histories the law allows. This combination is an *initial-value problem*.
 
   You will learn to turn a rate law into an equation, read signs and units before solving, and verify that a proposed history fits the equation and its initial data.
-]
 
-#leaf(s, [The state and its rate])[
+  #h2[The state and its rate]
+
   The *state* is the information the model uses to calculate what happens next. In the mug example, the temperature is enough once the room temperature and the constant $k$ are known. An equation of the form $y'=f(t,y)$ uses the current time and state to determine the instantaneous slope.
 
   In a small time interval of length $h$, the change is approximately
@@ -30,12 +33,17 @@
   #activity([1A])[
     At what temperature is the instantaneous rate $-4.8$ °C/min if $k=0.12$ per minute? At $T=10$ °C, what is the sign of the rate and what does it mean?
   ]
-]
 
-#leaf(s, [Order, linearity and initial data])[
+  #h2[Order, linearity and initial data]
+
   The *order* is the highest derivative present. The equation $T'=-k(T-20)$ is first order. An equation involving the acceleration $x''$ of a mass is second order.
 
   In a linear equation, the dependent variable and its derivatives appear to the first power with coefficients that may depend on the independent variable. A product such as $x x'$ or a term such as $x^2$ makes the equation nonlinear. A prescribed forcing term such as $cos(t)$ is allowed in a linear equation.
+
+  #margin-note(title: "Remember")[
+    The derivative represents the instantaneous
+    rate of change of a function.
+  ]
 
   #data-table(columns: (1.15fr, .6fr, .7fr),
     table.header([Equation], [Order], [Type]),
@@ -50,9 +58,9 @@
   #activity([1B])[
     Classify $y''+t^2 y'=e^t$ and $y'+t y^2=0$ by order and linearity. For the first equation, propose a pair of initial conditions at $t=0$ for an object released from rest at position $2$.
   ]
-]
 
-#leaf(s, [Checking a candidate solution])[
+  #h2[Checking a candidate solution]
+
   You can test a formula before you learn how to find it. Test the differential equation for every time in the interval of interest. Then test the initial condition at the starting time.
 
   #example([The cooling curve])[
@@ -68,9 +76,9 @@
   #activity([1C])[
     With $k=0.12$, approximately when is the tea at $35$ °C? First decide whether the answer should be earlier or later than the time to reach $50$ °C.
   ]
-]
 
-#leaf(s, [Workshop · From a balance to a prediction])[
+  #h2(numbered: false)[Workshop · From a balance to a prediction]
+
   A tank holds $40$ L of water. A solution containing $3$ g of salt per litre enters at $2$ L/min. The mixture leaves at the same volume rate. Assume the contents are well stirred. Let $S(t)$ be the mass of salt in grams. The tank initially contains pure water.
 
   #prompt([1W.1], [Account for the incoming salt])[
@@ -89,9 +97,9 @@
   #panel([MODELLING QUESTION])[
     Which step would fail if the tank were poorly stirred? Which step would fail if the two volume flows differed? Identify the assumption that supports each formula before replacing it.
   ]
-]
 
-#leaf(s, [End-of-section exercises])[
+  #h2(numbered: false)[End-of-section exercises]
+
   #prompt([1.1], [Classify and interpret])[
     For each equation, state its order and whether it is linear. For the first, give a reasonable pair of initial conditions if $y$ denotes a position.
     $ y''+4y'+9y=sin(t), quad y'=(1-y)y, quad t y'+y=t^2. $
@@ -110,9 +118,9 @@
   ]
 
   #link(<solutions-1>)[Check your answers →]
-]
 
-#leaf(s, [Activity and exercise solutions])[
+  #h2(numbered: false)[Activity and exercise solutions]
+
   #metadata(none) <solutions-1>
   #prompt([1A–1C], [Rates, classification and cooling])[
     *1A* $T-20=4.8/0.12=40$, so $T=60$ °C. At $10$ °C the rate is $+1.2$ °C/min. *1B* Second order linear and first order nonlinear, respectively. One pair is $y(0)=2$, $y'(0)=0$. *1C* The gap falls to $15/60=1/4$ of its starting value. Thus $t=(ln 4)/0.12 approx 11.55$ min, later than the half-gap time.
@@ -126,9 +134,9 @@
   #prompt([1.3–1.5], [Units, domain and motion])[
     *1.3* Divide kg·m/s² by m/s to obtain kg/s. For $b>0$, drag opposes the velocity. *1.4* The derivative is $4/(1-2t)^2=y^2$ and the starting value is $2$. The interval is $(-infinity,1/2)$ and the solution diverges to $+infinity$ at the right. *1.5* Both accelerations are $-4$. The object initially at rest begins moving left; the one with positive initial velocity continues right for sufficiently small positive time.
   ]
-]
 
-#leaf(s, [What to take away])[
+  #h2(numbered: false)[What to take away]
+
   #panel([KEY IDEAS])[
     A differential equation encodes an instantaneous rule. A solution is a whole function. Initial data locate a particular history within the family allowed by the rule.
   ]
@@ -139,7 +147,7 @@
   - Signs and units provide a check before any integration.
   - A proposed solution must satisfy the equation on its interval and all the initial data.
 
-  #heading(level: 3, numbering: none, outlined: false)[A last check without algebra]
+  #h3(numbered: false, outlined: false)[A last check without algebra]
   Imagine that the room begins warmer than the mug. Draw a plausible temperature curve. Label its initial value, initial tangent, and long-time limit. Explain which part of the equation determines each label. Then imagine that the room temperature changes during the experiment. A constant equilibrium temperature is no longer the right target; Section 3 will show how to represent a moving target.
 
   In Section 2 we find a formula by separating the state and time factors in a rate law. The cooling equation and the tank equation both allow this approach, which gives you two familiar examples to check against.

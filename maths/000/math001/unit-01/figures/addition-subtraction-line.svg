@@ -1,0 +1,66 @@
+<svg viewBox="0 0 432 152" xmlns="http://www.w3.org/2000/svg" width="432" height="152">
+  <style>
+    .axis  { stroke: #2D6A4F; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+    .tick  { stroke: #2D6A4F; stroke-width: 1.2; stroke-linecap: round; }
+    .brk   { stroke: #C08A3E; stroke-width: 1.2; fill: none; stroke-linecap: round; }
+    .sum   { stroke: #5E6B63; stroke-width: 1.1; fill: none; stroke-linecap: round; }
+    .lbl   { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 11px; fill: #0E2318; text-anchor: middle; }
+    .tag   { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 10.5px; fill: #C08A3E; text-anchor: middle; }
+    .tag2  { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 10.5px; fill: #5E6B63; text-anchor: middle; }
+  </style>
+
+  <!-- main axis : x(k) = 36 + 36k, y = 78 -->
+  <line class="axis" x1="20" y1="78" x2="410" y2="78"/>
+  <line class="axis" x1="410" y1="78" x2="403" y2="74.5"/>
+  <line class="axis" x1="410" y1="78" x2="403" y2="81.5"/>
+
+  <!-- integer ticks -->
+  <g class="tick">
+    <line x1="36"  y1="71" x2="36"  y2="85"/>
+    <line x1="72"  y1="71" x2="72"  y2="85"/>
+    <line x1="108" y1="71" x2="108" y2="85"/>
+    <line x1="144" y1="71" x2="144" y2="85"/>
+    <line x1="180" y1="71" x2="180" y2="85"/>
+    <line x1="216" y1="71" x2="216" y2="85"/>
+    <line x1="252" y1="71" x2="252" y2="85"/>
+    <line x1="288" y1="71" x2="288" y2="85"/>
+    <line x1="324" y1="71" x2="324" y2="85"/>
+    <line x1="360" y1="71" x2="360" y2="85"/>
+    <line x1="396" y1="71" x2="396" y2="85"/>
+  </g>
+
+  <!-- labels -->
+  <g class="lbl">
+    <text x="36"  y="100">0</text>
+    <text x="72"  y="100">1</text>
+    <text x="108" y="100">2</text>
+    <text x="144" y="100">3</text>
+    <text x="180" y="100">4</text>
+    <text x="216" y="100">5</text>
+    <text x="252" y="100">6</text>
+    <text x="288" y="100">7</text>
+    <text x="324" y="100">8</text>
+    <text x="360" y="100">9</text>
+    <text x="396" y="100">10</text>
+  </g>
+
+  <!-- lower bracket : 0 to 8, divided at 3 -->
+  <path class="brk" d="M 36 60 L 324 60"/>
+  <path class="brk" d="M 36 60 L 36 54"/>
+  <path class="brk" d="M 144 60 L 144 52"/>
+  <path class="brk" d="M 324 60 L 324 54"/>
+  <text class="tag" x="90" y="48">3</text>
+  <text class="tag" x="234" y="48">5</text>
+
+  <!-- upper bracket : 0 to 8 -->
+  <path class="brk" d="M 36 34 L 324 34"/>
+  <path class="brk" d="M 36 34 L 36 28"/>
+  <path class="brk" d="M 324 34 L 324 28"/>
+  <text class="tag" x="180" y="22">3 + 5 = 8</text>
+
+  <!-- return journey : 8 back to 3 -->
+  <path class="sum" d="M 324 122 L 150 122"/>
+  <path class="sum" d="M 150 122 L 158 118.5"/>
+  <path class="sum" d="M 150 122 L 158 125.5"/>
+  <text class="tag2" x="234" y="140">8 − 5 = 3</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 432 250" xmlns="http://www.w3.org/2000/svg" width="432" height="250">
+  <style>
+    .big   { fill: #C7E7D5; stroke: #2D6A4F; stroke-width: 1.2; }
+    .mid   { fill: #E4F0E9; stroke: #2D6A4F; stroke-width: 1.2; }
+    .small { fill: #F0DFC2; stroke: #C08A3E; stroke-width: 1.4; }
+    .lab   { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 10px; fill: #0E2318; text-anchor: middle; }
+    .dim   { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 9.5px; fill: #5E6B63; text-anchor: middle; }
+    .step  { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 10.5px; fill: #0E2318; text-anchor: middle; }
+  </style>
+
+  <rect class="big"   x="24"  y="34" width="144" height="144"/>
+  <rect class="big"   x="168" y="34" width="144" height="144"/>
+  <rect class="mid"   x="312" y="82" width="96"  height="96"/>
+  <rect class="small" x="312" y="34" width="48"  height="48"/>
+  <rect class="small" x="360" y="34" width="48"  height="48"/>
+
+  <text class="lab" x="96"  y="110">18 × 18</text>
+  <text class="lab" x="240" y="110">18 × 18</text>
+  <text class="lab" x="360" y="134">12 × 12</text>
+  <text class="lab" x="336" y="62">6</text>
+  <text class="lab" x="384" y="62">6</text>
+
+  <text class="dim" x="216" y="24">a rectangle 48 long and 18 high, tiled from the left</text>
+
+  <text class="step" x="216" y="204">48 = 2 × 18 + 12   leaves a strip 12 high</text>
+  <text class="step" x="216" y="222">18 = 1 × 12 + 6   leaves a strip 6 high</text>
+  <text class="step" x="216" y="240">12 = 2 × 6 + 0   nothing is left over, so the side is 6</text>
+</svg>

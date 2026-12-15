@@ -1,0 +1,32 @@
+<svg viewBox="0 0 432 170" xmlns="http://www.w3.org/2000/svg" width="432" height="170">
+  <style>
+    .bar  { stroke: #2D6A4F; stroke-width: 1; }
+    .base { stroke: #CFE2D8; stroke-width: 1; }
+    .lbl  { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 10px; font-weight: bold; fill: #0E2318; text-anchor: middle; }
+    .note { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 9.5px; fill: #5E6B63; text-anchor: middle; }
+  </style>
+
+  <defs>
+    <pattern id="cells" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="6" height="6" fill="#C7E7D5" stroke="#2D6A4F" stroke-width="0.4"/>
+    </pattern>
+  </defs>
+
+  <line class="base" x1="16" y1="120" x2="382" y2="120"/>
+
+  <!-- one row of twenty-four -->
+  <rect class="bar" x="20"  y="112" width="144" height="6"  fill="url(#cells)"/>
+  <!-- two rows of twelve -->
+  <rect class="bar" x="180" y="106" width="72"  height="12" fill="url(#cells)"/>
+  <!-- three rows of eight -->
+  <rect class="bar" x="268" y="100" width="48"  height="18" fill="url(#cells)"/>
+  <!-- four rows of six -->
+  <rect class="bar" x="332" y="94"  width="36"  height="24" fill="url(#cells)"/>
+
+  <text class="lbl" x="92"  y="136">1 × 24</text>
+  <text class="lbl" x="216" y="136">2 × 12</text>
+  <text class="lbl" x="292" y="136">3 × 8</text>
+  <text class="lbl" x="350" y="136">4 × 6</text>
+
+  <text class="note" x="216" y="158">One product, four shapes. The widths are the divisors that come in pairs; the heights are their partners.</text>
+</svg>

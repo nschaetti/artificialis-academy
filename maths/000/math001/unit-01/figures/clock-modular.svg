@@ -1,0 +1,37 @@
+<svg viewBox="0 0 432 210" xmlns="http://www.w3.org/2000/svg" width="432" height="210">
+  <style>
+    .face { fill: #F0F7F3; stroke: #2D6A4F; stroke-width: 1.5; }
+    .hour { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 11px; font-weight: bold; fill: #0E2318; text-anchor: middle; }
+    .arc  { fill: none; stroke: #C08A3E; stroke-width: 1.6; }
+    .line { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 11px; fill: #0E2318; }
+    .note { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 9px; fill: #5E6B63; }
+  </style>
+
+  <circle class="face" cx="130" cy="105" r="72"/>
+
+  <text class="hour" x="130" y="55">12</text>
+  <text class="hour" x="157" y="62">1</text>
+  <text class="hour" x="177" y="82">2</text>
+  <text class="hour" x="184" y="109">3</text>
+  <text class="hour" x="177" y="136">4</text>
+  <text class="hour" x="157" y="155">5</text>
+  <text class="hour" x="130" y="163">6</text>
+  <text class="hour" x="103" y="155">7</text>
+  <text class="hour" x="83"  y="136">8</text>
+  <text class="hour" x="76"  y="109">9</text>
+  <text class="hour" x="83"  y="82">10</text>
+  <text class="hour" x="103" y="62">11</text>
+
+  <path class="arc" d="M 66 105 A 64 64 0 0 1 185.4 73"/>
+  <path d="M 185.4 73 L 184.4 63.2 L 177.4 67.2 Z" fill="#C08A3E"/>
+
+  <circle cx="76"    cy="105" r="3.2" fill="#C08A3E"/>
+  <circle cx="176.8" cy="78"  r="3.2" fill="none" stroke="#C08A3E" stroke-width="1.4"/>
+
+  <text class="line" x="228" y="56">At nine o'clock, five hours later:</text>
+  <text class="line" x="228" y="76">9 + 5 = 14 = 12 + 2,</text>
+  <text class="line" x="228" y="96">so the dial shows 2.</text>
+
+  <text class="note" x="228" y="124">The dial keeps the remainder on</text>
+  <text class="note" x="228" y="138">division by 12, and discards the quotient.</text>
+</svg>

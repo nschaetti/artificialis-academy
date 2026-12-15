@@ -1,0 +1,1474 @@
+# MATH111 — Integral Calculus
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Mathematics  
+**Academic level:** 100 — Foundations of Mathematics  
+**Prerequisites:** MATH001, MATH002, MATH003, MATH110  
+**Primary teaching material:** Approximately 300 pages  
+**Number of units:** 4  
+**Language:** English  
+**Principal reference:** Robert A. Adams and Christopher Essex, Calculus: A Complete Course, 7th edition, Chapters 5–9, and selected introductory material from Chapter 2.
+
+## Course description
+
+Integral calculus provides mathematical tools for understanding accumulation, continuous quantities and the reconstruction of functions from their rates of change.
+
+This course develops definite and indefinite integrals, antiderivatives, the Fundamental Theorem of Calculus, analytical and numerical integration techniques, sequences, infinite series and power-series representations.
+
+Learners apply integral calculus to geometric problems, physical quantities, probability models and elementary differential equations.
+
+The course emphasises the mathematical meaning of integration, the justification of integration methods and the relationship between differentiation and integration.
+
+Particular attention is given to the distinction between finite approximations, limiting processes, exact mathematical representations and numerical results.
+
+## Course learning outcomes
+
+Upon successful completion of MATH111, learners should be able to:
+
+- Understand integration as a limiting accumulation process.
+- Construct and interpret Riemann sums.
+- Understand definite integrals and their mathematical properties.
+- Interpret integrals geometrically and physically.
+- Understand antiderivatives and indefinite integrals.
+- Explain and apply the Fundamental Theorem of Calculus.
+- Apply substitution and integration by parts.
+- Integrate elementary rational and trigonometric expressions.
+- Apply trigonometric and hyperbolic substitutions.
+- Understand and evaluate improper integrals.
+- Apply elementary numerical integration methods.
+- Understand convergence of sequences and infinite series.
+- Apply appropriate convergence tests.
+- Distinguish absolute from conditional convergence.
+- Construct and analyse power series.
+- Determine radii and intervals of convergence.
+- Understand Taylor and Maclaurin series.
+- Calculate areas, volumes and arc lengths.
+- Work with elementary parametric and polar curves.
+- Apply integration to physical and probabilistic quantities.
+- Recognise the connection between integral calculus and differential equations.
+
+---
+
+# Unit 1 — Integration
+
+## Unit description
+
+Integration begins with the problem of accumulating continuously varying quantities.
+
+This unit introduces integration through geometric area, physical accumulation and finite sums before developing the definite integral as a mathematical limit.
+
+Learners subsequently investigate antiderivatives and establish the fundamental connection between differentiation and integration.
+
+## Introduction
+
+Present several motivating problems:
+
+- Determining distance from a changing velocity.
+- Determining the area of an irregular region.
+- Calculating the total quantity of a continuously supplied resource.
+- Recovering a function from its derivative.
+
+Explain why ordinary multiplication and finite addition are insufficient for certain continuously varying quantities.
+
+## Section 1 — Accumulation and Finite Sums
+
+### 1.1 Understanding accumulated quantities
+
+- Individual contributions.
+- Total quantities.
+- Constant and variable contributions.
+- Accumulation over intervals.
+- Physical units.
+
+### 1.2 Accumulation from constant rates
+
+- Distance from constant velocity.
+- Quantity from constant flow rate.
+- Multiplication of rates and interval lengths.
+- Geometric interpretation using rectangles.
+
+### 1.3 Accumulation from varying rates
+
+- Dividing intervals into smaller pieces.
+- Approximating variable quantities locally.
+- Constructing finite approximations.
+- Numerical and graphical interpretations.
+
+### 1.4 Reviewing finite sums
+
+- Sigma notation.
+- Summation indices.
+- Dummy variables.
+- Linearity of finite sums.
+- Changing summation indices.
+- Common finite sum formulas.
+
+### 1.5 Summation formulas and limits
+
+- Sums of integers.
+- Sums of squares.
+- Sums of cubes.
+- Derivations using earlier mathematical knowledge.
+- Applications to increasingly refined approximations.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — From Geometric Area to the Definite Integral
+
+### 2.1 Areas under curves
+
+- Geometric regions bounded by graphs.
+- Why elementary area formulas are insufficient.
+- Approximating curved regions with rectangles.
+
+### 2.2 Partitions of intervals
+
+- Subintervals.
+- Partition points.
+- Subinterval lengths.
+- Uniform and non-uniform partitions.
+- Mesh size.
+
+### 2.3 Constructing Riemann sums
+
+- Selecting sample points.
+- Left endpoint sums.
+- Right endpoint sums.
+- Midpoint sums.
+- General Riemann sums.
+- Geometric and numerical interpretations.
+
+### 2.4 Refining approximations
+
+- Increasing the number of subintervals.
+- Decreasing mesh size.
+- Comparing different sampling choices.
+- Investigating convergence.
+
+### 2.5 Exact area through limits
+
+- Evaluating elementary area limits.
+- Constant functions.
+- Affine functions.
+- Simple polynomial functions.
+- Connecting sums with exact geometric quantities.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — The Definite Integral
+
+### 3.1 Defining the definite integral
+
+- The limit of Riemann sums.
+- Independence from admissible sample-point choices.
+- Integration notation.
+- Upper and lower integration bounds.
+- The integration variable.
+- The mathematical meaning of dx.
+
+### 3.2 Signed area
+
+- Contributions above the horizontal axis.
+- Contributions below the horizontal axis.
+- Cancellation between positive and negative contributions.
+- Distinguishing net accumulation from geometric area.
+
+### 3.3 Understanding integrability
+
+- Continuous functions.
+- Piecewise-continuous functions.
+- Elementary examples of integrable discontinuities.
+- Boundedness.
+- Functions for which the standard Riemann integral does not exist.
+
+### 3.4 Properties of definite integrals
+
+- Linearity.
+- Reversing integration bounds.
+- Additivity over intervals.
+- Integrating constant functions.
+- Conditions for applying integral properties.
+
+### 3.5 Integral inequalities and comparisons
+
+- Non-negative integrands.
+- Comparing integrals.
+- Bounding integrals.
+- Absolute-value inequalities.
+- Symmetry and integration.
+
+A fully rigorous general treatment of Riemann integrability is deferred to MATH230.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Antiderivatives and Indefinite Integrals
+
+### 4.1 Reversing differentiation
+
+- Recovering functions from derivatives.
+- The meaning of an antiderivative.
+- Examples involving polynomial functions.
+- Connecting differential and integral calculus.
+
+### 4.2 Families of antiderivatives
+
+- Functions with the same derivative.
+- Constants of integration.
+- Proof using the Mean Value Theorem.
+- Antiderivatives on connected intervals.
+- Disconnected domains and independent constants.
+
+### 4.3 Indefinite integral notation
+
+- Meaning of the integral symbol.
+- Integrands.
+- Integration variables.
+- Distinguishing definite and indefinite integrals.
+
+### 4.4 Elementary antiderivative formulas
+
+- Constant functions.
+- Power functions.
+- Reciprocal functions.
+- Exponential functions.
+- Trigonometric functions.
+- Selected inverse trigonometric forms.
+
+### 4.5 Initial-value problems
+
+- Recovering constants from known values.
+- Simple equations involving derivatives.
+- Reconstructing position from velocity.
+- Interpreting initial conditions.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — The Fundamental Theorem of Calculus
+
+### 5.1 Accumulation functions
+
+- Integration with variable upper bounds.
+- Accumulated signed area.
+- Interpreting accumulation functions graphically.
+- Changes in accumulated quantities.
+
+### 5.2 Differentiating accumulation functions
+
+- Changes in definite integrals.
+- Constructing difference quotients.
+- Bounding average integral values.
+- Using continuity.
+- Recovering the original integrand.
+
+### 5.3 The Fundamental Theorem — Differentiation of integrals
+
+- Precise statement.
+- Complete proof for continuous integrands.
+- Interpretation.
+- Conditions of validity.
+- Variable integration bounds and the chain rule.
+
+### 5.4 The Fundamental Theorem — Evaluation of integrals
+
+- Connecting antiderivatives with accumulation functions.
+- Derivation using functions with equal derivatives.
+- Evaluation at interval endpoints.
+- Understanding why definite integrals do not require an arbitrary constant.
+
+### 5.5 Applying the Fundamental Theorem
+
+- Evaluating definite integrals.
+- Checking results.
+- Signed accumulation.
+- Applications involving physical rates.
+- Interpretation of units.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Integration by Substitution
+
+### 6.1 Reversing the chain rule
+
+- Recognising composite derivatives.
+- Intermediate variables.
+- Functional dependencies.
+- Motivation for substitution.
+
+### 6.2 Mathematical justification of substitution
+
+- The chain rule.
+- Antiderivatives.
+- Substitution identities.
+- Interpreting differential notation.
+- Why differentials cannot always be manipulated as ordinary fractions.
+
+### 6.3 Indefinite integration by substitution
+
+- Choosing substitution variables.
+- Rewriting integrands.
+- Transforming differential expressions.
+- Integrating transformed expressions.
+- Returning to original variables.
+
+### 6.4 Definite integration by substitution
+
+- Transforming integration bounds.
+- Applying the Fundamental Theorem.
+- Reversing orientation.
+- Distinguishing definite from indefinite substitution procedures.
+
+### 6.5 Recognising substitution patterns
+
+- Composite powers.
+- Exponential expressions.
+- Logarithmic derivatives.
+- Trigonometric compositions.
+- Selecting efficient substitutions.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Elementary Consequences of Integration
+
+### 7.1 Geometric area
+
+- Area above and below an axis.
+- Splitting intervals at zeros.
+- Integrating absolute values.
+- Calculating area between curves.
+
+### 7.2 The average value of a function
+
+- From finite arithmetic averages to continuous averages.
+- Deriving the integral average formula.
+- Geometric interpretation.
+- Applications.
+
+### 7.3 The Mean Value Theorem for integrals
+
+- Bounding continuous functions.
+- Existence of an average-value point.
+- Formal statement.
+- Proof using continuity and the Intermediate Value Theorem.
+
+### 7.4 Net change and total accumulation
+
+- Integrating rates.
+- Net displacement.
+- Total distance.
+- Variable physical quantities.
+- Interpreting signs and units.
+
+### 7.5 Connecting differentiation and integration
+
+- Mathematical inverse relationships.
+- Recovering functions from derivative information.
+- Local change versus global accumulation.
+- Preparing for differential equations.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+## Solutions to Exercises
+
+Provide complete solutions to all integrated exercises and final section exercises.
+
+---
+
+# Unit 2 — Integration Techniques
+
+## Unit description
+
+Unlike differentiation, integration does not generally admit a straightforward collection of rules that can be applied mechanically to every elementary function.
+
+This unit develops the principal analytical and numerical methods of single-variable integration.
+
+Learners understand the mathematical origin of each method, recognise suitable integration strategies and investigate the limitations of elementary antiderivatives.
+
+## Introduction
+
+Explain why reversing differentiation can be more difficult than performing differentiation.
+
+Introduce integration as a process involving mathematical recognition, transformation, approximation and verification.
+
+## Section 1 — Systematic Integration Strategies
+
+### 1.1 Reviewing fundamental antiderivatives
+
+- Elementary functions.
+- Standard integral forms.
+- Conditions of validity.
+- Verifying antiderivatives by differentiation.
+
+### 1.2 Algebraic preparation
+
+- Expanding expressions.
+- Factorisation.
+- Polynomial division.
+- Simplifying rational expressions.
+- Completing the square.
+- Recognising useful equivalent forms.
+
+### 1.3 Advanced substitution practice
+
+- Nested expressions.
+- Substitutions requiring algebraic preparation.
+- Multiple possible substitutions.
+- Comparing alternative approaches.
+
+### 1.4 Recognising integration structures
+
+- Products and compositions.
+- Rational expressions.
+- Trigonometric powers.
+- Radical expressions.
+- Identifying promising techniques.
+
+### 1.5 Limits of elementary integration
+
+- The existence of antiderivatives.
+- Elementary versus non-elementary antiderivatives.
+- Examples involving Gaussian functions.
+- Why an integral may exist without an elementary closed-form expression.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Integration by Parts
+
+### 2.1 Reversing the product rule
+
+- Reviewing differentiation of products.
+- Rearranging the product rule.
+- Deriving integration by parts.
+
+### 2.2 Indefinite integration by parts
+
+- Selecting component functions.
+- Differentiating one factor.
+- Integrating another factor.
+- Understanding the resulting transformation.
+
+### 2.3 Definite integration by parts
+
+- Boundary terms.
+- Applying the Fundamental Theorem.
+- Mathematical justification.
+- Interpreting endpoint contributions.
+
+### 2.4 Repeated integration by parts
+
+- Polynomial-exponential products.
+- Polynomial-trigonometric products.
+- Logarithmic functions.
+- Inverse trigonometric functions.
+- Systematic repeated procedures.
+
+### 2.5 Recurring integrals and reduction formulas
+
+- Integrals that reproduce the original expression.
+- Solving algebraically for unknown integrals.
+- Deriving elementary reduction formulas.
+- Connections with recursive mathematical relationships.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Integration of Rational Functions
+
+### 3.1 Understanding rational integrands
+
+- Polynomial numerators and denominators.
+- Proper and improper rational expressions.
+- Polynomial division.
+- Domain restrictions.
+
+### 3.2 Partial fraction decomposition
+
+- Decomposing complicated rational expressions.
+- Mathematical justification.
+- Determining unknown coefficients.
+- Comparing coefficients and substitution methods.
+
+### 3.3 Distinct linear factors
+
+- Constructing partial fractions.
+- Integrating elementary components.
+- Logarithmic antiderivatives.
+- Preserving absolute values and domains.
+
+### 3.4 Repeated linear factors
+
+- Decomposition structures.
+- Determining coefficients.
+- Integrating higher reciprocal powers.
+
+### 3.5 Irreducible quadratic factors
+
+- Completing the square.
+- Decomposing quadratic denominators.
+- Logarithmic and inverse tangent expressions.
+- Selected repeated quadratic cases.
+
+### 3.6 Combining rational integration techniques
+
+- Polynomial division.
+- Partial fractions.
+- Substitution.
+- Verification of complete solutions.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Trigonometric and Hyperbolic Integration
+
+### 4.1 Integrals involving trigonometric functions
+
+- Powers of sine and cosine.
+- Parity-based strategies.
+- Fundamental identities.
+- Power-reduction identities.
+
+### 4.2 Products of trigonometric functions
+
+- Product-to-sum relationships.
+- Different angular frequencies.
+- Integrals involving sine and cosine products.
+- Preparing for Fourier analysis.
+
+### 4.3 Integrals involving tangent and secant
+
+- Fundamental identities.
+- Appropriate substitutions.
+- Selected standard forms.
+
+### 4.4 Trigonometric substitutions
+
+- Radical expressions.
+- Geometric motivation.
+- Substitutions involving sine, tangent and secant.
+- Domain restrictions.
+- Recovering original variables.
+
+### 4.5 Hyperbolic substitutions
+
+- Reviewing hyperbolic functions.
+- Relevant identities.
+- Simplifying radical expressions.
+- Comparing trigonometric and hyperbolic substitutions.
+
+### 4.6 Rational trigonometric substitutions
+
+- The tangent half-angle substitution.
+- Deriving the relevant identities.
+- Converting trigonometric expressions into rational expressions.
+- Selected examples.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Improper Integrals
+
+### 5.1 Extending definite integration
+
+- Limitations of finite-interval integrals.
+- Unbounded domains.
+- Unbounded integrands.
+- Defining improper integrals through limits.
+
+### 5.2 Integrals over unbounded intervals
+
+- Positive and negative infinite endpoints.
+- Splitting doubly infinite intervals.
+- Convergence and divergence.
+- Distinguishing ordinary improper integrals from principal values.
+
+### 5.3 Integrals with singularities
+
+- Singularities at endpoints.
+- Interior singularities.
+- Splitting intervals at singular points.
+- One-sided limiting processes.
+
+### 5.4 Fundamental convergence examples
+
+- Integrals of reciprocal powers.
+- Deriving the p-integral convergence conditions.
+- Exponential decay.
+- Logarithmic examples.
+- Distinguishing unbounded integrands from divergent integrals.
+
+### 5.5 Comparison tests
+
+- Comparing non-negative integrands.
+- Direct comparison.
+- Limit comparison in elementary cases.
+- Establishing convergence without explicit evaluation.
+
+### 5.6 Applications and interpretation
+
+- Infinite geometric regions with finite area.
+- Probability normalisation.
+- Accumulated quantities over unlimited time intervals.
+- Conditions required for finite results.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Numerical Integration
+
+### 6.1 Why numerical integration is necessary
+
+- Non-elementary antiderivatives.
+- Empirical measurements.
+- Numerical data.
+- Computational limitations.
+
+### 6.2 Rectangle and midpoint methods
+
+- Piecewise-constant approximations.
+- Left and right endpoint methods.
+- Midpoint approximation.
+- Geometric derivations.
+- Comparing errors.
+
+### 6.3 The trapezoidal rule
+
+- Piecewise-linear approximation.
+- Deriving the trapezoidal formula.
+- Composite trapezoidal integration.
+- Connections with concavity.
+
+### 6.4 Simpson's rule
+
+- Local quadratic interpolation.
+- Deriving Simpson's formula.
+- Composite Simpson integration.
+- Conditions on subinterval counts.
+
+### 6.5 Approximation errors
+
+- Connections with Taylor polynomials.
+- Local and accumulated errors.
+- Standard error bounds under appropriate smoothness assumptions.
+- Comparing approximation orders.
+- Choosing partition sizes.
+
+### 6.6 Computational integration
+
+- Implementing elementary quadrature methods.
+- Comparing numerical and exact results.
+- Investigating convergence.
+- Introducing adaptive integration intuitively.
+- Distinguishing algorithmic accuracy from floating-point accuracy.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Selecting and Combining Integration Methods
+
+### 7.1 Classification of integration problems
+
+- Indefinite integrals.
+- Definite integrals.
+- Improper integrals.
+- Numerical integration problems.
+- Identifying the mathematical objective.
+
+### 7.2 Combining analytical techniques
+
+- Algebraic simplification and substitution.
+- Substitution and integration by parts.
+- Partial fractions and trigonometric methods.
+- Repeated transformations.
+
+### 7.3 Verification
+
+- Differentiating proposed antiderivatives.
+- Checking integration bounds.
+- Checking convergence.
+- Preserving domain restrictions.
+- Evaluating numerical plausibility.
+
+### 7.4 Symbolic and numerical computation
+
+- Computer algebra systems.
+- Numerical quadrature.
+- Comparing independent methods.
+- Recognising symbolic computation limitations.
+- Understanding why software outputs require interpretation.
+
+### 7.5 Synthesis problems
+
+- Selecting appropriate integration strategies.
+- Solving unfamiliar integrals.
+- Explaining mathematical decisions.
+- Comparing alternative solutions.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+## Solutions to Exercises
+
+Provide complete solutions to all integrated exercises and final section exercises.
+
+---
+
+# Unit 3 — Sequences and Series
+
+## Unit description
+
+Infinite sequences and series provide mathematical tools for describing limiting behaviour and representing quantities through infinitely many contributions.
+
+This unit develops convergence of sequences, convergence of infinite series, convergence tests, power series and Taylor-series representations.
+
+Learners investigate the precise conditions under which infinitely many terms can produce a finite value.
+
+The unit extends the finite polynomial approximations introduced in MATH110 to infinite representations of mathematical functions.
+
+## Introduction
+
+Introduce the apparent paradox of obtaining finite quantities by adding infinitely many nonzero contributions.
+
+Explain why an infinite series must be understood through limits of finite partial sums rather than as an ordinary addition operation.
+
+Connect the subject with numerical approximation, integration, exponential functions and Taylor polynomials.
+
+## Section 1 — Sequences and Convergence
+
+### 1.1 Sequences as mathematical functions
+
+- Revisiting discrete functions.
+- Explicit definitions.
+- Recursive definitions.
+- Sequence indices.
+- Graphical representations.
+
+### 1.2 Understanding convergence
+
+- Terms approaching a limiting value.
+- Numerical and graphical interpretations.
+- Distinguishing convergence from eventual equality.
+- Divergent and oscillating sequences.
+
+### 1.3 The formal definition of sequence convergence
+
+- Epsilon and integer thresholds.
+- Quantifier order.
+- Interpreting the epsilon-N definition.
+- Constructing elementary convergence proofs.
+
+### 1.4 Limit laws for sequences
+
+- Sums and differences.
+- Products and quotients.
+- Powers and roots.
+- Squeeze arguments.
+- Connections with function limits.
+
+### 1.5 Monotone and bounded sequences
+
+- Increasing and decreasing sequences.
+- Upper and lower bounds.
+- Boundedness versus convergence.
+- The Monotone Convergence Theorem for sequences.
+- Dependence on completeness.
+
+### 1.6 Recursive sequences and important limits
+
+- Fixed points.
+- Convergent recursive sequences.
+- Geometric sequences.
+- The constant e.
+- Investigating convergence and verifying proposed limits.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Infinite Series
+
+### 2.1 Understanding infinite sums
+
+- Terms of a series.
+- Partial sums.
+- Sequences of partial sums.
+- Definition of convergence.
+- Distinguishing sequence limits from series sums.
+
+### 2.2 Geometric series
+
+- Reviewing finite geometric sums.
+- Deriving the infinite geometric-series formula.
+- Conditions of convergence.
+- Divergent geometric series.
+- Mathematical applications.
+
+### 2.3 Telescoping series
+
+- Cancellation between consecutive terms.
+- Constructing partial sums.
+- Evaluating limiting values.
+- Identifying telescoping structures.
+
+### 2.4 The harmonic series
+
+- Harmonic terms.
+- Partial-sum behaviour.
+- Proof of divergence by grouping.
+- Why terms approaching zero do not guarantee convergence.
+
+### 2.5 Fundamental properties of series
+
+- Linearity of convergent series.
+- Removing or modifying finitely many terms.
+- Necessary conditions for convergence.
+- The divergence test.
+- Limitations of termwise reasoning.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Convergence Tests for Non-Negative Series
+
+### 3.1 Non-negative series and bounded partial sums
+
+- Monotonic partial sums.
+- Boundedness.
+- Convergence criteria.
+- Connection with the Monotone Convergence Theorem.
+
+### 3.2 Direct comparison
+
+- Bounding series terms.
+- Comparison with known convergent series.
+- Comparison with known divergent series.
+- Conditions of validity.
+
+### 3.3 Limit comparison
+
+- Comparing asymptotic term behaviour.
+- Ratios of sequence terms.
+- Mathematical justification.
+- Selecting suitable comparison series.
+
+### 3.4 The integral test
+
+- Connecting discrete sums and continuous areas.
+- Monotone positive functions.
+- Mathematical derivation.
+- Conditions of validity.
+- Estimating series tails.
+
+### 3.5 The p-series
+
+- Connection with improper integrals.
+- Deriving convergence conditions.
+- Applications of comparison tests.
+
+### 3.6 Ratio and root tests
+
+- Exponential comparisons.
+- Mathematical justification of the tests.
+- Convergent and divergent cases.
+- Inconclusive cases.
+- Series involving factorials and powers.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Alternating Series and Absolute Convergence
+
+### 4.1 Series with positive and negative terms
+
+- Cancellation.
+- Sign-changing sequences.
+- Alternating series.
+- Partial-sum behaviour.
+
+### 4.2 The alternating series test
+
+- Conditions of validity.
+- Geometric interpretation.
+- Proof using even and odd partial sums.
+- Applications.
+
+### 4.3 Alternating-series approximation errors
+
+- Bounding the remainder.
+- Estimating infinite sums.
+- Determining the required number of terms.
+- Numerical applications.
+
+### 4.4 Absolute and conditional convergence
+
+- Absolute convergence.
+- Conditional convergence.
+- Why absolute convergence implies convergence.
+- Examples distinguishing the two concepts.
+
+### 4.5 Rearrangement of series
+
+- Rearranging finitely many terms.
+- Rearranging infinitely many terms.
+- Preservation of absolutely convergent sums.
+- The sensitivity of conditionally convergent series.
+- An intuitive introduction to the Riemann rearrangement theorem.
+
+### 4.6 Selecting convergence tests
+
+- Recognising mathematical structures.
+- Comparing available tests.
+- Identifying inconclusive tests.
+- Constructing complete convergence arguments.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Power Series
+
+### 5.1 Infinite polynomial expressions
+
+- Power-series notation.
+- Coefficients.
+- Expansion points.
+- Partial polynomial sums.
+- Pointwise convergence.
+
+### 5.2 Radius and interval of convergence
+
+- Convergence depending on input values.
+- Deriving radius conditions.
+- Applying ratio and root tests.
+- Investigating interval endpoints separately.
+
+### 5.3 Representing functions using geometric series
+
+- Reciprocal functions.
+- Substituting expressions into geometric series.
+- Determining valid input ranges.
+- Constructing new series representations.
+
+### 5.4 Operations on power series
+
+- Addition and subtraction.
+- Multiplication by constants and powers.
+- Elementary products of power series.
+- Conditions for convergence.
+
+### 5.5 Differentiating and integrating power series
+
+- Termwise differentiation.
+- Termwise integration.
+- Preservation of radius of convergence.
+- Rechecking interval endpoints.
+- Constructing new functional representations.
+
+State the relevant theorems explicitly. General proofs requiring uniform convergence are deferred to MATH230.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Taylor and Maclaurin Series
+
+### 6.1 From Taylor polynomials to infinite series
+
+- Revisiting MATH110.
+- Increasing polynomial degrees.
+- Taylor coefficients.
+- Defining Taylor series.
+- Distinguishing a Taylor series from the represented function.
+
+### 6.2 When does a Taylor series represent a function?
+
+- Taylor remainder terms.
+- Conditions for remainder convergence to zero.
+- Convergence of polynomial approximations.
+- Examples of smooth functions not equal to their Taylor series.
+
+### 6.3 Fundamental Maclaurin series
+
+- Natural exponential.
+- Sine and cosine.
+- Reciprocal functions.
+- Natural logarithm.
+- Inverse tangent.
+
+### 6.4 Constructing Taylor series at other points
+
+- Shifted powers.
+- Derivatives at general expansion points.
+- Comparing expansion centres.
+- Determining convergence intervals.
+
+### 6.5 The binomial series
+
+- Reviewing the finite binomial theorem.
+- Generalised binomial coefficients.
+- Fractional and negative exponents.
+- Deriving the binomial expansion.
+- Convergence restrictions.
+
+### 6.6 Analytic functions
+
+- Meaning of real analyticity.
+- Distinguishing smoothness from analyticity.
+- Local power-series representations.
+- Connections with future complex analysis.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Applications of Sequences and Series
+
+### 7.1 Approximating mathematical constants
+
+- Constructing convergent series.
+- Approximating pi.
+- Approximating e.
+- Estimating numerical errors.
+
+### 7.2 Evaluating non-elementary integrals
+
+- Approximating integrands by power series.
+- Termwise integration under appropriate conditions.
+- Constructing numerical approximations.
+- Controlling truncation errors.
+
+### 7.3 Solving mathematical problems with series
+
+- Approximating equations.
+- Evaluating difficult limits.
+- Simplifying functional relationships.
+- Comparing alternative representations.
+
+### 7.4 Discrete and continuous mathematical models
+
+- Recursive processes.
+- Infinite accumulated quantities.
+- Geometric models.
+- Connecting continuous functions with discrete approximations.
+
+### 7.5 Beyond power-series representations
+
+- Representing functions using other families of elementary functions.
+- Introducing trigonometric expansions intuitively.
+- Motivation for Fourier series.
+- Distinguishing polynomial and periodic representations.
+
+Systematic Fourier analysis is deferred to MATH314.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+## Solutions to Exercises
+
+Provide complete solutions to all integrated exercises and final section exercises.
+
+---
+
+# Unit 4 — Applications of Integration
+
+## Unit description
+
+Integral calculus provides a general framework for calculating geometric and physical quantities by accumulating elementary contributions.
+
+This unit applies integration to areas, volumes, parametric curves, polar coordinates, arc lengths, surfaces of revolution, physical quantities and elementary probability models.
+
+Learners develop the ability to construct integrals from mathematical descriptions of problems rather than merely evaluate given integrals.
+
+## Introduction
+
+Explain the general mathematical procedure underlying applications of integration:
+
+- Divide a complicated object into simpler contributions.
+- Approximate each contribution.
+- Construct a finite sum.
+- Pass to a limit.
+- Interpret the resulting integral.
+
+This construction must be made explicit throughout the unit.
+
+## Section 1 — Areas and Geometric Regions
+
+### 1.1 Understanding geometric integration
+
+- Accumulation of elementary areas.
+- Choosing integration variables.
+- Selecting appropriate coordinate directions.
+- Identifying boundaries.
+
+### 1.2 Areas between curves
+
+- Vertical slices.
+- Horizontal slices.
+- Identifying upper and lower boundaries.
+- Constructing area integrals.
+
+### 1.3 Regions requiring several integrals
+
+- Curve intersections.
+- Changing boundaries.
+- Piecewise-defined regions.
+- Choosing suitable decompositions.
+
+### 1.4 Geometric symmetry
+
+- Symmetric regions.
+- Reducing integration intervals.
+- Verifying symmetry assumptions.
+- Simplifying geometric calculations.
+
+### 1.5 Applications
+
+- Areas of parabolic regions.
+- Circular and elliptical regions.
+- Composite regions.
+- Exact and numerical calculations.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Volumes and Solids of Revolution
+
+### 2.1 Volume through slicing
+
+- Cross-sectional areas.
+- Approximating thin slices.
+- Deriving volume integrals.
+- Geometric interpretation of the differential volume contribution.
+
+### 2.2 The disk method
+
+- Rotating regions about axes.
+- Circular cross-sections.
+- Deriving the disk formula.
+- Applications.
+
+### 2.3 The washer method
+
+- Regions producing hollow solids.
+- Inner and outer radii.
+- Deriving washer integrals.
+- Axis selection.
+
+### 2.4 The cylindrical shell method
+
+- Thin cylindrical shells.
+- Radius, height and thickness.
+- Deriving the shell formula.
+- Comparing shell and disk methods.
+
+### 2.5 General cross-sectional volumes
+
+- Non-circular cross-sections.
+- Geometric construction of area functions.
+- Prisms, pyramids and other solids.
+- Verification of elementary volume formulas.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Parametric and Polar Curves
+
+### 3.1 Curves beyond explicit function graphs
+
+- Revisiting geometric loci.
+- Circles and conic sections.
+- Limitations of representing curves as y = f(x).
+- The need for alternative representations.
+
+### 3.2 Parametric descriptions
+
+- Introducing a parameter.
+- Coordinate functions.
+- Parameter intervals.
+- Orientation and traversal.
+- Different parametrisations of the same geometric curve.
+
+### 3.3 Differentiation of parametric curves
+
+- Coordinate derivatives.
+- Deriving slopes through the chain rule.
+- Horizontal and vertical tangents.
+- Singular cases.
+- Interpreting parameter-dependent motion.
+
+### 3.4 Polar coordinates
+
+- Radial and angular coordinates.
+- Converting between Cartesian and polar coordinates.
+- Non-unique coordinate representations.
+- Negative radii.
+- Domains and angular conventions.
+
+### 3.5 Polar curves
+
+- Circles.
+- Spirals.
+- Rose curves.
+- Elementary conic sections.
+- Symmetry and repeated tracing.
+- Constructing and interpreting polar graphs.
+
+### 3.6 Areas in polar coordinates
+
+- Approximating regions by circular sectors.
+- Deriving the polar area formula.
+- Selecting angular bounds.
+- Areas between polar curves.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Arc Length and Surface Area
+
+### 4.1 Understanding arc length
+
+- Distance along curved paths.
+- Polygonal approximations.
+- Increasingly refined partitions.
+- Distinguishing displacement from travelled distance.
+
+### 4.2 Arc length of function graphs
+
+- Approximating short curve segments.
+- Applying the Pythagorean theorem.
+- Constructing the limiting sum.
+- Deriving the arc-length formula.
+
+### 4.3 Arc length of parametric curves
+
+- Coordinate increments.
+- Speed along a curve.
+- Deriving the parametric arc-length formula.
+- Parameter intervals and repeated traversal.
+
+### 4.4 Arc length of polar curves
+
+- Cartesian representations of polar curves.
+- Applying parametric arc-length results.
+- Deriving the polar arc-length formula.
+
+### 4.5 Surfaces of revolution
+
+- Approximating surfaces using conical frusta.
+- Circumference and slant length.
+- Deriving surface-area formulas.
+- Choosing appropriate radii and integration variables.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Mass, Moments and Centres of Mass
+
+### 5.1 Continuous distributions of mass
+
+- Discrete and continuous mass.
+- Linear density.
+- Elementary mass contributions.
+- Computing total mass.
+
+### 5.2 Mathematical moments
+
+- Weighted contributions.
+- Moments of discrete systems.
+- Extending moments to continuous distributions.
+- Physical interpretation.
+
+### 5.3 Centres of mass
+
+- Balancing discrete objects.
+- Deriving continuous centre-of-mass formulas.
+- Variable-density rods.
+- Interpretation of weighted averages.
+
+### 5.4 Centroids of plane regions
+
+- Uniform density.
+- Elementary area contributions.
+- Computing geometric centroids through single-variable integrals.
+- Symmetry.
+
+### 5.5 Applications of moments
+
+- Balance and equilibrium.
+- Elementary moments of inertia.
+- Contributions weighted by squared distance.
+- Preparing for mechanics and multiple integration.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Physical and Probabilistic Applications
+
+### 6.1 Work and variable forces
+
+- Work performed by constant forces.
+- Variable forces.
+- Constructing work integrals.
+- Elementary spring models.
+- Interpretation of physical units.
+
+### 6.2 Pressure and distributed forces
+
+- Pressure varying with depth.
+- Hydrostatic pressure.
+- Constructing force contributions.
+- Integrating distributed loads.
+
+### 6.3 Accumulation in scientific models
+
+- Variable flow rates.
+- Energy accumulation.
+- Resource consumption.
+- Continuous production and expenditure.
+- Interpreting model assumptions.
+
+### 6.4 Continuous probability distributions
+
+- Reviewing discrete probability.
+- Introducing probability density functions.
+- Non-negative density.
+- Normalisation through integration.
+- Calculating interval probabilities.
+
+### 6.5 Expectations of continuous random variables
+
+- Probability-weighted accumulation.
+- Expected values as integrals.
+- Elementary continuous distributions.
+- Variance as a weighted integral.
+- Conditions for finite expectations.
+
+A systematic treatment of probability distributions is deferred to MATH140.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — From Integral Calculus to Differential Equations
+
+### 7.1 Recovering quantities from rates
+
+- The general net-change relationship.
+- Initial values.
+- Integral representations of changing quantities.
+- Connections between differential and integral descriptions.
+
+### 7.2 Understanding differential equations
+
+- Unknown functions.
+- Equations involving derivatives.
+- Distinguishing algebraic and differential equations.
+- Verifying solutions.
+
+### 7.3 Elementary separable relationships
+
+- Functions of independent and dependent variables.
+- Recognising separable structures.
+- Justifying separation through the chain rule.
+- Integrating both sides.
+- Recognising solutions lost through division.
+
+### 7.4 Elementary growth and decay models
+
+- Rates proportional to current quantities.
+- Exponential solutions.
+- Initial conditions.
+- Interpreting model parameters.
+
+### 7.5 Integral representations of models
+
+- Accumulated change.
+- Recovering position from velocity.
+- Recovering velocity from acceleration.
+- Connecting initial conditions with integral equations.
+
+### 7.6 Course synthesis
+
+- Limits and accumulation.
+- Differentiation and integration.
+- Exact and approximate mathematical representations.
+- Finite and infinite mathematical processes.
+- Geometric and physical applications.
+- Preparing for multivariable calculus and differential equations.
+
+This section introduces differential equations as an application of integration. Systematic solution methods, existence and uniqueness, and qualitative analysis are developed in MATH210.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+Include comprehensive problems requiring learners to construct mathematical models, formulate appropriate integrals, evaluate or approximate them and interpret their results.
+
+## Solutions to Exercises
+
+Provide complete solutions to all integrated exercises and final section exercises.
+
+---
+
+# Course completion criteria
+
+Learners must demonstrate that they can:
+
+1. Explain integration as a limiting accumulation process.
+2. Construct Riemann sums and interpret definite integrals.
+3. Distinguish geometric area from signed accumulation.
+4. Explain and apply the Fundamental Theorem of Calculus.
+5. Calculate elementary antiderivatives.
+6. Apply substitution and integration by parts.
+7. Integrate rational, trigonometric and radical expressions.
+8. Determine convergence of improper integrals.
+9. Apply numerical integration methods and estimate errors.
+10. Establish convergence of elementary sequences and series.
+11. Select appropriate convergence tests.
+12. Determine power-series convergence intervals.
+13. Construct and interpret Taylor-series representations.
+14. Construct integrals for geometric and physical quantities.
+15. Analyse elementary parametric and polar curves.
+16. Interpret continuous probability models.
+17. Connect integral calculus with elementary differential equations.
+18. Solve unfamiliar mathematical problems using justified integration methods.
+
+Successful completion requires the ability to construct integrals from mathematical reasoning, not simply evaluate integrals supplied by an exercise.
+
+# Subsequent courses
+
+- MATH140 — Probability and Statistics.
+- MATH210 — Differential Equations.
+- MATH211 — Multivariable Calculus.
+- MATH230 — Real Analysis.
+- MATH260 — Numerical Analysis.
+- MATH314 — Fourier and Harmonic Analysis.
+- MATH361 — Calculus of Variations.

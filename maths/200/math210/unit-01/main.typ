@@ -1,61 +1,71 @@
 #import "../../../../template/unit.typ": *
-#show: unit.with(course: "MATH210", course-title: "Methods in mathematics for modelling", title: "First- and second-order differential equations")
+#import "../../../../template/cover.typ": unit-cover
+#import "../../../../template/front-page.typ": unit-front-page
+#import "../../../../template/license.typ": license-page
+#import "../../../../template/contents.typ": contents-page
+#import "../../../../template/headings.typ": h1, h2, h3
 
-#v(18mm)
-#kicker[THE ARTIFICIALIS ACADEMY]
-#v(16mm)
-#line(length: 100%, stroke: 1.2pt + accent)
-#v(8mm)
-#text(font: heading-font, size: 11pt, weight: "bold", fill: accent)[MATH210  /  UNIT 1]
-#v(5mm)
-#text(font: heading-font, size: 31pt, weight: "bold")[First- and second-order differential equations]
-#v(5mm)
-#text(size: 17pt, fill: muted)[Methods in mathematics for modelling]
-#v(8mm)
-#image("figures/cover.svg", width: 100%, alt: "Three oscillatory curves illustrate persistent, decaying, and growing amplitudes.")
-#v(1fr)
-#text(size: 13pt, style: "italic")[A lifetime of learning, from foundations to frontiers.]
+// Import the MATH210 colour palette
+#import "../theme.typ": palette
 
-#leaf([UNIT 1], [How to study this unit])[
-  A mug cools, a spring oscillates, and a tank fills with salt. In each case we can write a rule for how something changes before we know its actual history. This unit gives you ways to turn such a rule into a prediction. Sometimes the prediction is a formula. Sometimes a picture or a numerical estimate gives you the most direct answer.
 
-  After studying this unit, you should be able to:
-  - Choose a state variable, check its units, and interpret initial conditions.
-  - Solve first-order equations by separation of variables or by an integrating factor, with the appropriate domain.
-  - Sketch and read direction fields, and use Euler’s method with a sensible step size.
-  - Use characteristic roots to solve homogeneous second-order linear equations with constant coefficients.
-  - Construct particular integrals for simple forcing terms, including resonant forcing.
+// =========================================================
+// UNIT METADATA
+// =========================================================
 
-  Try each activity before looking at its solution. When you check an answer, compare the reasoning as well as the final expression. If a worked example seems straightforward, cover its next line and predict it.
+// Unit information
+#let unit-info = (
+  course: "MATH210",
+  course-title: "Methods in mathematics for modelling",
+  title: "First- and second-order differential equations",
+  unit-number: 1,
+)
 
-  #heading(level: 3, numbering: none, outlined: false)[Contents]
-  #outline(title: none, depth: 1, indent: 0pt)
-]
 
-#leaf([UNIT 1], [What you should know already])[
-  You will use differentiation and integration throughout. Try these warm-up tasks on paper before starting. If one stalls you, review that specific skill and try again.
+// =========================================================
+// DOCUMENT TEMPLATE
+// =========================================================
 
-  + Differentiate $t e^(-2t)$ and $cos(3t)$.
-  + Integrate $2t e^(t^2)$ and $1/(t+2)$ on $t > -2$.
-  + Solve $e^(-k t)=1/4$ for $t$ when $k>0$.
-  + For $y(t)=1+A e^(-t)$, choose $A$ so that $y(0)=4$. What is $y'(0)$?
-  + Solve $r^2+2r+5=0$, allowing complex roots. If you have never used complex numbers, you can return to this after Section 6.
+#show: unit.with(
+  ..unit-info,
+  palette: palette,
+)
 
-  #panel([CHECK YOUR WORK])[
-    1. $(1-2t)e^(-2t)$ and $-3 sin(3t)$.
 
-    2. $e^(t^2)+C$ and $ln(t+2)+C$.
+// =========================================================
+// COVER
+// =========================================================
 
-    3. Take logarithms to get $-k t=-ln 4$, hence $t=(ln 4)/k$.
+#unit-cover(
+  ..unit-info,
+  ..palette.cover,
+  artwork: read("figures/cover.png", encoding: none),
+)
 
-    4. $A=3$. Then $y'=-3e^(-t)$ and $y'(0)=-3$.
+// =========================================================
+// INNER TITLE PAGE
+// =========================================================
 
-    5. Complete the square to get $(r+1)^2=-4$. Writing $i^2=-1$ gives $r=-1 plus.minus 2i$.
-  ]
+#unit-front-page(
+  course: unit-info.course,
+  course-title: unit-info.course-title,
+  unit-label: "Unit " + str(unit-info.unit-number),
+  title: unit-info.title,
+)
 
-  Throughout the unit, primes mean derivatives with respect to the independent variable in the equation, usually time $t$. When the independent variable is $x$, a prime means differentiation with respect to $x$. An arbitrary integration constant is usually named $C$.
-]
+#license-page()
 
+#contents-page(
+  palette: palette,
+  first-page: 3,
+) 
+
+
+// =========================================================
+// CONTENT
+// =========================================================
+
+#include "sections/introduction.typ"
 #include "sections/01.typ"
 #include "sections/02.typ"
 #include "sections/03.typ"

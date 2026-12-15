@@ -1,0 +1,1438 @@
+# MATH110 — Differential Calculus
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Mathematics  
+**Academic level:** 100 — Foundations of Mathematics  
+**Prerequisites:** MATH001, MATH002, MATH003  
+**Primary teaching material:** Approximately 300 pages  
+**Number of units:** 4  
+**Language:** English  
+**Principal reference:** Robert A. Adams and Christopher Essex, Calculus: A Complete Course, 7th edition, Chapters 1–4.
+
+## Course description
+
+Differential calculus provides mathematical tools for describing, analysing and understanding change.
+
+This course develops the concepts of limits, continuity, differentiation, instantaneous rates of change, local approximation and mathematical optimisation.
+
+Beginning with concrete problems involving motion, geometric relationships and changing quantities, learners progressively develop the mathematical foundations of differential calculus.
+
+The course emphasises the connections between numerical observations, graphical interpretations, algebraic calculations and rigorous mathematical reasoning.
+
+Particular attention is given to understanding the meaning of mathematical notation, deriving differentiation rules, interpreting derivatives and understanding why smooth functions can be approximated locally by polynomials.
+
+## Course learning outcomes
+
+Upon successful completion of MATH110, learners should be able to:
+
+- Understand and formally define limits of real-valued functions.
+- Calculate finite, infinite and one-sided limits.
+- Understand continuity and its mathematical consequences.
+- Construct elementary epsilon-delta proofs.
+- Understand derivatives as instantaneous rates of change.
+- Derive differentiation rules from fundamental mathematical principles.
+- Differentiate elementary and composite functions.
+- Understand differentials and local linear approximations.
+- Perform implicit and logarithmic differentiation.
+- Understand higher-order derivatives.
+- Apply Rolle's theorem and the Mean Value Theorem.
+- Analyse the monotonicity, extrema and concavity of functions.
+- Construct detailed graphical analyses of functions.
+- Solve elementary optimisation and related-rates problems.
+- Understand and apply Newton's method.
+- Resolve appropriate indeterminate forms.
+- Construct Taylor and Maclaurin polynomials.
+- Estimate approximation errors.
+- Understand the limitations of local polynomial approximation.
+- Interpret derivatives in scientific and mathematical models.
+
+---
+
+# Unit 1 — Limits and Continuity
+
+## Unit description
+
+The concept of a limit provides the mathematical foundation of calculus.
+
+This unit introduces limits through problems that cannot be resolved using ordinary arithmetic or algebra alone. Learners explore instantaneous motion, increasingly accurate approximations and the behaviour of functions near particular values.
+
+The unit progresses from intuitive and numerical interpretations to precise mathematical definitions and elementary proofs.
+
+## Introduction
+
+Introduce calculus through two fundamental questions:
+
+- How can we determine how quickly a quantity is changing at a particular instant?
+- How can we determine an exact quantity through increasingly accurate approximations?
+
+Present differentiation and integration as complementary mathematical operations.
+
+Explain why the concept of a limit is necessary to answer these questions.
+
+## Section 1 — The Mathematical Study of Change
+
+### 1.1 Quantities and variation
+
+- Independent and dependent quantities.
+- Functions describing changing quantities.
+- Changes in inputs and outputs.
+- Absolute and relative variation.
+- Interpreting mathematical variables and units.
+
+### 1.2 Average rates of change
+
+- Increment notation.
+- Difference quotients.
+- Average velocity.
+- Average growth rates.
+- Geometric interpretation through secant lines.
+
+### 1.3 The problem of instantaneous change
+
+- Position as a function of time.
+- Distinguishing position, displacement and velocity.
+- Average velocity over progressively smaller intervals.
+- Why direct substitution of a zero time interval is invalid.
+- Numerical and graphical investigations.
+
+### 1.4 Approximation and limiting processes
+
+- Increasingly accurate numerical approximations.
+- Approximating geometric quantities.
+- Approximating curved boundaries with simpler geometric objects.
+- The distinction between an approximation and its limiting value.
+
+### 1.5 The central idea of calculus
+
+- Approaching a value without necessarily reaching it.
+- Local behaviour of functions.
+- Infinitely refined approximations.
+- Connections between limits, differentiation and integration.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Understanding Limits
+
+### 2.1 The intuitive meaning of a limit
+
+- Function behaviour near a point.
+- Approaching from different directions.
+- The distinction between a function value and its limit.
+- Limit notation.
+- The role of the independent variable.
+
+### 2.2 Numerical and graphical investigation
+
+- Constructing tables of approaching values.
+- Exploring graphs near particular points.
+- Recognising apparent convergence.
+- Limitations of numerical evidence.
+- Floating-point errors near singularities.
+
+### 2.3 One-sided limits
+
+- Left-hand limits.
+- Right-hand limits.
+- Their graphical interpretations.
+- Limits at domain boundaries.
+- Relationships between one-sided and two-sided limits.
+
+### 2.4 Existence and non-existence of limits
+
+- Different one-sided limits.
+- Oscillatory behaviour.
+- Unbounded behaviour.
+- Functions undefined at the approached point.
+- Examples and counterexamples.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Calculating Limits
+
+### 3.1 Fundamental limit laws
+
+- Limits of constants.
+- Limits of the identity function.
+- Sums and differences.
+- Products and constant multiples.
+- Quotients and their restrictions.
+- Powers and roots.
+- Conditions required for each limit law.
+
+### 3.2 Direct substitution
+
+- Polynomial functions.
+- Rational functions.
+- Elementary continuous functions where continuity has been established.
+- Recognising when direct substitution is valid.
+- Recognising indeterminate expressions.
+
+### 3.3 Algebraic simplification
+
+- Factorisation.
+- Cancelling common factors on punctured domains.
+- Combining fractional expressions.
+- Rationalisation using conjugates.
+- Preserving the distinction between equality of expressions and equality of limits.
+
+### 3.4 The Squeeze Theorem
+
+- Bounding function values.
+- Geometric interpretation.
+- Formal statement.
+- Elementary proof.
+- Applications involving oscillating functions.
+
+### 3.5 Fundamental trigonometric limits
+
+- Geometric inequalities on the unit circle.
+- Continuity of sine and cosine.
+- Derivation of the sine quotient limit.
+- The importance of radian measure.
+- Related trigonometric limits.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Infinite Limits and Limits at Infinity
+
+### 4.1 Understanding infinity
+
+- Unbounded quantities.
+- Infinity as a mathematical concept rather than a real number.
+- Positive and negative unbounded behaviour.
+- Distinguishing large finite quantities from infinity.
+
+### 4.2 Infinite limits
+
+- Unbounded function values near finite points.
+- One-sided infinite limits.
+- Vertical asymptotes.
+- Sign analysis near singularities.
+
+### 4.3 Limits at infinity
+
+- Function behaviour for increasingly large inputs.
+- Positive and negative infinity.
+- Horizontal asymptotes.
+- Functions approaching finite values.
+- Functions growing without bound.
+
+### 4.4 Limits of rational functions
+
+- Dominant polynomial terms.
+- Comparing numerator and denominator degrees.
+- Dividing by dominant powers.
+- Deriving standard limit results.
+- Oblique asymptotes.
+
+### 4.5 Comparing growth rates
+
+- Polynomial growth.
+- Exponential growth.
+- Logarithmic growth.
+- Qualitative asymptotic comparisons.
+- Distinguishing numerical observations from established asymptotic results.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — The Formal Definition of a Limit
+
+### 5.1 From intuition to mathematical precision
+
+- The limitations of informal descriptions.
+- Measuring distance between numbers.
+- Absolute value and neighbourhoods.
+- Controlling approximation errors.
+
+### 5.2 Understanding epsilon and delta
+
+- Output tolerances.
+- Input tolerances.
+- The relationship between the two tolerances.
+- Graphical interpretation.
+- The importance of quantifier order.
+
+### 5.3 The epsilon-delta definition
+
+- Formal definition of a finite limit.
+- Meaning of each symbol and condition.
+- Punctured neighbourhoods.
+- Distinguishing the roles of epsilon and delta.
+- Interpreting the definition in ordinary language.
+
+### 5.4 Constructing elementary limit proofs
+
+- Limits of constant functions.
+- Limits of affine functions.
+- Limits of elementary quadratic functions.
+- Choosing delta as a function of epsilon.
+- Bounding intermediate expressions.
+- Working backwards when constructing proofs.
+
+### 5.5 Proving elementary limit properties
+
+- Uniqueness of limits.
+- Proof of selected arithmetic limit laws.
+- Application of the triangle inequality.
+- Formal justification of the Squeeze Theorem.
+
+### 5.6 Other formal limit definitions
+
+- One-sided limits.
+- Limits at infinity.
+- Infinite limits.
+- Interpreting the corresponding quantifiers.
+
+General topological definitions of limits are deferred to Real Analysis and Topology.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Continuity
+
+### 6.1 Understanding continuity
+
+- Intuitive meaning of continuous variation.
+- Continuity at a point.
+- The relationship between limits and function values.
+- Continuity on intervals.
+- One-sided continuity.
+
+### 6.2 Discontinuous functions
+
+- Removable discontinuities.
+- Jump discontinuities.
+- Infinite discontinuities.
+- Oscillatory discontinuities.
+- Distinguishing discontinuity from undefined function values.
+
+### 6.3 Properties of continuous functions
+
+- Sums and products.
+- Quotients.
+- Composition.
+- Continuity of elementary function families.
+- Piecewise-defined functions.
+- Establishing continuity at transition points.
+
+### 6.4 Continuous extensions
+
+- Removing removable discontinuities.
+- Extending function definitions.
+- Algebraic simplification and continuity.
+- Conditions for the existence of continuous extensions.
+
+### 6.5 Continuity and the real number system
+
+- Intervals without gaps.
+- Boundedness.
+- An intuitive introduction to completeness.
+- Why certain continuity results depend on the real number system.
+
+Formal completeness and compactness arguments are developed in MATH230.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Fundamental Consequences of Continuity
+
+### 7.1 The Intermediate Value Theorem
+
+- Continuous transitions between values.
+- Formal statement and hypotheses.
+- Graphical interpretation.
+- Applications.
+- Counterexamples when continuity is absent.
+
+### 7.2 Existence of roots
+
+- Applying the Intermediate Value Theorem.
+- Changes of sign.
+- Establishing the existence of a solution.
+- Distinguishing existence from uniqueness.
+
+### 7.3 The bisection method
+
+- Constructing nested search intervals.
+- Updating interval boundaries.
+- Estimating approximation errors.
+- Establishing elementary convergence properties.
+- Numerical applications.
+
+### 7.4 The Extreme Value Theorem
+
+- Maximum and minimum values.
+- Continuous functions on closed bounded intervals.
+- Importance of the hypotheses.
+- Counterexamples on open or unbounded intervals.
+
+### 7.5 Continuity and mathematical modelling
+
+- Continuous and discontinuous physical models.
+- Threshold phenomena.
+- Approximation of unknown quantities.
+- Evaluating modelling assumptions.
+- Preparing for differentiation.
+
+The Intermediate Value Theorem and Extreme Value Theorem may be accepted with explicit explanations of their dependence on completeness. Their rigorous proofs are developed in MATH230.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+## Solutions to Exercises
+
+Provide complete solutions to all integrated exercises and final section exercises.
+
+---
+
+# Unit 2 — Derivatives
+
+## Unit description
+
+This unit develops differentiation from its definition as a limiting rate of change.
+
+Learners construct derivatives from first principles before deriving general differentiation rules and applying them to increasingly complex functions.
+
+The unit gives particular attention to the meaning of derivative notation, the relationship between differentiability and continuity, the chain rule and higher-order differentiation.
+
+## Introduction
+
+Revisit the problems of instantaneous velocity and tangent lines introduced in Unit 1.
+
+Explain how a limit can define a new mathematical function that describes the local variation of another function.
+
+## Section 1 — Tangent Lines and Instantaneous Change
+
+### 1.1 Secant and tangent lines
+
+- Revisiting slopes.
+- Secant lines through two points.
+- Moving one point towards another.
+- Tangent lines as limiting geometric objects.
+- Tangents that intersect or cross curves.
+
+### 1.2 The difference quotient
+
+- Changes in input and output.
+- Constructing difference quotients.
+- Interpretation of the increment h.
+- Why h is nonzero before taking the limit.
+- Algebraic simplification.
+
+### 1.3 Defining the derivative at a point
+
+- Limit definition.
+- Equivalent forms of the definition.
+- Geometric interpretation.
+- Physical interpretation.
+- Interpretation of derivative units.
+
+### 1.4 Tangent and normal equations
+
+- Constructing tangent lines.
+- Point-slope equations.
+- Normal lines.
+- Horizontal and vertical tangent directions.
+- Exceptional cases.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — The Derivative as a Function
+
+### 2.1 From local slopes to derivative functions
+
+- Evaluating derivatives at different points.
+- Defining the derivative function.
+- Interpreting derivative graphs.
+- Graphical differentiation.
+
+### 2.2 Derivatives from first principles
+
+- Constant functions.
+- Affine functions.
+- Quadratic functions.
+- Integer power functions.
+- Reciprocal functions.
+- Square-root functions.
+
+### 2.3 Mathematical notation for derivatives
+
+- Prime notation.
+- Leibniz notation.
+- Differential operators.
+- Newton's dot notation.
+- Evaluation at specified points.
+- Distinguishing a derivative function from its value.
+
+### 2.4 Differentiability and continuity
+
+- Definition of differentiability.
+- Proof that differentiability implies continuity.
+- Why continuity does not imply differentiability.
+- Corners and cusps.
+- Vertical tangents.
+- Oscillatory counterexamples.
+
+### 2.5 One-sided derivatives
+
+- Derivatives at interval endpoints.
+- Left-hand and right-hand derivatives.
+- Differentiability of piecewise functions.
+- Matching values and derivatives at transition points.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Fundamental Differentiation Rules
+
+### 3.1 Linearity of differentiation
+
+- Constant multiples.
+- Sums and differences.
+- Derivation from limit laws.
+- Differentiation of polynomial functions.
+
+### 3.2 The product rule
+
+- Changes in products.
+- Geometric motivation.
+- Full derivation using difference quotients.
+- Products involving several functions.
+
+### 3.3 The reciprocal rule
+
+- Derivative of a reciprocal function.
+- Full derivation.
+- Domain restrictions.
+- Applications to negative integer powers.
+
+### 3.4 The quotient rule
+
+- Derivation from the product and reciprocal rules.
+- Differentiating rational functions.
+- Conditions involving nonzero denominators.
+- Choosing efficient calculation strategies.
+
+### 3.5 The power rule
+
+- Derivation for positive integer powers.
+- Extension to negative integer powers.
+- Derivatives of rational powers.
+- Relevant domain restrictions.
+- Preparing for general real powers.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — The Chain Rule and Composite Functions
+
+### 4.1 Understanding functional dependence
+
+- Revisiting function composition.
+- Intermediate variables.
+- Chains of dependent quantities.
+- Dependency diagrams.
+
+### 4.2 Changes propagated through functions
+
+- Changes in intermediate quantities.
+- Average rates along a dependency chain.
+- Multiplication of compatible rates.
+- Interpretation of units.
+
+### 4.3 The chain rule
+
+- Formal statement.
+- Intuitive derivation.
+- Complete mathematical proof using local approximation or error functions.
+- Cases where an intermediate increment vanishes.
+- Conditions required for the theorem.
+
+### 4.4 Understanding Leibniz notation
+
+- The meaning of derivatives with respect to variables.
+- Why derivatives are not ordinary fractions.
+- Why cancellation-like notation works in the chain rule.
+- Legitimate and illegitimate symbolic manipulations.
+
+### 4.5 Differentiating complex compositions
+
+- Nested functions.
+- Repeated application of the chain rule.
+- Generalised power expressions.
+- Combining chain, product and quotient rules.
+- Systematic differentiation strategies.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Derivatives of Elementary Transcendental Functions
+
+### 5.1 Trigonometric derivatives
+
+- Derivation of the sine derivative.
+- Derivation of the cosine derivative.
+- Application of fundamental trigonometric limits.
+- Why radians are required for the standard formulas.
+- Derivatives of the remaining trigonometric functions.
+
+### 5.2 Exponential derivatives
+
+- Changes in exponential functions.
+- The fundamental exponential limit.
+- Mathematical characterisation of the constant e.
+- Derivative of the natural exponential.
+- Derivatives of general exponential functions.
+
+Establish the required exponential limit without relying on differentiation itself.
+
+### 5.3 Derivatives of inverse functions
+
+- Local invertibility.
+- Differentiating inverse relationships.
+- The reciprocal relationship between inverse derivatives.
+- Nonzero derivative requirements.
+- Geometric interpretation.
+
+### 5.4 Logarithmic derivatives
+
+- Derivative of the natural logarithm.
+- Derivatives of logarithms with arbitrary admissible bases.
+- Derivation through inverse functions.
+- Derivatives of logarithmic compositions.
+
+### 5.5 Inverse trigonometric derivatives
+
+- Restricted domains.
+- Derivatives of arcsine, arccosine and arctangent.
+- Derivation using inverse relationships.
+- Geometric interpretations.
+- Domain and endpoint considerations.
+
+### 5.6 Hyperbolic functions
+
+- Hyperbolic sine and cosine.
+- Definitions using exponentials.
+- Hyperbolic identities.
+- Derivatives.
+- Inverse hyperbolic functions.
+- Introduction to their scientific applications.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Implicit and Logarithmic Differentiation
+
+### 6.1 Explicit and implicit relationships
+
+- Functions defined by formulas.
+- Relationships defined by equations.
+- Curves that are not globally graphs of functions.
+- Local functional relationships.
+
+### 6.2 Implicit differentiation
+
+- Differentiating both sides of an equation.
+- Treating dependent quantities as functions.
+- Applying the chain rule.
+- Solving for the required derivative.
+- Conditions for the resulting expression to be valid.
+
+### 6.3 Geometric applications
+
+- Tangents to circles.
+- Tangents to implicitly defined curves.
+- Multiple branches.
+- Singular points.
+- Limitations of elementary implicit differentiation.
+
+### 6.4 Logarithmic differentiation
+
+- Motivation.
+- Differentiating products and powers through logarithms.
+- Positive functions and logarithms of absolute values.
+- Domain restrictions.
+
+### 6.5 General power functions
+
+- Expressing powers using exponentials and logarithms.
+- Derivatives of real powers.
+- Functions with variable bases and exponents.
+- Conditions on real-valued expressions.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Higher-Order Derivatives and Differentials
+
+### 7.1 Higher-order derivatives
+
+- Differentiating a derivative.
+- Second derivatives.
+- Third and higher derivatives.
+- General notation.
+- Repeated differentiation of elementary functions.
+
+### 7.2 Interpreting higher-order derivatives
+
+- Position, velocity and acceleration.
+- Rates of change of rates of change.
+- Geometric interpretation.
+- Physical units.
+- Higher derivatives in mathematical models.
+
+### 7.3 Differentiability classes
+
+- Once and twice differentiable functions.
+- Continuous derivatives.
+- The meaning of C¹ and C².
+- Smooth functions.
+- Functions possessing derivatives of every order.
+
+### 7.4 Understanding differentials
+
+- Finite increments.
+- Linearised changes.
+- Defining dy as a function of an input increment dx.
+- Distinguishing differentials from finite changes.
+- Differential notation and its interpretation.
+
+### 7.5 Local linear approximation
+
+- Approximating functions near known points.
+- The tangent-line approximation.
+- First-order approximation errors.
+- Sensitivity to small changes.
+- Applications involving measurement uncertainty.
+
+### 7.6 Derivatives and differential equations
+
+- Equations involving unknown functions and derivatives.
+- Verifying proposed solutions.
+- Elementary examples involving motion and growth.
+- Distinguishing a function value from an equation describing its evolution.
+
+The systematic solution of differential equations is deferred to MATH210.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+## Solutions to Exercises
+
+Provide complete solutions to all integrated exercises and final section exercises.
+
+---
+
+# Unit 3 — Applications of Differentiation
+
+## Unit description
+
+Differentiation provides tools for understanding the global behaviour of functions, analysing mathematical models, locating extrema and solving practical problems.
+
+This unit develops the fundamental theorems connecting derivatives with function behaviour and applies them to optimisation, motion, related rates and numerical equation solving.
+
+## Introduction
+
+Explain how local mathematical information can reveal global properties of a function.
+
+Distinguish the ability to calculate a derivative from the ability to use it to investigate a mathematical problem.
+
+## Section 1 — Fundamental Theorems of Differential Calculus
+
+### 1.1 Local extrema and stationary points
+
+- Local maxima and minima.
+- Global extrema.
+- Stationary points.
+- Critical points.
+- Derivatives at interior extrema.
+
+### 1.2 Fermat's theorem
+
+- Formal statement.
+- Geometric motivation.
+- Elementary proof.
+- Necessary versus sufficient conditions.
+- Counterexamples to the converse.
+
+### 1.3 Rolle's theorem
+
+- Geometric interpretation.
+- Conditions of validity.
+- Proof using the Extreme Value Theorem and Fermat's theorem.
+- Applications to roots.
+
+### 1.4 The Mean Value Theorem
+
+- Connecting average and instantaneous rates.
+- Geometric interpretation.
+- Formal statement.
+- Proof using Rolle's theorem.
+- Applications to mathematical functions.
+
+### 1.5 Consequences of the Mean Value Theorem
+
+- Functions with zero derivatives.
+- Functions with equal derivatives.
+- Bounds on changes in function values.
+- Elementary uniqueness arguments.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Monotonicity, Extrema and Concavity
+
+### 2.1 Increasing and decreasing behaviour
+
+- Derivative signs.
+- Mathematical justification using the Mean Value Theorem.
+- Strict and non-strict monotonicity.
+- Constant intervals.
+
+### 2.2 The first derivative test
+
+- Sign changes.
+- Classification of critical points.
+- Local extrema.
+- Stationary points that are not extrema.
+
+### 2.3 Absolute extrema
+
+- Closed bounded intervals.
+- Critical points and endpoints.
+- Comparing candidate values.
+- Unbounded domains and unattained extrema.
+
+### 2.4 Concavity
+
+- Understanding changes in slope.
+- Concave-up and concave-down functions.
+- Interpretation of second derivatives.
+- Geometric examples.
+
+### 2.5 Inflection points
+
+- Changes in concavity.
+- Distinguishing inflection points from zeros of the second derivative.
+- Necessary and sufficient conditions.
+- Elementary counterexamples.
+
+### 2.6 The second derivative test
+
+- Mathematical justification.
+- Classification of stationary points.
+- Inconclusive cases.
+- Comparison with the first derivative test.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Systematic Analysis of Functions
+
+### 3.1 Preliminary function analysis
+
+- Domains.
+- Intercepts.
+- Zeros.
+- Symmetries.
+- Periodicity.
+
+### 3.2 Asymptotic behaviour
+
+- Vertical asymptotes.
+- Horizontal asymptotes.
+- Oblique asymptotes.
+- Behaviour near domain boundaries.
+
+### 3.3 First-derivative analysis
+
+- Critical points.
+- Sign tables.
+- Increasing and decreasing intervals.
+- Local extrema.
+
+### 3.4 Second-derivative analysis
+
+- Concavity intervals.
+- Inflection points.
+- Relationships between function and derivative graphs.
+
+### 3.5 Complete curve sketching
+
+- Combining analytical information.
+- Constructing accurate qualitative graphs.
+- Polynomial functions.
+- Rational functions.
+- Transcendental functions.
+- Validating computer-generated graphs.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Mathematical Optimisation
+
+### 4.1 Understanding optimisation problems
+
+- Objective functions.
+- Decision variables.
+- Constraints.
+- Feasible domains.
+- Local and global solutions.
+
+### 4.2 Constructing objective functions
+
+- Translating concrete problems into mathematical relationships.
+- Eliminating dependent variables.
+- Identifying admissible values.
+- Expressing constraints.
+
+### 4.3 Geometric optimisation
+
+- Length and area problems.
+- Volume problems.
+- Surface-area problems.
+- Optimisation under fixed-resource constraints.
+
+### 4.4 Physical and economic optimisation
+
+- Minimising costs.
+- Maximising quantities.
+- Distance and travel problems.
+- Elementary engineering design problems.
+
+### 4.5 Verification and sensitivity
+
+- Establishing the existence of an optimum.
+- Comparing candidates.
+- Interpreting mathematical solutions.
+- Investigating sensitivity to model parameters.
+- Limitations of optimisation models.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Motion and Related Rates
+
+### 5.1 Mathematical descriptions of motion
+
+- Position functions.
+- Displacement.
+- Distance.
+- Time as an independent variable.
+- Coordinate conventions.
+
+### 5.2 Velocity and acceleration
+
+- Instantaneous velocity.
+- Speed versus signed velocity.
+- Acceleration.
+- Interpreting position, velocity and acceleration graphs.
+
+### 5.3 Related rates
+
+- Quantities depending on a common variable.
+- Functional dependencies.
+- Differentiation with respect to time.
+- Applying implicit differentiation and the chain rule.
+
+### 5.4 Solving related-rates problems
+
+- Introducing variables.
+- Establishing geometric relationships.
+- Differentiating before substituting numerical values.
+- Interpreting signs and units.
+- Verifying physical consistency.
+
+### 5.5 Applications to scientific models
+
+- Changing geometric objects.
+- Relative motion.
+- Growth and decay.
+- Sensitivity of measured quantities.
+- Interpreting model assumptions.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Numerical Solution of Equations
+
+### 6.1 The problem of finding roots
+
+- Equations without elementary closed-form solutions.
+- Exact and approximate solutions.
+- Root existence and uniqueness.
+- Reviewing the bisection method.
+
+### 6.2 Newton's method
+
+- Tangent-line approximation.
+- Deriving the iteration formula.
+- Geometric interpretation.
+- Iterative numerical calculations.
+
+### 6.3 Convergence and failure
+
+- Sensitivity to initial values.
+- Small or vanishing derivatives.
+- Divergence.
+- Cyclic behaviour.
+- Convergence to unintended roots.
+
+### 6.4 Fixed-point iteration
+
+- Reformulating equations as fixed-point problems.
+- Iterative mappings.
+- Graphical cobweb representations.
+- Elementary local convergence criteria.
+- Connections with dynamical systems.
+
+### 6.5 Comparing numerical methods
+
+- Bisection and Newton iteration.
+- Reliability and speed.
+- Termination criteria.
+- Residuals and approximation errors.
+- Implementing numerical methods responsibly.
+
+Advanced numerical convergence theory is deferred to MATH260.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Indeterminate Forms and Asymptotic Analysis
+
+### 7.1 Understanding indeterminate forms
+
+- Why limiting expressions may be indeterminate.
+- Distinguishing indeterminate forms from undefined operations.
+- Zero over zero.
+- Infinity over infinity.
+- Examples with different limiting behaviours.
+
+### 7.2 Cauchy's Mean Value Theorem
+
+- Extending the Mean Value Theorem.
+- Formal statement.
+- Mathematical interpretation.
+- Proof appropriate to the course level.
+
+### 7.3 L'Hôpital's rule
+
+- Mathematical motivation.
+- Conditions of validity.
+- Derivation of a basic zero-over-zero case.
+- Appropriate infinite-limit formulations.
+- Cases where the rule cannot be applied.
+
+### 7.4 Transforming other indeterminate forms
+
+- Zero multiplied by infinity.
+- Differences of unbounded expressions.
+- Indeterminate powers.
+- Logarithmic transformations.
+- Domain restrictions.
+
+### 7.5 Comparing asymptotic growth
+
+- Logarithmic and polynomial growth.
+- Polynomial and exponential growth.
+- Exponential decay.
+- Dominant terms.
+- Elementary asymptotic reasoning.
+
+### 7.6 Selecting a limit-solving method
+
+- Algebraic simplification.
+- Standard limits.
+- Bounding arguments.
+- L'Hôpital's rule.
+- Recognising circular or unnecessary applications.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+## Solutions to Exercises
+
+Provide complete solutions to all integrated exercises and final section exercises.
+
+---
+
+# Unit 4 — Taylor Expansions and Approximation
+
+## Unit description
+
+Many important mathematical functions are difficult to evaluate, manipulate or interpret directly.
+
+This unit develops the principle of approximating functions locally using polynomials.
+
+Learners progress from constant and linear approximations to higher-order Taylor polynomials, establish Taylor's theorem and investigate approximation errors.
+
+The distinction between finite polynomial approximation and infinite function representation must remain explicit throughout the unit.
+
+Infinite Taylor series are developed in MATH111.
+
+## Introduction
+
+Motivate approximation through problems involving complicated functions, numerical evaluation, scientific modelling and small perturbations.
+
+Explain why polynomial functions are especially useful: their values and derivatives can be calculated through simple mathematical operations.
+
+## Section 1 — The Mathematical Meaning of Approximation
+
+### 1.1 Exact values and approximate values
+
+- Mathematical equality.
+- Numerical approximation.
+- Approximation notation.
+- Exact expressions and decimal representations.
+
+### 1.2 Measuring approximation quality
+
+- Absolute error.
+- Relative error.
+- Error bounds.
+- Approximation intervals.
+- Local and global accuracy.
+
+### 1.3 Local behaviour of functions
+
+- Selecting an expansion point.
+- Nearby input values.
+- Small increments.
+- Comparing functions locally.
+
+### 1.4 Polynomial approximation
+
+- Advantages of polynomials.
+- Constant approximations.
+- Linear approximations.
+- Approximating nonlinear behaviour.
+- The relationship between approximation order and accuracy.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Linear and Quadratic Approximations
+
+### 2.1 First-order approximation
+
+- Revisiting differentiability.
+- Deriving the tangent-line approximation.
+- Matching function values and first derivatives.
+- Interpretation through local changes.
+
+### 2.2 Applications of linear approximation
+
+- Approximating roots and powers.
+- Approximating trigonometric values.
+- Approximating exponentials and logarithms.
+- Sensitivity analysis.
+
+### 2.3 Second-order approximation
+
+- Limitations of linear approximations.
+- Incorporating curvature information.
+- Matching second derivatives.
+- Deriving the quadratic approximation formula.
+
+### 2.4 Comparing approximation orders
+
+- Constant, linear and quadratic models.
+- Approximation errors near the expansion point.
+- Graphical comparisons.
+- Conditions under which higher-order approximations improve accuracy.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Constructing Taylor Polynomials
+
+### 3.1 Matching derivatives
+
+- Polynomial coefficients.
+- Function values at an expansion point.
+- Matching successive derivatives.
+- The role of higher-order derivatives.
+
+### 3.2 Deriving the general Taylor polynomial
+
+- Constructing a polynomial of arbitrary finite degree.
+- Differentiating shifted powers.
+- Determining coefficients.
+- The origin of factorial denominators.
+- Uniqueness of the resulting polynomial.
+
+### 3.3 Taylor and Maclaurin polynomials
+
+- Expansion about arbitrary points.
+- Expansion about zero.
+- Polynomial notation.
+- Degree and approximation order.
+- Choosing useful expansion points.
+
+### 3.4 Fundamental examples
+
+- Exponential functions.
+- Sine and cosine.
+- Natural logarithms.
+- Reciprocal functions.
+- Generalised powers.
+
+### 3.5 Constructing approximations of composite expressions
+
+- Substitution.
+- Addition and multiplication of polynomial approximations.
+- Consistent truncation.
+- Approximation orders.
+- Avoiding unjustified infinite-series manipulations.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Taylor's Theorem and Remainder Terms
+
+### 4.1 From approximation to theorem
+
+- The difference between a function and its Taylor polynomial.
+- Introducing a remainder function.
+- Exact finite decomposition.
+- Mathematical assumptions.
+
+### 4.2 Taylor's theorem
+
+- Formal statement.
+- Differentiability requirements.
+- Lagrange remainder.
+- Geometric and analytical interpretation.
+
+### 4.3 Understanding the proof
+
+- Revisiting Rolle's theorem.
+- Constructing auxiliary functions.
+- Establishing repeated derivative conditions.
+- Deriving the remainder expression.
+- Explaining the role of the intermediate point.
+
+### 4.4 Bounding approximation errors
+
+- Bounding higher-order derivatives.
+- Selecting approximation intervals.
+- Constructing rigorous error bounds.
+- Determining the required polynomial degree.
+
+### 4.5 Limits of Taylor approximation
+
+- Dependence on the expansion point.
+- Dependence on the approximation interval.
+- Large higher-order derivatives.
+- Functions with insufficient differentiability.
+- Why infinite differentiability alone does not establish equality with an infinite Taylor series.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Orders of Magnitude and Asymptotic Notation
+
+### 5.1 Understanding small quantities
+
+- Small input increments.
+- Comparing quantities approaching zero.
+- Relative magnitudes.
+- Dominant and negligible terms.
+
+### 5.2 Big-O notation
+
+- Mathematical meaning.
+- Local error bounds.
+- Constants and admissible neighbourhoods.
+- Interpreting approximation orders.
+- Examples and non-examples.
+
+### 5.3 Little-o notation
+
+- Comparing vanishing quantities.
+- Formal limit-based definition.
+- Distinguishing big-O from little-o.
+- The connection with differentiability.
+
+### 5.4 Manipulating approximation expressions
+
+- Addition of approximation errors.
+- Multiplication of approximations.
+- Dominant error terms.
+- Consistent truncation.
+- Restrictions involving division.
+
+### 5.5 Taylor expansions and limits
+
+- Identifying leading terms.
+- Evaluating indeterminate limits.
+- Comparing approximation orders.
+- Justifying cancellation of leading terms.
+- Comparing Taylor methods with L'Hôpital's rule.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Numerical Approximation and Error
+
+### 6.1 Evaluating functions numerically
+
+- Polynomial evaluation.
+- Successive approximation orders.
+- Computational cost.
+- Approximating elementary functions.
+
+### 6.2 Truncation error
+
+- Meaning of truncation.
+- Taylor remainder bounds.
+- Finite approximation procedures.
+- Selecting appropriate approximation orders.
+
+### 6.3 Round-off error
+
+- Finite numerical representations.
+- Machine precision.
+- Loss of significant digits.
+- Catastrophic cancellation.
+- Distinguishing numerical and mathematical errors.
+
+### 6.4 Numerical differentiation
+
+- Forward differences.
+- Backward differences.
+- Central differences.
+- Deriving approximation formulas using Taylor's theorem.
+- Comparing approximation orders.
+
+### 6.5 Choosing numerical step sizes
+
+- Truncation error versus round-off error.
+- Why smaller steps do not always improve numerical accuracy.
+- Numerical experiments.
+- Interpreting computational results.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Applications of Local Approximation
+
+### 7.1 Approximating scientific relationships
+
+- Small perturbations.
+- Simplifying nonlinear expressions.
+- Approximating physical quantities.
+- Identifying appropriate approximation domains.
+
+### 7.2 Linearising mathematical models
+
+- Local affine representations.
+- Small departures from reference values.
+- Interpreting coefficients.
+- Preparing for the linearisation of dynamical systems.
+
+### 7.3 Quadratic approximations in optimisation
+
+- Local behaviour near stationary points.
+- Connections with the second derivative test.
+- Approximating objective functions.
+- Limitations of local models.
+
+### 7.4 Taylor approximation in computational science
+
+- Approximating expensive function evaluations.
+- Error-controlled calculations.
+- Numerical methods.
+- Scientific modelling.
+
+### 7.5 Course synthesis
+
+- Limits as foundations of calculus.
+- Differentiation as local change.
+- Derivatives as mathematical functions.
+- Differentiation and global function behaviour.
+- Higher derivatives and local approximation.
+- Connections between differential calculus and subsequent mathematical disciplines.
+
+### 7.6 Preparing for integral calculus
+
+- Recovering functions from derivative information.
+- Accumulating continuous change.
+- Connecting rates with total quantities.
+- Introducing the fundamental problems of integration.
+
+Do not develop integration techniques or infinite power-series theory in this section.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+## Solutions to Exercises
+
+Provide complete solutions to all integrated exercises and final section exercises.
+
+---
+
+# Course completion criteria
+
+Learners must demonstrate that they can:
+
+1. Interpret and calculate limits.
+2. Construct elementary rigorous limit proofs.
+3. Analyse continuity and apply its fundamental theorems.
+4. Derive derivatives from first principles.
+5. Explain and apply differentiation rules.
+6. Understand and justify the chain rule.
+7. Differentiate elementary, composite and implicitly defined functions.
+8. Interpret derivatives and higher-order derivatives.
+9. Analyse extrema, monotonicity and concavity.
+10. Solve optimisation and related-rates problems.
+11. Apply elementary numerical root-finding methods.
+12. Resolve indeterminate forms under appropriate assumptions.
+13. Construct Taylor polynomials.
+14. Establish and interpret approximation error bounds.
+15. Apply differential calculus to unfamiliar mathematical and scientific problems.
+
+Successful completion requires mathematical understanding, not merely memorisation of differentiation formulas.
+
+# Subsequent courses
+
+- MATH111 — Integral Calculus.
+- MATH210 — Differential Equations.
+- MATH211 — Multivariable Calculus.
+- MATH230 — Real Analysis.
+- MATH260 — Numerical Analysis.
+- MATH360 — Mathematical Optimization.

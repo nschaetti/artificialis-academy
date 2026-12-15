@@ -1,0 +1,1669 @@
+# MATH002 — Functions and Geometry
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Mathematics  
+**Academic level:** 000 — Preparatory Mathematics  
+**Prerequisite:** MATH001 — Essential Mathematics  
+**Primary teaching material:** Approximately 300 pages  
+**Number of units:** 4  
+**Language:** English
+
+## Course description
+
+Mathematics enables us not only to represent quantities but also to describe relationships, shapes, movement and change.
+
+This course develops the fundamental mathematical concepts required to understand functions, graphical representations, Euclidean geometry, trigonometry, exponential growth and logarithmic relationships.
+
+Learners progress from elementary relationships between quantities to increasingly general mathematical representations of space and variation.
+
+The course emphasises the connections between algebraic, numerical, graphical and geometric representations. Learners should understand that these representations often describe the same underlying mathematical object from different perspectives.
+
+The course establishes the essential foundations required for the subsequent study of calculus, linear algebra, mathematical analysis and mathematical modelling.
+
+No knowledge of calculus is assumed.
+
+## Course learning outcomes
+
+Upon successful completion of MATH002, learners should be able to:
+
+- Understand functions as mathematical relationships between inputs and outputs.
+- Distinguish functions from expressions, equations and general relations.
+- Determine domains, codomains and ranges.
+- Construct and interpret mathematical graphs.
+- Move between numerical, algebraic, graphical and verbal representations.
+- Understand the fundamental properties of elementary functions.
+- Compose, transform and invert functions.
+- Analyse elementary polynomial, rational, power and piecewise functions.
+- Understand sequences and their graphical representations.
+- Interpret average rates of change.
+- Understand the fundamental objects and principles of Euclidean geometry.
+- Calculate lengths, angles, areas and volumes.
+- Reason about congruence, similarity and geometric transformations.
+- Understand Cartesian coordinates and elementary geometric vectors.
+- Understand angles in degrees and radians.
+- Derive and apply fundamental trigonometric relationships.
+- Understand trigonometric functions through the unit circle.
+- Analyse periodic functions and solve elementary trigonometric equations.
+- Understand exponential and logarithmic functions.
+- Explain and model exponential growth and decay.
+- Solve elementary exponential and logarithmic equations.
+- Construct and interpret mathematical models of real-world phenomena.
+
+---
+
+# Unit 1 — Functions and Graphs
+
+## Unit description
+
+A mathematical function describes how one quantity depends on another.
+
+This unit introduces functions through concrete relationships and develops their numerical, graphical and algebraic representations.
+
+Learners study elementary function families, graphical properties, transformations, composition, inverse functions, sequences and rates of change.
+
+Particular attention is given to understanding the relationship between a mathematical formula and the behaviour of its graph.
+
+## Introduction
+
+Motivate the concept of a function through everyday relationships:
+
+- The distance travelled by a moving object.
+- The cost of purchasing several items.
+- The temperature of an object over time.
+- The area of a square as its side length changes.
+- The relationship between the radius and circumference of a circle.
+
+Explain why mathematical relationships are more general than individual equations or calculations.
+
+Introduce the idea that mathematics allows us to describe entire families of possible situations.
+
+## Section 1 — Understanding Functions
+
+### 1.1 Relationships between quantities
+
+- Quantities and their dependencies.
+- Independent and dependent variables.
+- Inputs and outputs.
+- Relationships involving measurable quantities.
+- Relationships represented through tables.
+- Deterministic relationships.
+
+### 1.2 From relationships to functions
+
+- Functions as assignments.
+- The requirement of a unique output for each admissible input.
+- Functions represented through mapping diagrams.
+- Examples and non-examples of functions.
+- Distinguishing general relations from functions.
+- Functions that are not given by algebraic formulas.
+
+### 1.3 Function notation
+
+- The meaning of f(x).
+- Function names and arguments.
+- Distinguishing a function from its value.
+- Evaluating functions.
+- Substitution into functional expressions.
+- Parameters and families of functions.
+
+### 1.4 Domain, codomain and range
+
+- Admissible inputs.
+- Possible output sets.
+- The distinction between codomain and actual range.
+- Restrictions arising from division and roots.
+- Domain restrictions arising from practical applications.
+- Natural and explicitly restricted domains.
+
+### 1.5 Representations of functions
+
+- Verbal representations.
+- Numerical tables.
+- Algebraic formulas.
+- Mapping diagrams.
+- Graphical representations.
+- Advantages and limitations of each representation.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+Learners must be able to explain what a function is, identify valid functions and determine their admissible inputs.
+
+## Section 2 — Cartesian Coordinates and Graphs
+
+### 2.1 The Cartesian coordinate system
+
+- Extending the number line into two dimensions.
+- Horizontal and vertical axes.
+- Origins and coordinates.
+- Ordered pairs.
+- Quadrants.
+- Coordinate conventions.
+
+### 2.2 Representing relationships graphically
+
+- Plotting ordered pairs.
+- Constructing graphs from numerical tables.
+- Choosing scales.
+- Labelling axes.
+- Interpreting physical units.
+- Discrete points and continuous curves.
+
+### 2.3 The graph of a function
+
+- Graphs as collections of input-output pairs.
+- The relationship between y and f(x).
+- The vertical line test and its justification.
+- Reading function values graphically.
+- Determining approximate solutions from graphs.
+
+### 2.4 Important graphical features
+
+- Horizontal and vertical intercepts.
+- Zeros of functions.
+- Positive and negative function values.
+- Increasing and decreasing behaviour.
+- Constant intervals.
+- Local and global extrema, introduced intuitively.
+
+### 2.5 Intersections and graphical equations
+
+- Intersections between graphs.
+- Graphical solutions of equations.
+- Graphical interpretation of simultaneous equations.
+- Graphical solutions of inequalities.
+- Limitations of graphical approximations.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Elementary Families of Functions
+
+### 3.1 Constant and affine functions
+
+- Constant functions.
+- The identity function.
+- Affine functions of the form f(x) = ax + b.
+- Linear functions in the strict mathematical sense.
+- Slope and intercept.
+- Parallel lines.
+- Direct proportionality.
+
+### 3.2 Quadratic functions
+
+- Quadratic expressions and their graphs.
+- The parabola.
+- Roots and intercepts.
+- The vertex of a parabola.
+- Axis of symmetry.
+- Standard, factorised and vertex forms.
+- Connections with completing the square.
+
+### 3.3 Polynomial functions
+
+- Polynomial expressions as functions.
+- Degree and leading coefficient.
+- Cubic and higher-degree functions.
+- Roots and their graphical interpretation.
+- Repeated roots.
+- End behaviour introduced through examples.
+
+### 3.4 Reciprocal and rational functions
+
+- The reciprocal function.
+- Inverse proportionality.
+- Rational functions.
+- Domain restrictions.
+- Vertical and horizontal asymptotes introduced intuitively.
+- Discontinuities caused by excluded values.
+- Distinguishing removable holes from vertical asymptotes.
+
+### 3.5 Power and root functions
+
+- Integer power functions.
+- Negative powers.
+- Square-root and cube-root functions.
+- Fractional powers.
+- Domains and ranges.
+- Even and odd powers.
+- Comparing growth behaviour.
+
+### 3.6 Absolute-value and piecewise functions
+
+- The absolute-value function.
+- Distance interpretations.
+- Piecewise definitions.
+- Functions defined by different rules on different intervals.
+- Step functions.
+- Practical examples involving thresholds and pricing.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Properties and Transformations of Functions
+
+### 4.1 Increasing and decreasing functions
+
+- Comparing function values.
+- Monotonic behaviour.
+- Strictly increasing and decreasing functions.
+- Identifying monotonic intervals.
+- Numerical, algebraic and graphical interpretations.
+
+### 4.2 Symmetry and parity
+
+- Reflection symmetry.
+- Symmetry about the vertical axis.
+- Symmetry about the origin.
+- Even functions.
+- Odd functions.
+- Algebraic verification of symmetry.
+
+### 4.3 Graph translations
+
+- Vertical translations.
+- Horizontal translations.
+- Understanding why horizontal shifts have their particular signs.
+- Transformations of function formulas.
+- Tracking individual points under translations.
+
+### 4.4 Scaling and reflections
+
+- Vertical scaling.
+- Horizontal scaling.
+- Reflections about coordinate axes.
+- Negative scaling factors.
+- Combined transformations.
+
+### 4.5 Combining transformations
+
+- Sequential transformations.
+- The importance of transformation order.
+- Constructing transformed functions.
+- Recovering function parameters from graphs.
+- Comparing alternative representations.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Combining and Inverting Functions
+
+### 5.1 Arithmetic operations on functions
+
+- Addition and subtraction of functions.
+- Multiplication of functions.
+- Division of functions.
+- Evaluating combined functions.
+- Determining resulting domains.
+
+### 5.2 Composition of functions
+
+- Applying functions successively.
+- Input-output chains.
+- Composition notation.
+- Evaluating composite functions.
+- Determining admissible inputs.
+- Why function composition is generally not commutative.
+
+### 5.3 Understanding inverse functions
+
+- Reversing a functional relationship.
+- Recovering an input from an output.
+- The distinction between inverse functions and reciprocals.
+- One-to-one functions.
+- Conditions required for invertibility.
+
+### 5.4 Constructing inverse functions
+
+- Solving for the original input.
+- Exchanging the roles of input and output.
+- Domains and ranges of inverse functions.
+- Restricting domains to obtain invertible functions.
+- Verifying inverses through composition.
+
+### 5.5 Graphical interpretation of inverse functions
+
+- Reflection about the line y = x.
+- The horizontal line test.
+- Inverse affine functions.
+- Square and square-root functions.
+- Preparing for logarithmic and inverse trigonometric functions.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Sequences and Discrete Functions
+
+### 6.1 Understanding sequences
+
+- Ordered collections of numbers.
+- Sequence notation.
+- Indices and terms.
+- Sequences as functions of natural numbers.
+- Finite and infinite sequences.
+- Graphical representations.
+
+### 6.2 Explicit and recursive definitions
+
+- Computing terms directly.
+- Defining terms from previous terms.
+- Initial conditions.
+- Differences between explicit and recursive representations.
+- Constructing sequences from simple patterns.
+
+### 6.3 Arithmetic sequences
+
+- Constant differences.
+- Common differences.
+- Deriving the formula for the nth term.
+- Increasing and decreasing arithmetic sequences.
+- Connections with affine functions.
+
+### 6.4 Geometric sequences
+
+- Constant ratios.
+- Common ratios.
+- Deriving the formula for the nth term.
+- Increasing and decreasing geometric sequences.
+- Negative and alternating ratios.
+- Connections with repeated multiplication.
+
+### 6.5 Finite sums and summation notation
+
+- Adding sequence terms.
+- Introducing sigma notation.
+- Finite arithmetic sums.
+- Deriving the arithmetic sum formula.
+- Finite geometric sums.
+- Deriving the geometric sum formula.
+- Applications involving cumulative quantities.
+
+Infinite series and formal convergence are deferred to subsequent calculus courses.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Variation and Rates of Change
+
+### 7.1 Understanding variation
+
+- Quantities that change together.
+- Changes in inputs and outputs.
+- Absolute and relative changes.
+- Representing variation numerically and graphically.
+
+### 7.2 Average rates of change
+
+- Change in output divided by change in input.
+- Difference notation.
+- Interpreting units.
+- Average speed.
+- Average growth rates.
+
+### 7.3 Slope and secant lines
+
+- Geometric meaning of slope.
+- Computing slope between two points.
+- Positive, negative and zero slopes.
+- Secant lines.
+- Connections between algebraic and geometric representations.
+
+### 7.4 Constant and variable rates of change
+
+- Constant rates in affine functions.
+- Variable rates in nonlinear functions.
+- Comparing changes over different intervals.
+- Investigating quadratic functions.
+- Understanding why average rates depend on the chosen interval.
+
+### 7.5 From average to instantaneous change
+
+- The intuitive meaning of instantaneous speed.
+- Investigating progressively smaller intervals.
+- Secant lines approaching tangent directions.
+- Numerical and graphical exploration.
+
+Formal limits, derivatives and differentiation rules are deferred to MATH110 — Differential Calculus.
+
+### 7.6 Mathematical modelling with functions
+
+- Identifying inputs and outputs.
+- Selecting an appropriate function family.
+- Determining parameters.
+- Interpreting function behaviour.
+- Interpolation and extrapolation at an elementary level.
+- Identifying modelling limitations.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+Include synthesis problems connecting function definitions, graphs, transformations, sequences and rates of change.
+
+## Solutions to Exercises
+
+Provide complete solutions to every integrated exercise and every final section exercise.
+
+---
+
+# Unit 2 — Euclidean Geometry
+
+## Unit description
+
+Geometry investigates the mathematical properties of space, shape, distance and position.
+
+This unit develops elementary Euclidean geometry through geometric constructions, visual reasoning, measurements and algebraic relationships.
+
+Learners progress from points, lines and angles to triangles, polygons, circles, three-dimensional objects, coordinate geometry and geometric transformations.
+
+The unit introduces elementary geometric reasoning and proof without assuming prior knowledge of formal mathematical logic.
+
+## Introduction
+
+Motivate geometry through architecture, navigation, measurement, engineering, maps and the description of physical space.
+
+Explain the distinction between physical objects, drawings and idealised mathematical objects.
+
+Introduce the importance of reasoning about geometric properties rather than relying exclusively on visual appearances.
+
+## Section 1 — Fundamental Geometric Objects
+
+### 1.1 Points, lines and planes
+
+- Points as idealised positions.
+- Lines as idealised straight objects.
+- Line segments.
+- Rays.
+- Planes.
+- Dimensions.
+- Geometric notation.
+
+### 1.2 Distance and length
+
+- Distance between points.
+- Length of line segments.
+- Units of length.
+- Comparing and adding lengths.
+- Midpoints.
+- Elementary geometric constructions.
+
+### 1.3 Understanding angles
+
+- Angles as measures of rotation.
+- Vertices and arms.
+- Acute, right and obtuse angles.
+- Straight and reflex angles.
+- Full rotations.
+- Degrees as a measurement convention.
+
+### 1.4 Relationships between angles
+
+- Adjacent angles.
+- Complementary and supplementary angles.
+- Vertically opposite angles.
+- Angles around a point.
+- Deriving unknown angles from known relationships.
+
+### 1.5 Parallel and perpendicular lines
+
+- Parallelism.
+- Perpendicularity.
+- Transversals.
+- Corresponding angles.
+- Alternate angles.
+- Interior angles.
+- Geometric justification of angle relationships.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Triangles, Congruence and Similarity
+
+### 2.1 Classification of triangles
+
+- Classification by side lengths.
+- Classification by angles.
+- Equilateral triangles.
+- Isosceles triangles.
+- Scalene triangles.
+- Right-angled triangles.
+
+### 2.2 Fundamental properties of triangles
+
+- Interior angle sum.
+- Elementary geometric demonstration of the angle sum.
+- Exterior angles.
+- Triangle inequalities.
+- Conditions for constructing a triangle.
+
+### 2.3 Congruence
+
+- Meaning of geometric congruence.
+- Corresponding sides and angles.
+- Side-side-side criterion.
+- Side-angle-side criterion.
+- Angle-side-angle and related criteria.
+- Distinguishing sufficient information from insufficient information.
+- Elementary geometric proofs involving congruent triangles.
+
+### 2.4 Similarity
+
+- Shapes with equal corresponding angles.
+- Proportional corresponding lengths.
+- Similarity criteria.
+- Scale factors.
+- Constructing and identifying similar triangles.
+- Applications of proportional reasoning.
+
+### 2.5 The Pythagorean theorem
+
+- Right-angled triangles.
+- Legs and hypotenuse.
+- Geometric interpretation using square areas.
+- At least one accessible proof.
+- Calculating unknown lengths.
+- The converse of the theorem.
+- Pythagorean triples.
+
+### 2.6 Applications of triangle geometry
+
+- Indirect measurement.
+- Heights and distances.
+- Scale drawings.
+- Geometric constructions.
+- Multi-step geometric problems.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Polygons, Perimeters and Areas
+
+### 3.1 Understanding polygons
+
+- Vertices, edges and diagonals.
+- Convex and concave polygons.
+- Regular and irregular polygons.
+- Classification by number of sides.
+
+### 3.2 Quadrilaterals
+
+- Squares and rectangles.
+- Parallelograms.
+- Rhombuses.
+- Trapeziums.
+- Kites.
+- Relationships between different quadrilateral families.
+
+### 3.3 Angles in polygons
+
+- Decomposition into triangles.
+- Derivation of the interior angle sum.
+- Exterior angles.
+- Angle properties of regular polygons.
+- Determining unknown polygon angles.
+
+### 3.4 Perimeter and area
+
+- Distinguishing boundary length from enclosed area.
+- Square units.
+- Area as a measure of two-dimensional space.
+- Decomposing shapes into simpler regions.
+
+### 3.5 Deriving elementary area formulas
+
+- Rectangles.
+- Parallelograms.
+- Triangles.
+- Trapeziums.
+- Rhombuses.
+- Regular polygons where appropriate.
+- Rearrangement and decomposition arguments.
+
+### 3.6 Scaling and composite shapes
+
+- Effects of scaling on perimeter.
+- Effects of scaling on area.
+- Composite regions.
+- Subtracting areas.
+- Practical measurement problems.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Circles and Circular Geometry
+
+### 4.1 Fundamental properties of circles
+
+- Circles as sets of points at a fixed distance.
+- Centre and radius.
+- Diameter.
+- Chords.
+- Arcs.
+- Sectors and segments.
+- Secants and tangents.
+
+### 4.2 Circumference and the number pi
+
+- Comparing circumference and diameter.
+- The constant ratio defining pi.
+- Geometric approximations of pi.
+- Deriving and interpreting the circumference formula.
+
+### 4.3 Area of a circle
+
+- Decomposing circles into sectors.
+- Intuitive rearrangement arguments.
+- Understanding the area formula.
+- Distinguishing exact expressions from decimal approximations.
+
+### 4.4 Arcs and sectors
+
+- Central angles.
+- Fractional parts of a full rotation.
+- Arc lengths.
+- Sector areas.
+- Calculations using degrees.
+- Preparing for radian measure.
+
+### 4.5 Elementary circle theorems
+
+- Perpendicularity of radii and tangents.
+- Angles subtended by chords.
+- Central and inscribed angles.
+- Angles in semicircles.
+- Cyclic quadrilaterals.
+- Selected geometric proofs.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Coordinate Geometry
+
+### 5.1 Geometric objects in Cartesian coordinates
+
+- Representing points algebraically.
+- Horizontal and vertical distances.
+- Coordinate descriptions of geometric objects.
+- Relationships between algebra and geometry.
+
+### 5.2 Distance and midpoint formulas
+
+- Deriving the distance formula from the Pythagorean theorem.
+- Computing distances between points.
+- Deriving the midpoint formula.
+- Geometric interpretation of coordinate averages.
+
+### 5.3 Equations of straight lines
+
+- Slope-intercept form.
+- Point-slope form.
+- General form.
+- Vertical and horizontal lines.
+- Constructing a line from two points.
+
+### 5.4 Relationships between lines
+
+- Parallel lines.
+- Perpendicular lines.
+- Intersections.
+- Conditions on slopes.
+- Exceptional cases involving vertical lines.
+- Connecting geometric relationships with simultaneous equations.
+
+### 5.5 Equations of circles
+
+- Derivation from the distance formula.
+- Circles centred at the origin.
+- Translated circles.
+- Determining centres and radii.
+- Connections with quadratic expressions.
+
+### 5.6 Introduction to geometric loci
+
+- Sets of points satisfying geometric conditions.
+- Points at a fixed distance from a given point.
+- Points equidistant from two given points.
+- Elementary loci defined by equations.
+- Distinguishing curves from functions.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Geometric Transformations and Vectors
+
+### 6.1 Understanding geometric transformations
+
+- Original objects and transformed objects.
+- Transformations as mappings.
+- Invariant geometric properties.
+- Preservation of distance, angle or shape.
+
+### 6.2 Translations and geometric vectors
+
+- Displacement.
+- Direction and magnitude.
+- Directed line segments.
+- Vector components.
+- Vector addition.
+- Scalar multiplication.
+- Position vectors.
+
+### 6.3 Reflections
+
+- Reflection across a line.
+- Coordinate descriptions of simple reflections.
+- Preservation of lengths and angles.
+- Orientation reversal.
+- Axial symmetry.
+
+### 6.4 Rotations
+
+- Centres of rotation.
+- Angles of rotation.
+- Clockwise and anticlockwise rotations.
+- Rotations by elementary angles.
+- Rotational symmetry.
+- Coordinate descriptions of quarter-turns and half-turns.
+
+### 6.5 Scaling and similarity transformations
+
+- Centres of scaling.
+- Scale factors.
+- Enlargements and reductions.
+- Coordinate representations.
+- Relationships between similarity and scaling.
+
+### 6.6 Combining transformations
+
+- Applying transformations successively.
+- Dependence on transformation order.
+- Inverse transformations.
+- Geometric invariants.
+- Connections with function composition.
+
+Formal vector spaces, matrix transformations and general rotation matrices are deferred to MATH120 — Linear Algebra.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Three-Dimensional Geometry
+
+### 7.1 Extending geometry into three dimensions
+
+- Three-dimensional space.
+- Three coordinate axes.
+- Ordered triples.
+- Points, lines and planes in space.
+- Interpreting three-dimensional diagrams.
+
+### 7.2 Elementary solid objects
+
+- Cubes and cuboids.
+- Prisms.
+- Pyramids.
+- Cylinders.
+- Cones.
+- Spheres.
+- Faces, edges and vertices where applicable.
+
+### 7.3 Surface area
+
+- Nets of solids.
+- Surface areas of prisms.
+- Surface areas of cylinders.
+- Surface areas of pyramids and cones.
+- Surface area of spheres.
+- Geometric interpretation of surface-area formulas.
+
+### 7.4 Volume
+
+- Volume as a measure of three-dimensional space.
+- Cubic units.
+- Volume of rectangular solids.
+- Prisms and cylinders.
+- Pyramids and cones.
+- Spheres.
+- Intuitive motivation and application of standard formulas.
+
+### 7.5 Distances in three-dimensional space
+
+- Extending the Pythagorean theorem.
+- Diagonals of cuboids.
+- Deriving the three-dimensional distance formula.
+- Spatial displacement.
+- Interpreting spatial coordinates.
+
+### 7.6 Scaling in three dimensions
+
+- Linear scale factors.
+- Surface-area scaling.
+- Volume scaling.
+- Square-cube relationships.
+- Applications involving physical objects.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+Include synthesis problems connecting geometric reasoning, algebra, coordinate representations and measurement.
+
+## Solutions to Exercises
+
+Provide complete solutions to every integrated exercise and every final section exercise.
+
+---
+
+# Unit 3 — Trigonometry
+
+## Unit description
+
+Trigonometry investigates relationships between angles and distances.
+
+Beginning with similar triangles, the unit develops sine, cosine and tangent as mathematical relationships before extending them to functions defined on the unit circle.
+
+Learners study angular measurement, trigonometric identities, trigonometric equations, arbitrary triangles and periodic phenomena.
+
+Particular attention is given to understanding why trigonometric formulas work and how apparently different geometric and functional representations describe the same mathematical relationships.
+
+## Introduction
+
+Introduce problems involving inaccessible distances, heights, directions, rotations and oscillations.
+
+Explain why elementary geometry alone does not provide a convenient way to determine every relationship between angles and lengths.
+
+Motivate trigonometric functions as tools that encode these relationships.
+
+## Section 1 — Angles and Angular Measurement
+
+### 1.1 Angles as rotations
+
+- Initial and terminal directions.
+- Directed angles.
+- Clockwise and anticlockwise rotations.
+- Positive and negative angles.
+- Angles exceeding one full rotation.
+- Coterminal angles.
+
+### 1.2 Measuring angles in degrees
+
+- Full rotations.
+- Half and quarter rotations.
+- Degree notation.
+- Converting fractional rotations into degrees.
+- Standard angle measurements.
+
+### 1.3 Understanding radians
+
+- Circular arc length.
+- The relationship between arc length and radius.
+- Defining an angle through the ratio of arc length to radius.
+- Why radians are natural mathematical units.
+- Radian measures of full and partial rotations.
+
+### 1.4 Converting between degrees and radians
+
+- Establishing the relationship between 180 degrees and pi radians.
+- Exact conversions.
+- Common angles.
+- Decimal approximations.
+- Calculator angle-mode conventions.
+
+### 1.5 Arc length and sector area
+
+- Deriving the arc-length formula in radians.
+- Deriving the sector-area formula in radians.
+- Conditions and units.
+- Applications to circular motion.
+- Connecting angles with distance travelled along circular paths.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Trigonometry of Right-Angled Triangles
+
+### 2.1 Ratios and similar triangles
+
+- Revisiting triangle similarity.
+- Corresponding side ratios.
+- Independence of ratios from triangle size.
+- Motivating trigonometric ratios.
+
+### 2.2 The sine function
+
+- Opposite sides and hypotenuses.
+- Defining sine for acute angles.
+- Geometric interpretation.
+- Calculating unknown lengths.
+- Understanding changes in sine as the angle changes.
+
+### 2.3 The cosine function
+
+- Adjacent sides and hypotenuses.
+- Defining cosine for acute angles.
+- Geometric interpretation.
+- Calculating unknown lengths.
+- Complementary-angle relationships.
+
+### 2.4 The tangent function
+
+- Opposite and adjacent sides.
+- Defining tangent for acute angles.
+- Connections with slopes.
+- The relationship between tangent, sine and cosine.
+- Calculating unknown lengths.
+
+### 2.5 Exact trigonometric values
+
+- Equilateral triangle constructions.
+- Isosceles right-angled triangles.
+- Deriving exact values for 30, 45 and 60 degrees.
+- Distinguishing exact values from numerical approximations.
+- Constructing a fundamental trigonometric value table.
+
+### 2.6 Solving right-angled triangles
+
+- Selecting suitable trigonometric relationships.
+- Determining unknown sides.
+- Determining unknown angles.
+- Elementary inverse trigonometric operations.
+- Angles of elevation and depression.
+- Practical applications.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — The Unit Circle and Trigonometric Functions
+
+### 3.1 From triangles to the unit circle
+
+- The unit circle.
+- Its Cartesian equation.
+- Representing rotations by points on a circle.
+- Connecting right-angled triangles with circular coordinates.
+
+### 3.2 Sine and cosine as coordinate functions
+
+- Defining cosine as a horizontal coordinate.
+- Defining sine as a vertical coordinate.
+- Extending sine and cosine to arbitrary real angles.
+- Domains and ranges.
+- The signs of trigonometric values in different quadrants.
+
+### 3.3 Tangent on the unit circle
+
+- Tangent as a ratio of coordinates.
+- Geometric slope interpretation.
+- Undefined tangent values.
+- Domain and range.
+- Signs in different quadrants.
+
+### 3.4 Reference angles and exact values
+
+- Reference angles.
+- Symmetries of the unit circle.
+- Trigonometric values in different quadrants.
+- Negative angles.
+- Angles greater than one revolution.
+- Evaluating exact values without memorising separate tables.
+
+### 3.5 Reciprocal trigonometric functions
+
+- Secant.
+- Cosecant.
+- Cotangent.
+- Their relationships with sine, cosine and tangent.
+- Domains and restrictions.
+- Distinguishing reciprocal and inverse functions.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Graphs and Periodic Functions
+
+### 4.1 Constructing sine and cosine graphs
+
+- Tracking circular coordinates through rotation.
+- Constructing graphs from unit-circle observations.
+- Zeros and extrema.
+- Domains and ranges.
+- Connections between sine and cosine.
+
+### 4.2 Periodicity and symmetry
+
+- Understanding periodic behaviour.
+- Periods and fundamental periods.
+- Even and odd trigonometric functions.
+- Reflection and rotational relationships.
+
+### 4.3 The tangent graph
+
+- Constructing tangent from sine and cosine.
+- Zeros.
+- Undefined values.
+- Vertical asymptotes.
+- Periodicity.
+- Increasing behaviour between asymptotes.
+
+### 4.4 Transformations of trigonometric functions
+
+- Vertical scaling and amplitude.
+- Horizontal scaling.
+- Period changes.
+- Horizontal translations.
+- Phase shifts.
+- Vertical translations.
+
+### 4.5 General sinusoidal functions
+
+- Functions of the form A sin(Bx + C) + D.
+- Corresponding cosine representations.
+- Interpreting parameters.
+- Determining amplitude and period.
+- Recovering parameters from graphs.
+
+### 4.6 Modelling periodic phenomena
+
+- Repeated motion.
+- Rotating objects.
+- Seasonal variation.
+- Elementary wave representations.
+- Frequency and period.
+- Limitations of idealised periodic models.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Trigonometric Identities
+
+### 5.1 Understanding trigonometric identities
+
+- Distinguishing identities from equations.
+- Conditions of validity.
+- Verifying and proving identities.
+- Why checking numerical examples is insufficient.
+
+### 5.2 Fundamental Pythagorean identities
+
+- Deriving the sine-cosine identity from the unit circle.
+- Deriving related tangent and secant identities.
+- Domain restrictions.
+- Recovering unknown trigonometric quantities.
+
+### 5.3 Symmetry and complementary-angle identities
+
+- Negative-angle identities.
+- Complementary-angle relationships.
+- Periodicity identities.
+- Derivations using circle geometry.
+
+### 5.4 Angle addition and subtraction formulas
+
+- Understanding combinations of rotations.
+- Deriving cosine addition and subtraction formulas.
+- Deriving sine addition and subtraction formulas.
+- Tangent addition and subtraction.
+- Conditions of validity.
+
+### 5.5 Double-angle and half-angle formulas
+
+- Deriving double-angle identities.
+- Alternative forms of the cosine double-angle formula.
+- Deriving elementary half-angle relationships.
+- Sign considerations.
+- Applying identities to exact calculations.
+
+### 5.6 Manipulating trigonometric expressions
+
+- Simplification strategies.
+- Expressing functions using sine and cosine.
+- Combining algebraic and trigonometric identities.
+- Proving elementary identities.
+- Preserving domain restrictions.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Inverse Functions and Trigonometric Equations
+
+### 6.1 The need for inverse trigonometric functions
+
+- Recovering angles from trigonometric values.
+- The non-injectivity of periodic functions.
+- Restricting domains.
+- Principal values.
+
+### 6.2 Arcsine, arccosine and arctangent
+
+- Definitions.
+- Domains and ranges.
+- Graphical representations.
+- Relationships with the original functions.
+- Evaluating exact and approximate values.
+
+### 6.3 Elementary trigonometric equations
+
+- Equations involving sine.
+- Equations involving cosine.
+- Equations involving tangent.
+- Graphical and unit-circle solutions.
+- Identifying solutions within specified intervals.
+
+### 6.4 General solutions
+
+- Periodicity and repeated solutions.
+- Symmetry-related solutions.
+- Representing infinitely many solutions.
+- Integer parameters.
+- Distinguishing principal values from complete solution sets.
+
+### 6.5 More complex trigonometric equations
+
+- Equations involving transformed arguments.
+- Equations reducible to algebraic equations.
+- Using fundamental identities.
+- Factoring trigonometric expressions.
+- Checking exceptional cases and excluded values.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — General Triangles and Applications
+
+### 7.1 Beyond right-angled triangles
+
+- Arbitrary triangle configurations.
+- Constructing auxiliary right-angled triangles.
+- Determining triangles from incomplete information.
+- Connections with congruence and similarity.
+
+### 7.2 The sine rule
+
+- Geometric motivation.
+- Derivation using triangle heights.
+- Determining unknown sides and angles.
+- The ambiguous side-side-angle case.
+- Conditions for the existence of solutions.
+
+### 7.3 The cosine rule
+
+- Derivation using geometric or coordinate reasoning.
+- The relationship with the Pythagorean theorem.
+- Determining unknown side lengths.
+- Determining unknown angles.
+
+### 7.4 Area of arbitrary triangles
+
+- Deriving the trigonometric area formula.
+- Selecting appropriate sides and angles.
+- Connections with elementary area formulas.
+- Heron's formula as a complementary method.
+
+### 7.5 Directions and vector components
+
+- Bearings and directions.
+- Resolving geometric vectors into components.
+- Recovering magnitudes and directions.
+- Combining displacements.
+- Distinguishing angular conventions.
+- Applications to navigation and elementary mechanics.
+
+### 7.6 Circular motion and periodic modelling
+
+- Angular position.
+- Angular speed.
+- Relationships between angular and linear displacement.
+- Representing circular motion with sine and cosine.
+- Modelling elementary oscillations.
+- Interpreting amplitude, frequency and phase.
+
+Differential equations governing motion are deferred to subsequent courses.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+Include synthesis problems combining geometry, trigonometry, functions and periodic modelling.
+
+## Solutions to Exercises
+
+Provide complete solutions to every integrated exercise and every final section exercise.
+
+---
+
+# Unit 4 — Exponential and Logarithmic Functions
+
+## Unit description
+
+Many mathematical and natural processes involve changes that are proportional to existing quantities.
+
+This unit develops exponential functions through repeated multiplication and geometric sequences. It introduces logarithms as inverse functions and develops their fundamental properties.
+
+Learners investigate growth, decay, compound interest, logarithmic scales and elementary models involving continuous change.
+
+The unit introduces the mathematical constant e intuitively, preparing learners for its central role in calculus and differential equations.
+
+## Introduction
+
+Contrast additive change with multiplicative change.
+
+Compare situations involving constant increases with situations involving constant percentage increases.
+
+Introduce the mathematical need to describe repeated multiplication, recover unknown exponents and represent quantities spanning many orders of magnitude.
+
+## Section 1 — Additive and Multiplicative Change
+
+### 1.1 Understanding additive change
+
+- Constant increments.
+- Arithmetic sequences.
+- Affine models.
+- Constant absolute changes.
+- Graphical representations.
+
+### 1.2 Understanding multiplicative change
+
+- Multiplication by constant factors.
+- Geometric sequences.
+- Constant relative changes.
+- Growth and reduction factors.
+- Graphical representations.
+
+### 1.3 Comparing additive and multiplicative behaviour
+
+- Linear versus exponential patterns.
+- Comparing absolute and relative changes.
+- Repeated percentage increases.
+- Repeated percentage decreases.
+- Long-term behaviour.
+
+### 1.4 Exponents as variable quantities
+
+- Revisiting integer exponents.
+- Bases and variable exponents.
+- Positive and negative integer exponents.
+- Fractional exponents.
+- Extending powers beyond integer values.
+
+### 1.5 From sequences to continuous functions
+
+- Discrete geometric sequences.
+- Evaluating powers at fractional arguments.
+- Interpreting non-integer exponents.
+- Extending discrete growth models to continuous inputs.
+- An intuitive introduction to real exponents.
+
+The rigorous construction of real exponentiation is deferred to mathematical analysis.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Exponential Functions
+
+### 2.1 Defining exponential functions
+
+- Functions of the form f(x) = a^x.
+- Conditions on the base.
+- The special case a = 1.
+- Differences between power and exponential functions.
+- Domains and ranges.
+
+### 2.2 Fundamental properties
+
+- Values at zero.
+- Positivity.
+- Monotonic behaviour.
+- Multiplicative relationships.
+- Connections with exponent laws.
+- Algebraic interpretation of exponential functions.
+
+### 2.3 Graphs of exponential functions
+
+- Bases greater than one.
+- Bases between zero and one.
+- Horizontal asymptotes.
+- Growth and decay.
+- Comparing different bases.
+- Symmetry relationships involving reciprocal bases.
+
+### 2.4 Transformations of exponential functions
+
+- Vertical scaling.
+- Horizontal scaling.
+- Reflections.
+- Horizontal and vertical translations.
+- Interpreting model parameters.
+
+### 2.5 Comparing exponential and polynomial growth
+
+- Comparing numerical tables.
+- Graphical exploration.
+- Short-term and long-term behaviour.
+- Distinguishing rapid growth from exponential growth.
+- The eventual dominance of exponential growth over fixed positive powers.
+
+Formal asymptotic proofs are deferred to calculus and analysis.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Logarithmic Functions
+
+### 3.1 The problem of recovering an exponent
+
+- Equations with unknown exponents.
+- Why elementary arithmetic operations are insufficient.
+- Inverting exponential functions.
+- Motivation for logarithms.
+
+### 3.2 Defining logarithms
+
+- The logarithm as an exponent.
+- Logarithmic notation.
+- Conditions on logarithmic bases.
+- Restrictions on logarithmic arguments.
+- Converting between exponential and logarithmic expressions.
+
+### 3.3 Fundamental logarithmic values
+
+- Logarithms of one.
+- Logarithms of the base.
+- Logarithms of integer powers.
+- Logarithms involving fractional powers.
+- Negative logarithmic values.
+
+### 3.4 Graphs of logarithmic functions
+
+- Inverse relationships with exponential graphs.
+- Domains and ranges.
+- Intercepts.
+- Vertical asymptotes.
+- Increasing and decreasing behaviour.
+- Comparing different logarithmic bases.
+
+### 3.5 Transformations of logarithmic functions
+
+- Translations.
+- Reflections.
+- Horizontal and vertical scaling.
+- Domain changes.
+- Interpreting transformed graphs.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Laws of Exponents and Logarithms
+
+### 4.1 Reviewing exponent laws
+
+- Products and quotients of powers.
+- Powers of powers.
+- Negative and fractional exponents.
+- Conditions under which exponent laws hold.
+
+### 4.2 The logarithm of a product
+
+- Derivation from exponent laws.
+- Interpreting multiplication as addition in logarithmic space.
+- Expanding logarithmic expressions.
+- Conditions on arguments.
+
+### 4.3 The logarithm of a quotient
+
+- Derivation from exponent laws.
+- Interpreting division as subtraction.
+- Simplifying logarithmic expressions.
+
+### 4.4 The logarithm of a power
+
+- Deriving the power rule.
+- Positive arguments and real exponents.
+- Relationships with roots.
+- Simplifying expressions.
+
+### 4.5 Changing logarithmic bases
+
+- Deriving the change-of-base formula.
+- Calculating logarithms using common bases.
+- Relationships between logarithmic functions.
+
+### 4.6 Mathematical manipulation and common mistakes
+
+- Combining logarithmic expressions.
+- Expanding logarithmic expressions.
+- Distinguishing sums from products inside logarithms.
+- Preserving domain restrictions.
+- Identifying invalid logarithmic identities.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — The Natural Exponential and Logarithm
+
+### 5.1 Compound growth
+
+- Repeated percentage increases.
+- Growth over multiple time intervals.
+- Compound interest.
+- Increasing the frequency of compounding.
+- Distinguishing nominal and effective growth rates.
+
+### 5.2 Introducing the number e
+
+- Investigating the expression (1 + 1/n)^n.
+- Computing numerical values for increasing n.
+- Graphical and numerical exploration.
+- The intuitive emergence of a particular constant.
+- Understanding e as a mathematical constant rather than an arbitrary symbol.
+
+The formal treatment of the associated limit is deferred to calculus.
+
+### 5.3 The natural exponential function
+
+- Defining exp(x).
+- The relationship between exp(x) and e^x.
+- Fundamental properties.
+- Graphical behaviour.
+- Evaluating natural exponential expressions.
+
+### 5.4 The natural logarithm
+
+- Defining ln(x).
+- Its inverse relationship with the natural exponential.
+- Fundamental values.
+- Graphical interpretation.
+- Applying logarithmic laws.
+
+### 5.5 Why natural exponentials matter
+
+- Continuous multiplicative change.
+- Investigating relative growth over small intervals.
+- Numerical exploration of the distinctive behaviour of e^x.
+- Connections with growth, decay and scientific modelling.
+- Preparing for the study of derivatives.
+
+Do not assume or use formal differentiation rules.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Exponential and Logarithmic Equations
+
+### 6.1 Exponential equations with common bases
+
+- Rewriting powers using common bases.
+- Equating exponents.
+- Solving elementary exponential equations.
+- Justifying the uniqueness of solutions through monotonicity.
+
+### 6.2 Exponential equations using logarithms
+
+- Taking logarithms of both sides.
+- Isolating unknown exponents.
+- Selecting appropriate logarithmic bases.
+- Exact and approximate solutions.
+- Checking admissible values.
+
+### 6.3 Elementary logarithmic equations
+
+- Converting logarithmic equations into exponential form.
+- Solving for logarithmic arguments.
+- Applying logarithmic laws.
+- Preserving domain restrictions.
+
+### 6.4 More complex equations
+
+- Equations involving several logarithms.
+- Equations reducible to polynomial equations.
+- Substitution methods.
+- Equations involving natural exponential functions.
+- Recognising extraneous solutions.
+
+### 6.5 Exponential and logarithmic inequalities
+
+- Monotonicity and order preservation.
+- Increasing and decreasing exponential functions.
+- Increasing and decreasing logarithmic functions.
+- Reversal of inequalities where appropriate.
+- Graphical interpretation and solution checking.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Growth, Decay and Mathematical Modelling
+
+### 7.1 Exponential growth models
+
+- Initial quantities.
+- Constant relative growth.
+- Discrete growth models.
+- Continuous exponential models.
+- Interpreting growth parameters.
+- Estimating future quantities.
+
+### 7.2 Exponential decay models
+
+- Constant proportional reductions.
+- Discrete and continuous decay.
+- Interpreting negative exponential parameters.
+- Applications to depreciation and radioactive decay.
+- Recognising asymptotic behaviour.
+
+### 7.3 Doubling times and half-lives
+
+- Defining doubling times.
+- Defining half-lives.
+- Deriving formulas using logarithms.
+- Interpreting model parameters.
+- Comparing different growth and decay processes.
+
+### 7.4 Logarithmic scales
+
+- Representing quantities spanning many orders of magnitude.
+- Base-ten logarithmic scales.
+- Interpreting multiplicative differences.
+- Elementary applications involving sound intensity, acidity and scientific measurements.
+- Understanding reference quantities and dimensionless ratios.
+
+### 7.5 Semi-logarithmic and log-log representations
+
+- Linear and logarithmic axes.
+- Reading logarithmic graphs.
+- Linearising exponential relationships.
+- Linearising power-law relationships.
+- Distinguishing exponential and power-law behaviour.
+- Interpreting graphical slopes and intercepts.
+
+### 7.6 Constructing mathematical models
+
+- Selecting between affine, polynomial, exponential and periodic models.
+- Determining model parameters from observations.
+- Comparing predictions with data.
+- Interpolation and extrapolation.
+- Recognising assumptions.
+- Understanding why mathematical models have limited domains of applicability.
+
+### 7.7 Course synthesis
+
+- Functions as mathematical representations.
+- Connections between algebra and geometry.
+- Geometric and graphical interpretations.
+- Transformations and inverse relationships.
+- Discrete and continuous variation.
+- Linear, nonlinear, periodic and exponential behaviour.
+- Preparing for calculus and linear algebra.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+Include comprehensive synthesis problems requiring knowledge from all four units.
+
+## Solutions to Exercises
+
+Provide complete solutions to every integrated exercise and every final section exercise.
+
+---
+
+# Course completion criteria
+
+A learner is ready to complete MATH002 when they can independently:
+
+1. Explain the mathematical meaning of a function.
+2. Determine the domain and range of elementary functions.
+3. Construct and interpret Cartesian graphs.
+4. Translate between verbal, numerical, algebraic and graphical representations.
+5. Analyse elementary function families.
+6. Transform, compose and invert functions.
+7. Work with arithmetic and geometric sequences.
+8. Interpret average rates of change.
+9. Solve elementary geometric problems involving lengths, angles, areas and volumes.
+10. Explain fundamental geometric relationships.
+11. Use Cartesian coordinates and elementary geometric vectors.
+12. Understand angles measured in degrees and radians.
+13. Derive and apply fundamental trigonometric relationships.
+14. Interpret sine, cosine and tangent through the unit circle.
+15. Analyse periodic functions.
+16. Solve elementary trigonometric equations.
+17. Explain the meaning of exponential and logarithmic functions.
+18. Derive and apply logarithmic laws.
+19. Solve exponential and logarithmic equations and inequalities.
+20. Construct and interpret mathematical models of elementary phenomena.
+
+Successful completion requires conceptual understanding, computational competence and the ability to apply mathematical knowledge to unfamiliar problems.
+
+# Subsequent courses
+
+MATH002 prepares learners for:
+
+- MATH003 — Mathematical Thinking.
+- MATH110 — Differential Calculus.
+- MATH111 — Integral Calculus.
+- MATH120 — Linear Algebra.
+- MATH140 — Probability and Statistics.
+- MATH160 — Computational Mathematics.
+
+The formal development of limits, differentiation, integration, vector spaces and mathematical proof techniques is reserved for the appropriate subsequent courses.

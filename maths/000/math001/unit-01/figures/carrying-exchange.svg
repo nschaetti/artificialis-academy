@@ -1,0 +1,76 @@
+<svg viewBox="0 0 432 182" xmlns="http://www.w3.org/2000/svg" width="432" height="182">
+  <style>
+    .rod   { fill: #C7E7D5; stroke: #2D6A4F; stroke-width: 1; }
+    .rodx  { fill: #F0DFC2; stroke: #C08A3E; stroke-width: 1.3; }
+    .unit  { fill: #FFFFFF; stroke: #2D6A4F; stroke-width: 0.9; }
+    .num   { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 12px; fill: #0E2318; text-anchor: middle; font-weight: bold; }
+    .note  { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 10px; fill: #5E6B63; }
+    .rule  { stroke: #CFE2D8; stroke-width: 1; }
+    .rule2 { stroke: #5E6B63; stroke-width: 0.75; }
+  </style>
+
+  <!-- separators between the three rows -->
+  <line class="rule" x1="8" y1="66" x2="420" y2="66"/>
+  <line class="rule" x1="8" y1="122" x2="420" y2="122"/>
+  <line class="rule2" x1="8" y1="64" x2="260" y2="64"/>
+
+  <!-- row 1 : 47 -->
+  <text class="num" x="20" y="46">47</text>
+  <g class="rod">
+    <rect x="44"  y="16" width="10" height="44"/>
+    <rect x="58"  y="16" width="10" height="44"/>
+    <rect x="72"  y="16" width="10" height="44"/>
+    <rect x="86"  y="16" width="10" height="44"/>
+  </g>
+  <g class="unit">
+    <rect x="158" y="48" width="12" height="12"/>
+    <rect x="171" y="48" width="12" height="12"/>
+    <rect x="184" y="48" width="12" height="12"/>
+    <rect x="197" y="48" width="12" height="12"/>
+    <rect x="210" y="48" width="12" height="12"/>
+    <rect x="223" y="48" width="12" height="12"/>
+    <rect x="236" y="48" width="12" height="12"/>
+  </g>
+  <text class="note" x="272" y="42">4 tens, 7 units</text>
+
+  <!-- row 2 : 38 -->
+  <text class="num" x="20" y="102">38</text>
+  <g class="rod">
+    <rect x="44" y="72" width="10" height="44"/>
+    <rect x="58" y="72" width="10" height="44"/>
+    <rect x="72" y="72" width="10" height="44"/>
+  </g>
+  <g class="unit">
+    <rect x="158" y="104" width="12" height="12"/>
+    <rect x="171" y="104" width="12" height="12"/>
+    <rect x="184" y="104" width="12" height="12"/>
+    <rect x="197" y="104" width="12" height="12"/>
+    <rect x="210" y="104" width="12" height="12"/>
+    <rect x="223" y="104" width="12" height="12"/>
+    <rect x="236" y="104" width="12" height="12"/>
+    <rect x="249" y="104" width="12" height="12"/>
+  </g>
+  <text class="note" x="272" y="98">3 tens, 8 units</text>
+
+  <!-- row 3 : 85 -->
+  <text class="num" x="20" y="158">85</text>
+  <g class="rod">
+    <rect x="44"  y="128" width="10" height="44"/>
+    <rect x="58"  y="128" width="10" height="44"/>
+    <rect x="72"  y="128" width="10" height="44"/>
+    <rect x="86"  y="128" width="10" height="44"/>
+    <rect x="100" y="128" width="10" height="44"/>
+    <rect x="114" y="128" width="10" height="44"/>
+    <rect x="128" y="128" width="10" height="44"/>
+  </g>
+  <rect class="rodx" x="142" y="128" width="10" height="44"/>
+  <g class="unit">
+    <rect x="158" y="160" width="12" height="12"/>
+    <rect x="171" y="160" width="12" height="12"/>
+    <rect x="184" y="160" width="12" height="12"/>
+    <rect x="197" y="160" width="12" height="12"/>
+    <rect x="210" y="160" width="12" height="12"/>
+  </g>
+  <text class="note" x="272" y="150">7 + 8 = 15 units</text>
+  <text class="note" x="272" y="164">one rod carried, 5 left</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg viewBox="0 0 432 200" xmlns="http://www.w3.org/2000/svg" width="432" height="200">
+  <style>
+    .dig  { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 13px; font-weight: bold; fill: #0E2318; text-anchor: middle; }
+    .dv   { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 13px; font-weight: bold; fill: #0E2318; text-anchor: end; }
+    .note { font-family: "Libertinus Serif", "DejaVu Serif", serif; font-size: 9px; fill: #5E6B63; }
+    .rule { fill: none; stroke: #5E6B63; stroke-width: 0.75; }
+    .bar  { fill: none; stroke: #2D6A4F; stroke-width: 1.2; }
+  </style>
+
+  <!-- divisor and bracket -->
+  <text class="dv" x="90" y="80">24</text>
+  <path class="bar" d="M 98 56 L 154 56"/>
+  <path class="bar" d="M 98 56 L 98 140"/>
+
+  <!-- quotient -->
+  <text class="dig" x="130" y="50">6</text>
+  <text class="dig" x="142" y="50">5</text>
+
+  <!-- dividend -->
+  <text class="dig" x="106" y="80">1</text>
+  <text class="dig" x="118" y="80">5</text>
+  <text class="dig" x="130" y="80">7</text>
+  <text class="dig" x="142" y="80">3</text>
+
+  <!-- first partial product -->
+  <text class="dig" x="106" y="98">1</text>
+  <text class="dig" x="118" y="98">4</text>
+  <text class="dig" x="130" y="98">4</text>
+  <line class="rule" x1="100" y1="90" x2="136" y2="90"/>
+
+  <!-- after bringing down the 3 -->
+  <text class="dig" x="118" y="118">1</text>
+  <text class="dig" x="130" y="118">3</text>
+  <text class="dig" x="142" y="118">3</text>
+
+  <!-- second partial product -->
+  <text class="dig" x="118" y="138">1</text>
+  <text class="dig" x="130" y="138">2</text>
+  <text class="dig" x="142" y="138">0</text>
+  <line class="rule" x1="112" y1="130" x2="148" y2="130"/>
+
+  <!-- remainder -->
+  <text class="dig" x="130" y="158">1</text>
+  <text class="dig" x="142" y="158">3</text>
+
+  <line class="rule" x1="100" y1="166" x2="148" y2="166"/>
+
+  <text class="note" x="168" y="98">6 × 24 = 144</text>
+  <text class="note" x="168" y="138">5 × 24 = 120</text>
+  <text class="note" x="100" y="184">check: 65 × 24 + 13 = 1573</text>
+</svg>

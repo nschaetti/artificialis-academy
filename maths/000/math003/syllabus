@@ -1,0 +1,1617 @@
+# MATH003 — Mathematical Thinking
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Mathematics  
+**Academic level:** 000 — Preparatory Mathematics  
+**Prerequisites:** MATH001 — Essential Mathematics; MATH002 — Functions and Geometry  
+**Primary teaching material:** Approximately 300 pages  
+**Number of units:** 4  
+**Language:** English
+
+## Course description
+
+Mathematics is not simply a collection of numerical techniques, formulas and procedures. It is a systematic way of describing objects, identifying structures, establishing relationships and reasoning about their properties.
+
+This course introduces the fundamental principles of mathematical thinking. Learners develop the ability to work with sets, interpret mathematical statements, reason logically, recognise patterns, formulate conjectures, solve unfamiliar problems and construct elementary mathematical proofs.
+
+The course also introduces combinatorial reasoning, probability and descriptive statistics, allowing learners to reason about possibilities, uncertainty and empirical observations.
+
+Particular attention is given to the distinction between intuition and mathematical certainty, between examples and proofs, and between discovering a mathematical result and establishing its validity.
+
+This course completes the preparatory mathematics curriculum of The Artificialis Academy and establishes the intellectual foundations required for university-level mathematics.
+
+## Course learning outcomes
+
+Upon successful completion of MATH003, learners should be able to:
+
+- Understand mathematical objects and collections of objects.
+- Use elementary set notation and operations.
+- Understand mathematical relations and functions from a set-theoretic perspective.
+- Interpret mathematical propositions and logical expressions.
+- Understand logical connectives and quantifiers.
+- Distinguish necessary and sufficient conditions.
+- Recognise valid and invalid mathematical arguments.
+- Identify assumptions and conclusions.
+- Recognise mathematical patterns and structures.
+- Formulate and investigate mathematical conjectures.
+- Construct examples and counterexamples.
+- Develop effective mathematical problem-solving strategies.
+- Understand elementary abstraction and generalisation.
+- Count arrangements, selections and possible outcomes.
+- Apply elementary combinatorial techniques.
+- Understand and calculate elementary probabilities.
+- Reason about conditional probability and independence.
+- Understand and interpret elementary statistical data.
+- Distinguish empirical evidence from mathematical proof.
+- Read, understand and construct elementary mathematical proofs.
+- Apply direct proof, proof by contrapositive and proof by contradiction.
+- Understand and apply mathematical induction.
+- Communicate mathematical reasoning precisely and coherently.
+
+---
+
+# Unit 1 — Sets and Logic
+
+## Unit description
+
+Mathematical reasoning requires a precise language for describing objects, collections, relationships and statements.
+
+This unit introduces sets and elementary logic as the foundations of mathematical language.
+
+Learners progress from concrete collections of objects to abstract sets, set operations, relations, functions, propositions, logical connectives and quantified statements.
+
+The emphasis is placed on understanding the meaning of mathematical notation rather than memorising symbolic rules.
+
+Formal axiomatic set theory and advanced symbolic logic are deferred to subsequent university-level courses.
+
+## Introduction
+
+Introduce the need for a precise mathematical language.
+
+Explain how ordinary language can contain ambiguity and how mathematical notation helps us distinguish objects, relationships, assumptions and conclusions.
+
+Connect sets and logical statements with the numbers, equations, functions and geometric objects studied in MATH001 and MATH002.
+
+## Section 1 — Mathematical Objects and Sets
+
+### 1.1 Understanding mathematical objects
+
+- Concrete and abstract objects.
+- Numbers as mathematical objects.
+- Geometric objects.
+- Functions and expressions as objects.
+- Properties of mathematical objects.
+- Distinguishing objects from their representations.
+
+### 1.2 Understanding sets
+
+- Collections of distinct objects.
+- Sets and their elements.
+- Membership and non-membership.
+- Set notation.
+- Sets containing numerical and non-numerical objects.
+- Examples and non-examples.
+
+### 1.3 Representing sets
+
+- Listing elements.
+- Describing sets through properties.
+- Set-builder notation.
+- Verbal descriptions.
+- Graphical representations.
+- Representing the same set in different ways.
+
+### 1.4 Equality and cardinality
+
+- Equality of sets.
+- Why element order does not matter.
+- Why repeated elements do not change a set.
+- Cardinality of finite sets.
+- Distinguishing sets from ordered collections.
+
+### 1.5 Important types of sets
+
+- The empty set.
+- Singleton sets.
+- Finite sets.
+- Infinite sets.
+- Familiar number sets.
+- Intervals as subsets of the real numbers.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+Learners must demonstrate that they can identify mathematical objects, represent collections as sets and distinguish membership, equality and cardinality.
+
+## Section 2 — Subsets and Set Operations
+
+### 2.1 Subsets and inclusion
+
+- Understanding containment.
+- Subset notation.
+- Proper subsets.
+- Distinguishing membership from inclusion.
+- The empty set as a subset.
+- Equality through mutual inclusion.
+
+### 2.2 Union and intersection
+
+- Combining collections.
+- Common elements.
+- Union notation.
+- Intersection notation.
+- Disjoint sets.
+- Venn diagrams.
+
+### 2.3 Difference and complement
+
+- Removing elements from sets.
+- Set difference.
+- Universal sets.
+- Complements relative to a specified universal set.
+- Symmetric difference introduced through examples.
+
+### 2.4 Properties of set operations
+
+- Commutativity.
+- Associativity.
+- Distributivity.
+- Identity properties.
+- Elementary absorption properties.
+- De Morgan's laws.
+- Visual and element-based explanations.
+
+### 2.5 Collections of subsets and partitions
+
+- Sets whose elements are themselves sets.
+- The power set of a finite set.
+- Pairwise disjoint subsets.
+- Partitions of a set.
+- Classifying objects into non-overlapping categories.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Relations and Functions
+
+### 3.1 Ordered pairs and Cartesian products
+
+- Ordered pairs.
+- Why order matters.
+- Cartesian products.
+- Constructing Cartesian products of finite sets.
+- Connections with Cartesian coordinates.
+- Representing possible combinations.
+
+### 3.2 Understanding mathematical relations
+
+- Relationships between elements.
+- Binary relations as sets of ordered pairs.
+- Representing relations through tables and diagrams.
+- Equality and inequality as relations.
+- Relations defined by geometric and numerical properties.
+
+### 3.3 Properties of relations
+
+- Reflexivity.
+- Symmetry.
+- Antisymmetry.
+- Transitivity.
+- Identifying relation properties through examples.
+- Constructing elementary counterexamples.
+
+### 3.4 Equivalence and ordering
+
+- Equivalence relations.
+- Grouping equivalent objects.
+- Elementary equivalence classes.
+- Connections with partitions.
+- Order relations.
+- Distinguishing equivalence from ordering.
+
+### 3.5 Functions as mathematical mappings
+
+- Revisiting functions from MATH002.
+- Domains and codomains as sets.
+- Functions as special relations.
+- Images and preimages.
+- Injective functions.
+- Surjective functions.
+- Bijective functions.
+- Elementary connections with invertibility.
+
+The general theory of relations and functions is developed further in MATH101.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Propositions and Truth
+
+### 4.1 Understanding mathematical statements
+
+- Statements and propositions.
+- Truth values.
+- Questions, commands and expressions.
+- Distinguishing propositions from non-propositions.
+- Mathematical statements involving numbers and geometric objects.
+
+### 4.2 Open statements
+
+- Statements containing variables.
+- Predicates.
+- Truth depending on variable values.
+- Domains of discourse.
+- Connecting predicates with equations and inequalities.
+
+### 4.3 Negation
+
+- The meaning of logical negation.
+- Negating mathematical statements.
+- Negating equalities and inequalities.
+- Double negation.
+- Common linguistic ambiguities.
+
+### 4.4 Conjunction and disjunction
+
+- Logical AND.
+- Logical OR.
+- Inclusive and exclusive interpretations.
+- Compound propositions.
+- Evaluating compound statements.
+- Connections with set operations.
+
+### 4.5 Truth tables
+
+- Enumerating possible truth values.
+- Constructing truth tables.
+- Evaluating logical expressions.
+- Comparing logical statements.
+- Connections with elementary Boolean reasoning.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Implication and Logical Equivalence
+
+### 5.1 Conditional statements
+
+- Statements of the form "if P, then Q".
+- Hypotheses and conclusions.
+- Logical implication.
+- Distinguishing implication from causation.
+- Understanding when an implication is false.
+
+### 5.2 Necessary and sufficient conditions
+
+- Sufficient conditions.
+- Necessary conditions.
+- Conditions that are both necessary and sufficient.
+- Interpreting mathematical definitions.
+- Applications involving divisibility, equations and geometry.
+
+### 5.3 Converse, inverse and contrapositive
+
+- The converse of an implication.
+- The inverse of an implication.
+- The contrapositive.
+- Why an implication does not generally establish its converse.
+- Logical equivalence of an implication and its contrapositive.
+
+### 5.4 Logical equivalence
+
+- Statements with identical truth values under every interpretation.
+- Biconditional statements.
+- "If and only if".
+- Establishing both directions of an equivalence.
+- Connections with equivalent mathematical equations.
+
+### 5.5 Laws of elementary logic
+
+- Commutativity and associativity.
+- Distributive properties.
+- De Morgan's laws.
+- Double negation.
+- Tautologies and contradictions.
+- Verifying logical equivalences using truth tables.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Quantifiers and Mathematical Language
+
+### 6.1 Universal statements
+
+- Statements concerning every element of a set.
+- The universal quantifier.
+- Domains of discourse.
+- Examples involving numbers, functions and geometric objects.
+- Understanding the scope of universal claims.
+
+### 6.2 Existential statements
+
+- Statements asserting the existence of an object.
+- The existential quantifier.
+- Constructing witnesses.
+- Existence without uniqueness.
+- Examples involving equations and mathematical properties.
+
+### 6.3 Uniqueness
+
+- Existence of exactly one object.
+- Distinguishing existence from uniqueness.
+- Unique solutions of equations.
+- Expressing uniqueness using elementary mathematical language.
+
+### 6.4 Negating quantified statements
+
+- Negation of universal statements.
+- Negation of existential statements.
+- Finding counterexamples to universal claims.
+- Translating between symbolic and ordinary language.
+
+### 6.5 Combining quantifiers
+
+- Statements involving several variables.
+- Nested quantifiers.
+- Dependence between quantified variables.
+- Why quantifier order matters.
+- Translating elementary mathematical statements into quantified form.
+
+### 6.6 Reading mathematical definitions
+
+- Identifying mathematical objects.
+- Identifying assumptions.
+- Identifying defining properties.
+- Understanding the scope of a definition.
+- Translating definitions into examples and non-examples.
+- Recognising ambiguity and missing conditions.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+Include synthesis problems involving sets, relations, propositions, implications and quantifiers.
+
+## Solutions to Exercises
+
+Provide complete solutions to every integrated exercise and every final section exercise.
+
+---
+
+# Unit 2 — Mathematical Reasoning
+
+## Unit description
+
+Mathematical reasoning involves discovering relationships, identifying structures, analysing assumptions and developing arguments.
+
+This unit introduces the practical and intellectual methods used to explore mathematical problems.
+
+Learners investigate patterns, formulate conjectures, construct examples and counterexamples, generalise observations and develop systematic problem-solving strategies.
+
+The unit distinguishes mathematical discovery from mathematical proof, preparing learners for the formal proof techniques introduced in Unit 4.
+
+## Introduction
+
+Introduce mathematics as an activity of investigation rather than simply a body of established knowledge.
+
+Explain how mathematicians explore examples, recognise patterns, ask questions, construct conjectures and examine their validity.
+
+Motivate the distinction between discovering a possible mathematical result and establishing that the result is necessarily true.
+
+## Section 1 — The Nature of Mathematical Reasoning
+
+### 1.1 Mathematical questions and problems
+
+- Questions involving calculation.
+- Questions involving explanation.
+- Questions involving existence.
+- Questions involving classification.
+- Questions involving relationships and general properties.
+- Distinguishing routine exercises from unfamiliar problems.
+
+### 1.2 Assumptions and conclusions
+
+- Identifying given information.
+- Identifying the desired result.
+- Explicit and implicit assumptions.
+- Relevant and irrelevant information.
+- Distinguishing assumptions from established facts.
+
+### 1.3 Deductive reasoning
+
+- Reasoning from established assumptions.
+- Logical consequences.
+- Valid chains of reasoning.
+- Elementary deductive arguments.
+- Distinguishing validity from the truth of premises.
+
+### 1.4 Inductive and abductive reasoning
+
+- Recognising patterns in observations.
+- Formulating general expectations.
+- Inductive reasoning as a method of discovery.
+- Inference to possible explanations.
+- Limitations of empirical generalisation.
+- Distinguishing inductive reasoning from mathematical induction.
+
+### 1.5 Mathematical certainty
+
+- Exact mathematical results.
+- Conditional mathematical truths.
+- Numerical approximations.
+- Empirical observations.
+- Conjectures and established theorems.
+- Why repeated observations do not establish universal truth.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Patterns, Structures and Conjectures
+
+### 2.1 Recognising numerical patterns
+
+- Arithmetic patterns.
+- Multiplicative patterns.
+- Patterns involving parity.
+- Divisibility patterns.
+- Patterns in powers.
+- Identifying possible relationships.
+
+### 2.2 Recognising geometric patterns
+
+- Repeated geometric structures.
+- Symmetry.
+- Tiling patterns.
+- Growing geometric configurations.
+- Connecting numerical sequences with geometric arrangements.
+
+### 2.3 Describing patterns mathematically
+
+- Verbal descriptions.
+- Tables.
+- Diagrams.
+- Algebraic expressions.
+- Explicit formulas.
+- Recursive relationships.
+
+### 2.4 Formulating conjectures
+
+- Moving from observations to general statements.
+- Expressing conjectures precisely.
+- Identifying the relevant domain.
+- Making assumptions explicit.
+- Formulating testable mathematical claims.
+
+### 2.5 Investigating and refining conjectures
+
+- Testing additional examples.
+- Investigating boundary cases.
+- Searching for exceptions.
+- Revising overly general conjectures.
+- Recognising that several rules may fit the same finite observations.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Abstraction and Generalisation
+
+### 3.1 From particular cases to general objects
+
+- Particular numerical examples.
+- Arbitrary numerical values.
+- Replacing quantities with variables.
+- Identifying essential and incidental properties.
+- General mathematical statements.
+
+### 3.2 Understanding mathematical abstraction
+
+- Removing irrelevant details.
+- Representing different situations with the same structure.
+- Abstraction through functions.
+- Abstraction through geometric objects.
+- Choosing appropriate representations.
+
+### 3.3 Mathematical structures
+
+- Objects together with operations or relations.
+- Common arithmetic properties.
+- Structural similarities between different systems.
+- Recognising recurring mathematical relationships.
+- Informal preparation for abstract algebra and linear algebra.
+
+Formal definitions of groups, rings, fields and vector spaces are deferred to subsequent courses.
+
+### 3.4 Generalisation and specialisation
+
+- Extending mathematical statements.
+- Restricting assumptions.
+- Recovering particular cases from general results.
+- Recognising stronger and weaker statements.
+- Examining the limits of generalisation.
+
+### 3.5 Invariants
+
+- Properties preserved under transformations.
+- Geometric invariants.
+- Arithmetic invariants.
+- Parity as an invariant.
+- Using invariants to determine whether a problem has a solution.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Examples and Counterexamples
+
+### 4.1 The role of mathematical examples
+
+- Illustrating definitions.
+- Demonstrating possible behaviour.
+- Clarifying abstract concepts.
+- Comparing typical and atypical examples.
+- Distinguishing examples from general arguments.
+
+### 4.2 Constructing examples
+
+- Starting from defining properties.
+- Selecting appropriate numerical values.
+- Constructing algebraic examples.
+- Constructing geometric examples.
+- Verifying that all required conditions are satisfied.
+
+### 4.3 Non-examples and boundary cases
+
+- Objects that do not satisfy a definition.
+- Identifying which defining property fails.
+- Zero and negative values.
+- Empty sets.
+- Degenerate geometric configurations.
+- Exceptional and limiting cases.
+
+### 4.4 Understanding counterexamples
+
+- Counterexamples to universal statements.
+- Why one counterexample is sufficient.
+- Identifying false converses.
+- Finding counterexamples to incorrect mathematical identities.
+- Distinguishing a genuine counterexample from an inadmissible case.
+
+### 4.5 Strategies for finding counterexamples
+
+- Choosing small numbers.
+- Investigating zero and one.
+- Testing negative values.
+- Examining equality cases.
+- Testing exceptional domains.
+- Constructing targeted counterexamples rather than testing randomly.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Mathematical Problem-Solving Strategies
+
+### 5.1 Understanding the problem
+
+- Restating the question.
+- Identifying known and unknown quantities.
+- Identifying constraints.
+- Distinguishing essential information from distractions.
+- Determining what constitutes a solution.
+
+### 5.2 Choosing useful representations
+
+- Numerical tables.
+- Algebraic expressions.
+- Equations.
+- Diagrams.
+- Graphs.
+- Sets and logical statements.
+- Moving between representations.
+
+### 5.3 Decomposing problems
+
+- Dividing complex problems into simpler subproblems.
+- Introducing intermediate quantities.
+- Solving special cases.
+- Establishing intermediate results.
+- Combining partial solutions.
+
+### 5.4 Working forwards and backwards
+
+- Starting from known information.
+- Starting from the desired result.
+- Identifying intermediate requirements.
+- Recognising reversible operations.
+- Connecting forward and backward reasoning.
+
+### 5.5 Exploring mathematical possibilities
+
+- Systematic enumeration.
+- Trial and refinement.
+- Organised experimentation.
+- Identifying repeated structures.
+- Eliminating impossible cases.
+
+### 5.6 Reviewing and improving solutions
+
+- Checking mathematical validity.
+- Checking whether all cases have been considered.
+- Identifying unnecessary complexity.
+- Comparing alternative solution methods.
+- Generalising a solution to related problems.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Mathematical Arguments and Common Errors
+
+### 6.1 Constructing chains of reasoning
+
+- Beginning with explicit assumptions.
+- Applying valid mathematical operations.
+- Connecting intermediate results.
+- Identifying the justification for each step.
+- Reaching a supported conclusion.
+
+### 6.2 Recognising valid arguments
+
+- Modus ponens.
+- Modus tollens.
+- Transitive reasoning.
+- Reasoning by elimination.
+- Combining elementary logical implications.
+
+### 6.3 Recognising invalid arguments
+
+- Affirming the consequent.
+- Denying the antecedent.
+- Circular reasoning.
+- Unsupported generalisation.
+- Confusing correlation with logical implication.
+- Assuming what must be established.
+
+### 6.4 Errors involving mathematical operations
+
+- Division by zero.
+- Incorrect cancellation.
+- Invalid use of square roots.
+- Ignoring domain restrictions.
+- Introducing or removing equation solutions.
+- Confusing implications with equivalences.
+
+### 6.5 Analysing incorrect mathematical demonstrations
+
+- Identifying the first invalid step.
+- Examining apparently convincing arguments.
+- Explaining why a conclusion does not follow.
+- Repairing incomplete arguments where possible.
+- Distinguishing incorrect results from incorrect reasoning.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Mathematical Modelling and Investigation
+
+### 7.1 Abstraction through mathematical models
+
+- Selecting relevant features of a situation.
+- Introducing mathematical variables.
+- Simplifying assumptions.
+- Describing relationships mathematically.
+- Distinguishing the model from the phenomenon.
+
+### 7.2 Constructing models
+
+- Arithmetic models.
+- Proportional models.
+- Algebraic models.
+- Geometric models.
+- Functional models.
+- Discrete models.
+
+### 7.3 Exploring and testing models
+
+- Evaluating particular cases.
+- Comparing predictions with expectations.
+- Investigating parameter changes.
+- Identifying sensitivity to assumptions.
+- Examining extreme situations.
+
+### 7.4 Limitations of mathematical models
+
+- Idealisation.
+- Measurement uncertainty.
+- Incomplete information.
+- Extrapolation beyond the applicable domain.
+- Distinguishing mathematical correctness from empirical adequacy.
+
+### 7.5 Conducting a mathematical investigation
+
+- Formulating a question.
+- Exploring examples.
+- Identifying structures.
+- Formulating conjectures.
+- Testing potential counterexamples.
+- Developing mathematical explanations.
+- Identifying claims that require proof.
+
+### 7.6 Communicating mathematical reasoning
+
+- Organising an explanation.
+- Introducing notation clearly.
+- Separating assumptions from conclusions.
+- Presenting intermediate reasoning.
+- Using diagrams appropriately.
+- Distinguishing established results from conjectures.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+Include open mathematical investigations requiring learners to formulate conjectures, explore examples, identify assumptions and develop justified arguments.
+
+## Solutions to Exercises
+
+Provide complete solutions to every integrated exercise and every final section exercise.
+
+For open investigations, provide representative solution strategies, example investigations and criteria for evaluating alternative valid approaches.
+
+---
+
+# Unit 3 — Counting and Probability
+
+## Unit description
+
+Many mathematical problems involve understanding collections of possibilities rather than individual objects.
+
+This unit introduces combinatorial reasoning, elementary probability and descriptive statistics.
+
+Learners begin with systematic counting methods and progress towards permutations, combinations, probability spaces, conditional probability, independence and elementary data analysis.
+
+Particular attention is given to understanding the assumptions underlying probabilistic models and distinguishing mathematical probability from observed frequencies.
+
+The unit establishes the foundations required for subsequent courses in discrete mathematics, probability theory and statistics.
+
+## Introduction
+
+Introduce problems involving arrangements, selections, possible outcomes and uncertain events.
+
+Explain why direct enumeration becomes impractical when the number of possibilities increases.
+
+Motivate combinatorics as the mathematical study of counting, and probability as a framework for reasoning about uncertainty.
+
+Introduce statistics as the study of observed data and explain its relationship with probability.
+
+## Section 1 — Fundamental Counting Principles
+
+### 1.1 Understanding counting problems
+
+- Counting elements of finite sets.
+- Identifying distinct possibilities.
+- Recognising duplicated outcomes.
+- Systematic counting.
+- Exhaustive enumeration.
+
+### 1.2 The addition principle
+
+- Counting mutually exclusive categories.
+- Disjoint sets.
+- Adding numbers of possibilities.
+- Identifying overlapping categories.
+- Conditions under which the addition principle applies.
+
+### 1.3 The multiplication principle
+
+- Successive choices.
+- Combining independent stages of construction.
+- Cartesian products.
+- Counting ordered outcomes.
+- Tree diagrams.
+- Why the multiplication principle works.
+
+### 1.4 Counting with restrictions
+
+- Repetition allowed or prohibited.
+- Restricted choices.
+- Position-dependent constraints.
+- Counting possibilities through case distinctions.
+
+### 1.5 Avoiding overcounting
+
+- Counting overlapping collections.
+- Inclusion-exclusion for two sets.
+- Elementary inclusion-exclusion for three sets.
+- Complementary counting.
+- Counting unwanted possibilities and subtracting them.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Permutations and Combinations
+
+### 2.1 Arrangements and selections
+
+- Distinguishing order-sensitive and order-insensitive problems.
+- Arranging distinct objects.
+- Selecting objects from a collection.
+- Identifying what constitutes a distinct outcome.
+
+### 2.2 Factorials
+
+- Factorial notation.
+- Factorials as products of successive integers.
+- Deriving the number of arrangements of distinct objects.
+- The meaning of zero factorial.
+- Understanding factorial growth.
+
+### 2.3 Permutations
+
+- Arranging all available objects.
+- Arranging a subset of objects.
+- Permutations without repetition.
+- Ordered selections with repetition.
+- Elementary arrangements involving repeated identical objects.
+
+### 2.4 Combinations
+
+- Selecting objects without considering order.
+- Understanding the difference between permutations and combinations.
+- Deriving the combination formula by removing repeated arrangements.
+- Binomial coefficient notation.
+- Elementary properties of combinations.
+
+### 2.5 Pascal's triangle and the binomial theorem
+
+- Constructing Pascal's triangle.
+- Connections with combinations.
+- Symmetry of binomial coefficients.
+- Deriving Pascal's identity through counting.
+- Expanding elementary binomial powers.
+- Introducing the binomial theorem through combinatorial reasoning.
+
+Formal proofs involving induction are developed in Unit 4.
+
+### 2.6 Selecting appropriate counting methods
+
+- Determining whether order matters.
+- Determining whether repetition is allowed.
+- Recognising restrictions.
+- Combining counting principles.
+- Solving elementary combinatorial problems.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Understanding Probability
+
+### 3.1 Uncertainty and random experiments
+
+- Deterministic and uncertain situations.
+- Random experiments.
+- Outcomes.
+- Sample spaces.
+- Repeated experiments.
+- Distinguishing uncertainty from mathematical ignorance.
+
+### 3.2 Events
+
+- Events as subsets of sample spaces.
+- Elementary and compound events.
+- Impossible events.
+- Certain events.
+- Union, intersection and complement of events.
+
+### 3.3 Interpreting probability
+
+- Probability as a numerical measure of uncertainty.
+- Values between zero and one.
+- Classical probability in equally likely settings.
+- Relative-frequency interpretation.
+- Assigning probabilities using mathematical models.
+- Recognising assumptions about possible outcomes.
+
+### 3.4 Elementary probability calculations
+
+- Counting favourable outcomes.
+- Counting possible outcomes.
+- Equally likely outcomes.
+- Situations involving unequal probabilities.
+- Computing probabilities by summing individual outcome probabilities.
+
+### 3.5 Probability and relative frequency
+
+- Observed frequencies.
+- Relative frequencies.
+- Repeated trials.
+- Numerical variability.
+- Investigating the stabilisation of relative frequencies.
+- Distinguishing theoretical probabilities from experimental estimates.
+
+A formal treatment of the law of large numbers is deferred to probability theory.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Probability Rules
+
+### 4.1 Fundamental probability properties
+
+- Non-negative probabilities.
+- Probability of the complete sample space.
+- Probability of the empty event.
+- Relationships between event inclusion and probability.
+- Finite additivity for mutually exclusive events.
+
+### 4.2 Complementary events
+
+- Deriving the complement rule.
+- Probability of an event not occurring.
+- Probability of at least one occurrence.
+- Choosing between direct and complementary calculations.
+
+### 4.3 Mutually exclusive events
+
+- Disjoint events.
+- Events that cannot occur simultaneously.
+- Addition of probabilities.
+- Identifying mutually exclusive outcomes.
+
+### 4.4 Overlapping events
+
+- Intersections of events.
+- Unions of overlapping events.
+- Avoiding double counting.
+- Deriving the general addition rule.
+- Using Venn diagrams.
+
+### 4.5 Multi-stage experiments
+
+- Representing successive outcomes.
+- Probability trees.
+- Sampling with and without replacement.
+- Distinguishing different experimental structures.
+- Preparing for conditional probability.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Conditional Probability and Independence
+
+### 5.1 Understanding conditional information
+
+- Updating the collection of relevant outcomes.
+- Restricting a sample space.
+- Probability given additional information.
+- Conditional probability notation.
+- The role of the conditioning event.
+
+### 5.2 Calculating conditional probabilities
+
+- Deriving the conditional probability formula using finite sample spaces.
+- Frequency tables.
+- Restricted sample spaces.
+- Conditions for defining conditional probabilities.
+- Distinguishing conditional from joint probabilities.
+
+### 5.3 The multiplication rule
+
+- Recovering joint probabilities from conditional probabilities.
+- Successive events.
+- Probability trees.
+- Calculating probabilities along branches.
+- Sampling without replacement.
+
+### 5.4 Independent events
+
+- Understanding independence.
+- When knowledge of one event does not change the probability of another.
+- The product condition for independence.
+- Independent and dependent events.
+- Distinguishing independence from mutual exclusivity.
+
+### 5.5 Total probability and elementary Bayesian reasoning
+
+- Partitioning a sample space.
+- Combining conditional probabilities.
+- The law of total probability for finite partitions.
+- Deriving Bayes' rule.
+- Reversing conditional relationships.
+- Base-rate effects.
+- Interpreting elementary diagnostic and classification examples.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Random Variables and Expected Values
+
+### 6.1 From outcomes to numerical quantities
+
+- Assigning numbers to outcomes.
+- Random variables as functions.
+- Discrete random variables.
+- Possible values.
+- Connecting probability with the function concept from MATH002.
+
+### 6.2 Elementary probability distributions
+
+- Probability tables.
+- Probability mass functions introduced at an elementary level.
+- Graphical representations.
+- Probabilities associated with numerical values.
+- Checking that probabilities form a valid distribution.
+
+### 6.3 Expected value
+
+- Weighted averages.
+- Expected value as a probability-weighted quantity.
+- Deriving the discrete expectation formula.
+- Distinguishing expected values from possible outcomes.
+- Long-run average interpretations.
+
+### 6.4 Variability of random quantities
+
+- Why averages alone are insufficient.
+- Distance from an expected value.
+- Elementary introduction to variance.
+- Standard deviation.
+- Comparing distributions with similar expectations.
+
+### 6.5 Elementary probabilistic models
+
+- Binary outcomes.
+- Bernoulli experiments.
+- Repeated independent binary experiments.
+- Counting successes.
+- Introducing binomial probabilities through combinatorics.
+- Interpreting model assumptions.
+
+Formal distribution theory and continuous random variables are deferred to MATH140.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Descriptive Statistics and Data
+
+### 7.1 Understanding data
+
+- Observations and measurements.
+- Statistical variables.
+- Numerical and categorical data.
+- Discrete and continuous data.
+- Populations and samples.
+- Observational units.
+
+### 7.2 Organising and representing data
+
+- Frequency tables.
+- Relative frequencies.
+- Bar charts.
+- Histograms.
+- Line graphs.
+- Scatter plots.
+- Choosing suitable representations.
+
+### 7.3 Measures of central tendency
+
+- Arithmetic mean.
+- Weighted mean.
+- Median.
+- Mode.
+- Interpreting different measures.
+- Sensitivity to extreme observations.
+
+### 7.4 Measures of dispersion
+
+- Range.
+- Quartiles and percentiles.
+- Interquartile range.
+- Mean absolute deviation.
+- Descriptive variance.
+- Standard deviation.
+- Interpreting units and variability.
+
+Distinguish the descriptive variance of a complete dataset from the corrected sample variance used in statistical estimation. Formal estimation theory is deferred to MATH140 and MATH250.
+
+### 7.5 Relationships between variables
+
+- Paired observations.
+- Scatter plots.
+- Positive and negative associations.
+- Linear and nonlinear relationships.
+- Qualitative interpretation of correlation.
+- Outliers and influential observations.
+- Why association does not establish causation.
+
+### 7.6 Statistical reasoning and misleading conclusions
+
+- Unrepresentative samples.
+- Selection bias.
+- Measurement uncertainty.
+- Misleading graphical scales.
+- Distinguishing absolute and relative quantities.
+- Distinguishing observed frequencies from population probabilities.
+- Recognising unsupported statistical conclusions.
+
+### 7.7 Course connections and synthesis
+
+- Connecting sets with possible outcomes.
+- Connecting combinatorics with probabilities.
+- Connecting functions with random variables.
+- Connecting probability distributions with observed data.
+- Distinguishing mathematical models from empirical observations.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+Include synthesis problems combining combinatorial reasoning, probability calculations, interpretation of uncertainty and elementary data analysis.
+
+## Solutions to Exercises
+
+Provide complete solutions to every integrated exercise and every final section exercise.
+
+---
+
+# Unit 4 — Introduction to Proofs
+
+## Unit description
+
+A mathematical proof establishes that a mathematical statement follows logically from specified assumptions, definitions and previously established results.
+
+This unit introduces the fundamental proof techniques used throughout mathematics.
+
+Learners develop the ability to read, analyse, construct and communicate elementary mathematical proofs using examples drawn from arithmetic, algebra, geometry, sets, functions and combinatorics.
+
+The emphasis is on understanding why each proof technique works and how to select an appropriate strategy.
+
+The unit completes the transition from elementary mathematical competence to university-level mathematical reasoning.
+
+## Introduction
+
+Explain the distinction between believing that a statement is true and establishing that it is true.
+
+Use examples of numerical patterns that initially appear convincing but fail for sufficiently large values.
+
+Introduce mathematical proof as a logically organised argument whose conclusion follows from its assumptions.
+
+Explain that mathematics is not simply concerned with obtaining correct answers, but with establishing why those answers must be correct under specified conditions.
+
+## Section 1 — Understanding Mathematical Proofs
+
+### 1.1 What is a mathematical proof?
+
+- Mathematical claims.
+- Assumptions.
+- Definitions.
+- Established results.
+- Logical deduction.
+- Conclusions.
+- The purpose of mathematical proof.
+
+### 1.2 The structure of mathematical knowledge
+
+- Elementary axioms and accepted assumptions.
+- Definitions.
+- Propositions.
+- Lemmas.
+- Theorems.
+- Corollaries.
+- Conjectures.
+- Relationships between mathematical results.
+
+### 1.3 Reading a mathematical statement
+
+- Identifying the objects involved.
+- Identifying the domain.
+- Identifying hypotheses.
+- Identifying quantifiers.
+- Identifying the desired conclusion.
+- Recognising implicit mathematical conventions.
+
+### 1.4 Reading a mathematical proof
+
+- Following the logical progression.
+- Identifying the justification of each step.
+- Distinguishing assumptions from intermediate results.
+- Recognising the conclusion.
+- Checking whether every required claim has been established.
+
+### 1.5 Discovery versus proof
+
+- Experimentation.
+- Numerical verification.
+- Geometric intuition.
+- Pattern recognition.
+- Conjecture formulation.
+- Logical demonstration.
+- Why evidence is not necessarily proof.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Direct Proof
+
+### 2.1 The structure of a direct proof
+
+- Assuming the hypotheses.
+- Applying definitions.
+- Developing logical consequences.
+- Establishing the desired conclusion.
+- Understanding why the method is valid.
+
+### 2.2 Proofs using elementary number properties
+
+- Definitions of even and odd numbers.
+- Divisibility.
+- Sums of integers with specified parity.
+- Products of integers.
+- Elementary divisibility results.
+
+### 2.3 Algebraic proofs
+
+- Establishing algebraic identities.
+- Applying arithmetic laws.
+- Transforming expressions.
+- Demonstrating elementary inequalities.
+- Maintaining domain restrictions.
+
+### 2.4 Proofs involving sets
+
+- Proving set inclusion.
+- Reasoning about arbitrary elements.
+- Proving equality through mutual inclusion.
+- Establishing elementary set identities.
+- Connecting set membership with logical statements.
+
+### 2.5 Proofs involving functions
+
+- Proving simple functional properties.
+- Establishing injectivity.
+- Establishing surjectivity in elementary examples.
+- Verifying inverse relationships.
+- Proving elementary properties of monotonic functions.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Proof by Cases and Exhaustion
+
+### 3.1 Understanding case distinctions
+
+- Dividing a problem into separate situations.
+- Identifying relevant cases.
+- Mutually exclusive cases.
+- Collectively exhaustive cases.
+- Why every admissible case must be covered.
+
+### 3.2 Proofs using parity
+
+- Even and odd integers.
+- Combining parity cases.
+- Establishing properties of sums and products.
+- Recognising exhaustive classifications.
+
+### 3.3 Proofs involving signs and absolute values
+
+- Positive, negative and zero cases.
+- Piecewise definitions.
+- Absolute-value expressions.
+- Elementary inequalities.
+- Checking boundary cases.
+
+### 3.4 Proofs involving finite collections
+
+- Exhaustive verification.
+- Systematic enumeration.
+- Avoiding missing possibilities.
+- Distinguishing finite exhaustive proof from numerical experimentation.
+
+### 3.5 Combining cases with other arguments
+
+- Direct arguments within individual cases.
+- Simplifying unnecessary case distinctions.
+- Identifying equivalent cases.
+- Establishing a common conclusion.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Proof by Contrapositive and Contradiction
+
+### 4.1 Revisiting implication and negation
+
+- Hypotheses and conclusions.
+- The contrapositive of an implication.
+- Logical equivalence.
+- Negating mathematical statements.
+- Common errors involving logical direction.
+
+### 4.2 Proof by contrapositive
+
+- Logical justification of the method.
+- Replacing the original implication with its contrapositive.
+- Identifying situations where the method is useful.
+- Elementary examples involving parity and divisibility.
+- Comparing direct and contrapositive arguments.
+
+### 4.3 Understanding proof by contradiction
+
+- Assuming the negation of the desired conclusion.
+- Deriving a contradiction.
+- Contradictions with assumptions.
+- Contradictions with established mathematical results.
+- Logical justification in classical mathematics.
+
+### 4.4 Classical examples of contradiction
+
+- The irrationality of the square root of two.
+- The impossibility of certain integer relationships.
+- Euclid's argument for infinitely many prime numbers.
+- Elementary geometric impossibility results.
+
+### 4.5 Selecting between indirect proof techniques
+
+- Distinguishing contradiction from contrapositive.
+- Recognising when a direct argument is simpler.
+- Negating the appropriate statement.
+- Avoiding circular reasoning.
+- Analysing incomplete or invalid indirect proofs.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Existence, Uniqueness and Equivalence
+
+### 5.1 Proving existence
+
+- Understanding existential statements.
+- Constructing explicit examples.
+- Mathematical witnesses.
+- Verifying required properties.
+- Constructive existence arguments.
+
+### 5.2 Non-existence and impossibility
+
+- Establishing that no admissible object exists.
+- Exhaustive arguments.
+- Contradiction.
+- Violations of necessary conditions.
+- Examples involving elementary equations and geometric constructions.
+
+### 5.3 Proving uniqueness
+
+- Establishing existence separately from uniqueness.
+- Assuming two possible solutions.
+- Showing that the solutions must coincide.
+- Elementary algebraic and geometric examples.
+
+### 5.4 Proving equivalences
+
+- Understanding biconditional statements.
+- Establishing both implications.
+- Necessary and sufficient conditions.
+- Organising two-directional proofs.
+- Recognising incomplete equivalence proofs.
+
+### 5.5 Disproving mathematical statements
+
+- Negating quantified statements.
+- Counterexamples.
+- Disproving implications.
+- Disproving uniqueness.
+- Distinguishing false statements from statements not yet proved.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Mathematical Induction
+
+### 6.1 Reasoning about infinitely many statements
+
+- Statements indexed by natural numbers.
+- Families of mathematical propositions.
+- Why finite verification is insufficient.
+- Recursive structures.
+- The need for a systematic proof method.
+
+### 6.2 Understanding the principle of induction
+
+- The base case.
+- The inductive hypothesis.
+- The inductive step.
+- The propagation of truth through successive integers.
+- Geometric and structural interpretations.
+- Why the base case is indispensable.
+
+Introduce induction as a fundamental principle of the natural numbers. Its axiomatic foundations are developed in MATH101.
+
+### 6.3 Proving identities by induction
+
+- Finite sums.
+- Sums of consecutive integers.
+- Sums of odd numbers.
+- Geometric sum formulas.
+- Identities involving powers.
+
+### 6.4 Proving inequalities and divisibility results
+
+- Inequalities indexed by natural numbers.
+- Divisibility properties.
+- Identifying appropriate inductive transformations.
+- Establishing the correct starting index.
+
+### 6.5 Recursive sequences and induction
+
+- Recursively defined sequences.
+- Verifying explicit formulas.
+- Establishing properties of sequence terms.
+- Connecting recurrence relations with induction.
+
+### 6.6 Strong induction
+
+- Using several previously established cases.
+- Distinguishing ordinary and strong induction.
+- Elementary examples involving factorisation and recursive constructions.
+- Choosing a suitable induction strategy.
+- Recognising incomplete inductive arguments.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Constructing and Communicating Mathematical Proofs
+
+### 7.1 Analysing the statement to be proved
+
+- Identifying assumptions.
+- Identifying conclusions.
+- Examining quantifiers.
+- Recognising logical structure.
+- Identifying relevant definitions.
+- Determining the type of result being established.
+
+### 7.2 Selecting a proof strategy
+
+- Direct proof.
+- Proof by cases.
+- Proof by contrapositive.
+- Proof by contradiction.
+- Constructive existence arguments.
+- Mathematical induction.
+- Searching for counterexamples when appropriate.
+
+### 7.3 Developing a proof
+
+- Exploring examples before writing.
+- Identifying intermediate results.
+- Working backwards from the conclusion.
+- Applying relevant definitions and theorems.
+- Developing a complete chain of reasoning.
+
+### 7.4 Writing a mathematical proof
+
+- Introducing arbitrary objects correctly.
+- Stating assumptions.
+- Defining notation.
+- Organising intermediate steps.
+- Justifying mathematical operations.
+- Writing coherent mathematical prose.
+- Explicitly establishing the conclusion.
+
+### 7.5 Reviewing mathematical proofs
+
+- Checking whether every assumption has been respected.
+- Checking quantifier usage.
+- Checking exceptional cases.
+- Identifying unsupported steps.
+- Detecting circular reasoning.
+- Distinguishing unnecessary detail from essential justification.
+
+### 7.6 Alternative proofs and mathematical elegance
+
+- Comparing different proofs of the same statement.
+- Algebraic and geometric arguments.
+- Direct and indirect arguments.
+- Generality and simplicity.
+- Identifying the essential mathematical idea.
+- Understanding why alternative proofs may provide different insights.
+
+### 7.7 Final mathematical investigations
+
+- Formulating precise mathematical questions.
+- Exploring examples.
+- Identifying patterns.
+- Formulating conjectures.
+- Testing potential counterexamples.
+- Selecting appropriate proof techniques.
+- Establishing elementary mathematical results.
+- Communicating complete mathematical investigations.
+
+Include investigations involving number properties, finite sets, elementary functions, geometric relationships, sequences and combinatorial identities.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+Include comprehensive synthesis problems requiring learners to independently formulate mathematical arguments, select proof techniques and establish elementary mathematical results.
+
+## Solutions to Exercises
+
+Provide complete solutions to every integrated exercise and every final section exercise.
+
+For proof-based exercises, provide logically complete proofs. Include alternative proof strategies when they reveal different mathematical ideas.
+
+For mathematical investigations, provide representative solutions and explicit criteria for evaluating the validity of other approaches.
+
+---
+
+# Course completion criteria
+
+A learner is ready to complete MATH003 when they can independently:
+
+1. Use elementary set notation and operations.
+2. Interpret relations and functions using sets.
+3. Understand mathematical propositions and logical connectives.
+4. Interpret and negate quantified statements.
+5. Distinguish necessary and sufficient conditions.
+6. Recognise valid and invalid mathematical arguments.
+7. Identify assumptions and conclusions.
+8. Recognise patterns and formulate precise conjectures.
+9. Construct examples and counterexamples.
+10. Generalise mathematical observations while respecting their conditions of validity.
+11. Select effective mathematical problem-solving strategies.
+12. Solve elementary combinatorial problems.
+13. Construct elementary probability models.
+14. Calculate conditional probabilities and reason about independence.
+15. Interpret elementary probability distributions and expected values.
+16. Organise and interpret statistical data.
+17. Distinguish empirical observations from mathematical certainty.
+18. Read and analyse elementary mathematical proofs.
+19. Construct direct proofs.
+20. Construct proofs by cases, contrapositive and contradiction.
+21. Establish elementary existence, uniqueness and equivalence results.
+22. Apply mathematical induction.
+23. Select appropriate proof strategies.
+24. Communicate mathematical reasoning clearly and rigorously.
+
+Successful completion requires the ability to independently reason about unfamiliar mathematical situations.
+
+Memorisation of logical symbols, counting formulas or proof templates is not sufficient.
+
+# Subsequent courses
+
+MATH003 completes Level 000 — Preparatory Mathematics.
+
+After completing MATH001, MATH002 and MATH003, learners should possess the mathematical foundations required to begin the Level 100 curriculum.
+
+Recommended subsequent courses include:
+
+- MATH101 — Foundations of Mathematics.
+- MATH110 — Differential Calculus.
+- MATH120 — Linear Algebra.
+- MATH130 — Discrete Mathematics.
+- MATH140 — Probability and Statistics.
+- MATH160 — Computational Mathematics, subject to its programming requirements.
+
+Formal axiomatic mathematics, advanced proof techniques, rigorous mathematical analysis, abstract algebra, continuous probability and statistical inference are developed in subsequent courses.

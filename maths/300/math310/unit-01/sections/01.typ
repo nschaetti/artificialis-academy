@@ -1,5 +1,6 @@
 #import "../../../../../template/unit.typ": *
-#import "../layout.typ": *
+#import "../../../../../template/headings.typ": h1, h2, h3
+
 #let s = [01 / MAPS AND MEASUREMENTS]
 #start([Maps and measurements], number: "1")[
   Imagine laying a sheet of paper over a small region of a globe. To keep every distance unchanged you would need to avoid stretching, tearing and folding the sheet into overlapping layers. A small patch looks nearly flat, yet a finite patch carries geometric information that resists an exact flattening. What exactly would an “accurate map” have to preserve?
@@ -89,6 +90,7 @@
 ]
 
 #leaf(s, [End-of-section exercises])[
+  /*
   #task([1.1], [Circle length and a change of pace])[
     For $gamma(t)=(a cos t,a sin t)$, with $a>0$ and $0<=t<=pi$, calculate the speed and length. Reparametrise the same route over $0<=s<=1$ and recompute.
   ]
@@ -101,16 +103,16 @@
   #task([1.4], [Read a claim precisely])[
     A map preserves angles at each point but has a location-dependent scale. Could a route have the same length accidentally? Does that equality imply every route has its length preserved? Explain the logical distinction.
   ]
-
   #panel([WRITE A ONE-SENTENCE EXPLANATION])[
     Explain how a coordinate map can identify each point correctly and still give incorrect distances when used with the ordinary ruler formula.
   ]
   #endlink("s1-answers")
+  */
 ]
 
 #leaf(s, [Feedback and worked answers])[
-  #response("s1-answers")
-  #task([1A–1B], [Coordinates and scale])[
+  //#response("s1-answers")
+  /*#task([1A–1B], [Coordinates and scale])[
     *1A* Latitude circles shrink towards the poles. Equal longitude changes span shorter ground routes there. *1B* A vertical unit displacement becomes $(0,1)$. Its numerical length is still $1$, although the horizontal direction was stretched and tilted.
   ]
   #task([1C–1D], [Length and angle tests])[
@@ -121,7 +123,7 @@
   ]
   #task([1.3–1.4], [What preservation means])[
     *1.3* The multipliers are $4$ and $2$. The vector $(1,1)$ has input length $sqrt(2)$ and image length $sqrt(20)$, giving multiplier $sqrt(10)$. *1.4* A particular route can agree in length by coincidence or cancellation of enlargement and contraction. Preserving all routes is a statement about every sufficiently small direction at every point, which one equality cannot establish.
-  ]
+  ]*/
 ]
 
 #leaf(s, [What to retain])[

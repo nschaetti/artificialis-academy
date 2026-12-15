@@ -1,0 +1,1387 @@
+# MATH001 — Essential Mathematics
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Mathematics  
+**Academic level:** 000 — Preparatory Mathematics  
+**Prerequisites:** None  
+**Primary teaching material:** Approximately 280–300 pages  
+**Number of units:** 4  
+**Language:** English
+
+## Course description
+
+Mathematics begins with the ability to represent quantities, understand relationships and reason about them.
+
+This course introduces the fundamental mathematical ideas upon which all subsequent mathematics is built. It develops arithmetic, number systems, fractions, proportional reasoning, powers, elementary algebra, equations and inequalities.
+
+The course emphasises mathematical understanding rather than the mechanical memorisation of rules. Mathematical operations are introduced through concrete situations, visual representations, intuitive explanations and progressively more general mathematical reasoning.
+
+By the end of the course, learners should understand not only how elementary mathematical techniques work, but also why they work and when they can be applied.
+
+## Course learning outcomes
+
+Upon successful completion of MATH001, learners should be able to:
+
+- Understand and use the principal elementary number systems.
+- Represent numbers using different mathematical and visual representations.
+- Understand the meaning and properties of arithmetic operations.
+- Explain and apply the fundamental laws of arithmetic.
+- Work confidently with positive and negative numbers.
+- Understand and manipulate fractions, decimals and percentages.
+- Reason about ratios, proportions, rates and scales.
+- Understand powers, roots and scientific notation.
+- Interpret and manipulate algebraic expressions.
+- Understand variables, constants, parameters and mathematical equality.
+- Expand, simplify and factorise elementary algebraic expressions.
+- Solve linear and quadratic equations.
+- Solve elementary systems of equations.
+- Solve and interpret inequalities.
+- Translate concrete problems into mathematical expressions and equations.
+- Evaluate the validity and plausibility of mathematical solutions.
+- Explain the mathematical reasoning underlying elementary calculations.
+
+---
+
+# Unit 1 — Numbers and Arithmetic
+
+## Unit description
+
+This unit develops the fundamental idea of number and introduces arithmetic as a collection of meaningful mathematical operations.
+
+Rather than assuming that numbers and arithmetic are already understood, the unit examines what numbers represent, how they are constructed and represented, and why arithmetic operations behave as they do.
+
+The learner progresses from counting concrete objects to manipulating signed integers and understanding the structural properties of arithmetic.
+
+## Learning outcomes
+
+By the end of this unit, learners should be able to explain the meaning of numbers, perform arithmetic operations, understand their properties and reason about positive and negative integers.
+
+## Introduction
+
+Introduce mathematics as a language for representing quantity, structure, relationships and change.
+
+Motivate the need for numbers through counting, comparison, measurement, exchange and prediction.
+
+Explain the distinction between mathematical objects and their symbolic representations.
+
+## Section 1 — Understanding Numbers
+
+### 1.1 Counting and quantity
+
+- Collections of objects.
+- Counting as one-to-one correspondence.
+- Cardinal and ordinal numbers.
+- Equality of quantities.
+- Comparing collections.
+- The distinction between quantity and position.
+
+### 1.2 Numbers and numerals
+
+- Numbers as abstract mathematical objects.
+- Numerals as symbolic representations.
+- Different representations of the same number.
+- Digits and numerical notation.
+- The decimal number system.
+
+### 1.3 Place value and positional notation
+
+- Units, tens, hundreds and thousands.
+- Powers of ten as place values.
+- Expanded numerical notation.
+- The role of zero as a placeholder.
+- Reading and constructing large numbers.
+
+### 1.4 The natural numbers
+
+- The natural number system.
+- Successors and predecessors.
+- Ordering natural numbers.
+- Zero and conventions concerning natural numbers.
+- Finite and infinite collections.
+- The absence of a largest natural number.
+
+### 1.5 The number line
+
+- Representing numbers geometrically.
+- Position and distance.
+- Ordering numbers.
+- Comparison symbols.
+- Neighbouring integers.
+- Reading and constructing number lines.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+Learners must demonstrate that they understand numbers as mathematical objects rather than merely recognising numerical symbols.
+
+## Section 2 — Addition and Subtraction
+
+### 2.1 Understanding addition
+
+- Combining collections.
+- Increasing quantities.
+- Addition on the number line.
+- Addends and sums.
+- Addition involving zero.
+
+### 2.2 Properties of addition
+
+- Commutativity.
+- Associativity.
+- The additive identity.
+- Regrouping quantities.
+- Why the properties hold.
+
+### 2.3 Understanding subtraction
+
+- Removing quantities.
+- Comparing quantities.
+- Measuring differences.
+- Subtraction on the number line.
+- Minuends, subtrahends and differences.
+
+### 2.4 Addition and subtraction as inverse operations
+
+- Reversing mathematical operations.
+- Recovering an unknown quantity.
+- Checking subtraction using addition.
+- Missing-number problems.
+
+### 2.5 Written calculation methods
+
+- Column addition.
+- Carrying and regrouping.
+- Column subtraction.
+- Borrowing and place value.
+- Understanding why written algorithms work.
+- Mental arithmetic strategies.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Multiplication and Division
+
+### 3.1 Understanding multiplication
+
+- Repeated addition.
+- Equal-sized groups.
+- Rectangular arrays.
+- Scaling quantities.
+- Factors and products.
+
+### 3.2 Properties of multiplication
+
+- Commutativity.
+- Associativity.
+- The multiplicative identity.
+- Multiplication by zero.
+- The distributive law.
+- Geometric interpretations.
+
+### 3.3 Understanding division
+
+- Sharing quantities equally.
+- Determining the number of groups.
+- Dividends, divisors and quotients.
+- Exact and non-exact division.
+- Remainders.
+
+### 3.4 Multiplication and division as inverse operations
+
+- Recovering unknown factors.
+- Checking division through multiplication.
+- Missing-number problems.
+- Why division by zero is undefined.
+
+### 3.5 Written calculation methods
+
+- Long multiplication.
+- Partial products.
+- Long division.
+- Quotients and remainders.
+- Mathematical justification of the algorithms.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Factors, Multiples and Divisibility
+
+### 4.1 Factors and multiples
+
+- Factors of natural numbers.
+- Multiples of natural numbers.
+- Divisibility.
+- Divisibility notation.
+- Systematic enumeration of factors.
+
+### 4.2 Prime and composite numbers
+
+- Prime numbers.
+- Composite numbers.
+- Why one is not prime.
+- Prime factorisation.
+- Factor trees.
+- The uniqueness of prime factorisation, introduced through examples.
+
+### 4.3 Divisibility rules
+
+- Divisibility by 2, 3, 4, 5, 6, 9 and 10.
+- Mathematical explanations using place value.
+- Patterns in decimal representations.
+- Applying divisibility rules.
+
+### 4.4 Common factors and common multiples
+
+- Greatest common divisor.
+- Least common multiple.
+- Prime factorisation methods.
+- The Euclidean algorithm at an elementary level.
+- Practical applications involving grouping and periodic events.
+
+### 4.5 Division with remainder
+
+- Quotients and remainders.
+- The relationship between dividend, divisor, quotient and remainder.
+- Cyclic patterns.
+- Clock arithmetic as an intuitive application.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Integers and Negative Numbers
+
+### 5.1 The need for negative numbers
+
+- Limitations of natural numbers.
+- Quantities below a reference point.
+- Temperature, debt, elevation and displacement.
+- Extending the number line.
+
+### 5.2 The integers
+
+- Positive integers.
+- Negative integers.
+- Zero.
+- Ordering integers.
+- Opposite numbers.
+
+### 5.3 Absolute value and distance
+
+- Distance from zero.
+- Absolute value notation.
+- Distance between two integers.
+- Distinguishing magnitude from direction.
+
+### 5.4 Adding and subtracting integers
+
+- Directed movement on the number line.
+- Addition of signed quantities.
+- Subtracting negative numbers.
+- Additive inverses.
+- Mathematical explanations of sign rules.
+
+### 5.5 Multiplying and dividing integers
+
+- Multiplication involving negative numbers.
+- Understanding sign rules through arithmetic patterns.
+- Consistency with the distributive law.
+- Division involving negative numbers.
+- Checking signed calculations.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Mathematical Expressions and Arithmetic Laws
+
+### 6.1 Understanding mathematical expressions
+
+- Numbers, operators and expressions.
+- Evaluating expressions.
+- The distinction between an expression and its value.
+- Mathematical syntax.
+
+### 6.2 Order of operations
+
+- Ambiguity in mathematical notation.
+- Parentheses and grouping.
+- Multiplication and division.
+- Addition and subtraction.
+- Left-to-right evaluation.
+- Why precedence conventions are necessary.
+
+### 6.3 Fundamental laws of arithmetic
+
+- Commutative laws.
+- Associative laws.
+- Distributive laws.
+- Identity elements.
+- Inverse operations.
+- Operations that are not commutative or associative.
+
+### 6.4 Equivalent expressions
+
+- Different expressions representing the same quantity.
+- Rearranging arithmetic expressions.
+- Using arithmetic properties to simplify calculations.
+- Preparing for algebraic reasoning.
+
+### 6.5 Estimation and verification
+
+- Rounding integers.
+- Approximate calculations.
+- Order-of-magnitude reasoning.
+- Checking calculations using inverse operations.
+- Recognising unreasonable results.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Solutions to Exercises
+
+Complete solutions to every integrated exercise and every final section exercise.
+
+---
+
+# Unit 2 — Fractions, Ratios and Powers
+
+## Unit description
+
+Natural numbers and integers cannot represent every possible quantity.
+
+This unit extends the learner's understanding of numbers to fractions, decimals, rational numbers, irrational numbers and real numbers. It also introduces proportional reasoning, percentages, powers, roots, measurement and numerical approximation.
+
+The emphasis is on understanding relationships between quantities and recognising different mathematical representations of the same number.
+
+## Learning outcomes
+
+By the end of this unit, learners should be able to represent and manipulate non-integer quantities, reason about proportional relationships and understand powers, roots and numerical precision.
+
+## Introduction
+
+Motivate the need for new kinds of numbers through problems involving sharing, measuring, scaling and comparing quantities.
+
+Explain how extending a number system allows previously unsolvable mathematical problems to be addressed.
+
+## Section 1 — Understanding Fractions
+
+### 1.1 Fractions as parts of a whole
+
+- Dividing quantities into equal parts.
+- Numerators and denominators.
+- Unit fractions.
+- Visual representations using areas and collections.
+- Fractions greater than one.
+
+### 1.2 Fractions as numbers
+
+- Representing fractions on the number line.
+- Fractions as quantities rather than operations alone.
+- Proper and improper fractions.
+- Mixed numbers.
+- Negative fractions.
+
+### 1.3 Fractions as division
+
+- The relationship between fractions and quotients.
+- Sharing interpretations.
+- Division of integers producing non-integer quantities.
+- The restriction on zero denominators.
+
+### 1.4 Equivalent fractions
+
+- Different representations of the same quantity.
+- Scaling numerators and denominators.
+- Simplifying fractions.
+- Irreducible fractions.
+- Greatest common divisors.
+
+### 1.5 Comparing and ordering fractions
+
+- Fractions with common denominators.
+- Fractions with common numerators.
+- Comparing fractions using equivalent representations.
+- Number-line interpretations.
+- Fractions between other fractions.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Arithmetic with Fractions
+
+### 2.1 Adding and subtracting fractions
+
+- Addition with equal denominators.
+- Understanding the need for common denominators.
+- Addition with different denominators.
+- Least common denominators.
+- Subtraction of fractions.
+
+### 2.2 Multiplying fractions
+
+- Fractions of quantities.
+- Area interpretations.
+- Scaling by fractional amounts.
+- Derivation of the multiplication rule.
+- Simplifying products.
+
+### 2.3 Dividing fractions
+
+- Division as measuring or grouping.
+- Multiplicative inverses.
+- Reciprocals.
+- Deriving the rule for division of fractions.
+- Division by quantities smaller than one.
+
+### 2.4 Complex fractional expressions
+
+- Fractions within fractions.
+- Order of operations.
+- Grouping and parentheses.
+- Simplification.
+- Restrictions involving zero.
+
+### 2.5 Applications of fractional arithmetic
+
+- Sharing quantities.
+- Combining measurements.
+- Recipes and mixtures.
+- Dividing resources.
+- Checking fractional calculations.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Decimals and the Real Number System
+
+### 3.1 Decimal representation
+
+- Extending positional notation.
+- Tenths, hundredths and thousandths.
+- Decimal points.
+- Decimal place value.
+- Representing decimals on the number line.
+
+### 3.2 Arithmetic with decimals
+
+- Addition and subtraction.
+- Multiplication.
+- Division.
+- Multiplication and division by powers of ten.
+- Explaining decimal-point placement.
+
+### 3.3 Fractions and decimals
+
+- Converting fractions to decimals.
+- Converting terminating decimals to fractions.
+- Terminating and recurring decimals.
+- Understanding recurring decimal notation.
+- Equivalent decimal representations.
+
+### 3.4 Rational and irrational numbers
+
+- Rational numbers as quotients of integers.
+- Terminating and recurring decimal expansions.
+- The limitations of rational numbers.
+- Introducing irrational numbers through geometry.
+- Examples involving square roots and pi.
+- An accessible argument for the irrationality of the square root of two.
+
+### 3.5 The real number system
+
+- Natural numbers.
+- Integers.
+- Rational numbers.
+- Irrational numbers.
+- Real numbers.
+- Relationships between number systems.
+- The real number line.
+
+The construction and completeness of the real numbers are deferred to Real Analysis.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Ratios, Rates and Proportions
+
+### 4.1 Understanding ratios
+
+- Comparing quantities multiplicatively.
+- Ratio notation.
+- Part-to-part and part-to-whole relationships.
+- Equivalent ratios.
+- Simplifying ratios.
+
+### 4.2 Rates and unit rates
+
+- Relationships between different quantities.
+- Speed as distance per unit time.
+- Price per unit.
+- Measurement rates.
+- Interpreting compound units.
+
+### 4.3 Direct proportionality
+
+- Scaling quantities together.
+- Constant ratios.
+- Proportionality tables.
+- Finding unknown proportional quantities.
+- Understanding cross-multiplication through equivalent fractions.
+
+### 4.4 Inverse proportionality
+
+- Quantities varying in opposite directions.
+- Constant products.
+- Sharing fixed resources.
+- Time and rate relationships.
+- Distinguishing direct from inverse proportionality.
+
+### 4.5 Scale and proportional reasoning
+
+- Maps.
+- Scale drawings.
+- Resizing geometric objects.
+- Recipes and concentrations.
+- Recognising situations that are not proportional.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Percentages and Relative Change
+
+### 5.1 Understanding percentages
+
+- Percentages as quantities per hundred.
+- Fractions, decimals and percentages.
+- Percentages greater than one hundred.
+- Interpreting relative quantities.
+
+### 5.2 Calculating percentages
+
+- Finding a percentage of a quantity.
+- Expressing one quantity as a percentage of another.
+- Recovering an original quantity.
+- Percentage calculations using proportional reasoning.
+
+### 5.3 Percentage increase and decrease
+
+- Absolute and relative change.
+- Growth factors.
+- Reduction factors.
+- Successive percentage changes.
+- Why percentage changes are not generally additive.
+
+### 5.4 Percentage points and relative percentages
+
+- Comparing percentages.
+- Percentage-point differences.
+- Relative changes in percentages.
+- Interpreting statistical claims.
+- Common errors and misleading comparisons.
+
+### 5.5 Applications of percentages
+
+- Discounts.
+- Taxes.
+- Simple interest.
+- Repeated growth.
+- Population and quantity comparisons.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Powers, Roots and Scientific Notation
+
+### 6.1 Understanding powers
+
+- Repeated multiplication.
+- Bases and exponents.
+- Squares and cubes.
+- Geometric interpretations.
+- Positive integer exponents.
+- Distinguishing powers from multiplication.
+
+### 6.2 Laws of exponents
+
+- Multiplication of powers with equal bases.
+- Division of powers with equal bases.
+- Powers of powers.
+- Powers of products and quotients.
+- Deriving exponent laws rather than memorising them.
+
+### 6.3 Zero and negative exponents
+
+- Extending exponent patterns.
+- Understanding zero exponents.
+- Negative exponents and reciprocals.
+- Conditions involving nonzero bases.
+
+### 6.4 Roots and radicals
+
+- Roots as inverse operations.
+- Principal square roots.
+- Cube roots.
+- Higher-order roots.
+- Exact and approximate roots.
+- Simplifying elementary radical expressions.
+- Fractional exponents and their domains.
+
+### 6.5 Scientific notation
+
+- Powers of ten.
+- Very large and very small numbers.
+- Standard scientific notation.
+- Arithmetic in scientific notation.
+- Orders of magnitude.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Measurement, Units and Numerical Precision
+
+### 7.1 Numbers and measured quantities
+
+- Distinguishing abstract numbers from physical quantities.
+- Measurement units.
+- Standard units.
+- Length, mass, time and temperature.
+
+### 7.2 Unit conversion
+
+- Conversion factors.
+- Metric prefixes.
+- Converting compound units.
+- Squared and cubed units.
+- Dimensional consistency.
+
+### 7.3 Approximation and rounding
+
+- Exact and approximate values.
+- Decimal places.
+- Significant figures.
+- Rounding conventions.
+- Choosing appropriate precision.
+
+### 7.4 Measurement errors
+
+- Absolute error.
+- Relative error.
+- Percentage error.
+- Lower and upper bounds.
+- Interpreting numerical uncertainty.
+
+### 7.5 Estimation and mathematical judgement
+
+- Estimating unknown quantities.
+- Bounding possible results.
+- Checking orders of magnitude.
+- Recognising false precision.
+- Evaluating numerical plausibility.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+## Solutions to Exercises
+
+Complete solutions to every integrated exercise and every final section exercise.
+
+---
+
+# Unit 3 — Elementary Algebra
+
+## Unit description
+
+Arithmetic allows us to reason about specific numerical quantities. Algebra allows us to reason about quantities in general.
+
+This unit introduces symbols, variables and algebraic expressions as tools for expressing mathematical relationships and generalising arithmetic.
+
+The learner develops a conceptual understanding of algebraic manipulation, including expansion, factorisation, polynomials and algebraic fractions.
+
+## Learning outcomes
+
+By the end of this unit, learners should understand algebraic notation, translate mathematical relationships into symbolic expressions and manipulate algebraic expressions using justified mathematical operations.
+
+## Introduction
+
+Introduce algebra as a natural extension of arithmetic.
+
+Explain why mathematical reasoning becomes more powerful when quantities are represented by symbols instead of specific numerical values.
+
+Illustrate how a single algebraic expression can represent infinitely many numerical calculations.
+
+## Section 1 — From Arithmetic to Algebra
+
+### 1.1 Generalising arithmetic
+
+- Numerical patterns.
+- Repeated mathematical relationships.
+- General arithmetic statements.
+- Replacing particular numbers with symbols.
+- Expressing generality.
+
+### 1.2 Unknown quantities and variables
+
+- Unknown quantities.
+- Variables as varying quantities.
+- Variables as arbitrary mathematical objects.
+- Constants.
+- Parameters.
+- Different roles of mathematical symbols.
+
+### 1.3 Algebraic notation
+
+- Implicit multiplication.
+- Coefficients.
+- Powers involving variables.
+- Terms and factors.
+- Parentheses.
+- Standard algebraic conventions.
+
+### 1.4 Algebraic expressions
+
+- Constructing expressions.
+- Translating verbal descriptions into symbols.
+- Interpreting algebraic expressions.
+- Distinguishing expressions from equations.
+
+### 1.5 Evaluating expressions
+
+- Substitution.
+- Evaluating expressions for different values.
+- Substituting negative numbers.
+- Order of operations.
+- Undefined expressions and restrictions.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Equality and Algebraic Structure
+
+### 2.1 Understanding mathematical equality
+
+- Equality as a relationship.
+- The meaning of the equals sign.
+- Equality versus calculation instructions.
+- Symmetry and transitivity of equality.
+
+### 2.2 Equivalent expressions
+
+- Numerical equivalence.
+- Algebraic equivalence.
+- Expressions representing the same quantity.
+- Checking equivalence through algebraic reasoning.
+- Why testing examples alone is insufficient.
+
+### 2.3 Terms, coefficients and factors
+
+- Identifying the structure of expressions.
+- Additive and multiplicative structure.
+- Like and unlike terms.
+- Constants and variable terms.
+
+### 2.4 Collecting like terms
+
+- Combining coefficients.
+- The distributive law.
+- Simplifying expressions.
+- Recognising terms that cannot be combined.
+
+### 2.5 Applying arithmetic laws to algebra
+
+- Commutativity.
+- Associativity.
+- Distributivity.
+- Identity and inverse elements.
+- Generalising previously established arithmetic laws.
+- Conditions under which algebraic transformations are valid.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Expanding Algebraic Expressions
+
+### 3.1 The distributive law
+
+- Numerical and geometric interpretations.
+- Multiplying a sum by a factor.
+- Multiplying expressions involving variables.
+- Understanding the structure of expansion.
+
+### 3.2 Expanding single parentheses
+
+- Positive coefficients.
+- Negative coefficients.
+- Subtraction preceding parentheses.
+- Expressions containing several terms.
+- Common sign errors.
+
+### 3.3 Products of algebraic expressions
+
+- Multiplying monomials.
+- Products of binomials.
+- Products involving several terms.
+- Area models.
+- Systematic expansion.
+
+### 3.4 Fundamental algebraic identities
+
+- The square of a sum.
+- The square of a difference.
+- The difference of two squares.
+- Derivation of identities.
+- Geometric interpretations.
+- Distinguishing identities from expressions that are only sometimes equal.
+
+### 3.5 Simplifying expanded expressions
+
+- Collecting like terms.
+- Recognising equivalent forms.
+- Selecting useful representations.
+- Checking expansion through substitution.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Factorisation
+
+### 4.1 Understanding factorisation
+
+- Reversing the distributive law.
+- Additive versus multiplicative representations.
+- The relationship between expansion and factorisation.
+- Why factorisation is useful.
+
+### 4.2 Common factors
+
+- Numerical common factors.
+- Algebraic common factors.
+- Greatest common factors.
+- Factoring negative coefficients.
+- Extracting common expressions.
+
+### 4.3 Factorisation by grouping
+
+- Recognising repeated factors.
+- Regrouping terms.
+- Extracting common binomials.
+- Verifying factorisations through expansion.
+
+### 4.4 Factorising quadratic expressions
+
+- Quadratic expressions with leading coefficient one.
+- Finding appropriate factor pairs.
+- Quadratic expressions with other leading coefficients.
+- Recognising expressions that cannot be factorised over the integers.
+
+### 4.5 Factorisation using identities
+
+- Difference of two squares.
+- Perfect-square expressions.
+- Combining factorisation methods.
+- Complete elementary factorisation.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Polynomials
+
+### 5.1 Understanding polynomials
+
+- Monomials.
+- Binomials.
+- Trinomials.
+- General polynomial expressions.
+- Coefficients and terms.
+- Polynomial degree.
+
+### 5.2 Representing polynomials
+
+- Standard form.
+- Ordering terms.
+- Constant and leading coefficients.
+- The zero polynomial.
+- Evaluating polynomials.
+
+### 5.3 Polynomial arithmetic
+
+- Addition and subtraction.
+- Multiplication.
+- Powers of elementary polynomials.
+- Simplification and expansion.
+
+### 5.4 Polynomial division
+
+- Division by monomials.
+- Elementary polynomial long division.
+- Quotients and remainders.
+- Connections with numerical division.
+
+### 5.5 Factors and zeros
+
+- Values for which a polynomial becomes zero.
+- The factor theorem through elementary examples.
+- Relationships between factors and zeros.
+- Preparing for polynomial equations.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Algebraic Fractions and Radicals
+
+### 6.1 Understanding algebraic fractions
+
+- Fractions involving variables.
+- Numerators and denominators.
+- Rational expressions.
+- Restrictions on permissible values.
+
+### 6.2 Simplifying algebraic fractions
+
+- Factorising numerators and denominators.
+- Cancelling common factors.
+- Why cancelling terms is generally invalid.
+- Preserving domain restrictions.
+
+### 6.3 Arithmetic with algebraic fractions
+
+- Addition and subtraction.
+- Common denominators.
+- Multiplication.
+- Division.
+- Simplifying resulting expressions.
+
+### 6.4 Algebraic powers and radicals
+
+- Applying exponent laws to symbolic expressions.
+- Negative and fractional exponents.
+- Simplifying radicals.
+- Conditions on real-valued expressions.
+- The distinction between the square root of a square and the original expression.
+
+### 6.5 Rationalising denominators
+
+- Equivalent fractional expressions.
+- Simple radical denominators.
+- Conjugate expressions.
+- Applying the difference-of-squares identity.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Solutions to Exercises
+
+Complete solutions to every integrated exercise and every final section exercise.
+
+---
+
+# Unit 4 — Equations and Inequalities
+
+## Unit description
+
+Algebraic expressions describe quantities and mathematical relationships. Equations and inequalities allow us to determine which values satisfy those relationships.
+
+This unit introduces equation solving as a logical process based on preserving equality or equivalence.
+
+The learner studies linear equations, mathematical formulas, simultaneous equations, quadratic equations and inequalities before applying these techniques to concrete problems.
+
+## Learning outcomes
+
+By the end of this unit, learners should be able to construct, solve and interpret elementary equations and inequalities, justify their solution methods and verify that their results satisfy the original mathematical problem.
+
+## Introduction
+
+Introduce equations through situations involving unknown quantities.
+
+Explain the difference between evaluating an expression and determining the values for which a mathematical relationship holds.
+
+Present equation solving as a process of reasoning about possible values.
+
+## Section 1 — Understanding Equations
+
+### 1.1 Equations as mathematical statements
+
+- Left-hand and right-hand sides.
+- Equality as a relationship.
+- Variables and unknown quantities.
+- Solutions of equations.
+- Truth of mathematical statements for specific values.
+
+### 1.2 Solution sets
+
+- Checking whether a value is a solution.
+- Equations with one solution.
+- Equations with several solutions.
+- Equations with no solutions.
+- Equations satisfied by every admissible value.
+- Elementary solution-set notation.
+
+### 1.3 Preserving equality
+
+- The balance-scale interpretation.
+- Adding the same quantity to both sides.
+- Subtracting the same quantity from both sides.
+- Multiplying both sides by the same quantity.
+- Division by nonzero quantities.
+- Why these transformations are valid.
+
+### 1.4 Equivalent equations
+
+- Transformations preserving solution sets.
+- Reversible and non-reversible operations.
+- Operations that introduce additional solutions.
+- Operations that remove valid solutions.
+- The importance of checking solutions.
+
+### 1.5 Equations, identities and contradictions
+
+- Conditional equations.
+- Identities.
+- Contradictory equations.
+- Admissible values.
+- Distinguishing different kinds of mathematical equality.
+
+### Summary of Section 1
+
+### Exercises for Section 1
+
+## Section 2 — Linear Equations
+
+### 2.1 One-step equations
+
+- Addition and subtraction equations.
+- Multiplication and division equations.
+- Inverse operations.
+- Verifying solutions.
+
+### 2.2 Multi-step equations
+
+- Combining inverse operations.
+- Simplifying before solving.
+- Collecting like terms.
+- Systematic equation solving.
+
+### 2.3 Unknowns on both sides
+
+- Collecting variable terms.
+- Collecting constant terms.
+- Preserving equivalence.
+- Equations with no or infinitely many solutions.
+
+### 2.4 Equations involving parentheses
+
+- Expansion.
+- Simplification.
+- Factorisation when appropriate.
+- Choosing efficient solution strategies.
+
+### 2.5 Equations involving fractions and decimals
+
+- Common denominators.
+- Removing numerical denominators.
+- Preserving equality.
+- Exact versus approximate solutions.
+- Recognising domain restrictions.
+
+### Summary of Section 2
+
+### Exercises for Section 2
+
+## Section 3 — Mathematical Formulas and Modelling
+
+### 3.1 Understanding mathematical formulas
+
+- Relationships between measurable quantities.
+- Independent and dependent quantities, introduced informally.
+- Variables and parameters in formulas.
+- Interpreting mathematical relationships.
+
+### 3.2 Rearranging formulas
+
+- Changing the subject of a formula.
+- Isolating variables.
+- Applying inverse operations.
+- Formulas containing fractions.
+- Formulas containing powers and roots.
+
+### 3.3 Direct and inverse relationships
+
+- Algebraic representations of proportionality.
+- Constants of proportionality.
+- Finding unknown parameters.
+- Interpreting proportional models.
+- Distinguishing proportional and non-proportional relationships.
+
+### 3.4 Translating problems into equations
+
+- Identifying relevant quantities.
+- Choosing symbols.
+- Identifying relationships.
+- Constructing equations.
+- Making assumptions explicit.
+
+### 3.5 Interpreting mathematical solutions
+
+- Returning to the original problem.
+- Interpreting units.
+- Rejecting physically impossible solutions.
+- Distinguishing mathematical validity from practical relevance.
+- Understanding the limitations of mathematical models.
+
+### Summary of Section 3
+
+### Exercises for Section 3
+
+## Section 4 — Systems of Linear Equations
+
+### 4.1 Relationships involving several unknowns
+
+- Equations containing two unknowns.
+- Possible pairs of values.
+- The need for additional information.
+- Simultaneous equations.
+
+### 4.2 The substitution method
+
+- Expressing one variable in terms of another.
+- Substituting into another equation.
+- Reducing the number of unknowns.
+- Recovering remaining quantities.
+
+### 4.3 The elimination method
+
+- Combining equations.
+- Eliminating unknown quantities.
+- Scaling equations.
+- Mathematical justification of elimination.
+- Comparing elimination and substitution.
+
+### 4.4 Understanding different solution cases
+
+- Unique solutions.
+- Inconsistent systems.
+- Dependent equations.
+- Infinitely many solutions.
+- Elementary geometric interpretations using pairs of coordinates.
+
+### 4.5 Applications of simultaneous equations
+
+- Quantities and prices.
+- Mixtures.
+- Resource allocation.
+- Distance and rate problems.
+- Verification and interpretation.
+
+Formal graph-based solution methods and matrix representations are developed in later courses.
+
+### Summary of Section 4
+
+### Exercises for Section 4
+
+## Section 5 — Quadratic Equations
+
+### 5.1 Understanding quadratic equations
+
+- Second-degree polynomial equations.
+- Standard quadratic form.
+- Linear versus quadratic equations.
+- Possible numbers of real solutions.
+- The relationship between polynomial zeros and equation solutions.
+
+### 5.2 Solving by factorisation
+
+- The zero-product property.
+- Factorising quadratic expressions.
+- Determining possible solutions.
+- Repeated solutions.
+- Checking solutions.
+
+### 5.3 Solving using square roots
+
+- Equations involving squared quantities.
+- Positive and negative roots.
+- The distinction between principal square roots and equation solutions.
+- Equations without real solutions.
+
+### 5.4 Completing the square
+
+- Recognising perfect squares.
+- Transforming quadratic expressions.
+- Deriving the completing-the-square method.
+- Solving general quadratic equations.
+
+### 5.5 The quadratic formula
+
+- Full derivation from completing the square.
+- Applying the quadratic formula.
+- Understanding the discriminant.
+- Classifying real solutions.
+- Verifying results.
+
+### 5.6 Applications of quadratic equations
+
+- Elementary geometric problems.
+- Area constraints.
+- Simple physical relationships.
+- Selecting meaningful solutions.
+
+### Summary of Section 5
+
+### Exercises for Section 5
+
+## Section 6 — Inequalities and Intervals
+
+### 6.1 Understanding inequalities
+
+- Greater than and less than.
+- Strict and non-strict inequalities.
+- Comparing mathematical expressions.
+- Interpreting inequalities as mathematical statements.
+
+### 6.2 Representing solution sets
+
+- Number-line representations.
+- Open and closed endpoints.
+- Bounded and unbounded intervals.
+- Elementary interval notation.
+
+### 6.3 Transforming inequalities
+
+- Adding and subtracting quantities.
+- Multiplication and division by positive numbers.
+- Multiplication and division by negative numbers.
+- Why multiplication by a negative number reverses ordering.
+- Restrictions and equivalent inequalities.
+
+### 6.4 Solving linear inequalities
+
+- One-step inequalities.
+- Multi-step inequalities.
+- Unknowns on both sides.
+- Inequalities involving parentheses and fractions.
+
+### 6.5 Compound inequalities
+
+- Simultaneous conditions.
+- Alternative conditions.
+- Intersections and unions of solution intervals.
+- Chained inequalities.
+
+### 6.6 Absolute-value and elementary quadratic inequalities
+
+- Absolute value as distance.
+- Solving elementary absolute-value inequalities.
+- Determining signs of factorised expressions.
+- Solving simple quadratic inequalities using number lines.
+
+### Summary of Section 6
+
+### Exercises for Section 6
+
+## Section 7 — Mathematical Problem Solving
+
+### 7.1 From problems to mathematical models
+
+- Understanding problem statements.
+- Identifying known and unknown quantities.
+- Selecting useful representations.
+- Choosing assumptions.
+- Constructing mathematical relationships.
+
+### 7.2 Selecting mathematical methods
+
+- Arithmetic methods.
+- Proportional reasoning.
+- Linear equations.
+- Simultaneous equations.
+- Quadratic equations.
+- Inequalities.
+
+### 7.3 Multi-stage problems
+
+- Decomposing complex problems.
+- Introducing intermediate quantities.
+- Combining mathematical techniques.
+- Maintaining coherent notation.
+- Tracking units and constraints.
+
+### 7.4 Verification and critical reasoning
+
+- Checking calculations independently.
+- Substituting solutions.
+- Considering exceptional cases.
+- Estimating expected results.
+- Evaluating model assumptions.
+
+### 7.5 Communicating mathematical solutions
+
+- Presenting mathematical reasoning clearly.
+- Explaining each important step.
+- Using appropriate mathematical notation.
+- Distinguishing assumptions, calculations and conclusions.
+- Writing complete mathematical solutions.
+
+### 7.6 Course synthesis
+
+- Relationships between arithmetic and algebra.
+- Connections between number systems and equations.
+- Choosing appropriate representations.
+- Applying several mathematical concepts within a single problem.
+- Preparing for functions, geometry and mathematical reasoning.
+
+### Summary of Section 7
+
+### Exercises for Section 7
+
+Include comprehensive synthesis problems that require knowledge from all four units.
+
+## Solutions to Exercises
+
+Complete solutions to every integrated exercise and every final section exercise.
+
+---
+
+# Course completion criteria
+
+A learner is ready to complete MATH001 when they can independently:
+
+1. Explain and apply the fundamental arithmetic operations.
+2. Justify elementary arithmetic and algebraic rules.
+3. Work confidently with integers, fractions, decimals and real numbers.
+4. Solve problems involving ratios, rates and percentages.
+5. Manipulate powers, roots and scientific notation.
+6. Translate verbal mathematical relationships into symbolic expressions.
+7. Simplify, expand and factorise algebraic expressions.
+8. Solve linear equations, simultaneous equations and quadratic equations.
+9. Solve elementary inequalities.
+10. Construct mathematical models of simple situations.
+11. Verify mathematical solutions and identify invalid reasoning.
+12. Communicate mathematical reasoning using clear notation and complete explanations.
+
+Successful completion requires demonstrated understanding rather than simple recognition or memorisation of mathematical rules.
+
+# Subsequent courses
+
+MATH001 provides the mathematical foundations required for:
+
+- MATH002 — Functions and Geometry.
+- MATH003 — Mathematical Thinking.
+
+After completing the entire Level 000 curriculum, learners should be prepared to undertake Level 100 university mathematics courses.
