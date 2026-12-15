@@ -221,5 +221,90 @@
       #solution([4.20])[Sandwiches increase from twelve to twenty-four and the drink from six to twelve litres. Total concentrate doubles from $1.2$ L to $2.4$ L. Each full jug uses the same recipe. The map distance and the walking time stay fixed for the same route and speed.]
     ]
 
+    // Section 5
+    #block(breakable: false)[
+      #solution([5.1])[One part out of four gives $1/4=0.25=25%$. Shade two full rows and five more cells. One third compares the juice with the water alone.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[$3/8=0.375=37.5%$. The decimal $0.06$ equals $6%$, whereas $0.06%=0.0006$. The first of these two quantities is one hundred times the second.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The larger hall has nine more empty seats. The smaller hall has $15/60=25%$ empty compared with $24/120=20%$ in the larger hall.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[The actual distance is $18/12=1.5=150%$ of the plan. The extra $6$ km represents $6/12=50%$ of the plan.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[Ten per cent is $36$ and five per cent is half of that, or $18$. Their sum is $54$. The product $0.15 times 360=54$ agrees.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[The route measures $2500$ m. The completed fraction is $750/2500=0.30=30%$. Without converting, the two numbers count different units of length.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.7])[Seven steps of $5%$ account for $84$ replies, so each step represents $12$ people. Twenty steps give $240$ invitations. The check is $0.35 times 240=84$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[Use steps of $4%$. Three steps give $900$ m, so one is $300$ m. Seven steps give $2100$ m, or $2.1$ km.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[The change is $136-160=-24$ bookings. The relative change is $-24/160=-0.15=-15%$. We describe this as a decrease of $15%$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[The remaining factor is $0.875=7/8$. Divide $21$ by $7/8$ to obtain $24$ km. One eighth of $24$ is three, confirming the reduction.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[The fall gives CHF 200 and the rise gives CHF 240. The loss is $10/250=4%$. The same factors occur in reverse order, and multiplication is commutative.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[The growth factor is $1.25=5/4$. Its reciprocal is $4/5=0.8$, a decrease of $20%$. A complete loss leaves zero. Multiplication by any finite factor still gives zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.13])[The fractions are $0/20=0%$ and $2/20=10%$. Both use twenty scheduled walks as the base. Relative growth in cancellations would still use zero earlier cancellations as its base.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.14])[The fall is twenty percentage points, or $20/80=25%$ of the original rate. Returning from sixty to eighty requires a relative rise of $20/60=1/3$, or $33 thin 1/3 %$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.15])[The count rises by six, or $6/30=20%$. The shares are $20%$ and $15%$. The share falls by five percentage points, a relative fall of $5/20=25%$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.16])[The complaint rate halved, from $0.4%$ to $0.2%$, a fall of $0.2$ percentage points. With the stated totals the counts are four and six. The number of complaints actually increased.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.17])[The reduced price is CHF $180 times 0.70=126$. After the second discount the price is CHF $126 times 0.90=113.40$. The factor $0.63$ means a single discount of $37%$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.18])[The tax is CHF 20 and the total is CHF 270. The tax fraction of the total is $20/270=2/27$. This is smaller than $8/100$ because the denominator now includes the tax.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.19])[Each year earns CHF $72/3=24$. Relative to CHF 800 this is $24/800=0.03$, so the annual rate is $3%$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.20])[The count rises to $440$ and then to $484$. Adding forty twice would give $480$. The extra four come from applying $10%$ to the first forty new photographs.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.21])[The village loses $100$ and the town gains $400$. Together they gain $300$ on an initial $5000$, a rise of $6%$. The two equal rates apply to different populations.]
+    ]
+
   ]
 ]

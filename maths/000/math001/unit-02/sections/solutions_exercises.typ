@@ -97,5 +97,36 @@
       + The total is $60 times 250=15 000$ mL, or $15$ L. Nine parts make the drink. Concentrate accounts for $15 times 2/9=10/3$ L and water for $15 times 7/9=35/3$ L. Together they give $45/3=15$ L.]
     ]
 
+    // Section 5
+    #block(breakable: false)[
+      #solution([5.1])[+ Multiplying the decimal values by one hundred gives $35%$, $0.8%$ and $135%$.
+      + $2.5/100=0.025=25/1000=1/40$.
+      + The count is $1.4 times 250=350$. The extra $100$ items represent $40%$ of the target.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[+ Divide $48$ by $0.30$ to obtain $160$.
+      + Scale the green count by $45/30$. This gives $48 times 3/2=72$ blue counters.
+      + There are $160-48-72=40$ red counters among $112$ non-green counters. The fraction is $40/112=5/14$, giving $(250/7)%$, or $35 thin 5/7 %$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[+ The gain is CHF 12. The relative increase is $12/80=15%$.
+      + The price becomes CHF $92 times 0.85=78.20$. The overall factor is $1.15 times 0.85=0.9775$, giving a fall of $2.25%$.
+      + Use $80/92=20/23$, the reciprocal of the original factor $23/20$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[+ The spring share is $60/300=20%$ and the autumn share is $75/250=30%$.
+      + The gap is ten percentage points. Relative to the spring share the increase is $10/20=50%$.
+      + The count rose by $15/60=25%$. A precise headline is “Share of survey respondents using audiobooks rises from 20% to 30%”. The surveys alone do not establish the change among all library users.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[+ The discounted price is CHF $300 times 0.80=240$. Tax adds CHF 12, giving CHF 252.
+      + The combined factor is $0.80 times 1.05=0.84$. The marked price is CHF $189 div 0.84=225$.
+      + Simple interest adds CHF 50 twice, giving CHF 1100. Compounding gives CHF $1000 times 1.05 times 1.05=1102.50$. The extra CHF 2.50 is the second year’s interest on the first year’s CHF 50.]
+    ]
+
   ]
 ]

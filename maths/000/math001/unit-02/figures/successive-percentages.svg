@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="192" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#183f36">
+<text x="76" y="41">Start</text><rect x="158" y="14" width="370.0" height="38" fill="#acd8c6"/><text x="562.0" y="41">100</text><text x="76" y="103">Up 20%</text><rect x="158" y="76" width="444.0" height="38" fill="#acd8c6"/><text x="636.0" y="103">120</text><text x="76" y="165">Down 20%</text><rect x="158" y="138" width="355.20000000000005" height="38" fill="#f1c088"/><text x="547.2" y="165">96</text><path d="M528 4V187" stroke="#275741" stroke-dasharray="4 4" stroke-width="2"/>
+</svg>
