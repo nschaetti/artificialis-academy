@@ -389,7 +389,7 @@
 
     // Section 7
     #block(breakable: false)[
-      #solution([7.1])[If the stated mass is for the pencils alone, the mean is $15$ g per pencil. Individuals may differ. If the mass includes the box, subtract its mass before dividing.]
+      #solution([7.1])[The recorded mean is $180 div 12=15$ g per pencil. Individual masses can differ. If the recorded mass includes the box, weigh the empty box and subtract its mass before dividing.]
     ]
 
     #block(breakable: false)[
@@ -445,7 +445,7 @@
     ]
 
     #block(breakable: false)[
-      #solution([7.15])[The lower midpoint $-2.35$ rounds to $-2.4$. The upper midpoint $-2.25$ rounds to $-2.3$. Thus $-2.35 < T <= -2.25$ in degrees Celsius. The included end switches for negative readings.]
+      #solution([7.15])[The lower midpoint $-2.35$ rounds to $-2.4$. The upper midpoint $-2.25$ rounds to $-2.3$. Thus $-2.35 < T <= -2.25$ in degrees Celsius. For a reading of $0.0$ °C, the midpoints $-0.05$ and $0.05$ round to $-0.1$ and $0.1$, so $-0.05 < T < 0.05$.]
     ]
 
     #block(breakable: false)[
@@ -457,7 +457,7 @@
     ]
 
     #block(breakable: false)[
-      #solution([7.18])[The opening is at least $79.5$ cm and the shelf is shorter than $78.5$ cm. The clearance exceeds one centimetre. Two centimetres are not guaranteed. For example $79.6-78.4=1.2$ cm.]
+      #solution([7.18])[The lower limit is $79.5-78.5=1$ cm and the upper limit is $80.5-77.5=3$ cm. The shelf cannot reach $78.5$ cm and the opening cannot reach $80.5$ cm, so both clearance limits are excluded. At least one centimetre is guaranteed. Two centimetres may fail, for example if the clearance is $79.6-78.4=1.2$ cm.]
     ]
 
     #block(breakable: false)[
