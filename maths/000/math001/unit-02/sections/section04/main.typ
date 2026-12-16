@@ -2,7 +2,7 @@
 #import "../../../../../../template/headings.typ": h1, h2, h3
 
 #with-margin-notes(enabled: true)[
-  #h1[Ratios, Rates and Proportions]
+  #h1(new-page: false)[Ratios, Rates and Proportions]
 
   A walking club is preparing a lakeside outing. Twelve people have signed up. By Friday the number has doubled. The organiser doubles the order for sandwiches. Should she also double the amount of fruit concentrate in each jug, the time allowed for the walk or the distance marked on the map?
 

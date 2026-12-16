@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="129" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#183f36">
+<path d="M40 74H640" fill="none" stroke="#275741" stroke-width="2"/>
+<path d="M60 65v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="60" y="111">2.340</text>
+<path d="M200 65v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="200" y="111">2.345</text>
+<path d="M340 65v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="340" y="111">2.350</text>
+<path d="M480 65v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="480" y="111">2.355</text>
+<path d="M620 65v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="620" y="111">2.360</text>
+<path d="M200 74H480" stroke="#238058" stroke-width="7"/><circle cx="200" cy="74" r="8" fill="#18543c"/><circle cx="480" cy="74" r="7" fill="white" stroke="#18543c" stroke-width="3"/><text x="340" y="36">Rounds to 2.35</text>
+
+</svg>

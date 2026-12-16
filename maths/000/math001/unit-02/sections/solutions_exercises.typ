@@ -2,7 +2,7 @@
 #import "../../../../../template/headings.typ": h1, h2, h3
 #import "../../../../../template/theme.typ"
 #with-margin-notes(enabled: false)[
-  #h1(numbered: false)[Solutions to Exercises]
+  #h1(new-page: false, numbered: false)[Solutions to Exercises]
   #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
     #solution([1.1])[The quarter weighs $800 div 4=200$ g. The half weighs $120 div 2=60$ g. The larger fraction refers to a smaller whole. The quarter of the loaf weighs $140$ g more.]
 
@@ -126,6 +126,88 @@
       #solution([5.5])[+ The discounted price is CHF $300 times 0.80=240$. Tax adds CHF 12, giving CHF 252.
       + The combined factor is $0.80 times 1.05=0.84$. The marked price is CHF $189 div 0.84=225$.
       + Simple interest adds CHF 50 twice, giving CHF 1100. Compounding gives CHF $1000 times 1.05 times 1.05=1102.50$. The extra CHF 2.50 is the second year’s interest on the first year’s CHF 50.]
+    ]
+
+    // Section 6
+    #block(breakable: false)[
+      #solution([6.1])[
+      + The values are $81$, $64$ and $12$.
+      + The first gives $16-8=8$. The second gives $-16+8=-8$.
+      + There are $5^3=125$ unit cubes. Doubling the side gives $10^3=1000$, eight times as many.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[
+      + The exponent becomes $3 times 2+2-5=3$, giving $343$.
+      + Combine bases to get $(8/4)^4=16$.
+      + The full product contains two extra terms of $3 times 4$. The left side is $49$, the proposed right side $25$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[
+      + The base is non-zero. The results are one and $(5/3)^2=25/9$.
+      + Subtracting gives $-4-(-6)=2$, so the result is four.
+      + Three factors of zero give zero. Taking the reciprocal would divide by zero.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[
+      + The first is $sqrt(49 times 3)=7 sqrt(3)$. The second is $-6$ because $(-6)^3=-216$.
+      + The fourth root of $81$ is three, giving $3^(-3)=1/27$. A negative base has no real fourth root.
+      + Since $6.7^2=44.89$ and $6.75^2=45.5625$, the root lies between $6.7$ and the midpoint. It rounds to $6.7$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[
+      + The duration is $3.2 times 10^(-5)$ s.
+      + Divide $1.6$ by $3.2 times 10^(-5)$ to get $0.5 times 10^5=5 times 10^4$ pulses.
+      + Express the first duration as $32 times 10^(-6)$ s. It is four times the second.
+      ]
+    ]
+
+    // Section 7
+    #block(breakable: false)[
+      #solution([7.1])[
+      + The count is exactly $24$. The mass step is $0.01$ kg, or ten grams.
+      + Divide $1200$ g by $24$ to get $50$ g per bottle. Individual masses can differ and the total was rounded.
+      + The final temperature is $17+273.15=290.15$ K. The fall is six kelvins.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[
+      + Convert to $72 000$ metres per $3600$ seconds, giving $20$ m/s.
+      + The area is $0.045 times 100^2=450$ square centimetres. The volume is $0.045 times 1000=45$ litres.
+      + Dividing yields metres per second squared. Multiply speed by time to recover metres.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[
+      + The first result is $0.00996$. The second is $0.010$.
+      + Write $3.075 times 10^5$ and round the tie upwards to $3.08 times 10^5$.
+      + Four buses carry $168$ people. The one remaining passenger requires a fifth bus.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[
+      + The signed error is $-1.4$ g. The absolute error is $1.4$ g, giving $1.4/50=0.028=2.8%$.
+      + The reading $m$ in grams satisfies $48.55<=m<48.65$.
+      + No. The reference lies outside the rounding interval. The discrepancy exceeds half a display step.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[
+      + The nominal product is $0.96$ square metres, about one square metre. The area lies from $1.15 times 0.75=0.8625$ up to but excluding $1.25 times 0.85=1.0625$ square metres.
+      + No. For instance $1.24 times 0.84=1.0416$ exceeds one and both lengths round as stated.
+      + Report about one square metre and give the bounds when deciding how much paint to buy. The extra zeros suggest unsupported precision.
+      ]
     ]
 
   ]

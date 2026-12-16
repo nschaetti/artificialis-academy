@@ -2,7 +2,7 @@
 #import "../../../../../../template/headings.typ": h1, h2, h3
 
 #with-margin-notes(enabled: true)[
-  #h1[Arithmetic with Fractions]
+  #h1(new-page: false)[Arithmetic with Fractions]
 
   A jug contains $3/4$ litre of juice. A glass holds $1/8$ litre. How many glasses can you fill? Now change just a few words. How much juice is *one eighth of* the contents of the jug?
 

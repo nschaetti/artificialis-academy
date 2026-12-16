@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="155" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#183f36">
+<path d="M35 100H645" fill="none" stroke="#275741" stroke-width="2"/>
+<path d="M40 91v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="40" y="136">4.0</text>
+<path d="M100 91v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="100" y="136">4.1</text>
+<path d="M160 91v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="160" y="136">4.2</text>
+<path d="M220 91v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="220" y="136">4.3</text>
+<path d="M280 91v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="280" y="136">4.4</text>
+<path d="M340 91v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="340" y="136">4.5</text>
+<path d="M400 91v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="400" y="136">4.6</text>
+<path d="M460 91v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="460" y="136">4.7</text>
+<path d="M520 91v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="520" y="136">4.8</text>
+<path d="M580 91v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="580" y="136">4.9</text>
+<path d="M640 91v18" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="640" y="136">5.0</text>
+<rect x="340" y="89" width="60" height="22" fill="#86c9a8" opacity=".7"/><path d="M340 82V44H400V82" fill="none" stroke="#275741" stroke-width="2"/>
+<text x="370" y="28">20.25 &lt; 21 &lt; 21.16</text>
+
+</svg>

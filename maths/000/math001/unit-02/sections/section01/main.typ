@@ -2,7 +2,7 @@
 #import "../../../../../../template/headings.typ": h1, h2, h3
 
 #with-margin-notes(enabled: true)[
-  #h1[Understanding Fractions]
+  #h1(new-page: false)[Understanding Fractions]
 
   Which would you rather have, half a loaf or a quarter of a loaf? Before choosing, you might want to see the loaves. Half of a small roll could easily weigh less than a quarter of a large loaf. This simple question will guide us throughout the section. What counts as one whole?
 

@@ -2,7 +2,7 @@
 #import "../../../../../template/headings.typ": h1, h2, h3
 
 #with-margin-notes(enabled: false)[
-  #h1(numbered: false)[Introduction]
+  #h1(new-page: false, numbered: false)[Introduction]
 
   At the end of Unit 1 you had seven identical loaves and two families. Give each family three loaves. One loaf remains. If you are counting unopened loaves, the answer “three each, with one left over” tells the whole story. If you are sharing bread for supper, you can cut the remaining loaf in half.
 

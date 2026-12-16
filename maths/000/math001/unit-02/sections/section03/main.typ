@@ -2,7 +2,7 @@
 #import "../../../../../../template/headings.typ": h1, h2, h3
 
 #with-margin-notes(enabled: true)[
-  #h1[Decimals and the Real Number System]
+  #h1(new-page: false)[Decimals and the Real Number System]
 
   Share a metre of ribbon equally among four people. A ruler marked in centimetres will let you measure each share exactly in the mathematical model. Now share the same metre among three people. Would a ruler marked in millimetres solve the problem? What if you could add as many finer decimal markings as you liked?
 

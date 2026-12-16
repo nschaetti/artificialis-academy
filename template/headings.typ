@@ -123,16 +123,17 @@
 
 // =========================================================
 // H1 — Major section
-// Always starts on a new page.
+// Disable the break when a surrounding page already starts the section.
 // =========================================================
 
 #let h1(
   title,
   numbered: true,
   outlined: true,
+  new-page: true,
 ) = {
 
-  pagebreak(weak: true)
+  if new-page { pagebreak(weak: true) }
 
   heading(
     level: 1,

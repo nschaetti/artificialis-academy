@@ -2,7 +2,7 @@
 #import "../../../../../template/headings.typ": h1, h2, h3
 #import "../../../../../template/theme.typ"
 #with-margin-notes(enabled: false)[
-  #h1(numbered: false)[Solutions to Activities]
+  #h1(new-page: false, numbered: false)[Solutions to Activities]
   #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
     #solution([1.1])[The whole measures $12$ cm. The four parts are unequal. A quarter measures $12 div 4=3$ cm. The last piece is half the ribbon.]
 
@@ -304,6 +304,168 @@
 
     #block(breakable: false)[
       #solution([5.21])[The village loses $100$ and the town gains $400$. Together they gain $300$ on an initial $5000$, a rise of $6%$. The two equal rates apply to different populations.]
+    ]
+
+    // Section 6
+    #block(breakable: false)[
+      #solution([6.1])[There are $3^4=81$ codes. Each can be extended in three ways, giving $3^5=243$ codes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[Each run leaves a fraction $1/2$. The remaining stock is $800 times (1/2)^3=800 times 1/8=100$ sheets.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[The new area is $6^2=36$ square centimetres, four times the old area. Six layers of $36$ cubes give $216$ cubic centimetres, eight times the old volume.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[Both powers are sixteen, so the results are $50$ and $-46$. Four negative factors form two pairs, each with positive product.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[Counting sevens gives $7^(2+3+1)=7^6$. The other product is $8 times 25=200$, whereas $10^5=100 000$. There is no single repeated base in the original two powers.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[Seven factors cancel, leaving $12^1=12$. With base zero the denominator would be zero. Cancelling would require division by zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.7])[Both first expressions equal $2^15$. In $2^(3^2)$ the exponent is nine. In $(2^3)^2$ the exponent becomes six. The values are $512$ and $64$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[The quotient is $(18/6)^4=3^4=81$. For $a=5,b=2$ the two sides of the proposed identity are $9$ and $21$. One counterexample suffices.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The first equals one and the second equals negative one. A quotient of equal powers of zero would be $0/0$. This argument gives no value for $0^0$, which we leave undefined here.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[The first is $(3/2)^3=27/8$. The second is $-1/8$. The reciprocal of $0^3$ would require division by zero, so the last expression is undefined.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[Combining exponents gives $4^(-2+5-4)=4^(-1)$. Alternatively cancel four of the five factors in the numerator and multiply the remaining four by $1/16$ to obtain $1/4$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[The values are zero and twelve. Every real square is non-negative, so no real number squares to $-12$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.13])[The roots are $-2$, $2$ and $1/2$, since $(-2)^5=-32$, $2^4=16$ and $(1/2)^3=1/8$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.14])[The squares are $27.04$, $27.5625$ and $28.09$. The root lies above $5.25$ and below $5.3$, so it rounds to $5.3$. The square of the rounded answer differs from $28$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.15])[The roots become $10 sqrt(2)$ and $5 sqrt(2)$. Their sum is $(10+5)sqrt(2)=15 sqrt(2)$ by distributivity.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.16])[An even root excludes the first. Reduce $2/6$ to $1/3$ before taking the cube root, giving $-2$. A positive power of zero gives zero. A negative power of zero is undefined.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.17])[The values are $-4.07 times 10^(-4)$ and $8.3 times 10^5$. Since $45=4.5 times 10$, the last quantity is $4.5 times 10^4$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.18])[There are $12 times 10^5=1.2 times 10^6$ samples, requiring $2.4 times 10^6$ bytes. Divide by two and then by $4000$ to recover $300$ seconds.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.19])[The difference is $(1.1-0.8) times 10^(-3)=3 times 10^(-4)$. Indeed $0.0011-0.0008=0.0003$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.20])[The ratio is $0.5 times 10^3=500$. This is five times $100$ and half of $1000$. It lies closer to a thousandfold change on a multiplicative scale.]
+    ]
+
+    // Section 7
+    #block(breakable: false)[
+      #solution([7.1])[If the stated mass is for the pencils alone, the mean is $15$ g per pencil. Individuals may differ. If the mass includes the box, subtract its mass before dividing.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[A step of $0.001$ kg is one gram. The zero reading checks one point only. A scale can still read high or low when loaded.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[The readings are $268.15$ K and $278.15$ K. The proposed ratio becomes $293.15/283.15$, about $1.035$. A ratio of Celsius readings depends on the chosen zero and cannot establish a doubling of absolute temperature.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[Divide by a thousand to obtain $0.85$ mm and again to obtain $0.00085$ m. The mass is $2040$ g, or $2 040 000$ mg.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[The speed is $0.45$ m/s or $27$ m/min. In an hour it covers $1620$ m, giving $1.62$ km/h. Ten minutes gives $270$ m, also $1.62/6=0.27$ km.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[Multiply by $100^2$ to get $7200$ square centimetres. Directly, $120$ cm by $60$ cm gives the same area.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.7])[A litre contains both a thousand millilitres and a thousand cubic centimetres. Thus one cubic centimetre is one millilitre. The tank holds $0.06$ cubic metres, or $60$ litres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[Multiplication gives metres. Division gives metres per second squared. The sum tries to combine speed and time. Only $v t$ has the required dimension, and it gives distance when $v$ is the average speed over the interval.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[The first is a tie, so rounding carries through both nines to give $10.00$. The second is closer to zero than to $-0.01$, so write $0.00$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[The answers are $5.9 times 10^4$ and $5.90 times 10^4$. Their values agree, but the second records an extra place. The digits five, zero and zero give three significant figures in $0.0500$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[The labels sum to $9.99$ m, short by $0.01$ m. Specify the total length and three equal divisions, or give each panel the exact length $10/3$ m. Manufacturing tolerances would need a separate specification.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[Twelve strips use $48$ m, leaving one metre. A thirteenth cannot be completed. For taxis we needed enough capacity. Here we count only complete pieces.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.13])[Subtract the reference to get $-3.4-(-3.0)=-0.4$ degrees. The absolute error is $0.4$ degrees. The thermometer reads low.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.14])[The error is $0.5$ cm on a reference of $100$ cm, giving $0.5%$. With a zero reference the required quotient divides by zero. An absolute error can still be reported.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.15])[The lower midpoint $-2.35$ rounds to $-2.4$. The upper midpoint $-2.25$ rounds to $-2.3$. Thus $-2.35 < T <= -2.25$ in degrees Celsius. The included end switches for negative readings.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.16])[Half a display step is $0.005$ s. The discrepancies range from $0.20$ to $0.22$ s, much larger and all positive. Check for delay or bias in the timer or procedure. The display step alone cannot explain the discrepancy.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.17])[Each sheet contributes about $8/80=0.1$ mm, so expect $50$ mm or five centimetres. Different paper stock, compression or the inclusion of wrapping could change the result.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.18])[The opening is at least $79.5$ cm and the shelf is shorter than $78.5$ cm. The clearance exceeds one centimetre. Two centimetres are not guaranteed. For example $79.6-78.4=1.2$ cm.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.19])[The area is at least $11.5 times 7.5=86.25$ and below $12.5 times 8.5=106.25$ square centimetres. An area of $110$ lies outside the range.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.20])[The time is $48/60=0.8$ h. Dividing $19$ by $0.8$ does give $23.75$. With an estimated distance, about $24$ km/h is a sensible report. Extra zeros do not improve the measurement.]
     ]
 
   ]

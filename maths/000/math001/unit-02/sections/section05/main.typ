@@ -2,7 +2,7 @@
 #import "../../../../../../template/headings.typ": h1, h2, h3
 
 #with-margin-notes(enabled: true)[
-  #h1[Percentages and Relative Change]
+  #h1(new-page: false)[Percentages and Relative Change]
 
   The walking club has twenty places left on its next outing. Is that a lot? If the coach seats twenty-five people, it is nearly empty. If the club has booked two hundred places on a train, it has already filled most of them.
 
