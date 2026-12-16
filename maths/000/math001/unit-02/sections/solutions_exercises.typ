@@ -169,6 +169,14 @@
       ]
     ]
 
+    #block(breakable: false)[
+      #solution([6.6])[
+      + The edge-length ratio is $(1/2) times 10^(-1-(-2))=5$.
+      + Cubing gives $2^3 times 10^(-6)=8 times 10^(-6)$ and $1^3 times 10^(-3)=1 times 10^(-3)$ cubic metres. The ratio is $(1/8) times 10^3=125$, which agrees with $5^3$.
+      + The exponent difference accounts for the factor $10^3$. The coefficients contribute another factor of $1/8$. Since $125/100=1.25$ and $1000/125=8$, the result is multiplicatively closer to $100$.
+      ]
+    ]
+
     // Section 7
     #block(breakable: false)[
       #solution([7.1])[
