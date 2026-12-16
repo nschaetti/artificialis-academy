@@ -174,7 +174,7 @@
       #solution([7.1])[
       + The count is exactly $24$. The mass step is $0.01$ kg, or ten grams.
       + Divide $1200$ g by $24$ to get $50$ g per bottle. Individual masses can differ and the total was rounded.
-      + The final temperature is $17+273.15=290.15$ K. The fall is six kelvins.
+      + The final reading converts to $17+273.15=290.15$ K. The difference between the two readings is six kelvins because the offset cancels.
       ]
     ]
 
@@ -207,6 +207,14 @@
       + The nominal product is $0.96$ square metres, about one square metre. The area lies from $1.15 times 0.75=0.8625$ up to but excluding $1.25 times 0.85=1.0625$ square metres.
       + No. For instance $1.24 times 0.84=1.0416$ exceeds one and both lengths round as stated.
       + Report about one square metre and give the bounds when deciding how much paint to buy. The extra zeros suggest unsupported precision.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[
+      + The panel reading is $792$ mm with half-step $0.5$ mm, so $791.5 <= P < 792.5$. The opening reading is $800$ mm with half-step $5$ mm, so $795 <= O < 805$.
+      + The clearance $O-P$ is strictly greater than $795-792.5=2.5$ mm and strictly less than $805-791.5=13.5$ mm. The lower limit would require the excluded panel width, and the upper limit would require the excluded opening width.
+      + The widths $O=795$ mm and $P=792.4$ mm are consistent with the readings and give $2.6$ mm of clearance. The required $3$ mm is therefore possible but cannot be guaranteed.
       ]
     ]
 

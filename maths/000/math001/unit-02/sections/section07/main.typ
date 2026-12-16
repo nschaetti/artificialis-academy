@@ -27,7 +27,7 @@
 
   #block(breakable: false)[
     #activity([7.1])[
-      A box contains twelve pencils. Its label gives a mass of $180$ g. What does $180 div 12$ tell us? Does every pencil necessarily have that mass?
+      A box contains exactly twelve pencils. The pencils together have a recorded mass of $180$ g. What does $180 div 12$ tell us? What further information would you need if the recorded mass included the box?
     ]
   ]
 
@@ -51,11 +51,11 @@
     ]
   ]
 
-  A temperature reading needs both a unit and a reference for zero. The Celsius and kelvin scales have equally sized steps but different zero points. For a temperature stated in degrees Celsius, add $273.15$ to obtain the numerical value in kelvins.
+  A temperature reading needs both a unit and a reference for zero. The Celsius and kelvin scales have equally sized steps but different zero points. Add exactly $273.15$ to convert a Celsius value to kelvins. The conversion shifts every possible value by the same amount, so uncertainty in a reading carries over to the converted value.
 
   #block(breakable: false)[
     #example("7.3", title: "A reading and a change", solution: [
-      The readings are $291.15$ K and $295.15$ K. Subtracting cancels the common offset. The rise is $4$ K, the same size as a change of four degrees Celsius.
+      The converted readings are $291.15$ K and $295.15$ K. If the original readings were rounded to whole degrees, the converted values still describe temperatures to about the nearest kelvin. Subtracting cancels the common offset, giving a recorded rise of $4$ K.
     ])[
       A room warms from $18$ °C to $22$ °C. Give the readings and the rise in kelvins.
     ]
@@ -272,7 +272,7 @@
   Usually we do not know the exact value. We can still ask which numbers would give the recorded result under a stated rounding rule. For now suppose rounding is the only source of uncertainty.
 
   #block(breakable: false)[
-    #definition("Rounding bounds")[For a positive rounded reading, the lower and upper midpoints are half a rounding step below and above it. With ties rounded away from zero the lower midpoint is included and the upper one excluded.]
+    #definition("Rounding bounds")[The midpoints are half a rounding step below and above the recorded value. Every value strictly between them rounds to the recorded value. With ties rounded away from zero, the midpoint closer to zero is included for a non-zero reading. For a reading of zero, both midpoints round away from zero and are excluded.]
   ]
 
   #diagram(image("../../figures/rounding-window.svg", width: 100%, alt: "The filled endpoint is included. The open endpoint rounds to 2.36 instead."), [The filled endpoint is included. The open endpoint rounds to 2.36 instead.])
@@ -287,7 +287,7 @@
 
   #block(breakable: false)[
     #activity([7.15])[
-      A temperature reads $-2.3$ °C to the nearest tenth. Test both midpoints using the tie rule. Which endpoint belongs to the interval?
+      A temperature reads $-2.3$ °C to the nearest tenth. Test both midpoints using the tie rule and write the interval. Repeat for a reading of $0.0$ °C.
     ]
   ]
 
@@ -331,9 +331,11 @@
 
   An estimate suggests what is likely. Bounds can sometimes settle a question for every value consistent with the data. Return to the shelf and the recess from the beginning of this section. Assume straight edges, ignore installation clearance and consider only the width.
 
+  For a difference such as clearance, the smallest possible gap pairs the smallest opening with the largest shelf. The largest gap pairs the largest opening with the smallest shelf. Check whether the limiting measurements themselves can occur before deciding which bounds to include.
+
   #block(breakable: false)[
     #example("7.18", title: "Will the shelf fit?", solution: [
-      Each original length lies from $79.5$ cm up to but excluding $80.5$ cm. A shelf of $79.8$ cm fits an opening of $80.2$ cm. Swapping them prevents a fit. With a reading of $81$ cm the opening is at least $80.5$ cm, strictly longer than any shelf rounding to $80$ cm. The clearance could still be very small.
+      Each original length lies from $79.5$ cm up to but excluding $80.5$ cm. A shelf of $79.8$ cm fits an opening of $80.2$ cm. Swapping them prevents a fit. With a reading of $81$ cm the opening is at least $80.5$ cm, strictly longer than any shelf rounding to $80$ cm. The clearance can approach zero, since the shelf can be arbitrarily close to $80.5$ cm. It can also approach $81.5-79.5=2$ cm, since the opening can be arbitrarily close to $81.5$ cm. Both limits are excluded.
     ])[
       Both lengths are reported as $80$ cm to the nearest centimetre. Give one pair of possible lengths for which the shelf fits and one for which it does not. What if the opening reads $81$ cm instead?
     ]
@@ -341,7 +343,7 @@
 
   #block(breakable: false)[
     #activity([7.18])[
-      A shelf reads $78$ cm and a recess $80$ cm, both to the nearest centimetre. Is a total clearance of at least one centimetre guaranteed? What about two centimetres?
+      A shelf reads $78$ cm and a recess $80$ cm, both to the nearest centimetre. Find both limits for the clearance and decide whether either can occur. Is at least one centimetre guaranteed? What about two centimetres?
     ]
   ]
 
@@ -436,6 +438,16 @@
       + A rectangular noticeboard measures $1.2$ m by $0.8$ m, each to the nearest tenth of a metre. Estimate its area and give lower and upper bounds.
       + Is one square metre of paint coverage guaranteed to be enough? Ignore waste.
       + A supplier reports the area as $0.960000$ square metres. Suggest a more informative statement.
+    ]
+  ]
+
+  #block(breakable: false)[
+    #prompt([7.6])[
+      A panel is $79.2$ cm wide to the nearest millimetre. The opening is $80$ cm wide to the nearest centimetre. Only rounding affects the measurements.
+
+      + Give the interval for each width in millimetres.
+      + Find the lower and upper limits for the clearance. Can either limit occur?
+      + The fitting instructions require at least $3$ mm of clearance. Do the readings guarantee this? Give a pair of widths that supports your answer.
     ]
   ]
 ]
