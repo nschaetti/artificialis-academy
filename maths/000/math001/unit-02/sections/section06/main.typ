@@ -283,10 +283,10 @@
     ]
   ]
 
-  What could an exponent of one half mean? If we keep the power-of-a-power law, squaring $a^(1/2)$ should give $a^1$. For positive $a$ we choose the positive root. The same idea extends to other fractions.
+  What could an exponent of one half mean? If we keep the power-of-a-power law, squaring $a^(1/2)$ should give $a^1$. For positive $a$ we choose the positive root, just as we did for square roots. A numerator other than one tells us what power to take after finding the root.
 
   #block(breakable: false)[
-    #definition("Fractional exponents")[Write $m/n$ in lowest terms with $n>0$. For $a>0$, $a^(m/n)=(root(n,a))^m$. We allow $a=0$ for positive exponents. For a negative real base we use the real-root interpretation only when the reduced denominator is odd.]
+    #definition("Fractional exponents")[Write $m/n$ in lowest terms with $n>0$. When $n=1$, use the integer exponent rules. For $n>=2$ and $a>0$, $a^(m/n)=(root(n,a))^m$. For base zero the value is zero if $m>0$ and undefined otherwise. A negative real base allows a fractional exponent only when the reduced denominator is odd.]
   ]
 
   #block(breakable: false)[
@@ -359,7 +359,7 @@
     ]
   ]
 
-  An order of magnitude describes a factor of ten in scale. Looking at exponents is a useful first check. To make an exact comparison, divide the numbers, including their coefficients.
+  An exact difference of one order of magnitude means a factor of ten. For two positive quantities in scientific notation, divide the coefficients as well as subtracting the exponents to find the exact factor. To judge how close a factor is to a power of ten, divide the larger by the smaller. A quotient closer to one means the two factors are closer on a multiplicative scale.
 
   #block(breakable: false)[
     #example("6.20", title: "How many times larger?", solution: [
@@ -371,7 +371,7 @@
 
   #block(breakable: false)[
     #activity([6.20])[
-      A file grows from $8 times 10^4$ to $4 times 10^7$ bytes. Find the growth factor. Is it closer to a hundredfold or a thousandfold increase when judged by factors?
+      A file grows from $8 times 10^4$ to $4 times 10^7$ bytes. Find the growth factor. Is the growth factor multiplicatively closer to $100$ or to $1000$? Calculate both quotients.
     ]
   ]
 
@@ -386,7 +386,9 @@
 
     - An even root in the real numbers requires a non-negative input. The principal square root of $x^2$ is $abs(x)$.
 
-    - Scientific notation separates the coefficient from the scale. Match scales before adding and check the coefficient after multiplying.
+    - A fractional exponent combines a root and an integer power. Reduce the exponent before checking whether the root exists.
+
+    - Scientific notation separates the coefficient from the scale. Match scales before adding and check the coefficient after multiplying. Compare quantities by their full ratio.
 
     A measurement written as $3.0 times 10^4$ m has the same numerical value as $30 000$ m. In Section 7 we shall see how its notation can also communicate precision.
   ]
@@ -430,6 +432,16 @@
       + Write $0.000 032$ in scientific notation.
       + A pulse lasts that many seconds. How many consecutive pulses fit into $1.6$ seconds with no gaps?
       + Compare the duration with a second pulse lasting $8 times 10^(-6)$ seconds.
+    ]
+  ]
+
+  #block(breakable: false)[
+    #prompt([6.6])[
+      Two cubes have edges of $2 times 10^(-2)$ m and $1 times 10^(-1)$ m.
+
+      + By what factor is the second edge longer?
+      + Write both volumes in scientific notation in cubic metres. Check their ratio using the edge-length factor.
+      + A learner subtracts the exponents in the two volume expressions and concludes that the second volume is exactly three orders of magnitude larger. Explain the mistake. Is the actual factor multiplicatively closer to $100$ or $1000$?
     ]
   ]
 ]

@@ -384,7 +384,7 @@
     ]
 
     #block(breakable: false)[
-      #solution([6.20])[The ratio is $0.5 times 10^3=500$. This is five times $100$ and half of $1000$. It lies closer to a thousandfold change on a multiplicative scale.]
+      #solution([6.20])[The growth factor is $0.5 times 10^3=500$. The comparison quotients are $500/100=5$ and $1000/500=2$. Since two is closer to one, $500$ is multiplicatively closer to $1000$.]
     ]
 
     // Section 7
