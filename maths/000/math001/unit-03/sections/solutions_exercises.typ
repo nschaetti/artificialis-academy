@@ -200,5 +200,47 @@
         + The zeros are $-1$ once and $3$ twice. Removing $(x-3)^2$ leaves $x+1$, whose value at three is four. There is no third factor $x-3$.
       ]
     ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([6.1])[
+        + The bill is $180+6n$ francs, shared by $n-2$ people. The quotient $(180+6n)/(n-2)$ excludes two. The group must have a whole number $n>=3$.
+        + Since $180+6n=6(n-2)+192$, each pays $6+192/(n-2)$. The CHF 192 covers transport and the two guests’ lunches.
+        + Each of eight paying walkers contributes CHF 30. The total CHF 240 equals $180+6(10)$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[
+        + We have $((x-4)(x+2))/((x-4)(x+4))=(x+2)/(x+4)$ with $x != -4,4$.
+        + Only $-2$ gives zero. At four the original denominator vanishes.
+        + The short formula gives $6/8=3/4$ at four. The cancellation required $x-4 != 0$, so $F(4)$ is undefined.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[
+        + The denominators exclude zero and $-2$. The divisor vanishes at $-1$, so that input is also excluded.
+        + The sum is $(2(t+1))/(t(t+2))$. Multiplying by $(t+2)/(t+1)$ gives $2/t$ for $t != 0,-2,-1$.
+        + The original gives $(1/2+1/4) div (3/4)=1$. The shorter form also gives one but would allow $-2$ and $-1$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[
+        + The side is $sqrt(8(s-2)^2)=2sqrt(2)abs(s-2)$ metres. A length cannot be negative.
+        + Both distances from two are three, giving $6sqrt(2)$ metres. At two the side is zero, so there is no square of positive area.
+        + For every $s != 2$ the area is positive. The expression is the reciprocal of the side length, in inverse metres.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[
+        + The root requires $x>=-1$ and the denominator excludes zero. At zero both parts vanish, giving the undefined form $0/0$.
+        + The conjugate $sqrt(x+1)+1$ is at least one. The new numerator is $x+1-1=x$. Cancelling gives $1/(sqrt(x+1)+1)$ on the original domain.
+        + At three both give $1/3$. At $-1$ both give one. The shorter rule gives $1/2$ at zero, which stays excluded from $G$.
+      ]
+    ]
   ]
 ]

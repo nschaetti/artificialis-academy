@@ -379,4 +379,98 @@
       #solution([5.23])[We obtain $x(14-2x)(10-2x)=4x^3-48x^2+140x$. Its zeros are $0,5,7$. The dimensions are positive for $0<x<5$. At two the volume is $2 times 10 times 6=120$ cubic centimetres.]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([6.1])[The numerator $45+3m$ is the bill and the denominator $m$ counts people. Each pays $(45+3m)/m$, or CHF 8 for nine people.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[Algebra permits every real $k != 0$. The piece count must be a positive integer. One piece leaves the original $30$ cm strip intact.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[Both $-4$ and $4$ make the denominator zero. At zero the value is $-1/4$. The only numerator zero is excluded, so the fraction never vanishes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[The first denominator is $(x+3)(x-2)$, excluding $-3,2$. The second is at least six. Both are quadratic, but only real zeros exclude inputs.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[Cancel $5a^2 b$ to get $(3b^2)/(5a)$ with $a,b != 0$. At $(1,0)$ the shorter rule gives zero, but the original denominator vanishes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[Factorising gives $(u-2)^2/((u-2)(u+1))=(u-2)/(u+1)$ with $u != 2,-1$. The only possible zero is excluded.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.7])[Factor the numerator as $3(x+2)$. Cancelling three gives $(x+2)/x$ for $x != 0$ and $x+2$ for all real $x$. At two the values are two and four.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[Use $5-p=-(p-5)$. We obtain $-(p+5)$ and $-1$, both for $p != 5$. At six they give $-11$ and $-1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[We obtain $(3y-7)/(y-1)$ for $y != 1$, giving $-1$ at two. Both numerators already count parts with the same denominator.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[The rate is $(2t+2)/(t(t+2))$ tanks per hour. Algebra excludes $0,-2$ and the model requires $t>0$. At two the pumps fill $3/4$ of the tank in an hour.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[Use $(x-3)(x+3)$, excluding $3,-3$. The numerator is $2(x+3)+6=2x+12$. At zero the value is $12/(-9)=-4/3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[The product is $a+2$ for $a != -5,2$. At $-2$ the first numerator is zero and both denominators are non-zero, giving zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.13])[Exclude $-1$ from both denominators and two from the divisor’s numerator. Multiplication by $(y+1)/(y-2)$ leaves $y+2$. At $y=-2$ the result is zero and the divisor is non-zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.14])[The quotient is $(9a^4 b^(-2))/(9a^3)=a/b^2$ with $a != 0$ and $b != 0$. At the given inputs it is $-1/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.15])[The results are $3^(-2)=1/9$, $(-2)^3=-8$ and zero. The last expression would divide one by zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.16])[The domains are $t<=5$, $t<5$ and $t != 5$. At five only the first exists, giving zero. At six only the last exists, giving $-1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.17])[We obtain $5sqrt(3)-2sqrt(3)+sqrt(2)=3sqrt(3)+sqrt(2)$. The first difference squares to $27$, whereas $sqrt(63)$ squares to $63$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.18])[The result is $3abs(2-t)$. Use $3(2-t)$ for $t<=2$ and $3(t-2)$ for $t>2$. The checks give $6,0,9$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.19])[For $t<=1$ the result is $(2-t)sqrt(1-t)$. At two the original gives zero. All other inputs have a negative radicand. The domain is $t<=1$ together with $t=2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.20])[Since $sqrt(12)=2sqrt(3)$, we get $3/sqrt(3)=sqrt(3)$. Multiplying back gives $sqrt(3) times 2sqrt(3)=6$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.21])[The result is $(3sqrt(x+4))/(x+4)$ for $x> -4$. At five it gives one. At $-4$ the original denominator is zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.22])[The conjugate is $sqrt(7)-sqrt(5)>0$. The product is $7-5=2$, so the answer is $sqrt(7)-sqrt(5)$. Multiplying back gives two.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.23])[For $t>=0$, $t != 9$, the results are $(sqrt(t)+3)/(t-9)$ and $(sqrt(t)-3)/(t-9)$. At nine the first is undefined. The second originally gives $1/6$, which we retain separately.]
+    ]
+  ]
 ]
