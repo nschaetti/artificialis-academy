@@ -125,5 +125,59 @@
     #block(breakable: false)[
       #solution([4.8])[The old time 0 becomes 7, so $h=7$. Old time 4 becomes $-1$, giving $7+4/b=-1$, hence $b=-1/2$. The old height 0 becomes 2, so $k=2$. From $4a+2=-6$ we get $a=-2$. Thus $g(x)=-2f((7-x)/2)+2$. At 3 the input is 2 and the output is $-6$. At 7 the input is 0 and the output is 0.]
     ]
+
+    #block(breakable: false)[
+      #solution([5.1])[The rules are $sqrt(5-x)+x-2$, $sqrt(5-x)-x+2$, $(x-2)sqrt(5-x)$ and $sqrt(5-x)/(x-2)$. All require $x<=5$. The quotient also excludes 2. Since $f(1)=2$ and $g(1)=-1$, the values are 1, 3, $-2$ and $-2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[Let $D(p)=0.8p$ and $V(p)=p-6$. Then $V(D(p))=0.8p-6$ gives 34 francs. The other order gives $D(V(p))=0.8p-4.8$, or 35.20 francs. Discounting first saves an extra 1.20 francs at every allowed price.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[$f(g(x))=x/(1-2x)$ excludes 0 from the inner rule and $1/2$ from the outer rule. The simplified expression hides the exclusion of 0. Also $g(f(x))=x-2$ excludes 2 from the inner rule. The inner output never vanishes. The simplified expression hides the exclusion of 2.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[Both 0 and 2 give 4. Remove 2 and the inverse sends 4 to 0, 7 to 1 and 9 to 3. Removing 0 instead changes only the image of 4, which then goes to 2.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[Emptying takes $120/8=15$ minutes. Thus $T(l)=(120-l)/8$ for $0<=l<=120$, with range $0<=t<=15$. There are 36 litres left after $84/8=10.5$ minutes. We have $T(L(t))=(120-(120-8t))/8=t$ and $L(T(l))=120-(120-l)=l$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[The function increases from 0 to 9. Solving $x^2=9-y$ on the negative branch gives $f^(-1)(y)=-sqrt(9-y)$ for $0<=y<=9$. Draw the rising arc through $(-3,0),(-2,5),(0,9)$ and reflect it across $y=x$ to obtain the arc through $(0,-3),(5,-2),(9,0)$.
+
+        #import "section02/graph.typ": graph
+        #graph((-3,9,3),(-3,9,3),[$x$],[$y$],width:47mm,height:47mm,(path,dot,label)=>{
+          let pts=range(-60,1).map(i => (i/20,9-(i/20)*(i/20)))
+          path(((-3,-3),(9,9)),dashed:true)
+          path(pts)
+          path(pts.map(p => (p.last(),p.first())))
+          for (x,y) in ((-3,0),(-2,5),(0,9)) {
+            dot(x,y)
+            dot(y,x)
+          }
+        })
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.7])[The last operation is cubing, so first take the real cube root. Then undo $f$. The inverse is $(root(3,y)+1)/2$ for all real $y$. At $-27$ this gives $-1$, and $(2(-1)-1)^3=-27$. Undoing $f$ first would give $root(3,-14)$ instead.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[$D(t)=abs(2t-4)$ joins $(0,4),(2,0),(4,4)$ by straight segments. Solving $2t-4=plus.minus 3$ gives $t=0.5$ or $3.5$. On $2<=t<=4$ the gap grows as $2t-4$. The inverse is $(d+4)/2$ for $0<=d<=4$, giving $3.5$ for the recorded gap.
+
+        #import "section02/graph.typ": graph
+        #graph((0,4,1),(0,4,1),[$t$],[$D(t)$],width:46mm,height:34mm,(path,dot,label)=>{
+          path(((0,4),(2,0),(4,4)))
+          path(((0,3),(4,3)),dashed:true)
+          dot(0.5,3)
+          dot(3.5,3)
+        })
+      ]
+    ]
   ]
 ]

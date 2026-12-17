@@ -249,5 +249,57 @@
     #block(breakable: false)[
       #solution([4.15])[Absolute value gives $abs(-3(x-2))=3abs(x-2)$, so $a=3$. Cubing gives $(-3)^3(x-2)^3=-27(x-2)^3$, so $a=-27$. The absolute-value function is even and the cube is odd.]
     ]
+
+    #block(breakable: false)[
+      #solution([5.1])[Adding gives $t+8$, so $M(t)=(t+8)/2$ for $1<=t<=4$. Solving $t+8=12$ gives $t=4$. At 5, gauge A has stopped. The formula would extrapolate beyond the common record.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[The root requires $x>=-2$. The product admits both test inputs. For $p/q$ exclude 0 but keep $-2$. For $q/p$ the denominator vanishes at $-2$, so the domain is $x> -2$, including 0.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The rule is $10(4v-5)=40v-50$. The readings are 2 cm, then $-1$ cm, then $-10$ mm. The water is 10 mm below the marker.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[At 1 we obtain $g(0)=1$, $f(3)=1$ and $0 times 3=0$. The two orders agree here but differ at 0. Adding 2 and adding 5 in either order gives $x+7$ for every $x$, since addition commutes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[$a(b(x))=1/sqrt(x-3)$ requires $x>3$ because the root is in the denominator. For $b(a(x))=sqrt(1/x-3)$ we need $1/x>=3$. Negative inputs fail, and for positive inputs $1>=3x$. Thus $0<x<=1/3$. In fact 3 is outside both domains, for different reasons.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[On the rising segment 1 cm occurs at $t=0$. Only the peak height 4 cm has a unique time, $t=2$. One repeated height, such as 1 cm, is enough to rule out a one-to-one function.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.7])[Solving $3x+6=0$ gives $f^(-1)(0)=-2$. The reciprocal at 0 is $1/6$. It fails at $-2$, whereas $3x+6=-2$ gives $f^(-1)(-2)=-8/3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[From $h=8-2t$ obtain $t=(8-h)/2$. Thus $W^(-1)(h)=4-h/2$ for $0<=h<=4$, with range $2<=t<=4$. Substitution gives $W^(-1)(1)=3.5$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[This is the left branch. Its values decrease from 9 to 0. Thus $q^(-1)(y)=2-sqrt(y)$ for $0<=y<=9$, with range $-1<=x<=2$. The value 16 would return $-2$, outside the chosen interval.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[The root with the minus sign returns a non-positive number. For $y>=0$, $f(g(y))=(-sqrt(y))^2=y$. For $x<=0$, $g(f(x))=-abs(x)=x$ since $abs(x)=-x$ there.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[The points $(0,3)$ and $(3/2,0)$ become $(3,0)$ and $(0,3/2)$. The inverse is $(3-x)/2$. Solving $3-2x=x$ gives $x=1$. Both rules send 1 to 1, so $(1,1)$ is fixed.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[The reflected point is $(4,-2)$. All inputs are non-negative and outputs non-positive, so the rule is $y=-sqrt(x)$ for $x>=0$. Apart from the origin the graph lies in quadrant IV.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.13])[The point passes centre height twice. Height increases strictly on the first half-turn and decreases strictly on the second. Restricting to the first half gives $1/4$ of a turn at centre height. Restricting to the second gives $3/4$.]
+    ]
   ]
 ]
