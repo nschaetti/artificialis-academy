@@ -125,5 +125,66 @@
     #block(breakable: false)[
       #solution([3.10])[The area factor is $126/56=2.25$, so the length factor is $sqrt(2.25)=1.5$. The total edging is $1.5(32+8)=60$ m. The original 8 m length becomes 12 m. At $1:200$, 1200 cm is drawn as 6 cm.]
     ]
+
+    #block(breakable: false)[
+      #solution([4.1])[O is equally far from A and B, so it lies on the perpendicular bisector of AB. Thus $A M=12$ cm. In OMA, $O M=sqrt(13^2-12^2)=5$ cm. Extend OM through M to the circle. The remaining distance is $13-5=8$ cm. Any other route from O via M to the circle has length at least 13 cm by the triangle inequality.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[Each turn covers $0.68 pi$ m. The distance is $170 pi$ m, about 534 m. The required turn count is $1000/(0.68 pi) approx 468.1$, so 469 complete turns are needed to reach the target.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[The radii are 5 and 6.5 m. Subtract areas to get $pi(6.5^2-5^2)=17.25 pi$ square metres. Add the boundary lengths to get $2 pi(6.5+5)=23 pi$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[The fraction is $(15 pi)/(36 pi)=5/12$, so the angle is $150 degree$. The area is $(5/12) times 324 pi=135 pi$ square centimetres. The perimeter is $36+15 pi$ cm. Dividing arc length by radius gives $5 pi/6$ radians, also $5/12$ of a full turn.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[The equal radii give equal base angles of $(180 degree-60 degree)/2=60 degree$. The triangle is equilateral. Its height is $sqrt(8^2-4^2)=4 sqrt(3)$ cm. The segment area is the sector minus the triangle, or $(32 pi)/3-16 sqrt(3)$ square centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[By the tangent right angle $P O=sqrt(24^2+7^2)=25$ cm. Thus PA is 18 cm and PB is 32 cm. Their product is $576=24^2$ in square centimetres. In general, writing $d=P O$, the product is $(d-r)(d+r)=d^2-r^2=P T^2$ by Pythagoras.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.7])[ABC is $90 degree$ because AC is a diameter. In triangle ABC the remaining angle BCA is $180 degree-90 degree-55 degree=35 degree$. BDC and BAC subtend the same arc BC from the same side, so BDC is $55 degree$. The central angle BOC is twice this, or $110 degree$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[Opposite angles give $angle B C D=76 degree$ and $angle C D A=107 degree$. The exterior angle is $180 degree-76 degree=104 degree$. Both DCE and the angle at A are supplementary to the same interior angle at C.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[Bisect OP to find the second centre and use radius 3.5 cm. At either intersection T, angle OTP is right because T lies on the circle with diameter OP. Thus PT is perpendicular to the first radius OT and is tangent. Both lengths are $sqrt(7^2-3^2)=2 sqrt(10)$ cm.
+
+        #import "geometry.typ": diagram, accent
+        #diagram(39,width:64,(edge,mark,dot,arrow,arc,polar)=>{
+          let o=(16,19)
+          let p=(51,19)
+          arc(o,15,0,360,c:rgb("#21644b"))
+          arc((33.5,19),17.5,0,360)
+          edge(o,p,dashed:true)
+          dot(o)
+          dot(p)
+          for s in (-1,1) {
+            let t=(16+45/7,19+s*15*calc.sqrt(40)/7)
+            dot(t)
+            edge(o,t)
+            edge(p,t)
+            mark((t.first() - 2,t.last()+s*4),if s < 0 {[T]} else {[U]})
+          }
+          mark((12,19),[O])
+          mark((55,19),[P])
+        })
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[Subtract the smaller sector from the larger. The area is $pi(30^2-8^2)/3=(836 pi)/3$ square centimetres. Add both arcs and two straight edges to get $2 pi(30+8)/3+2(30-8)= (76 pi)/3+44$ cm. The full blade cleared $300 pi$ square centimetres, so the uncleared inner sector accounts for $(64 pi)/3$ square centimetres.]
+    ]
   ]
 ]

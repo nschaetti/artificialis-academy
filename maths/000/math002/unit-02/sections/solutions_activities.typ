@@ -181,5 +181,65 @@
     #block(breakable: false)[
       #solution([3.16])[The target is $34 times 1.05=35.7$ m. Dividing by 2.4 gives 14.875, so buy 15 lengths, totalling 36 m. Restrictions on joint positions or unusable short offcuts could require additional lengths.]
     ]
+
+    #block(breakable: false)[
+      #solution([4.1])[The opposite endpoint of the diameter through P is 8 cm away. If the chord misses O, triangle POQ gives $P Q<P O+O Q=8$ cm. Only the diameter reaches 8 cm.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[Parallel chords have the same perpendicular bisector because both bisectors pass through O in the same direction. A non-parallel chord supplies a second line. Pencil thickness, an imperfect outline or a changing compass opening may cause a small discrepancy.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[Each arc is a semicircle. Each region on one side of the diameter is half the disc, whether described as a sector or a segment. A, O and B are collinear, so the triangle collapses and has zero area.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[AB is still a chord. The complete straight line through A and B has two intersections and is a secant. The classification depends on the entire line, even when only a short piece is drawn.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[Each turn covers $11/5=2.2$ m. The diameter is exactly $2.2/pi$ m, approximately 0.7003 m, or 70 cm to the nearest centimetre. The circumference 2.2 m is exact under the assumptions.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[The perimeter is about $12 times 5.18=62.16$ cm. Dividing by 20 gives 3.108, below $pi$. Every straight chord is shorter than the arc it replaces. A rounded measurement alone would not prove the inequality.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.7])[Doubling the diameter doubles the circumference to $120 pi$ cm. The new radius is 60 cm, giving $3600 pi$ square centimetres, four times the original area.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[Dividing by $pi$ gives $r^2=81$, so $r=9$ cm and $C=18 pi$ cm. The border adds $pi(10^2-9^2)=19 pi$ square centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[The fraction is $75/360=5/24$. The minor arc has length $5 pi$ cm. The major sector covers $(19/24) times 144 pi=114 pi$ square centimetres. The minor sector covers $30 pi$, bringing the total to $144 pi$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[The sector covers $25 pi$ square centimetres. The right triangle has area $10 times 10/2=50$ square centimetres. Removing it leaves a segment of area $25 pi-50$ square centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[The semicircle gives $7 pi$ cm, hence $pi$ radians. The quarter circle gives $10 pi$ cm, hence $pi/2$ radians. The radius cancels in both ratios.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[Both right triangles have hypotenuse OP, and $O U=O T$ because both are radii. Thus $P U^2=O P^2-O U^2=O P^2-O T^2=P T^2$. Lengths are positive, so they are equal.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.13])[The intercepted arc has central angle $224 degree$. The smaller central angle is $360 degree-224 degree=136 degree$. P lies on the minor arc because the intercepted arc is the major one.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.14])[On the same side both angles are $43 degree$. The intercepted arc has central angle $86 degree$. From the other side the angle is $(360 degree-86 degree)/2=137 degree$. A diameter would give $90 degree$ on either side.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.15])[Two opposite angles of $70 degree$ sum to only $140 degree$. Equal supplementary angles must both be right angles, so a cyclic parallelogram must be a rectangle. Draw a circle with one diagonal as diameter. Each remaining corner forms a right angle with the endpoints and lies on the circle. Equivalently, the equal diagonals bisect each other, so their intersection is equally far from all four corners.]
+    ]
   ]
 ]
