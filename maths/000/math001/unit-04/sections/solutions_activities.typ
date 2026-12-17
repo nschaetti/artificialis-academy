@@ -450,4 +450,114 @@
       #solution([5.24])[Solving $t^2-6t+8=0$ gives two and four seconds. Both give forty metres and lie between launch and landing at six seconds.]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([6.1])[Require $m<=2$ and charge extra if $m>1.5$. Both limits pass, but only $2$ kg incurs the fee.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[We have $-1.2 < -0.8 < 0.2$. Both $-0.8$ and $0.2$ are greater than $-1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[Only $-1$ works. We get $5>2$ (true), $4>4$ (false at equality) and $3>6$ (false).]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[Examples are $2.1,2.5,3$. The only integer is three. For any solution $x$, the midpoint $(2+x)/2$ is a smaller solution, so there is no smallest real one.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[The interval is $(9.8,10.2]$. Join an open circle at $9.8$ to a filled one at $10.2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[At least $-3$ means $x>=-3$, with least value $-3$. For $x> -3$ there is no least value.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.7])[The first is ${-1}$ and the second is $emptyset$. Neither contains zero. The empty set has no members at all.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[Mark $0,1,2,3$ separately. A segment would include fractional counts.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[We obtain $0<b-a$. Since $3.60-3.58=0.02>0$, we have $3.58<3.60$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[We get $-2< -1/2$, then $-12< -3$. The gaps are $6$, $1.5$ and $9$ in turn.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[Division gives $2> -1$. Subtracting two gives $-6<0$. Subtraction moves both points in the same direction.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[At $-2$ the original says $4<=-8$, which is false, while $-2<=4$ is true. Zero satisfies the original, but division by zero is undefined. Both the sign and the zero case matter.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.13])[The sets are $x>=-3$ and $x<=-2$. At the limits we get $2>=2$ and $10>=10$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.14])[From $52-5n>12$ we get $n<8$. Seven cycles leave $17$ litres. Eight leave exactly twelve and become permissible under the second rule.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.15])[We need $9+0.15p<=6+0.20p$, giving $3<=0.05p$ and $p>=60$. At sixty pages both cost CHF 18.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.16])[Multiplying by twelve gives $3(x-2)>2(1-2x)$. Thus $7x>8$, or $x>8/7$. Both fractions equal $-3/14$ at $8/7$, so the boundary is excluded.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.17])[Identical sides give $emptyset$ for strict comparison and $RR$ when equality is allowed.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.18])[The overlap is $[11,14]$, including 14:00.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.19])[$[8,10) union (10,12]$ becomes $[8,12]$ when the gap at 10:00 closes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.20])[Subtract two to get $-6<=-3x<6$. Division gives $2>=x> -2$, or $(-2,2]$. The value two gives $-4$, allowed. Minus two gives eight, excluded.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.21])[Shade left from a filled point at three and right from an open point at $-1$. The intersection is $(-1,3]$. The union covers $RR$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.22])[$abs(x-12)<0.3$ gives $(11.7,12.3)$, excluding $11.7$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.23])[$2abs(x-3)>4$ gives $x<1$ or $x>5$. The boundaries are one and five.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.24])[The first gives $RR$. The second excludes only $-3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.25])[$(3,7) inter (-infinity,6]=(3,6]$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.26])[The factors $(x+3)(x-2)$ vanish at $-3$ and two. At $-4,0,3$ the products are $6,-6,6$. Thus $x in (-infinity,-3) union (2,infinity)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.27])[Shade all of $RR$ except $-2$. Fill that point for the second inequality.]
+    ]
+  ]
 ]

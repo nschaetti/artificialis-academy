@@ -223,4 +223,54 @@
       ]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([6.1])[
+        + Acceptance requires $0<m<=12$. The fee threshold is $m>8$.
+        + The interval is $(8,12]$. Shade from an open circle at eight to a filled circle at twelve.
+        + No. Both $7.9$ and $8.1$ display eight. Only the latter incurs the fee.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[
+        + Shade left from a filled point at two for $A$. For $B$ join open points at $-1$ and five. Its integers are $0,1,2,3,4$.
+        + The overlap is $(-1,2]$. Together they cover $(-infinity,5)$.
+        + The set is $(-infinity,-1]$. Minus one belongs to $A$ and is excluded from $B$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[
+        + The last step divides by a negative number. Reflection reverses the order.
+        + We get $x>=-2$. The tests give $14<=9$ (false), $11<=11$ (true) and $5<=15$ (true).
+        + Add $3x$ and subtract fifteen to obtain $-10<=5x$. Thus $-2<=x$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[
+        + From $56+7.50n<=200$ we get $n<=19.2$. Nineteen cost CHF 198.50 and twenty cost CHF 206.
+        + Intersect with $n>=16$ and keep integers. The counts are $16,17,18,19$.
+        + CHF 144 buys four packs, enough for sixteen. A fifth pack costs more than the remaining CHF 24. Only sixteen is feasible.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[
+        + Multiply by two and subtract five to get $-9< -3x<=9$. Divide by $-3$ to get $3>x>=-3$, or $[-3,3)$.
+        + The rejected set is $(-infinity,-3) union [3,infinity)$.
+        + The distance condition gives $[-1,3]$. Intersecting gives $[-1,3)$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[
+        + We need $x^2-14x+40<=0$, or $(x-4)(x-10)<=0$. The signs are positive, negative, positive across the three regions. Both zeros qualify, giving $[4,10]$.
+        + The area is $49-(x-7)^2$. Thus $(x-7)^2<=9$, or $abs(x-7)<=3$.
+        + The set is $(0,4) union (10,14)$. Zero and fourteen give zero area. Four and ten give exactly forty.
+      ]
+    ]
+  ]
 ]
