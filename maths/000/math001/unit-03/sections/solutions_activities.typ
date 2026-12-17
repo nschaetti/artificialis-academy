@@ -115,5 +115,88 @@
     #block(breakable: false)[
     #solution([2.18])[Take $a=0,b=2,c=5$. Both products are zero although $2 != 5$. If $a != 0$, multiply both sides by $1/a$. Regrouping gives $1b=1c$, hence $b=c$.]
   ]
+
+  ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+    #solution([3.1])[Each group of $98$ falls two short of $100$. Thus $6(100-2)=600-12=588$. Similarly $6(100+2)=600+12=612$. Both changes have size twelve.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.2])[By rows the count is $h(3+w+1)$. By regions it is $3h+h w+h$. For the given dimensions both give $4 times 11=44$ tiles.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.3])[We obtain $k u-k v$. The product is $(-2)(-4)=8$. The expansion gives $-12-(-20)=8$. Two negative factors give a positive product.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.4])[The results are $10t+15$ and $12t-15$. At zero these give $15$ and $-15$. Every multiple of $t$ vanishes there, so this check cannot detect a wrong coefficient of $t$.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.5])[We get $-10+6s$ and $-10-6s$. At $-1$ the results are $-16$ and $-4$. The factor $-2$ turns $-3$ into $6$ and $3$ into $-6$.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.6])[At five the original gives $30-3=27$, while the proposed form gives $13$. The multiplier $-1$ also acts on $-7$. We need $30-2x+7=37-2x$.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.7])[The products are $-6m$, $3n$ and $12$. Thus $7-6m+3n+12=19-6m+3n$. At the stated inputs the bracket is zero, and the expansion gives $19-6-6=7$.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.8])[The product is $8a^4 b^3$. In the sum $-4a b^2-2a^3 b$ the terms are unlike. Only multiplication joins the lists of repeated factors.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.9])[The expansion is $-6y^3-8y^2+10y$. At $-1$ it gives $6-8-10=-12$, equal to $2(3-4-5)$. Each product contains $y$.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.10])[The top row gives $t^2$ and $2t$, the lower row $6t$ and $12$. The sum is $t^2+8t+12$. At three, $9+6+18+12=45$, agreeing with $5 times 9$.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.11])[The rows are $2x^3,-x^2,-5x$ and $6x^2,-3x,-15$. Together they give $2x^3+5x^2-8x-15$. At $-3$ this is $-54+45+24-15=0$. Two trinomials require nine cells.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.12])[Each strip has area $12 times 3=36$ square centimetres. The corner adds nine. The increase is $36+36+9=81$ square centimetres, agreeing with $225-144$.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.13])[The expansion is $4p^2+20p q+25q^2$. At $(1,0)$ both give four. At $(1,1)$ the values are $49$ and $29$. They agree precisely when $p=0$ or $q=0$.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.14])[The result is $16x^2-24x+9$, giving one at $x=1$. Also $49^2=2500-100+1=2401$. Subtracting the last square instead of adding it loses twice its area.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.15])[We get $60^2-2^2=3596$. The algebraic product gives $25u^2-4v^2$ since $10u v$ and $-10u v$ sum to zero.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.16])[At zero both give four. At one the results are nine and one. Subtracting the expansions gives $(z^2+4z+4)-(z^2-4z+4)=8z$, which vanishes only at zero.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.17])[We get $8a-4-3a-6=5a-10$. At two the original gives $12-12=0$ and the expansion gives $10-10=0$. The constant $-10$ is visible in the expanded form.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.18])[The square terms cancel, leaving at most a first power. We obtain $(y^2-2y+1)-(y^2-3y-4)=y+5$. At $-1$ the original gives $4-0=4$, matching the result.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.19])[The product vanishes at zero and $-8$. The expanded form shows the coefficient eight. Since $(x+4)^2=x^2+8x+16$, subtracting sixteen gives the third form $(x+4)^2-16$.]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.20])[At zero and one both forms give one. At $-1$ the square gives nine and the proposed form gives five. The first square is $(2x)^2=4x^2$ and the two cross products sum to $-4x$. The result is $4x^2-4x+1$.]
+  ]
   ]
 ]

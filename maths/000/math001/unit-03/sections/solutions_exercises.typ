@@ -76,5 +76,45 @@
       + The term $4$ lacks the factor $x$. Divide each term by $4x$ to get $(8x)/(4x)+4/(4x)=2+1/x$, still with $x != 0$.
     ]
   ]
+
+    #block(breakable: false)[
+    #solution([3.1])[
+      + Count $22$ visitors per row, or subtract two staff seats per row from the total. This gives $r(24-2)=24r-2r=22r$.
+      + Twenty rows would hold $440$ visitors. Subtract one row to get $440-22=418$.
+      + It reserves just two seats in the whole theatre. For positive whole $r$ this agrees with reserving two per row only when $r=1$.
+    ]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.2])[
+      + The products are $-6x$, $8$ and $-2y$. Adding twelve gives $20-6x-2y$.
+      + The product $(-2)(-4)$ gives $8$, and $(-2)y$ gives $-2y$. Both signs were reversed.
+      + At $y=4$, both give $12-6x$. The difference $16-4y$ is independent of $x$.
+    ]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.3])[
+      + The row for $2x$ is $2x^3,4x^2,-8x$. The row for $-3$ is $-3x^2,-6x,12$.
+      + We obtain $2x^3+x^2-14x+12$. There are two contributions each to the square and first power.
+      + The first factor vanishes. The sum gives $27/4+9/4-21+12=9-9=0$.
+    ]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.4])[
+      + The areas in square centimetres are $a^2+6a+9$ and $a^2-6a+9$. Subtraction gives $12a$.
+      + The product is $a^2-9$. The rectangle has nine square centimetres less area than the original square.
+      + The difference is $23^2-17^2=529-289=240$. The rectangle has area $23 times 17=391$, compared with $400$ square centimetres.
+    ]
+  ]
+
+    #block(breakable: false)[
+    #solution([3.5])[
+      + At two the quotes are $16+12=28$ and $25+3=28$. At ten both give CHF 172.
+      + Both simplify to $n^2+6n+12$ since the square contributes $9$ to the constant term and $9+3=12$. Neither charges less.
+      + Expansion gives $n^2+6n+8+5=n^2+6n+13$. The third supplier always charges one franc more.
+    ]
+  ]
   ]
 ]
