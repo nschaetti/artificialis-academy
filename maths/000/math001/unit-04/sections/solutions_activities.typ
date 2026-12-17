@@ -352,4 +352,102 @@
       #solution([4.22])[The standard bill is CHF 15.20. The difference matches the surcharge, but a different extra charge of the same amount would also fit.]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([5.1])[We get $3x^2-12=0$, so $b=0$. Division gives $x^2-4=0$. The coefficients change from $(3,0,-12)$ to $(1,0,-4)$ with the same solutions.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[The first reduces to $x=5$. The second becomes $x^2-x+5=0$ and is quadratic.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[$P(7)=49-70+21=0$, so seven works. $P(2)=4-20+21=5$ indicates a shortfall of five square metres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[The first gives $x=4$ or $x=-2$, the second $x=1$, and the third has no real solution. Each old solution increases by one.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[The factors are $(x-3)(x-6)$, giving three and six. Both $9-27+18$ and $36-54+18$ equal zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[We get $x^2-x-12=(x-4)(x+3)=0$. At four the product is $2(5)$ and at $-3$ it is $(-5)(-2)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.7])[$t(2t+5)=0$ gives $0$ and $-5/2$. Division keeps only $-5/2$. At zero both terms vanish. At $-5/2$ they are $25/2$ and $-25/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[$(3x-2)(2x+1)$ gives $2/3$ and $-1/2$. The square $(3x+2)^2$ has the repeated zero $-2/3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[The minus outside gives $-7$. The principal root gives $7$. Both solve the equation since both square to $49$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[$(3x-1)^2=16$ gives $3x-1=plus.minus 4$. The answers $5/3$ and $-1$ give $4$ and $-4$ inside the square.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[The roots are $-1 plus.minus 3sqrt(2)$. Their midpoint is $-1$ and the distance is $6sqrt(2)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[For example, $k=1$ requires a negative square. At $k=3$ only $-4$ works. At $k=5$ the square is one, giving $-5$ and $-3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.13])[Half of eight is four. Thus $(x+4)^2-16+7=(x+4)^2-9$. Its minimum is $-9$ at $x=-4$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.14])[The squared distances from five are $1,0,5$ respectively. The widths are four and six, five alone, and $5 plus.minus sqrt(5)$ metres. The last pair is furthest apart.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.15])[The missing constant is $(3/2)^2=9/4$. Adding it gives $(x+3/2)^2=13/4$, so $x=(-3 plus.minus sqrt(13))/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.16])[Divide by three and add four after moving the constant. Then $(x-2)^2=4/3$ and $x=2 plus.minus (2sqrt(3))/3$. The polynomial is $3(x-2)^2-4$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.17])[$Delta=25+24=49$. The values $(-5 plus.minus 7)/(-4)$ are $-1/2$ and $3$. The plus sign gives the smaller result because the denominator is negative.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.18])[$Delta=16-8k$ vanishes at $k=2$, giving $x=-1$. At $k=1$ there are two distinct real roots. At $k=3$ there are none.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.19])[$Delta=28$, so $x=(-1 plus.minus sqrt(7))/2$. Both give $(2x+1)^2=7$. Expanding and subtracting seven gives twice the original polynomial equal to zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.20])[Square roots give $plus.minus 7$. A perfect square $(x+5)^2$ gives the repeated root $-5$. The formula gives $(1 plus.minus sqrt(17))/8$ for the last equation.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.21])[The height satisfies $(h+8)(h-5)=0$. The root $-8$ would give width $-5$. The screen is five metres high and eight metres wide.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.22])[A larger lawn needs a narrower path. We get $w^2-10w+9=0$, giving one or nine metres. Nine exceeds the four-metre limit. One leaves a lawn of ten by six metres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.23])[From $20-5(t-2)^2=10$ we obtain $t=2 plus.minus sqrt(2)$ seconds. Between these times the ball is higher than ten metres, for $2sqrt(2)$ seconds.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.24])[Solving $t^2-6t+8=0$ gives two and four seconds. Both give forty metres and lie between launch and landing at six seconds.]
+    ]
+  ]
 ]

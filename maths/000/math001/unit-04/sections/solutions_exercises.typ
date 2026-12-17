@@ -173,4 +173,54 @@
       ]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([5.1])[
+        + Expanding gives $x^2-3x-4=2x+2$. Thus $x^2-5x-6=0$ with coefficients $1,-5,-6$.
+        + Division gives $x-4=2$, hence $x=6$, but requires $x!=-1$.
+        + We get $(x+1)(x-6)=0$. At $-1$ both sides vanish. At six both sides equal fourteen.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[
+        + The middle terms $9x-2x$ combine to give $7x$. The other terms are $6x^2$ and $-3$.
+        + Setting the factors equal to zero gives $1/3$ and $-3/2$.
+        + Now $6x^2+7x=0$, so $x(6x+7)=0$. We obtain zero and $-7/6$. We are finding where the polynomial takes a different value.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[
+        + We need $(t-5)^2=2$. Both $5 plus.minus sqrt(2)$ lie in the permitted range.
+        + The subtracted square term is non-negative and vanishes at $t=5$, giving a maximum of twelve.
+        + The distance from five must be positive and at most five. Thus $-63<=k<12$. At $-63$ the times are zero and ten. At twelve only five works.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[
+        + We have $x^2-5x=-1/2$. Adding $25/4$ gives $(x-5/2)^2=23/4$.
+        + The roots are $(5 plus.minus sqrt(23))/2$. Their midpoint is $5/2$.
+        + $Delta=100-8=92$. The formula gives $(10 plus.minus 2sqrt(23))/4$, the same pair.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[
+        + $Delta=6^2-4(3)c=36-12c$.
+        + Setting $Delta=0$ gives $c=3$. The equation is $3(x+1)^2=0$, with repeated root $-1$.
+        + At $-1$ the roots are $(-6 plus.minus sqrt(48))/6=-1 plus.minus (2sqrt(3))/3$. At four the discriminant is $-12$, so there are no real roots.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[
+        + We get $h=25-5(t-2)^2$, with maximum height $25$ metres at two seconds.
+        + $(t-2)^2=1$ gives one second on ascent and three seconds on descent.
+        + Setting $h=0$ gives $t=2 plus.minus sqrt(5)$. Landing occurs at about $4.24$ seconds. The negative root lies before launch, outside the model.
+      ]
+    ]
+  ]
 ]
