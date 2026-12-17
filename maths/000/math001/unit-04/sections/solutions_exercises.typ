@@ -273,4 +273,54 @@
       ]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([7.1])[
+        + Each centimetre represents two metres. The bed is six metres by four metres, with area $24$ m². Both lengths scale by $200$, so an area in square centimetres scales by $200^2$.
+        + The nominal requirement is $24/1.5=16$ bags. Allowing an extra tenth gives $17.6$ bags. Order eighteen.
+        + Pooling requires $5(17.6)=88$ bags. Separate rounding gives $90$. If contents can be shared, the saving is two bags, or CHF 17.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[
+        + Let $s+r=120$ and $15s+9r=1530$. Subtract nine times the count equation to get $6s=450$. There are $75$ standard and $45$ reduced tickets. They total $120$ and bring in $1125+405=1530$ francs.
+        + After the percentage charge the organiser keeps $0.88(1530)=1346.40$ francs. Subtract rent to leave CHF 696.40.
+        + With $s$ standard tickets the balance is $0.88(1080+6s)-650$. Require $5.28s>=399.60$, so $s>=75.68$ approximately. At $75$ the balance is CHF 696.40. At $76$ it is CHF 701.68. Thus $76$ is the minimum.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[
+        + Seven days contain $7(24)(60)(60)=604800$ seconds. The readings occur from zero through $604785$ seconds. There are $40320$ readings using $40320(2400)=9.6768 times 10^7$ bytes.
+        + Usable space is $1.08 times 10^8$ bytes, enough for $45000$ readings. A day uses $5760$ readings. Seven days fit but eight require $46080$. The maximum is seven.
+        + At thirty seconds there are $2880$ readings per day. Fifteen days need $43200$ readings and sixteen need $46080$. The new maximum is fifteen, exceeding twice seven because partial days were discarded.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[
+        + The outside length is $14-x$. Inside, both dimensions lose two metres. Thus $A=(x-2)(12-x)=-x^2+14x-24$, with $2<x<12$.
+        + We need $x^2-14x+45<=0$, or $(x-5)(x-9)<=0$. Thus $5<=x<=9$. At either end the inside dimensions are three and seven metres.
+        + Completing the square gives $A=25-(x-7)^2$. Its maximum is $25$ m² at $x=7$. No rectangle under these conditions can give $26$ m².
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[
+        + The rates are two and $1.5$ boxes per minute. Even together from the start they would need $240/3.5=480/7$ minutes, about $68.6$ minutes.
+        + A completes thirty boxes alone. The remaining $210$ need $210/3.5=60$ minutes together. They finish at 10:15. A completes $2(75)=150$ and B completes $1.5(60)=90$.
+        + By 10:15 A still completes $150$, but B works only fifty minutes and finishes $75$. Fifteen boxes remain, so the deadline is missed.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[
+        + The exact lower bound is $sqrt(18)=3sqrt(2)$ m, about $4.243$ m. Four metres gives only $16$ m². The first permitted side is $4.25$ m, giving $18.0625$ m².
+        + At $4.25$ m the perimeter is $17$ m, so nine strips cost CHF 81. Soil costs $6(18.0625)=108.375$ francs. Rounding the total to the nearest cent gives about CHF 189.38. Proceed at $4.25$ m. At $4.5$ m nine strips and soil cost CHF 202.50, over budget.
+        + Each side requires three strips, so twelve cost CHF 108. Even the smallest acceptable bed now costs about CHF 216.38. Increasing the side cannot reduce either cost. No permitted bed fits the budget.
+      ]
+    ]
+  ]
 ]

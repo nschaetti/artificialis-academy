@@ -560,4 +560,110 @@
       #solution([6.27])[Shade all of $RR$ except $-2$. Fill that point for the second inequality.]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([7.1])[At $4.5$ m only B fits. At $5$ m both fit and A gives the larger area.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[The length is $5.5$ m and the area $24.75$ m². Reversing the dimensions adds one metre of pipe.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[The requirement is $5.2$ m. Ten pieces give only five metres. Buy eleven pieces, or $5.5$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[We need $5y>=21$ and $10+2y<=20$, giving $4.2<=y<=5$. At $4.5$ m the perimeter is $19$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[$43=8 times 5+3$. Eight groups are full and three badges remain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[Coverage falls to $4(0.8)=3.2$ m². Since $30/3.2=9.375$, order ten batches.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.7])[$n=74/3$ is not an integer. Ask about extra charges or a transcription error before accepting the bill.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[The extra CHF 30 gives ten adults and ten students. Equal prices would make revenue depend only on the total count.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[$(w+7)(w-4)=0$ gives positive width four. Seven minus four is three and $4 times 7=28$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[The only multiple of five in $[18,24]$ is twenty. The bill is CHF 74, leaving CHF 12.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[The square covers $25$ m². It needs $25 times 5=125$ litres, or $0.125$ m³.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[We need $120/0.75=160$ litres. The lawn receives $120$ and $40$ are lost.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.13])[Pumping takes exactly thirty minutes. The tank would retain only fifteen litres, five short of the reserve.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.14])[$125/4.8$ is about $26.04$ minutes. At $26$ minutes only $124.8$ litres arrive. At $27$ the draw is $162$ litres, leaving $38$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.15])[At six litres per minute the pump can draw at most $180$ litres in the slot. The claim of $1500$ litres also exceeds the initial $200$ litres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.16])[The depth is $26(6)(0.8)/25=4.992$ mm. Rounding down misses the minimum, even though the shortfall is small.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.17])[The equation becomes $0=0$ and determines no unique draw. Choose zero to conserve water.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.18])[Delivery is $180(0.65)=117$ litres, three short. At five litres per square metre this covers $23.4$ m².]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.19])[Available draw $D=180$ L, delivered volume $V=144$ L and maximum area $A=28.8$ m² at $5$ mm.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.20])[One collector measures one location. Put collectors near edges and in the centre, then compare depths over the same run.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.21])[“From $200$ litres, run the pump for $27$ minutes. Expect $38$ litres to remain and protect the $20$ litre reserve.”]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.22])[“Choose B. Four metres is the shortest permitted crossing. Its $24$ m² meet the target, though the square would add one square metre.”]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.23])[The square needs $125$ litres, so $e>=125/180=25/36$, about $69.44%$. At $68%$ it falls short by $2.6$ litres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.24])[$4.28(5.72)=24.4816$ m². This exceeds $24.48$ m², even though both round to the same hundredth.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.25])[The rate is $4.32$ L/min. In $27$ minutes delivery is $116.64$ L. In $28$ it is $120.96$ L. The reserve is $200-168=32$ L.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.26])[The available $126$ L allow the square. At $4.2$ L/min, $29$ minutes give $121.8$ L and thirty give $126$ L. Choose five metres and thirty minutes.]
+    ]
+  ]
 ]
