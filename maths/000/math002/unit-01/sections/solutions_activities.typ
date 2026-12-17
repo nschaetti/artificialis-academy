@@ -301,5 +301,61 @@
     #block(breakable: false)[
       #solution([5.13])[The point passes centre height twice. Height increases strictly on the first half-turn and decreases strictly on the second. Restricting to the first half gives $1/4$ of a turn at centre height. Restricting to the second gives $3/4$.]
     ]
+
+    #block(breakable: false)[
+      #solution([6.1])[The empty-seat count is zero at 2 and 5. Each row has one value, so this is a function. Both 1 and 3 give 3, so the function is not one-to-one and has no inverse on its full range.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[Plot $(0,1),(1,-1),(2,1),(3,-1),(4,1)$. There are two heights but infinitely many terms. A joining line would suggest $u_(1/2)=0$, although $1/2$ is outside the domain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[$p_0=50$ and $p_(n+1)=p_n-6$ for $0<=n<8$. Directly, $p_n=50-6n$ for $0<=n<=8$. Eight stops leave 2 programmes. A ninth complete stop would require 4 more.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[The next six terms are $3,-2,-5,-3,2,5$. Terms 7 and 8 reproduce the starting pair in the same order. Each new term depends only on that pair, so the block of six repeats.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[The side at step $n$ is $n$, giving $n^2$ and then 16. The increases were 3 and 5. Repeating them gives $9+3=12$, then 17. The square construction rules out this second continuation.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[Starting at 0 gives $a_n=83-7n$, with $d=-7$. Nine groups leave 20. Ten leave 13 and eleven leave 6. The first count below 10 occurs after 11 groups.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.7])[Five steps give a rise of 15, so $d=3$. Then $b_1=7-6=1$ and $b_(20)=1+19 times 3=58$. Without the arithmetic assumption the other terms could change independently.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[Multiplying by $3/4$ gives 48, 36 and 27. The fourth echo is $27 times 3/4=20.25$, the first below 25. A fall of 75% leaves 25%, giving $64(1/4)^n$ instead.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The terms are $24,-12,6,-3,1.5$. The positive odd terms decrease and the negative even terms increase. Two multiplications give $(-1/2)^2=1/4$, preserving the sign.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[We have $3r^2=12$, so $r=2$ or $r=-2$. The second term would be 6 or $-6$. Its sign alone settles the choice.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[The terms are $5+7+9+11=32$. Set $k=j+1$, so $j=k-1$. This gives $sum_(k=1)^4 (3+2k)=32$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[Rows 8 to 12 contain $28,30,32,34,36$ seats. The pairs total $28+36=30+34=64$ and the middle adds 32, giving 160. Rows 1 to 7 seat $7(14+26)/2=140$, leaving $300-140=160$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.13])[Directly, $8-4+2-1+1/2=11/2$. The formula gives $8(1+1/32)/(1+1/2)=11/2$. With ratio 1 there are five copies of 8, giving 40.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.14])[Subtract successive totals starting at zero to get $14,16,18,20$. The next row adds 22, so the display reads $68+22=90$.]
+    ]
   ]
 ]

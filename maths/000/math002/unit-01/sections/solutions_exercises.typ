@@ -179,5 +179,47 @@
         })
       ]
     ]
+
+    #block(breakable: false)[
+      #solution([6.1])[Plot $(0,6),(1,4),(2,2),(3,0),(4,-2)$. The third term is $a_2=2$. The equation gives $n=2.5$, which is not an index. No plotted point has height 1.
+
+        #import "section02/graph.typ": graph
+        #graph((0,4,1),(-2,6,2),[$n$],[$a_n$],width:44mm,height:32mm,(path,dot,label)=>{
+          for n in range(5) { dot(n,6-2*n) }
+        })
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[The terms are $1,3,7,15,31$. Adding 1 gives $2,4,8,16,32$. Indeed $v_(n+1)=2u_n+2=2v_n$ and $v_0=2$, so $v_n=2^(n+1)$ and $u_n=2^(n+1)-1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[The difference is $(1-19)/6=-3$, so $a_1=28$ and $a_n=31-3n$. Term 10 is 1 and term 11 is $-2$, the first negative term. Zero would require $n=31/3$, outside the integer domain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[(a) Both, with $d=0$ or $r=1$. (b) Geometric with $r=0$, despite the undefined quotient $0/0$. Differences are $-4,0$. (c) Neither, since differences are 2 and 3 and ratios are 3 and 2. (d) Geometric with $r=-2$. Differences are 9 and $-18$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[The last index solves $11+4k=47$, giving 9. Thus $sum_(k=0)^9 (11+4k)=10(11+47)/2=290$. Five pairs each total 58.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[The first $n$ rows seat $n(36+3(n-1))/2$ people. Eight rows give 228 and nine give 270. Each row adds seats, so nine is the minimum. There are $270-250=20$ free seats.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.7])[The first kept length is 48 cm and $r=1/2$. The sixth is $48/2^5=1.5$ cm. The sum is $48(1-1/64)/(1-1/2)=94.5$ cm. The remaining length is $96/2^6=1.5$ cm, checking the total.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[The daily counts are $10,12,14,16,18,20$ and $2,4,8,16,32,64$. B first wins a day on day 5. Through day 4 B never wins a day. After day 5 the totals are 70 and 62. After day 6 they are 90 and 126, so B first leads overall on day 6.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The new count is $n^2-(n-1)^2=2n-1$. These are the odd numbers starting at 1, with $d=2$. Their sum is $n(1+2n-1)/2=n^2$, as required.]
+    ]
   ]
 ]
