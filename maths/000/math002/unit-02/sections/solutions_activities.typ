@@ -369,5 +369,69 @@
     #block(breakable: false)[
       #solution([6.17])[The first image is $(2-x,y)$. The next is $(8-(2-x),y)=(x+6,y)$. This is a translation six units right with no fixed point. Reversing the order gives $(x-6,y)$, the inverse translation.]
     ]
+
+    #block(breakable: false)[
+      #solution([7.1])[D is 3 units back, so $D=(0,3,0)$. E is directly above O, so $E=(0,0,12)$. The hook is at $(4,3,6)$. Its plan position coincides with B and P.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[The plane is $z=0$. The floor also requires $0<=x<=4$ and $0<=y<=3$. The point lies in the plane but outside the floor. On OA we always have $y=0$, whereas on BP we have $y=3$. The lines never meet and have different directions. Such lines are called skew.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[A cuboid has 6 faces, 12 edges and 8 vertices. A pentagonal prism has 7, 15 and 10. In general the two ends and $n$ sides give $n+2$ faces. The two rims and $n$ joining edges give $3n$ edges, and the ends supply $2n$ vertices.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[Join the centre to a point on the rim of the cut. The resulting right triangle has hypotenuse 5 and vertical leg 3, so the horizontal radius is $sqrt(25-9)=4$ cm. Reflection in the central horizontal plane gives the same radius below.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[The third side is $sqrt(3^2+4^2)=5$ cm. Draw adjacent rectangles of widths 3, 4 and 5 with common length 8. Attach one triangle to each opposite 4 cm end of the middle panel. The area is $2(3 times 4/2)+8(3+4+5)=108$ square centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[The metal area is $80 pi+2 pi times 4^2=112 pi$ square centimetres. The extra strip of paper covers an area of $1 times 10=10$ square centimetres twice.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.7])[The slant height is $sqrt(4^2+3^2)=5$ cm. The total is $36+4 times 6 times 5/2=96$ square centimetres. The lateral edge is the hypotenuse of a right triangle with legs 5 and 3, so it exceeds 5 cm.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[Use radius 5 cm. Then $s=sqrt(25+144)=13$ cm. The curved area is $65 pi$ square centimetres. Adding the base gives $90 pi$ square centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[Half the curved area is $72 pi$ square centimetres. Add a disc of area $36 pi$ to get $108 pi$ square centimetres per piece. The two new discs increase the combined area by $72 pi$ square centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[The base area is $100 pi$ square centimetres. The water occupies $800 pi$ cubic centimetres or $0.8 pi approx 2.51$ litres. The extra depth is $1000/(100 pi)=10/pi approx 3.18$ cm, assuming sufficient room.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[Rearrange $V=B h/3$ to get $h=3V/B=1080/72=15$ cm. The prism occupies $72 times 15=1080$ cubic centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[The submerged ball displaces $4 pi times 3^3/3=36 pi$ cubic centimetres of water. The vessel has cross-sectional area $36 pi$ square centimetres, giving a rise of 1 cm.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.13])[The available height is 10 dm. The greatest length is $sqrt(4^2+3^2+10^2)=sqrt(125) approx 11.18$ dm, so even a diagonal placement cannot accommodate 12 dm.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.14])[The horizontal squared distance is $36+9=45$. Hence $(z+3)^2=81-45=36$. Both $z+3=6$ and $z+3=-6$ work, giving $z=3$ or $z=-9$. Only the first is above water.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.15])[The base remains 12 square decimetres and the height becomes 24 dm. The volume is $12 times 24=288$ cubic decimetres. The area is $24+14 times 24=360$ square decimetres. The width and depth are unchanged, so there is no common scale factor.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.16])[The length factor is $root(3,2) approx 1.260$. The area factor is $root(3,4) approx 1.587$. About 58.7% more material is needed, so the allowance is too small.]
+    ]
   ]
 ]

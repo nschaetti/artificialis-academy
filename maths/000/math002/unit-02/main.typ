@@ -76,6 +76,7 @@
 #include "sections/section04/main.typ"
 #include "sections/section05/main.typ"
 #include "sections/section06/main.typ"
+#include "sections/section07/main.typ"
 
 #include "sections/solutions_activities.typ"
 #include "sections/solutions_exercises.typ"

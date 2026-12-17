@@ -298,5 +298,45 @@
     #block(breakable: false)[
       #solution([6.10])[The lengths agree with doubling the original. However, the single reflection in Exercise 6.9 made the order clockwise. Positive scaling, translations and rotations all preserve that order. A further reflection, for instance in the vertical axis, restores anticlockwise order while preserving the lengths.]
     ]
+
+    #block(breakable: false)[
+      #solution([7.1])[Fix $y=5$ and combine the two extreme values of each remaining coordinate. The corners are $(-2,5,0)$, $(4,5,0)$, $(4,5,3)$ and $(-2,5,3)$. The common edge consists of $(-2,5,z)$ with $0<=z<=3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[With $n$ base edges the prism has $3n=18$, so it is hexagonal with 8 faces and 12 vertices. A pyramid has $2n$ edges, so a nine-sided base gives 18 edges as well.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[From $15 pi r^2=375 pi$ we get $r=5$ cm. The net contains two discs of radius 5 cm and a rectangle $10 pi$ cm by 15 cm. Their area is $50 pi+150 pi=200 pi$ square centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[The half-side is 6 cm. The height is $sqrt(10^2-6^2)=8$ cm. The area is $144+4 times 12 times 10/2=384$ square centimetres. The volume is $144 times 8/3=384$ cubic centimetres. The numerical agreement does not make the quantities interchangeable.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[The common disc is internal. The cylinder wall, bottom and curved cap contribute $42 pi+9 pi+18 pi=69 pi$ square centimetres. The volumes add to $63 pi+18 pi=81 pi$ cubic centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[The small cone has scale factor $6/18=1/3$ and volume fraction $1/27$. The original volume is $pi times 36 times 18/3=216 pi$ cubic centimetres. Subtract $8 pi$ to leave $208 pi$ cubic centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.7])[The displacement is $(4,-4,7)$ m and the distance is $sqrt(16+16+49)=9$ m. The broken route measures $7+sqrt(32)$ m, an excess of $4 sqrt(2)-2 approx 3.66$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[Set $O P=17$ dm. Then $h^2=17^2-6^2-8^2=189$, so $h=3 sqrt(21) approx 13.75$ dm. The volume is $48h=144 sqrt(21) approx 659.9$ litres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[The closed area is $2 times 48+28h=96+84 sqrt(21)$ square decimetres. Divide by 100 to get about $4.809$ square metres. With waste, $1.10(96+84 sqrt(21))/100 approx 5.29$ square metres, so 5 is insufficient.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[The linear factor is $sqrt(0.64)=0.8$. The volume fraction is $0.8^3=0.512$, or 51.2%. Its longest diagonal measures $0.8 times 17=13.6$ dm. No two points of the case are farther apart, so the pole cannot fit.]
+    ]
   ]
 ]
