@@ -85,5 +85,45 @@
     #block(breakable: false)[
       #solution([2.10])[The midpoint remains 4 cm from either end. Both triangles have the same unique base of length 8 cm, but the equal sides change from 5 to 6 cm. No common scale factor works. The new distance is $2 sqrt(6^2-4^2)=4 sqrt(5)$ cm. At radius 4 cm the circles just touch at M, so there are no longer two distinct crossings.]
     ]
+
+    #block(breakable: false)[
+      #solution([3.1])[The diagonals from A are AC, AD and AE. Counting three at each of six vertices counts each twice, giving $6 times 3/2=9$. The three from A alone divide the hexagon into four triangles. The complete set includes diagonals crossing those cuts.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[(a) Yes. Four equal sides give two pairs of equal adjacent sides. (b) No. A trapezium with exactly one parallel pair fails the second parallel condition. (c) Yes. The four equal angles share $360 degree$, making each a right angle, and the four sides are equal.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[The known sum is $515 degree$, leaving $720 degree-515 degree=205 degree$. This reflex corner makes the shape concave. Yes. Cut a regular hexagon along the segment joining the midpoints of two opposite sides. Slide the halves apart perpendicular to the cut and insert a rectangle. Only the two cut sides grow longer. All angles stay at $120 degree$. See the comparison in the summary.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[There are $360/18=20$ sides. Each interior angle measures $162 degree$. The fan has 18 triangles. The two totals are $18 times 180 degree=3240 degree$ and $20 times 162 degree=3240 degree$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[The perimeter is $2(14+10)=48$ cm. The heights are $112/14=8$ cm and $112/10=11.2$ cm. The triangle has the same 14 cm base and 8 cm height, so it covers 56 square centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[The two right triangles have equal hypotenuses and the same height, so their horizontal legs are equal by Pythagoras. Each has length $(16-10)/2=3$ cm. The height is $sqrt(5^2-3^2)=4$ cm. The perimeter is $16+10+5+5=36$ cm and the area is $(16+10) times 4/2=52$ square centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.7])[The side is 13 cm and one half-diagonal is 5 cm. The other half is $sqrt(13^2-5^2)=12$ cm. The full diagonal is 24 cm. The area is $10 times 24/2=120$ square centimetres, so the height is $120/13 approx 9.23$ cm.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[One plan centimetre represents one metre. The rectangle covers $8 times 6=48$ square metres, the triangle $6 times 4/2=12$ and the bed $2^2=4$. Paving covers $48+12-4=56$ square metres. Each sloped edge is $sqrt(3^2+4^2)=5$ m. The outside measures $8+5+5+8+6=32$ m. The bed adds 8 m. The join lies inside the paved region.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[The requirement is $56 times 1.07=59.92$ square metres. Dividing by 2.5 gives 23.968, so 24 packs cover 60 square metres, leaving 0.08 square metres. Early rounding happens to work here. A target of 60.1 square metres would round down to 60 and leave a shortage.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[The area factor is $126/56=2.25$, so the length factor is $sqrt(2.25)=1.5$. The total edging is $1.5(32+8)=60$ m. The original 8 m length becomes 12 m. At $1:200$, 1200 cm is drawn as 6 cm.]
+    ]
   ]
 ]

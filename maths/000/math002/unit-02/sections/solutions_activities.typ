@@ -117,5 +117,69 @@
     #block(breakable: false)[
       #solution([2.16])[Doubling both dimensions gives $2 sqrt(25.6) approx 10.119$ m. With only the length doubled, the diagonal is $sqrt(9.6^2+1.6^2)=sqrt(94.72) approx 9.732$ m. The width has not scaled, so the second frame is not similar to the original.]
     ]
+
+    #block(breakable: false)[
+      #solution([3.1])[From A the diagonals are AC and AD. The others are BD, BE and CE, giving five in total. In a triangle each vertex is adjacent to both others, so there are no diagonals.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[The two adjoining sides change length, so regularity is lost immediately. Convexity persists until the vertex reaches the segment joining its neighbours. On that segment it ceases to be a corner. Beyond it, towards the centre, the angle is reflex and the polygon is concave.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[A square belongs to all six families. A 3 cm by 5 cm rectangle has unequal adjacent sides. A rhombus with a $60 degree$ corner lacks four right angles. Each example fails the other definition.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[PQ and RS are both perpendicular to QR, so they are parallel. QR and SP are both perpendicular to PQ and are also parallel. The rectangle is a parallelogram. If all four sides are equal it is a square.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[The four known angles total $400 degree$. Subtract from $3 times 180 degree=540 degree$ to get $140 degree$. For the second polygon $n-2=1260/180=7$, so $n=9$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[The turn is $360 degree/8=45 degree$ and the interior angle is $135 degree$. An interior angle of $130 degree$ requires a $50 degree$ turn, giving $360/50=7.2$. A polygon needs a whole number of sides. Rounding changes the required angle.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.7])[Adjacent lengths must sum to 8 m. The options are 1 by 7, 2 by 6, 3 by 5 and 4 by 4. Their areas are 7, 12, 15 and 16 square metres. The square encloses the most among these options. The perimeter alone does not fix the area.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[The area is $625/10000=0.0625$ square metres. Its side is $sqrt(625)=25$ cm or 0.25 m. Squaring 0.25 gives 0.0625.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[Subtraction gives $5.5 times 3.5-2 times 1.5=16.25$ square metres in either position. At the middle the removed 2 m edge is replaced by a 2 m edge plus two sides of 1.5 m each. The new perimeter is $18+3=21$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[The area is $8 times 4.5=36$ square centimetres. Taking 6 cm as base gives height $36/6=6$ cm. Each height measures the distance between a different pair of parallel lines.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[The sum of the parallel lengths is $2 times 54/6=18$ cm, so the other length is 11 cm. With that side reduced to a point the shape becomes a triangle of area $7 times 6/2=21$ square centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[The area is $10 times 10/2=50$ square centimetres. For side $s$, $2s^2=100$, so $s=sqrt(50)$ cm. Its square is 50. A non-square rectangle has diagonals that are not perpendicular, so one diagonal is not the combined height to the other.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.13])[The perimeter is $8 times 5=40$ cm. The area is approximately $40 times 6.04/2=120.8$ square centimetres because the measured apothem has been rounded.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.14])[The length factor is 0.8, so 80% of the perimeter remains. The area factor is $0.8^2=0.64$, leaving 64% of the area. Multiply the reduced lengths by $1/0.8=1.25$ to restore them.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.15])[The area remains $32-6=26$ square metres. The old outer boundary loses 3 m and the opening contributes only $2+3+2=7$ m. This gives $24-3+7=28$ m. Two formerly exposed 3 m edges disappear when they meet.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.16])[The target is $34 times 1.05=35.7$ m. Dividing by 2.4 gives 14.875, so buy 15 lengths, totalling 36 m. Restrictions on joint positions or unusable short offcuts could require additional lengths.]
+    ]
   ]
 ]
