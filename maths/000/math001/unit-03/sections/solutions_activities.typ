@@ -199,4 +199,90 @@
     #solution([3.20])[At zero and one both forms give one. At $-1$ the square gives nine and the proposed form gives five. The first square is $(2x)^2=4x^2$ and the two cross products sum to $-4x$. The result is $4x^2-4x+1$.]
   ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([4.1])[There are $73-23=50$ lots of $46$ left. Thus $46(73-23)=46 times 50=2300$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[The products are $3(4t+6)$ and $6(2t+3)$. The widths are $4t+6$ and $2t+3$ metres. The second is half the first.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[Expansion gives $t^2+2t-15$, showing the constant $-15$. The factors vanish at $3$ and $-5$. The checks are $9+6-15=0$ and $25-10-15=0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[The greatest common divisor is $14$, giving $14(2m-3n+5)$. Starting with seven gives $7(4m-6n+10)=7 times 2(2m-3n+5)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[The third term has no $b$. The GCF is $5a^2$, giving $5a^2(3a b^2+2b^3+5)$. The smallest exponent of $b$ is zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[We obtain $3p(3p^2-1)$ and $4t(1-t)$. The terms $-3p$ and $4t$ leave $-1$ and $1$ respectively.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.7])[The result is $-5y(3y^2+2y-1)$. The final product is $(-5y)(-1)=5y$. At $-1$ the terms give $15-10-5=0$, matching $5(3-2-1)=0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[With $B=2u-1$ the sums are $a B+7B$ and $a B+1B$. They give $(a+7)(2u-1)$ and $(a+1)(2u-1)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[By rows we get $3(p+q)+r(p+q)=(3+r)(p+q)$. By columns we get $p(3+r)+q(3+r)=(p+q)(3+r)$. Expansion restores $3p+3q+r p+r q$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[We have $2a b-6a+5b-15=2a(b-3)+5(b-3)=(2a+5)(b-3)$. The cross products are $-6a$ and $5b$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[We get $5(x-2)-y(x-2)=(5-y)(x-2)$. Taking out $-y$ aligns the brackets. Expansion gives $5x-10-y x+2y$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[The pairs $(1,18)$, $(2,9)$ and $(3,6)$ have sums $19,11,9$. The products are $(x+2)(x+9)$ and $(x+3)(x+6)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.13])[We need $-7,-2$ for the positive product and negative sum, giving $(t-7)(t-2)$. For the negative product and positive sum use $(t+7)(t-2)$. The middle terms are $-7t-2t=-9t$ and $7t-2t=5t$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.14])[The products are $3z(z+5)$ and $3(z+2)(z+3)$. Only the first has a factor $z$. At zero the second gives $3 times 2 times 3=18$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.15])[We need product $36$ and sum $13$. Split into $9x+4x$. Then $3x(2x+3)+2(2x+3)=(3x+2)(2x+3)$. Expansion gives $6x^2+9x+4x+6$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.16])[For product $-12$ and sum $-4$ take $-6,2$. Grouping gives $2y(2y-3)+(2y-3)=(2y+1)(2y-3)$. The middle term is $-6y+2y=-4y$. At $-1$ both give five.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.17])[The pairs $1,-2$ and $-1,2$ give sums $-1$ and $1$. Neither is zero. The proposed product is $x^2-2$ by the difference of squares, but its factors use irrational constants. The answer depends on the allowed coefficients.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.18])[The first product is $(9-4p)(9+4p)$. The second is $((u+2)-3)((u+2)+3)=(u-1)(u+5)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.19])[Twice $(3t)(2)$ is $12t$, giving $(3t+2)^2$ for the first only. In the last expression $-2(4p)(5q)=-40p q$, so the factorisation is $(4p-5q)^2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.20])[We have $2(t^4-81)=2(t-3)(t+3)(t^2+9)$. No integer pair with product nine sums to zero. At zero the product gives $2(-3)(3)(9)=-162$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.21])[The difference of the side lengths is four and their sum is $2n+2$. The remaining area is $4(2n+2)=8(n+1)$ square metres. Adding one to $n$ adds eight square metres.]
+    ]
+  ]
 ]

@@ -116,5 +116,47 @@
       + Expansion gives $n^2+6n+8+5=n^2+6n+13$. The third supplier always charges one franc more.
     ]
   ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([4.1])[
+        + The revenue is $18n+7(2n)=n(18+14)=32n$. Each group of one adult and two children brings in CHF 32.
+        + The revenue is CHF $32 times 25=800$.
+        + This charges both prices for every ticket. At one adult and two children it gives CHF 75 instead of CHF 32.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[
+        + The numerical GCF is $12$. The minimum exponents of $a$ and $b$ are two and one, so the common monomial is $12a^2 b$.
+        + The product is $-12a^2 b(2a-3b+1)$. The original final term equals the outside factor, leaving one.
+        + The products are $-24a^3 b$, $36a^2 b^2$ and $-12a^2 b$. At zero the outside factor vanishes whatever the bracket contains.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[
+        + Write $6x y+12x-4y-8=6x(y+2)-4(y+2)$. This gives $(6x-4)(y+2)$.
+        + We get $2(3x-2)(y+2)$. Expanding gives $6x y+12x-4y-8$.
+        + At $y=-2$ the factor $y+2$ is zero independently of $x$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[
+        + The product is negative and the sum positive. The pair $7,-5$ gives $(x+7)(x-5)$.
+        + For product $-24$ and sum $-2$ use $-6,4$. We get $2x(4x-3)+(4x-3)=(2x+1)(4x-3)$. The end products are $8x^2$ and $-3$.
+        + The positive product and sum require positive pairs. The only pairs are $1,8$ and $2,4$, with sums nine and six. Neither gives three.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[
+        + The area in square centimetres is $(2x+5)^2-(2x-1)^2=6(4x+4)=24(x+1)$.
+        + The difference is $(4x^2+20x+25)-(4x^2-4x+1)$. The equal leading terms cancel, leaving $24x+24$.
+        + The total is $48(x+1)$ square centimetres. At three this is $192$, agreeing with $2(11^2-5^2)=192$.
+      ]
+    ]
   ]
 ]
