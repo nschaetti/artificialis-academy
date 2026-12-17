@@ -184,5 +184,45 @@
     #block(breakable: false)[
       #solution([4.10])[The delay is $3/2=1.5$ s, a quarter period. At a crest of the first sensor, the phase at the second is greater by $pi/2$, so the displacement is zero. A zero reading alone occurs twice per cycle. A subsequent reading distinguishes the directions. With the first sensor's crest as extra information we know the second is rising towards that crest.]
     ]
+
+    #block(breakable: false)[
+      #solution([5.1])[At $x=pi$ the left side is 1 and the right side is $-1$. The radicand equals $cos^2 x$, so the correct identity is $sqrt(1-sin^2 x)=abs(cos x)$ for all real $x$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[The cosine is $-5/13$. From $tan^2 x=169/25-1=144/25$ the positive tangent is $12/5$. Multiplication gives $sin x=-12/13$. Both coordinates are negative, consistent with quadrant III.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The first sum is $-sin x+sin x=0$ for all real $x$. The second is $tan x cos x=sin x$ provided $cos x!=0$, which excludes $pi/2+k pi$, $k in ZZ$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[Cosine is negative in quadrant II. Expanding $cos(60 degree+45 degree)$ gives $(sqrt(2)-sqrt(6))/4$. Tangent is positive in quadrant I. Using $45 degree-30 degree$ gives $(sqrt(3)-1)/(sqrt(3)+1)=2-sqrt(3)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[The cosine is $(-20-36)/65=-56/65$. The sine is $(-15+48)/65=33/65$. The check gives $(56^2+33^2)/65^2=(3136+1089)/4225=1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[Since $sec^2 x=5$, $cos^2 x=1/5$. Thus $sin(2x)=2 tan x cos^2 x=-4/5$ and $cos(2x)=2/5-1=-3/5$. Their quotient is $4/3$. A half-turn of the original ray adds a full turn to the doubled angle.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.7])[The double angle is $5 pi/6$ with cosine $-sqrt(3)/2$. The half-angle is in quadrant I, giving $sqrt(2-sqrt(3))/2$. Addition gives $(sqrt(6)-sqrt(2))/4$. Both expressions are positive and their squares are $(2-sqrt(3))/4$, so they agree.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[Combining fractions gives $2/(1-sin^2 x)=2/(cos^2 x)=2 sec^2 x$. Exclude $sin x=plus.minus 1$, equivalently $x=pi/2+k pi$ for integer $k$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[The mean is $15(sin(x+a)+sin(x-a))=30 sin x cos a$ metres. With $a=pi/3$ it is $15 sin(pi t/6)$. The amplitude falls from 30 m to 15 m and the period stays at 12 seconds.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[At $t=3$ the sine factor is 1, so a continuously zero mean requires $cos a=0$. Conversely $a=pi/2+k pi$ for integer $k$ makes the mean zero for all times. The phase difference $2a$ is an odd multiple of $pi$, so the spots are diametrically opposite. At $t=0$ the sine factor vanishes for every $a$, giving no information about the separation.]
+    ]
   ]
 ]

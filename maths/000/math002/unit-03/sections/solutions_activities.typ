@@ -214,5 +214,65 @@
     #block(breakable: false)[
       #solution([4.14])[At zero position the rule is $0.4 cos(-pi t/2)$. The displacements in metres are $0.4,0,-0.4,0,0.4$. The frequency is $1/4=0.25$ Hz. Possible discrepancies include varying amplitude, irregular crest spacing or interference from other waves.]
     ]
+
+    #block(breakable: false)[
+      #solution([5.1])[At $pi/4$ the left side is 1 and the right side is $1/2$. This disproves the proposed identity. A fourth successful test alone would establish equality only at that additional input.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[When $cos x!=0$, substitution gives $((sin x)/(cos x)) cos x=sin x$. The left side is undefined at $pi/2+k pi$, $k in ZZ$. The right side exists there and equals 1 or $-1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The sine is $plus.minus sqrt(1-49/625)=plus.minus 24/25$. A positive tangent requires the same sign as the cosine, giving $-24/25$. The principal square root $sqrt(sin^2 x)=abs(sin x)$ supplies only the magnitude.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[We get $csc^2 x=1+25/144=169/144$. The sine is negative, so $csc x=-13/12$ and $sin x=-12/13$. Thus $cos x=cot x sin x=5/13$. The squared coordinates sum to $(25+144)/169=1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[Remove two full turns to get $cos(-x)=cos x$. Removing an odd number of half-turns changes the sine to $-sin x$. The last expression is $-tan x$ because the horizontal coordinate changes sign. It requires $cos x!=0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[The reflected point is $(sin x,cos x)$, so the slope is $(cos x)/(sin x)=cot x$ for $sin x!=0$. At $x=pi/2$ both sides equal 0.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.7])[The expansion is $(1/2)(sqrt(3)/2)+(sqrt(3)/2)(1/2)=sqrt(3)/2$. When $a=b$, the left side is $cos 0=1$ and the right side is $cos^2 a+sin^2 a$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[The two products are $sqrt(6)/4$ and $sqrt(2)/4$. Adding gives $sin 75 degree=(sqrt(6)+sqrt(2))/4$. Subtracting gives $sin 15 degree=(sqrt(6)-sqrt(2))/4$. The first equals $cos 15 degree$, as required.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[In the first case both individual tangents are 1, so the denominator vanishes. The sum is $90 degree$ and its tangent is undefined. In the second case $tan a$ itself is undefined, so the fraction cannot be formed. Nevertheless the sum is $135 degree$ and its tangent is $-1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[The cosine is $-4/5$, giving $sin(2x)=-24/25$. The formula $1-2 sin^2 x$ gives $cos(2x)=7/25$ regardless of the quadrant. Without the quadrant the sign of the double-angle sine is uncertain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[At $pi/2$ the initial tangent is undefined, yet $tan pi=0$. At $pi/4$ the initial tangent is 1, but the denominator becomes zero and the doubled angle has no tangent.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[Both original angles have cosine $1/2$. The half-angles are $5 pi/6$ and $-pi/6$. The first has sine $1/2$ and cosine $-sqrt(3)/2$. The second has sine $-1/2$ and cosine $sqrt(3)/2$. The two half-angles differ by $pi$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.13])[We need $sin x!=0$ and $cos x!=0$. The numerator is $(1-sin^2 x)/(sin x)=(cos^2 x)/(sin x)$. Dividing by $(cos x)/(sin x)$ leaves $cos x$. At $x=pi/2$ this cosine is 0, but the original denominator vanishes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.14])[The common domain requires $cos x!=0$. This already excludes $sin x=-1$. Multiplying as suggested gives $(1-sin^2 x)/(cos x (1+sin x))$. Replace the numerator by $cos^2 x$ and cancel the non-zero cosine.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.15])[Expansion gives $cos x cos a+sin x sin a-(cos x cos a-sin x sin a)=2 sin x sin a$. At $a=0$ both sides vanish. Division by $sin a$ would exclude this and every other integer multiple of $pi$.]
+    ]
   ]
 ]
