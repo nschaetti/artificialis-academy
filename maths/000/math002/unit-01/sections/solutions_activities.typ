@@ -357,5 +357,61 @@
     #block(breakable: false)[
       #solution([6.14])[Subtract successive totals starting at zero to get $14,16,18,20$. The next row adds 22, so the display reads $68+22=90$.]
     ]
+
+    #block(breakable: false)[
+      #solution([7.1])[The change is $240-240=0$ metres. The boat could have stayed at the buoy or moved towards the jetty and returned to the buoy. The description tells us that it paused there. Equal endpoint readings alone cannot establish this.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[The outward change is $+120$ m, or $120/120=100%$. The return change is $-120$ m, or $-120/240=-50%$. The move from zero adds 120 m, but division by the initial zero is undefined.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[The rates are $-18/6=-3$ and $-12/8=-1.5$ degrees Celsius per minute. Overall the rate is $-30/14 approx -2.14$ degrees Celsius per minute. The first interval has the larger fall per minute, since $abs(-3)>abs(-1.5)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[The boat spends two minutes at an average of 60 and three at an average of 40. The distance is $2 times 60+3 times 40=240$ m. Dividing by 5 gives 48 m/min. The simple mean gives each speed equal time.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[The line gives $4 times 2-3=5$ and the curve gives 4. The line lies 1 unit higher. Reversing the order gives $(1-9)/(1-3)=(-8)/(-2)=4$. Both differences change sign.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[The rule is $p(t)=120+40(t-2)$ for $2<=t<=5$, so $p(4)=200$ m. Stretching the page changes the visible angle but leaves the labelled coordinates and numerical slope unchanged.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.7])[A changes from 7.5 to 13.5 m and B from 5.25 to 11.25 m. Both changes are 6 m in 2 s, giving 3 m/s. Adding 5 at both ends adds $5-5=0$ to each difference.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[The endpoints must add to 5. Examples are 1 to 4 and 2 to 3. The only four-second interval within the model is 0 to 4, with rate 4 m/s.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[Use the sum of the endpoints. The first pair gives 5.8 and 6.2 m/s. The second gives 5.98 and 6.02 m/s. These suggest 6 m/s, compared with $9/3=3$ m/s since the start.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[At 1.9 s the line gives 3.6 m and the curve gives 3.61 m. At 1.5 s the values are 2 m and 2.25 m. The errors are 0.01 m and 0.25 m respectively. The nearer point gives the smaller error.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[The left slope is $(0-h)/h=-1$ and the right slope is $(h-0)/h=1$. The symmetric interval gives $(h-h)/(2h)=0$ for every $h$. That zero hides the corner and does not describe either side.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[The slope is $8/40=0.20$ CHF/min and the fixed fee is $14-4=10$ CHF. Solving $10+0.20t=5+0.30t$ gives 50 minutes. At 40 minutes the first firm charges CHF 17 and the second CHF 18.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.13])[At 40 minutes both give CHF 17. At 21 minutes the affine charge is CHF 11.30 and the block charge is CHF 17. The extra minute starts a full new block, creating a difference of CHF 5.70.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.14])[The prediction is $90-72=18$ litres, so the observation is 6 litres higher. A constant removal rate of 5.5 litres per minute or a pump that started one minute late would both fit. At minute 2 the first predicts 79 litres and the second 84 litres. An early reading could distinguish them.]
+    ]
   ]
 ]

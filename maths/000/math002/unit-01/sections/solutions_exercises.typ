@@ -221,5 +221,70 @@
     #block(breakable: false)[
       #solution([6.9])[The new count is $n^2-(n-1)^2=2n-1$. These are the odd numbers starting at 1, with $d=2$. Their sum is $n(1+2n-1)/2=n^2$, as required.]
     ]
+
+    #block(breakable: false)[
+      #solution([7.1])[The rise is 200, or $200/800=25%$. The fall is $-200$, or $-200/1000=-20%$. The two bases differ. The combined factor is $1.25 times 0.80=1$, so the overall change is zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[Elapsed time is 20 min. Displacement is $900-300=600$ m and distance is 1200 m. The average velocity is $+30$ m/min and average speed is 60 m/min. Join $(0,0),(12,900),(15,900),(20,600)$ in order.
+
+        #import "section02/graph.typ": graph
+        #graph((0,20,5),(0,900,300),[Time (min)],[Position (m)],width:47mm,height:31mm,(path,dot,label)=>{
+          let pts=((0,0),(12,900),(15,900),(20,600))
+          path(pts)
+          for p in pts { dot(..p) }
+        })
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[The line satisfies $y-7=-3(x-2)$, giving $y=13-3x$. The intercepts are $(0,13)$ and $(13/3,0)$. The average rate is $(1-16)/(4-(-1))=-3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[The endpoints are $(1,-3)$ and $(3,-3)$, so the slope is zero and the line is $y=-3$. But $f(2)=-4$. The graph falls below the horizontal secant and returns to it.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[The rates are the sums of the endpoint times. They give 1.9 and 2.1, then 1.99 and 2.01 m/s for position in metres and time in seconds. The suggested slope is 2. Through $(1,1)$ the line is $y=2t-1$. At 1.05 it gives 1.1 instead of 1.1025, an underestimate of 0.0025 m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[The gains are 20 and 30, so rates are 10 and 15 plants per week. Both two-week percentages are 50%. Continuing gives $90 times 1.5=135$ plants. Week 6 lies beyond the data, so this is extrapolation.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.7])[Reflect in the horizontal axis, shift right 2 and up 9. The domain is $\{0,1,2,3,4\}$ and the range is $\{5,8,9\}$. Plot the five separate points below. Consecutive rates are $3,1,-1,-3$ units per second. The full rate is $(5-5)/4=0$. A reading of 8 occurs at 1 and 3 seconds. Restricting to the first three indices would make it unique.
+
+        #import "section02/graph.typ": graph
+        #graph((0,4,1),(0,10,2),[Time (s)],[Reading],width:45mm,height:32mm,(path,dot,label)=>{
+          for i in range(5) { dot(i,9-(i - 2)*(i - 2)) }
+        })
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[Subtract $D_(n-1)$ from $D_n$ to get $2n+1$ for $n=1,dots.c,5$. The distances are $3,5,7,9,11$ m, arithmetic with difference 2. Their sum is $5(3+11)/2=35=D_5$. Overall speed averages 7 m/min and the last minute averages 11 m/min. The discrete record gives no unique motion within that minute.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[The voltage rate is $(3.8-1.4)/3=0.8$ V/min. The positions are 60 and 180 m, giving 40 m/min. The inverse is $(p+10)/50$, so 90 m corresponds to 2 V. The shift cancels in differences and both rates stay fixed. The new inverse gives $(90+5)/50=1.9$ V at 90 m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[The charge is CHF 11 for $0<t<=20$, CHF 17 for $20<t<=40$ and CHF 23 for $40<t<=60$. Each step is open on the left and closed on the right. The rates in CHF/min are $(17-11)/2=3$, $(17-17)/18=0$ and $(23-11)/40=0.30$. A one-minute extension costs either zero or CHF 6 within this tariff, depending on whether it starts a new block.
+
+        #import "section02/graph.typ": graph
+        #graph((0,60,20),(0,24,6),[Time (min)],[CHF],width:46mm,height:33mm,(path,dot,label)=>{
+          for i in range(3) {
+            let y=11+6*i
+            path(((20*i,y),(20*i+20,y)))
+            dot(20*i,y,open:true)
+            dot(20*i+20,y)
+          }
+        })
+      ]
+    ]
   ]
 ]
