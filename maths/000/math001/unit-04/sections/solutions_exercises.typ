@@ -131,4 +131,46 @@
       ]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([4.1])[
+        + We have $x+y=12$. Each integer $x$ from zero to twelve fixes $y=12-x$, giving thirteen pairs.
+        + We have $2x+5y=39$. Subtract twice the count to get $3y=15$, so $(x,y)=(7,5)$.
+        + This would require $3y=16$. There is no whole number of five-franc coins that works.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[
+        + We get $12-8y-3y=23$, so $y=-1$ and $x=5$. Check $5=3+2$ and $20+3=23$.
+        + Subtract four times $x+2y=3$ from $4x-3y=23$. Again $-11y=11$, giving $(5,-1)$.
+        + The factor four must multiply both terms. Thus $4x=4(3-2y)=12-8y$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[
+        + Multiply by three and two respectively. Adding gives $19x=38$, so $x=2$. Then $6+4y=2$ gives $y=-1$.
+        + Five times the first less three times the second gives $38y=10-48=-38$. With $(2,-1)$ the left sides are $6-4=2$ and $10+6=16$.
+        + The equation leaves $y$ free. For example $(2,0)$ satisfies it but gives $6$ in the first equation.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[
+        + The second doubles the first. The lines coincide, with all pairs $(t,2t-4)$ for real $t$.
+        + Subtract twice the first to get $0=1$. The lines are parallel and distinct, with no common pair.
+        + Add twice the first to get $8x=16$, so $x=2$. The lines intersect only at $(2,0)$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[
+        + Let $b$ be the boat speed in still water and $c$ the current speed in km/h. Then $b+c=18$ and $b-c=18/1.5=12$.
+        + Adding gives $2b=30$, so $b=15$ and $c=3$ km/h. The distances are $18(1)$ and $12(1.5)$ km, both $18$ km.
+        + The boat moved for $1.25$ hours upstream. Now $b-c=14.4$ and $b+c=18$, giving $b=16.2$ and $c=1.8$ km/h.
+      ]
+    ]
+  ]
 ]

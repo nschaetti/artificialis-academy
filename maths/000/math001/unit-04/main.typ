@@ -73,7 +73,7 @@
 #include "sections/section01/main.typ"
 #include "sections/section02/main.typ"
 #include "sections/section03/main.typ"
-#include "sections/04.typ"
+#include "sections/section04/main.typ"
 #include "sections/05.typ"
 #include "sections/06.typ"
 #include "sections/07.typ"

@@ -262,4 +262,94 @@
       #solution([3.22])[The extra times are $1,2,3$ minutes. They grow with the job size. Each observed rate is ten copies per minute, so $T=N/10$ predicts $24$ minutes.]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([4.1])[For example, $(2.70,0.20)$ and $(0.70,0.40)$ work. Setting $f=0$ gives the maximum $r=0.47$ francs per page.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[The perimeter $2x+2y=30$ and the comparison $x-2y=0$ are linear. The area $x y=50$ contains a product of unknowns.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[All three sums are five. The second expression gives $8,7,9$ respectively. Only $(3,2)$ works because the first entry is counted twice.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[The predictions are CHF 7.20 and CHF 8.20. A single setup replaces two setups, so this observation distinguishes the two lists.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[From $f=5-10r$ we get $5+20r=13$. Thus $r=0.40$ and $f=1$. Fifty pages cost CHF 21.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[The product $(-4)(-3x)$ is $12x$. Thus $14x-20=8$, giving $x=2$ and $y=-1$. Check $4+4=8$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.7])[Use $u=4v-4$. Then $12v-12+2v=16$, so $v=2$ and $u=4$. We have $12+4=16$ and $4-8=-4$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[From $24=5t$ we get $4.8$ minutes, or four minutes and $48$ seconds. Both volumes are $20.4$ litres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[We get $-20r=-7$, again giving $0.35$. Reversing only one side gives a spurious negative rate of $-0.35$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[Adding gives $7x=21$. Hence $x=3$ and $y=11/3$. The pair $(3,0)$ satisfies the sum but fails both original equations.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[Double both sides to get $2x+2y=12$. Addition gives $5x=20$, so $(x,y)=(4,2)$. Doubling only the left would require $x+y=3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[Twice the first gives $8x+6y=36$. Three times the second gives $15x+6y=57$. Hence $7x=21$ and $(x,y)=(3,2)$. For $x$ use five and four, then subtract.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.13])[Subtract to get $11v=22$, so $v=2$ and $u=8/7$. Substitution via $u=(20-6v)/7$ also works but introduces a fraction.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.14])[We get $2x=5$, so both entries are $2.5$. The real solution cannot count whole people.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.15])[Doubling gives $28$ where the other receipt gives $29$. The records cannot both fit the model. They do not tell us which entry or assumption to correct.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.16])[The second is triple the first. All pairs are $(t,6-2t)$ for real $t$. The integer restriction leaves $(0,6),(1,4),(2,2),(3,0)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.17])[The first has one crossing at $(2.5,2.5)$. The second has parallel distinct lines. The third repeats the same line, since dividing by three recovers $x+y=5$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.18])[Adding gives $6j+6r=42$, so $j+r=7$. Halving the first gives $2j+r=11$. Subtract to find CHF 4 per juice and CHF 3 per roll.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.19])[The target exceeds the midpoint of $25%$. From $0.30y=140-50=90$ we need $300$ g of stronger and $200$ g of weaker syrup. No blend can exceed $40%$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.20])[Now $l=36-26=10$ and $s=18-20=-2$. Exact use is impossible. Eight large kits use $24$ boards and $16$ brackets, leaving two of each.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.21])[Solve $8t=12(t-0.25)$ for hours since 08:00. The meeting would be at 08:45 after six kilometres, beyond the finish.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.22])[The standard bill is CHF 15.20. The difference matches the surcharge, but a different extra charge of the same amount would also fit.]
+    ]
+  ]
 ]
