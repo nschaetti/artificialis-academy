@@ -186,5 +186,68 @@
     #block(breakable: false)[
       #solution([4.10])[Subtract the smaller sector from the larger. The area is $pi(30^2-8^2)/3=(836 pi)/3$ square centimetres. Add both arcs and two straight edges to get $2 pi(30+8)/3+2(30-8)= (76 pi)/3+44$ cm. The full blade cleared $300 pi$ square centimetres, so the uncleared inner sector accounts for $(64 pi)/3$ square centimetres.]
     ]
+
+    #block(breakable: false)[
+      #solution([5.1])[The other corners are $(-5,-4)$ and $(3,2)$. The spans are 8 and 6, so the diagonal is $sqrt(64+36)=10$. Both diagonals have midpoint $(-1,-1)$. The rectangle is $-5<=x<=3$ and $-4<=y<=2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[The change from A to the midpoint is $(6,-4)$. Repeating it gives $B=(8,-7)$. The slope is $-2/3$, so $y-1=-2/3 (x+4)$ or $2x+3y+5=0$. Substituting $(5,-5)$ gives zero and its horizontal coordinate lies between $-4$ and 8, so the point lies on the segment.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The original slope is $3/4$. The parallel is $3x-4y=-14$. The perpendicular has slope $-4/3$, giving $4x+3y=23$. For the vertical reference line, the parallel is $x=2$ and the perpendicular is $y=5$. A vertical slope is undefined.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[Adding the first pair gives $3x=9$, so the crossing is $(3,1)$. Doubling the original equation gives $4x+2y=14$, inconsistent with 15. Those lines are parallel. Tripling gives the last equation, so the lines coincide.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[The midpoint is $(1,5)$ and the diameter is $sqrt(8^2+6^2)=10$. The circle is $(x-1)^2+(y-5)^2=25$. At P the sum is $16+9=25$. Also PA is horizontal and PB vertical, so APB is a right angle. By the converse of the angle in a semicircle result, P lies on the circle with diameter AB.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[Adding 9 and 4 to the rearranged equation gives $(x+3)^2+(y-2)^2=25$. At $y=0$, $(x+3)^2=21$, giving $(-3 plus.minus sqrt(21),0)$. At $x=0$, $(y-2)^2=16$, giving $(0,6)$ and $(0,-2)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.7])[The radius is $sqrt(3^2+4^2)=5$. CT has slope $4/3$, so the tangent satisfies $y-2=-3/4 (x-4)$, or $3x+4y=20$. Substituting $y=5-3x/4$ gives $16(x-1)^2+(28-3x)^2=400$. This reduces to $25(x-4)^2=0$, giving only $(4,2)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[Equating $(x+3)^2+y^2$ and $(x-3)^2+y^2$ gives $12x=0$. Setting $x=0$ leaves $9+y^2=25$, so the two points are $(0,4)$ and $(0,-4)$. Only $(0,4)$ lies on the water side. Draw both circles with radius 5 and centres U and V.
+
+        #import "../../unit-01/sections/section02/graph.typ": graph
+        #graph((-8,8,4),(-6,6,2),[$x$],[$y$],width:48mm,height:36mm,(path,dot,label)=>{
+          for h in (-3,3) {
+            path(range(181).map(i=>(h+5*calc.cos(i*2deg),5*calc.sin(i*2deg))))
+            dot(h,0)
+          }
+          dot(0,4)
+          dot(0,-4)
+        })
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[The bisector remains $x=0$. Now $y^2=r^2-9$. For $r>3$ there are two points, one with positive height. For $r=3$ the circles touch at the origin on the shore. For $0<r<3$ there are no real solutions. A point strictly over water requires $r>3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[Equate $sqrt((x+3)^2+y^2)$ and $abs(y+4)$. Squaring gives $(x+3)^2=8y+16$, hence $y=(x+3)^2/8-2$. This upward-opening parabola has vertex $(-3,-2)$. The condition $y>0$ requires $abs(x+3)>4$, so $x< -7$ or $x>1$. Both original distances are non-negative, making the squaring reversible.
+
+        #import "../../unit-01/sections/section02/graph.typ": graph
+        #graph((-10,4,2),(-5,5,1),[$x$],[$y$],width:49mm,height:35mm,(path,dot,label)=>{
+          path(range(-100,41).map(i=>(i/10,calc.pow(i/10+3,2)/8 - 2)))
+          path(((-10,-4),(4,-4)),dashed:true)
+          dot(-3,0)
+          dot(-3,-2)
+          dot(-7,0)
+          dot(1,0)
+          label(-3,0,[U],offset:(0mm,-3mm))
+        })
+      ]
+    ]
   ]
 ]

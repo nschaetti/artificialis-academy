@@ -241,5 +241,65 @@
     #block(breakable: false)[
       #solution([4.15])[Two opposite angles of $70 degree$ sum to only $140 degree$. Equal supplementary angles must both be right angles, so a cyclic parallelogram must be a rectangle. Draw a circle with one diagonal as diameter. Each remaining corner forms a right angle with the endpoints and lies on the circle. Equivalently, the equal diagonals bisect each other, so their intersection is equally far from all four corners.]
     ]
+
+    #block(breakable: false)[
+      #solution([5.1])[From B to T the change in $y$ is $-1-3=-4$. From T to A the change in $x$ is $-2-4=-6$. The lengths remain 4 m and 6 m. Going west first takes you to $(-2,3)$, directly north of A.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[TB has $x=4$ and $-1<=y<=3$. The set is a closed rectangle with A and B as opposite corners. Both coordinates of $(1,1)$ are strictly between the bounds, so it lies inside. Strict inequalities remove the entire boundary and retain the interior.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The squared distances are $(-2)^2+(-1)^2=5$ and $4^2+3^2=25$. A is nearer because the square root preserves order. The last two points share $x=-2$, leaving $sqrt(0^2+(-6)^2)=6$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[From P to M the changes are 4 and $-4$. Repeat them to obtain $Q=(3,-4)$. The averages are $(-5+3)/2=-1$ and $(4-4)/2=0$. Opposite vertical coordinates cancel.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[The slope is $(-3-5)/(1-(-3))=-2$. Thus $y-5=-2(x+3)$, or $y=-2x-1$. Setting $y=0$ gives $x=-1/2$, so the crossing is $(-1/2,0)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[The first is vertical at $x=-3$ with undefined slope. The second is horizontal at $y=4$ with slope zero. The third is $y=-3/2 x+4$ with slope $-3/2$. The last two conditions reduce to a false statement and a true statement respectively, giving no points and the whole plane.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.7])[The equations are $x=3$, $y=-2$ and $2x+y=4$. Each passes through $(3,-2)$. The last has slope $-2$ like the original line, but the intercepts are 4 and 8.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[The first segment is horizontal with midpoint $(1,2)$, so its perpendicular bisector is $x=1$. The second is vertical with midpoint $(3,-2)$, so the answer is $y=-2$. Each direction follows directly from the axes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[Twice the original equation gives $2x+4y=12$. Comparing with 10 gives a contradiction, so the first pair has no crossing. The second pair coincides. For $x=2$ the original gives $2+2y=6$, so the unique crossing is $(2,2)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[The centre is $(-4,2)$ and the radius is 5. The extreme points are $(-9,2)$, $(1,2)$, $(-4,7)$ and $(-4,-3)$ respectively. The highest point is directly above the centre.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[The equation becomes $(x+1)^2+(y-4)^2=17-c$. For 8 it is a circle with centre $(-1,4)$ and radius 3. For 17 only the centre remains. For 18 there are no real points because a sum of squares cannot equal $-1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[Putting $x=-1$ gives $9+(y+1)^2=25$. Thus $y+1=plus.minus 4$, giving $(-1,3)$ and $(-1,-5)$. The centre has horizontal coordinate 2 and the radius is 5, so the tangents are $x=-3$ and $x=7$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.13])[The vertical distance is $abs(y-1)$. Equality to 2 gives $y=3$ or $y=-1$, two parallel lines. The inequality $abs(y-1)<=2$ gives the whole strip $-1<=y<=3$, including its boundary.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.14])[For $Q=(3,-2)$ the squared distances are $5^2+(-1)^2=26$ and $(-1)^2+(-5)^2=26$. A half-turn about $M=(1,1)$ swaps A and B and preserves the distance conditions. The image of P is $(2 times 1-(-1),2 times 1-4)=(3,-2)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.15])[This is the right semicircle including both endpoints on the vertical axis. At $x=0$ the values of $y$ are 3 and $-3$, so it fails as a function of $x$. But $x=sqrt(9-y^2)$ is a function of $y$ for $-3<=y<=3$.]
+    ]
   ]
 ]
