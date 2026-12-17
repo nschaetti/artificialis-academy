@@ -70,12 +70,12 @@
 #include "sections/introduction.typ"
 
 // Numbered sections
-#include "sections/01.typ"
+#include "sections/section01/main.typ"
 #include "sections/02.typ"
 #include "sections/03.typ"
 #include "sections/04.typ"
 #include "sections/05.typ"
 #include "sections/06.typ"
 
-// Solutions to Exercises (unnumbered)
-// #include "sections/solutions.typ"
+#include "sections/solutions_activities.typ"
+#include "sections/solutions_exercises.typ"

@@ -1,0 +1,38 @@
+#import "../../../../../template/unit.typ": *
+#import "../../../../../template/headings.typ": h1
+#import "../../../../../template/theme.typ"
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([1.1])[
+      + The sketches have two, three and four posts. Count one starting post and one new post per panel, giving $n+1$.
+      + For $24$ panels we need $25$ posts.
+      + Each separate line needs its own starting post. The total is $24+3=27$, two more than before.
+    ]
+
+    #solution([1.2])[
+      + The capacity is $r s+6$. Here $s$ is the parameter and $r$ varies.
+      + The unknown is $r$. Removing the six box seats leaves $96$ seats, or $96 div 12=8$ rows. Check that $8 times 12+6=102$.
+      + Sixteen rows give $16 times 12+6=198$ seats. Twice $102$ is $204$. Doubling the rows leaves the six box seats unchanged.
+    ]
+
+    #solution([1.3])[
+      + The terms are $8$, $-3x^2 y$ and $y$. The coefficients are $-3$ and $1$.
+      + The middle term is $(-3) times x times x times y$.
+      + Substitution gives $8-3(-2)^2(-1)+(-1)=8+12-1=19$. Changing the sign of $x$ leaves its square unchanged.
+    ]
+
+    #solution([1.4])[
+      + The group pays $12n-8$ francs. Each share is $(12n-8)/4$ francs.
+      + The suggested expression deducts CHF 8 from every share. The total discount becomes CHF 32 instead of CHF 8, leaving the payment CHF 24 short.
+      + The equation is $(12n-8)/4=16$. For six tickets we get $(72-8)/4=64/4=16$, so the equation holds.
+    ]
+
+    #solution([1.5])[
+      + We need $x+4>=0$ and $x-1 != 0$. Allow every real number from $-4$ upwards, including $-4$ but excluding $1$.
+      + At $-5$ the square root has a negative input. At $-4$ we get $0/(-5)=0$. At zero we get $2/(-1)=-2$. At one the denominator vanishes. At five we get $3/4$.
+      + The value $-2$ at zero disproves the claim. A positive numerator divided by a negative denominator gives a negative result.
+    ]
+  ]
+]

@@ -3,7 +3,7 @@
 
 #with-margin-notes(enabled: false)[
 
-  #h1(numbered: false)[Introduction]
+  #h1(numbered: false, new-page: false)[Introduction]
 
   Arithmetic reasons about particular quantities. When we write $3 times 5 = 5 times 3$ we have said something about two specific numbers. Yet the statement is obviously not a coincidence, and it is not really about $3$ and $5$ at all: it is about multiplication. Algebra is the language in which such statements can be made once and for all, about every admissible quantity at the same time.
 
