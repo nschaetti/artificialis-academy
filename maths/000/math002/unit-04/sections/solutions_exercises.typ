@@ -47,4 +47,54 @@
       #solution([1.10])[The additive forecast gives 160 GB, while the other gives 172.8 GB. After $k$ more months the size is $160 times 1.1^k$. For $k=6$ this gives about 283.45 GB and for $k=7$ about 311.79 GB. The first excess is at month $3+7=10$. Monthly checks alone cannot identify the precise instant the drive fills.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 2]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([2.1])[The bases 7 and $sqrt(2)$ are positive and different from 1. The rule $x^7$ has a fixed exponent. Zero fails at $-1$, the base 1 gives a constant, and the negative base fails at $1/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.2])[The outputs are $9/4$, 1, $2/3$ and $8/27$. The domain is $RR$ and the range is $(0,infinity)$. The base lies between 0 and 1, so the function decreases strictly.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.3])[Apply the power laws to get $12/3=4$, $1/3$, $sqrt(12 times 3)=6$ and $3^2/12=3/4$, respectively.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.4])[Since $1/a^2=16$ and $a>0$, the base is $1/4$. Sketch the decreasing curve through $(-2,16)$ and $(0,1)$, then reflect to obtain $4^x$ through $(2,16)$. Both have asymptote $y=0$ and meet only at $(0,1)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.5])[The ratio $(7/9)^x$ decreases through 1 at zero. It exceeds 1 exactly for $x<0$. Both original values equal 1 at zero, which is excluded.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.6])[Shift left one unit, stretch vertically by 2, reflect in the horizontal axis and shift up 5. The curve decreases, stays below $y=5$ and takes all values in $(-infinity,5)$. At zero the height is $5-6=-1$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([2.7])[Subtract the reference level 4. The gaps are 18 and 2, so $A=18$ and $q^2=2/18=1/9$. Thus $q=1/3$ and $G(3)=4+18/27=14/3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.8])[The gap from 7 must fall from 32 to 4. Three halvings take $3 times 4=12$ minutes. Strict decrease ensures uniqueness. The gap remains positive at every finite time.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.9])[The first values equal $3x^2$. The second double from 3, giving $3 times 2^(x-1)$. At 8 the predictions are 192 and 384. The ordering at 4 has reversed.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.10])[The curves start at 1 and 0. At 1 the polynomial leads, 5 to 2. At 8 the values are 256 and 320, and at 9 they are 512 and 405. At 10 they are 1024 and 500. From $n=9$ the polynomial factor is at most $(10/9)^2<2$, so it cannot catch up.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.11])[The two-month factor is $180/80=9/4$, so each month multiplies by $3/2$. This gives 120 GB and 270 GB. The affine model adds 50 GB per month, giving 130 GB and 230 GB. An intermediate observation could help choose between them.]
+    ]
+  ]
 ]

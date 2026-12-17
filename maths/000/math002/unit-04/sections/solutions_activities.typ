@@ -55,4 +55,54 @@
       #solution([1.12])[Taking reciprocals of positive numbers reverses their order. Thus $1/2^1.415 < (1/2)^sqrt(2) < 1/2^1.414$. The later time gives the smaller value because the model decays. The bounds are approximately 0.37501 and 0.37527.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 2]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([2.1])[The exponential $(1/3)^x$ has range $(0,infinity)$. The power function $root(3,x)$ takes all real values, including negative ones. Both have domain $RR$. The rule $(-3)^x$ fails at $1/2$. The constant $1^x$ has domain $RR$ and range $\{1\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.2])[Positivity and growth give $0<f(-0.3)<1<f(0.2)$. The input step is $0.5$, so the factor is $sqrt(5)$. With base $1/5$ the order becomes $0<f(0.2)<1<f(-0.3)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.3])[At zero the claim gives $1=2$. In fact $f(2x)=f(x)^2$. Dividing $f(x)^2=2f(x)$ by the positive value $f(x)$ gives $f(x)=2$. Since $2^1=2$ and the function is strictly increasing, only $x=1$ works.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.4])[Every two time units the factor is $60/40=1.5$. Thus $P(4)=90$ and $P(6)=135$. Multiplying 60 by 60 would count the initial value twice.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.5])[Reflection gives $(-2,9)$. Both approach $y=0$, the growth curve to the left and the decay curve to the right.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.6])[Both go through $(0,1)$. At 3 the heights are 0.512 and 0.125, so the first is higher. At $-3$ they are $1/0.512$ and 8, so the second is higher. The ratio $1.6^x$ increases through 1 at zero.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([2.7])[In table order the images are $(2,12)$, $(2/3,4)$, $(2,-4)$ and $(-2,4)$. For the combined rule solve $-x/2=2$ to get $x=-4$, then negate the height to obtain $(-4,-4)$. Only $-f(x)$ and $-2^(-x/2)$ have negative outputs.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.8])[The rule is $y=2^(x+2)+3$. The asymptote is $y=3$ and $(0,1)$ moves to $(-2,4)$. The curve meets the vertical axis at $(0,7)$ and stays above the horizontal axis.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.9])[At $t=2$ the initial gap is $44-20=24$ degrees. Thus $T(t)=20+24 times 2^(-(t-2)/2)$ for $t>=2$. At 6 pm two halvings have reduced the gap to 6 degrees, giving 26 degrees.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.10])[The cubes are 512, 729 and 1000. The powers of 2 are 256, 512 and 1024. The lead changes between 9 and 10. The factor $(1+1/x)^3$ decreases towards 1, so it stays below 2 from 10 onwards.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.11])[The ratios start at 4 and $90/40=2.25$, so no fixed multiplier fits. The readings equal $10x^2$ at the five inputs. This rule predicts 360 at 6. Other rules could fit a finite table.]
+    ]
+  ]
 ]
