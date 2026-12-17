@@ -301,5 +301,73 @@
     #block(breakable: false)[
       #solution([5.15])[This is the right semicircle including both endpoints on the vertical axis. At $x=0$ the values of $y$ are 3 and $-3$, so it fails as a function of $x$. But $x=sqrt(9-y^2)$ is a function of $y$ for $-3<=y<=3$.]
     ]
+
+    #block(breakable: false)[
+      #solution([6.1])[The rule gives $(6.5,3)$. Averaging $(5,3)$ and $(8,3)$ also gives $(6.5,3)$. The image of the midpoint is the midpoint of the image segment.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[The images are $(2,1)$, $(8,1)$ and $(2,3)$. The two legs are still horizontal and vertical, so the right angle survives. Their ratio is $6/2=3$ instead of $3/2$. The triangles are not similar. One angle alone cannot establish similarity.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[The displacement is $(5,-3)$ and its magnitude is $sqrt(34)$. The image of B is $(9,-4)$. The endpoints fix both components uniquely, so another vector of the same length cannot do the job.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[The intermediate point is $(-2,1)$ and the endpoint is $(3,2)$. The sum is $(2,3)$, so the return vector is $(-2,-3)$. The total is the zero vector $(0,0)$, of magnitude zero with no unique direction.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[Six intervals give $(12,-6)$. After $n$ intervals the position is $(-3+2n,4-n)$. The horizontal coordinates form an arithmetic sequence starting at $-3$ for $n=0$, with common difference 2.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[Subtract $(1,1)$ from each position to obtain $(-3,-2)$ and $(3,2)$. The displacement is still $(6,4)$ because the change of origin cancels in the difference.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.7])[The rule is $(x,y) arrow.r (x,-y)$, so the images are $(1,-1)$, $(4,-1)$ and $(1,-3)$. The order is clockwise. Changing the sign of the second coordinate twice returns every point to its starting position.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[The segment is horizontal and its midpoint is $(2,-2)$. The mirror is $x=2$, so $(0,4)$ goes to $(4,4)$. A fixed point alone is insufficient because any mirror line through it fixes it.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The axes are $x=3$ and $y=2$. A diagonal mirror would have to exchange adjacent sides of lengths 6 and 4 at a fixed corner. Reflection preserves length, so this is impossible. A square has both diagonals as additional axes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[Two applications give $(-x,-y)$, a half-turn. Three give $(y,-x)$, a clockwise quarter turn. From $(2,-5)$ the successive images are $(5,2)$, $(-2,5)$ and $(-5,-2)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[The centre is the midpoint $(2,3)$. Negate the relative displacement and add the centre to obtain $(2h-x,2k-y)$. Here this gives $(4-(-3),6-1)=(7,5)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[The rectangle matches after $180 degree$ and has order 2. A quarter turn would exchange unequal sides. The square matches after $90 degree$ and has order 4. Only rotations count towards rotational order.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.13])[The reduced displacement from K is $(2,1)$. Tripling gives $(6,3)$, hence $P=(8,2)$. A length factor of 3 about K restores the original figure and multiplies the reduced area by 9.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.14])[Translate by $(-1,-1)$ to put A at the origin. B and C become $(3,0)$ and $(0,2)$. A quarter turn anticlockwise gives $(0,3)$ and $(-2,0)$. Scaling by 3 about O gives $(0,9)$ and $(-6,0)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.15])[For B the images are $(-1,6)$ and $(1,4)$. For C they are $(-3,3)$ and $(-1,1)$. Subtracting the second formula from the first gives $(-2,2)$ for every input. This translation carries II onto I.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.16])[Subtract $(3,-2)$ to get $(5,3)$, then swap coordinates to obtain $(3,5)$. Reversing the wrong way gives $(1,8)$ then $(-2,10)$. The forward rule sends that point to $(13,-4)$, so the check fails.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.17])[The first image is $(2-x,y)$. The next is $(8-(2-x),y)=(x+6,y)$. This is a translation six units right with no fixed point. Reversing the order gives $(x-6,y)$, the inverse translation.]
+    ]
   ]
 ]

@@ -249,5 +249,54 @@
         })
       ]
     ]
+
+    #block(breakable: false)[
+      #solution([6.1])[The leg vectors are $(6,3)$ and $(4,-3)$. They add to $(10,0)$ with magnitude 10. The route length is $sqrt(45)+sqrt(25)=3 sqrt(5)+5 approx 11.71$ units, longer than the direct displacement.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[The combination is $(6,-9)-(-8,2)=(14,-11)$ with magnitude $sqrt(317)$. For a horizontal vector $-3+k=0$, giving $k=3$. The result $(-10,0)$ points left.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[The displacement AB is $(12,-9)$. Adding $(4,-3)$ to A gives $(2,4)$. Subtracting $(4,-3)$ from B gives $(6,1)$. These are the two different trisection points because the starting ends differ.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[The midpoint is $(1,4)$ and the joining slope is 1. The perpendicular bisector is $y=-x+5$. The perpendicular from O has equation $y=x$ and meets the mirror at $(2.5,2.5)$. Doubling this displacement gives $(5,5)$. The midpoint has coordinates summing to 5 as required.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[The relative vector $(4,-3)$ becomes $(3,4)$ and then $(-4,3)$. Adding the centre gives $(5,6)$ and then $(-2,5)$. The midpoint of $(6,-1)$ and $(-2,5)$ is $(2,2)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[One vertex step is $45 degree$ and exchanges the colours. Two steps give $90 degree$, so the coloured design has order 4. Without colour a single step works, giving $45 degree$ and order 8.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.7])[The change $(6,4)$ equals twice the original displacement from the centre, so that displacement was $(3,2)$. The centre is $(2,1)-(3,2)=(-1,-1)$. The second point is 5 units above it, giving image $(-1,14)$. The new area is $3^2 times 12=108$ square metres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[The first rule is $(y+3,x-1)$, giving $(4,0),(4,3),(6,0)$. The second is $(y-1,x+3)$, giving $(0,4),(0,7),(2,4)$. Each has one reflection, so both are clockwise. The translation from the first to the second is $(-4,4)$. The solid image below is the first.
+
+        #import "../../unit-01/sections/section02/graph.typ": graph
+        #graph((-1,7,1),(-1,8,1),[$x$],[$y$],width:40mm,height:45mm,(path,dot,label)=>{
+          path(((4,0),(4,3),(6,0),(4,0)))
+          path(((0,4),(0,7)),dashed:true)
+          path(((0,7),(2,4)),dashed:true)
+          path(((2,4),(0,4)),dashed:true)
+        })
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The rule is $(2y+6,2x-2)$. To undo it, halve both coordinates, subtract $(3,-1)$, then swap. The inverse sends $(u,v)$ to $(v/2+1,u/2-3)$. The registration mark came from $(4,2)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[The lengths agree with doubling the original. However, the single reflection in Exercise 6.9 made the order clockwise. Positive scaling, translations and rotations all preserve that order. A further reflection, for instance in the vertical axis, restores anticlockwise order while preserving the lengths.]
+    ]
   ]
 ]
