@@ -97,4 +97,54 @@
       #solution([2.11])[The two-month factor is $180/80=9/4$, so each month multiplies by $3/2$. This gives 120 GB and 270 GB. The affine model adds 50 GB per month, giving 130 GB and 230 GB. An intermediate observation could help choose between them.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 3]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([3.1])[The statements are $log_7 (1/49)=-2$, $log_16 8=3/4$, $(1/5)^(-2)=25$ and $3^(1/2)=sqrt(3)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[Only $log_(1/2) 1=0$ exists. The first and last arguments are nonpositive. The base $-2$ is negative and the base 1 gives no unique exponent.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[The values are 4, $1/3$, $-5/2$ and $-3$. Check with $3^4=81$, $8^(1/3)=2$, $4^(-5/2)=2^(-5)$ and $(1/3)^(-3)=27$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[Since $9<20<27$, the first lies between 2 and 3. The second lies between $-3$ and $-2$, since $(1/3)^(-t)=3^t$. They are opposites.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[Both simplify to $4-x$. The first is defined on $RR$ and gives 0 at 4. The second requires $x<4$ and has no value at 4.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[The first heights are $-1,0,1$ and the second are $1,0,-1$. Draw the increasing and decreasing curves through $(1,0)$ with vertical asymptote $x=0$. They reflect in the horizontal axis.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([3.7])[The domain is $x> -2$ and the asymptote is $x=-2$. The vertical intercept is $(0,2-log_3 2)$. For height zero, $x+2=9$, giving $(7,0)$. The outside minus sign makes the graph decrease.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[The domain is $x<2$. Set $6-3x$ equal to 1, 2 and 4 to obtain $5/3$, $4/3$ and $2/3$. Draw a decreasing curve through the points, falling without bound as $x$ approaches 2 from the left.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[Solving $x=5+2^t$ gives $g(x)=log_2 (x-5)$ for $x>5$, with range $RR$. Then $g(f(t))=log_2 (2^t)=t$ and $f(g(x))=5+(x-5)=x$ on the stated domains.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[Solve $80(1/2)^t=12$ to obtain $t=log_(1/2) (3/20)$ hours. The readings at 2 and 3 hours are 20 and 10, so $2<t<3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[The required factor is 5, giving $log_(1.2) 5$ months. At months 8 and 9 the sizes are about 429.98 GB and 515.98 GB. The first excess appears at month 9.]
+    ]
+  ]
 ]

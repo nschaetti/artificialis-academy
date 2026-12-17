@@ -105,4 +105,50 @@
       #solution([2.11])[The ratios start at 4 and $90/40=2.25$, so no fixed multiplier fits. The readings equal $10x^2$ at the five inputs. This rule predicts 360 at 6. Other rules could fit a finite table.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 3]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([3.1])[The factors are approximately 4.925, 4.993 and 5.028. The required time lies between 2.32 and 2.33 hours. At 2.5 hours the factor is $2^2.5=4 sqrt(2) approx 5.657$, already too large.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[We get $log_5 (1/25)=-2$ and $(1/3)^(-2)=9$. No power of 1 gives 9. No real power of 3 gives zero. Although $(-2)^2=4$, the base $-2$ fails to define a real exponential for every real exponent.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[We need $x^2>0$, which excludes only zero. Remove $(0,0)$. In the other order the argument $2^(x^2)$ is positive for every real $x$, so the complete parabola is correct.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[The answers are 0, 1, 3, $1/2$ and $-3/2$. Indeed, $9^0=1$, $9^1=9$, $9^3=729$, $sqrt(9)=3$ and $9^(-3/2)=1/3^3=1/27$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[As the exponent goes from $-3$ to $-2$, the output falls from 8 to 4. Thus $-3<log_(1/2) 6<-2$. It falls from $1/4$ to $1/8$ between 2 and 3, so $2<log_(1/2) (1/6)<3$. The arguments lie on opposite sides of 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[Plot $(1/9,-2)$, $(1,0)$ and $(3,1)$. Draw an increasing curve approaching $x=0$ on the right. At height $-4$ the input is $3^(-4)=1/81$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([3.7])[Plot $(1/4,-1)$, $(1,0)$ and $(4,1)$. If $x=2^t$, then $4^(t/2)=(2^2)^(t/2)=2^t=x$. Thus the exponent of 4 is half the exponent of 2.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[Shift left one and up two. The domain is $x> -1$ and the asymptote is $x=-1$. At zero the height is 2. For height zero, $x+1=2^(-2)=1/4$, so the intercept is $(-3/4,0)$. Negative inputs are allowed for $-1<x<0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[The new inputs are three times the old ones and heights multiply by $-2$. The points become $(12,-4)$ and $(3,0)$. The domain is $x>0$. The negative outside multiplier makes the graph decrease.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[We need $s>4$. The boundary 4 is excluded. Arguments 1 and 2 give $s=7$ and $s=10$. The difference $s-4$ must double. Indeed, if the old argument is $2^t$, twice that argument is $2^(t+1)$, so the display rises by 2.]
+    ]
+  ]
 ]
