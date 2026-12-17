@@ -274,5 +274,65 @@
     #block(breakable: false)[
       #solution([5.15])[Expansion gives $cos x cos a+sin x sin a-(cos x cos a-sin x sin a)=2 sin x sin a$. At $a=0$ both sides vanish. Division by $sin a$ would exclude this and every other integer multiple of $pi$.]
     ]
+
+    #block(breakable: false)[
+      #solution([6.1])[The eastern point is reached at 1 second and again every 12 seconds. The times are 1, 13 and 25 seconds. The extra observation fixes the point within a revolution, but the same position recurs every turn.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[Sine gives $1/2$ at both $pi/6$ and $5 pi/6$. Cosine decreases strictly from 1 to $-1$ on this interval, reaching each value once.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[The exact angle is $-pi/4$. In RAD mode $arcsin(0.73) approx 0.818$ rad. No real angle has sine 1.03, so that input lies outside the domain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[The horizontal coordinate is $-sqrt(2)/2$, so the principal angle is $3 pi/4$. The display gives radians. In degrees $arccos(-0.6) approx 126.9 degree$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[The first result is $arctan(-1)=-pi/4$. The second is 7. For the downward ray the slope is undefined, so read the direction directly as $3 pi/2$ in $[0,2 pi)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[The desired positive height occurs at $pi/3$ and $2 pi/3$. The closed interval includes the zeros $0,pi,2 pi$. The half-open interval omits the last. The angles 0 and $2 pi$ are distinct inputs even though they give the same point.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.7])[The first equation gives horizontal coordinate $sqrt(2)/2$ and angles $-pi/4,pi/4$. The second would require $cos x=3/2$, beyond the largest horizontal coordinate 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[The slope 1 occurs at $pi/4$ and $pi/4-pi=-3 pi/4$. At $pi/2$ there is a vertical asymptote. The two branches never meet, and tangent is undefined there.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The first gives $x=plus.minus 5 pi/6+2k pi$. For cosine equal to $-1$ both families give $x=pi+2k pi$. Sine vanishes at $x=k pi$. In each case $k in ZZ$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[Use $x=60 degree+k dot 180 degree$, $k in ZZ$. The allowed integers are $-1,0,1,2$, giving $-120 degree,60 degree,240 degree,420 degree$. A step of $360 degree$ from $60 degree$ misses $-120 degree$ and $240 degree$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[With $u=3x$ the interval is $[0,3 pi]$. The cosine zeros are $pi/2,3 pi/2,5 pi/2$. Divide by 3 to get $pi/6,pi/2,5 pi/6$. The endpoint values of the cosine are 1 and $-1$, so neither endpoint works.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[Let $v=sin x$. Factoring gives $(2v-1)(v-2)=0$. Reject $v=2$ since sine cannot exceed 1. The remaining value $1/2$ gives $pi/6$ and $5 pi/6$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.13])[Using $cos(2x)=1-2 sin^2 x$ gives $2 sin^2 x+sin x-1=0$. This factors as $(2 sin x-1)(sin x+1)=0$. The solutions are $pi/6,5 pi/6,3 pi/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.14])[Exclude $pi/2$. Factoring the numerator as $(1-sin x)(1+sin x)$ reduces the equation to $1+sin x=1$. The answers are 0 and $pi$, both valid in the original equation.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.15])[Squaring gives the four odd multiples of $pi/4$ in the interval. Only $pi/4$ and $5 pi/4$ have matching signs. If cosine were zero, sine would be $plus.minus 1$, so no solution has zero cosine. Division gives $tan x=1$ and the same two answers.]
+    ]
   ]
 ]

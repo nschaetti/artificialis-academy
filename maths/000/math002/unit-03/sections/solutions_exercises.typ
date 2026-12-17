@@ -224,5 +224,52 @@
     #block(breakable: false)[
       #solution([5.10])[At $t=3$ the sine factor is 1, so a continuously zero mean requires $cos a=0$. Conversely $a=pi/2+k pi$ for integer $k$ makes the mean zero for all times. The phase difference $2a$ is an odd multiple of $pi$, so the spots are diametrically opposite. At $t=0$ the sine factor vanishes for every $a$, giving no information about the separation.]
     ]
+
+    #block(breakable: false)[
+      #solution([6.1])[The sine is $-sqrt(3)/2$, giving $-pi/3$ in $[-pi/2,pi/2]$. Evenness of cosine gives $5 pi/6$ in $[0,pi]$. Subtracting $pi$ from $7 pi/6$ gives $pi/6$ in the central tangent interval.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[The principal angle is $a=arccos(0.35)$. The second is $2 pi-a$ by reflection. The results are approximately 1.213 and 5.070 radians. Only the first belongs to $[0,pi]$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[The principal angle is $-pi/4$ and the other family starts at $5 pi/4$. Shifting by whole turns gives $-3 pi/4,-pi/4,5 pi/4,7 pi/4$. All four intersections have height $-sqrt(2)/2$.
+
+        #scale(x:58%,y:58%,reflow:true)[#{
+          let h=g4.halfturn
+          let b=-calc.sqrt(2)/2
+          g4.plot(-h,2*h,-1.2,1.2,g4.both,(-1,0,1),((-h,2*h,g4.sn,g4.ink),),
+            guide:b,dots:((-3*h/4,b),(-h/4,b),(5*h/4,b),(7*h/4,b)))
+        }]]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[Use $x=-pi/6+k pi$. The interval gives $-11/6<=k<13/6$, so $k=-1,0,1,2$. The angles are $-7 pi/6,-pi/6,5 pi/6,11 pi/6$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[The angle $u=2x+pi/3$ lies in $[pi/3,13 pi/3)$. The permitted values are $pi/3,5 pi/3,7 pi/3,11 pi/3$. Subtract $pi/3$ and halve to get $0,2 pi/3,pi,5 pi/3$. At 0 the original left side is $2 cos(pi/3)=1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[The factors are $(2 sin x-1)(sin x-1)$. Height $1/2$ occurs twice, at $pi/6$ and $5 pi/6$. Height 1 occurs only at the top, $pi/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.7])[Factoring gives $cos x(2 sin x+1)=0$. The angles are $pi/2,7 pi/6,3 pi/2,11 pi/6$. Dividing by cosine would lose $pi/2$ and $3 pi/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[Squaring gives a true identity but loses the sign condition. The left side is $abs(cos x)$, equal to $-cos x$ precisely when $cos x<=0$. The solution is the closed interval $[pi/2,3 pi/2]$, including both zeros.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The phases are $pi/6+2k pi$ and $5 pi/6+2k pi$. The times are $1+12k$ and $5+12k$ seconds. The full list is 1, 5, 13, 17, 25 and 29. The second family is on the descending part of each cycle, leaving 5, 17 and 29 seconds.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[Let $a=arcsin(0.6)$. The times are $6a/pi approx 1.23$ s and $6(pi-a)/pi approx 4.77$ s. The first is on the rising branch and the second on the falling branch. Using the exact second time, $30 sin(pi-a+pi/60) approx 16.72$ m, below 18 m. Thus $t approx 4.77$ s.]
+    ]
   ]
 ]
