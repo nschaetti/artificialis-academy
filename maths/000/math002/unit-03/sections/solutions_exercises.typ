@@ -1,3 +1,4 @@
+#import "section04/graphs.typ" as g4
 #import "../../../../../template/unit.typ": *
 #import "../../../../../template/headings.typ": h1
 #import "../../../../../template/theme.typ"
@@ -125,6 +126,63 @@
 
     #block(breakable: false)[
       #solution([3.10])[The unit vertical coordinate is $15/30=1/2$. The angles are $pi/6$ and $5 pi/6$, reached at 1 and 5 seconds. The horizontal coordinates are $15 sqrt(3)$ m and $-15 sqrt(3)$ m. A single height reading does not distinguish them.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.1])[At successive multiples of $pi/2$ starting at $-pi$, the sine values are $0,-1,0,1,0,-1,0$ and cosine values are $-1,0,1,0,-1,0,1$. Join each set smoothly. Cosine vanishes at $-pi/2, pi/2,3 pi/2$, with sine values $-1,1,-1$. Sine is green and cosine is orange.
+
+        #scale(x:58%,y:58%,reflow:true)[#g4.plot(-g4.halfturn,2*g4.halfturn,-1.25,1.25,g4.both,(-1,0,1),((-g4.halfturn,2*g4.halfturn,g4.sn,g4.ink),(-g4.halfturn,2*g4.halfturn,g4.cs,g4.rust)))]
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[The inputs differ by $2 pi$, and equal outputs at one pair of inputs cannot establish a period. Since $sin(x+pi)=-sin x$, absolute values repeat after $pi$. Consecutive zeros are $pi$ apart, so no smaller positive shift can be a period.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[Cosine is even and sine is odd, so the first is even and the second odd. The third has value 1 at 0 and cannot be odd. At $pi/4$ and $-pi/4$ it gives 2 and 0, so it is not even.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[Doubling the input halves the period to $pi/2$. Zeros occur at $-pi/2,0,pi/2$. Asymptotes occur at $-pi/4$ and $pi/4$. Each branch rises. The central branch passes through $(-pi/8,-1)$ and $(pi/8,1)$. Keep the three pieces separate.
+
+        #scale(x:58%,y:58%,reflow:true)[#{
+          let a=calc.atan(4)/2rad
+          let h=g4.halfturn/2
+          let tn(x)=g4.sn(2*x)/g4.cs(2*x)
+          g4.plot(-h,h,-4,4,((-h,[$-pi/2$]),(-h/2,[$-pi/4$]),(0,[0]),(h/2,[$pi/4$]),(h,[$pi/2$])),(-4,0,4),((-h,-h+a,tn,g4.ink),(-a,a,tn,g4.ink),(h - a,h,tn,g4.ink)),poles:(-h/2,h/2))
+        }]
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[Write the phase as $2(x-pi/4)$. The shift is right by $pi/4$, the midline $y=3$, amplitude 4, range $[-1,7]$ and period $pi$. The successive points are $(pi/4,3)$, $(pi/2,-1)$, $(3 pi/4,3)$, $(pi,7)$ and $(5 pi/4,3)$.
+
+        #scale(x:58%,y:58%,reflow:true)[#{
+          let a=g4.halfturn/4
+          g4.plot(a,5*a,-2,8,((a,[$pi/4$]),(2*a,[$pi/2$]),(3*a,[$3 pi/4$]),(4*a,[$pi$]),(5*a,[$5 pi/4$])),(-1,0,3,7),((a,5*a,x=>3 - 4*g4.sn(2*(x - a)),g4.ink),),guide:3)
+        }]
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[The amplitude is 4, midline 7 and period 12. Use $7+4 cos(pi (x-2)/6)$. A rising crossing is at $2-3=-1$, giving $7+4 sin(pi (x+1)/6)$. At $x=8$ the cosine phase is $pi$ and the sine phase is $3 pi/2$. Both give 3.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.7])[The frequency is $15/60=0.25$ Hz and the period 4 s. Starting at the peak gives $h(t)=1.5+0.6 cos(pi t/2)$ metres. Half a period later, at 2 s, the height is $1.5-0.6=0.9$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[July at $m=6$ gives 15 hours and January gives 9 hours. October has $m=9$, giving 12 hours, so the residual is $-0.6$ hours. The model treats months as equally spaced and assumes perfect seasonal symmetry.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[The amplitude is 0.3 m, wavelength 12 m, period 6 s and frequency $1/6$ Hz. The zero-phase crest satisfies $x/12=t/6$, hence $x=2t$. It moves at 2 metres per second and reaches $x=8$ m after 4 s.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[The delay is $3/2=1.5$ s, a quarter period. At a crest of the first sensor, the phase at the second is greater by $pi/2$, so the displacement is zero. A zero reading alone occurs twice per cycle. A subsequent reading distinguishes the directions. With the first sensor's crest as extra information we know the second is rising towards that crest.]
     ]
   ]
 ]

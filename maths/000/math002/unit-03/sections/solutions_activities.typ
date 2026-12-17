@@ -158,5 +158,61 @@
     #block(breakable: false)[
       #solution([3.12])[The inverse cosine returns the angle $pi/3$ rad. The secant is 2 and the cosine is $1/2$. No real angle has horizontal coordinate 2 on the unit circle. A reciprocal of a horizontal coordinate can nevertheless equal 2.]
     ]
+
+    #block(breakable: false)[
+      #solution([4.1])[At 1 and 2 seconds the angles are $pi/6$ and $pi/3$, giving 15 and $15 sqrt(3)$ m. The gains in metres are 15, $15 sqrt(3)-15 approx 10.98$ and $30-15 sqrt(3) approx 4.02$. The first interval gives the greatest gain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[Cosine is zero at $pi/2$ and $3 pi/2$. Its maximum 1 occurs at 0 and $2 pi$, and its minimum $-1$ at $pi$. The shifted sine graph coincides with cosine. A positive quarter-turn takes $(u,v)$ to $(-v,u)$, so its new height is the old horizontal coordinate.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[Both $2 pi$ and $4 pi$ are periods. At 0 the value is 1, whereas at $pi$ and $3 pi$ it is $-1$. For a constant function on $RR$ every positive shift works. Half of any proposed least period is a smaller period.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[Since $f(0)=2$, it cannot be odd. Also $f(pi/2)=3$ and $f(-pi/2)=1$, so it is not even. It retains half-turn symmetry about $(0,2)$ because the outputs at opposite inputs add to 4.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[The values are approximately 57.29, 572.96, $-572.96$ and $-57.29$. Opposite signs cancel in the average, but the denominator at $90 degree$ is exactly zero. No tangent value exists there.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[Shift the central branch right by $pi$. The three points are $(3 pi/4,-1)$, $(pi,0)$ and $(5 pi/4,1)$. The branch rises between its asymptotes. Sine changes sign at opposite inputs while cosine stays fixed, so tangent is odd wherever defined.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.7])[Since $-1<=cos x<=1$, the outputs range from 1 to 7. The midline is $y=4$ and the amplitude is 3. At zero the output is $4-3=1$, a trough. The minus sign reflects the oscillation about its midline.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[The periods are $2 pi/(1/2)=4 pi$ and $2 pi/2=pi$. There is one complete cycle of the first and four of the second. Cosine is even, so $cos(-2x)=cos(2x)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[The phase is $3(x+pi/6)$, so the shift is left by $pi/6$. The phase is 0 at $-pi/6$, giving a maximum. Add the period $2 pi/3$ to obtain $pi/2$, where the phase is $2 pi$, also a maximum.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[The period is 2. The points are $(0,1)$, $(1/2,3)$, $(1,5)$, $(3/2,3)$ and $(2,1)$. The range is $[1,5]$. The negative coefficient puts a trough at zero, so the graph rises immediately afterwards.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[The amplitude is 4 and the midline is $y=2$. The period is 6, giving $B=pi/3$. Use $2-4 cos(pi/3 (x-1))$. The rising crossing is at $1+6/4=5/2$, giving $2+4 sin(pi/3 (x-5/2))$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[The new frequency is $1/20=0.05$ Hz and $h(t)=10-8 cos(pi t/10)$. After 5 seconds the height is 10 m. Previously it was $10-4 sqrt(2) approx 4.34$ m. Doubling the rate doubles the phase at a given time, not the height.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.13])[May and September correspond to $m=4$ and 8. The cosines are both $-1/2$, so both predictions are 17. The residuals are $-2$ and $+2$ degrees Celsius. The model assumes equal temperatures at equal times on either side of the July peak. The data suggest checking that symmetry over more years.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.14])[At zero position the rule is $0.4 cos(-pi t/2)$. The displacements in metres are $0.4,0,-0.4,0,0.4$. The frequency is $1/4=0.25$ Hz. Possible discrepancies include varying amplitude, irregular crest spacing or interference from other waves.]
+    ]
   ]
 ]
