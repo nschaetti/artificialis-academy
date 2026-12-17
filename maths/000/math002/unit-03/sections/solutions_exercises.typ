@@ -46,5 +46,45 @@
     #block(breakable: false)[
       #solution([1.10])[The whole ring has area $pi(30^2-18^2)=576 pi$ square metres. In 5 seconds the beam covers $5/12$ of it, or $240 pi$ square metres. In 17 seconds it covers the entire ring. Multiplication gives $816 pi$, counting the first $240 pi$ square metres twice.]
     ]
+
+    #block(breakable: false)[
+      #solution([2.1])[The hypotenuse is $sqrt(64+225)=17$. For A, sine, cosine and tangent are $15/17$, $8/17$ and $15/8$. For B they are $8/17$, $15/17$ and $8/15$. Thus $sin A=cos B=15/17$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.2])[The factor $51/17=3$ gives legs 24 and 45 cm. Doubling the shorter leg changes the tangent from $45/24$ to $45/48$, changing the angle.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.3])[Use adjacent side 5 and hypotenuse 13. The opposite leg is $sqrt(169-25)=12$. Hence $sin theta=12/13$ and $tan theta=12/5$. The quotient $(12/13)/(5/13)$ also equals $12/5$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.4])[The 6 m side lies opposite the given angle, so the length is $6/(sin 30 degree)=12$ m. The height is $12 cos 30 degree=6 sqrt(3)$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.5])[The side is 12 cm. The altitude is $12 sin 60 degree=6 sqrt(3)$ cm, also $sqrt(12^2-6^2)$. The area is $12 times 6 sqrt(3)/2=36 sqrt(3)$ square centimetres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.6])[The rise is $0.12 times 250=30$ m. The length is $sqrt(250^2+30^2) approx 251.79$ m. The angle is $arctan(0.12) approx 6.8 degree$. A $12 degree$ angle would give $tan 12 degree approx 0.213$, a steeper gradient.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.7])[The angle is $arccos(7/9) approx 38.9 degree$. The rise is $sqrt(81-49)=4 sqrt(2)$ m. The display gives radians.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.8])[The remaining acute angle is $pi/3$ rad. The opposite side is $14 sin 30 degree=7$ cm, the adjacent side $14 cos 30 degree=7 sqrt(3)$ cm. In DEG mode enter 30, since $(pi/6) times 180/pi=30$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.9])[The nearer buoy has elevation $60 degree$, measured upwards from the horizontal towards the camera. The distances are $18/(tan 60 degree)=6 sqrt(3)$ m and $18/(tan 30 degree)=18 sqrt(3)$ m. Their difference is $12 sqrt(3)$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.10])[Let $h$ be the height in metres. The near distance is $h/(tan 45 degree)=h$ and the far distance $h/(tan 30 degree)=h sqrt(3)$. Thus $h(sqrt(3)-1)=40$ and $h=20(sqrt(3)+1)$. The distances are $20(sqrt(3)+1)$ and $20(3+sqrt(3))$ metres. Subtracting gives 40 m.]
+    ]
   ]
 ]
