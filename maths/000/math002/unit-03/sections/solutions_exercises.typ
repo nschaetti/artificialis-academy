@@ -86,5 +86,45 @@
     #block(breakable: false)[
       #solution([2.10])[Let $h$ be the height in metres. The near distance is $h/(tan 45 degree)=h$ and the far distance $h/(tan 30 degree)=h sqrt(3)$. Thus $h(sqrt(3)-1)=40$ and $h=20(sqrt(3)+1)$. The distances are $20(sqrt(3)+1)$ and $20(3+sqrt(3))$ metres. Subtracting gives 40 m.]
     ]
+
+    #block(breakable: false)[
+      #solution([3.1])[The squared distances are $(49+576)/625=1$, $0.36+0.64=1$ and $1/4+1/4=1/2$. The first two lie on the circle. The third is inside.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[The distance is $sqrt(64+225)=17$. Divide both coordinates by 17 to get $(-8/17,15/17)$. Sine is $15/17$, cosine is $-8/17$ and tangent is $-15/8$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[The cosine is negative. A positive quotient requires a negative sine too, placing the point in quadrant III. The sine is $-sqrt(1-144/169)=-5/13$ and the tangent is $5/12$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[Reduce the angles to $7 pi/6$, $3 pi/4$ and $45 degree$. The points are $(-sqrt(3)/2,-1/2)$, $(-sqrt(2)/2,sqrt(2)/2)$ and $(sqrt(2)/2,sqrt(2)/2)$. Only the last two have equal heights and opposite horizontal coordinates.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[Subtract $4 pi$ from the first to leave $pi/3$, giving $sqrt(3)$. Add $2 pi$ to the second to get $pi/6$, giving $1/2$. Subtract $4 pi$ from the third to get $pi/2$, giving 0.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[The point is $(-sqrt(2)/2,-sqrt(2)/2)$. Sine and cosine are both $-sqrt(2)/2$, tangent and cotangent are both 1, and secant and cosecant are both $-sqrt(2)$. A half-turn reverses both coordinates, leaving tangent and cotangent unchanged.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.7])[At $pi/2$ the point is $(0,1)$. Cotangent is 0 but tangent is undefined. For both expressions to exist, both coordinates must be non-zero. Equivalently $theta$ must not be an integer multiple of $pi/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[The sine is $1/2$. Its inverse sine is $pi/6$, the angle in $[-pi/2,pi/2]$ with that sine. Cosecant takes the reciprocal of $1/2$ and gives 2.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[The rate is $2 pi/12=pi/6$ rad per second. The angle is $pi t/6$. Scaling the unit circle gives $(30 cos(pi t/6),30 sin(pi t/6))$. At 4 and 8 seconds the angles are $2 pi/3$ and $4 pi/3$, giving $(-15,15 sqrt(3))$ and $(-15,-15 sqrt(3))$. The vertical separation is $30 sqrt(3)$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[The unit vertical coordinate is $15/30=1/2$. The angles are $pi/6$ and $5 pi/6$, reached at 1 and 5 seconds. The horizontal coordinates are $15 sqrt(3)$ m and $-15 sqrt(3)$ m. A single height reading does not distinguish them.]
+    ]
   ]
 ]

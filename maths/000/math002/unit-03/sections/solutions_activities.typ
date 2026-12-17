@@ -110,5 +110,53 @@
     #block(breakable: false)[
       #solution([2.14])[The equations are $3y=x+20$ and $2y=x$. Subtract to get $y=20$ m, then $x=40$ m. The lamp is $20+1.6=21.6$ m above water.]
     ]
+
+    #block(breakable: false)[
+      #solution([3.1])[West gives a negative horizontal coordinate. The mark is $(-3/5,4/5)$ with squared distance $9/25+16/25=1$. The buoy is $(-3/5,3/5)$ with squared distance $18/25<1$, so it lies inside.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[Each 3 seconds adds a quarter turn. In order the points are $(1,0)$, $(0,1)$, $(-1,0)$ and $(0,-1)$. Removing two full turns takes 33 seconds back to 9 seconds, so the point is $(0,-1)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[The equation gives $y^2=1-16/25=9/25$, so $sin theta=plus.minus 3/5$. A spot north of the lamp has positive sine and one south of it has negative sine.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[The horizontal coordinate is negative, so $cos theta=-sqrt(1-64/289)=-15/17$. A horizontal coordinate of 1.02 would already give $x^2>1$, making the circle equation impossible for real $y$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[The slope is $12/5$. A half-turn gives $(5/13,12/13)$ with the same slope. A horizontal-axis reflection gives $(-5/13,12/13)$ with slope $-12/5$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[Substitute $y=2x$ to get $5x^2=1$. The points are $(1/sqrt(5),2/sqrt(5))$ and $(-1/sqrt(5),-2/sqrt(5))$. The second lies in quadrant III.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.7])[At $210 degree$ the point is $(-sqrt(3)/2,-1/2)$ and the tangent is $sqrt(3)/3$. At $330 degree$ the point is $(sqrt(3)/2,-1/2)$ and the tangent is $-sqrt(3)/3$. The vertical coordinates agree but the horizontal ones have opposite signs.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[Adding $2 pi$ gives $pi/4$ and $5 pi/4$. The points are $(sqrt(2)/2,sqrt(2)/2)$ and $(-sqrt(2)/2,-sqrt(2)/2)$. A half-turn connects them. Both tangents are 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[Subtract $16 pi/4$ from the first to get $pi/4$. Sine and cosine both equal $sqrt(2)/2$ and tangent is 1. Subtract $16 pi/2$ from the second to get $3 pi/2$. This is on an axis, so read $(0,-1)$ directly. Sine is $-1$, cosine is 0 and tangent is undefined.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[The three values are $-5/3$, $5/4$ and $(-3/5)/(4/5)=-3/4$. The tangent is $-4/3$, giving product 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[At $(0,-1)$ cosine is 0, sine is $-1$, cosecant is $-1$ and cotangent is 0. Tangent and secant are undefined. A zero cosine makes the denominator of secant zero. No reciprocal of a non-zero real number equals 0.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[The inverse cosine returns the angle $pi/3$ rad. The secant is 2 and the cosine is $1/2$. No real angle has horizontal coordinate 2 on the unit circle. A reciprocal of a horizontal coordinate can nevertheless equal 2.]
+    ]
   ]
 ]
