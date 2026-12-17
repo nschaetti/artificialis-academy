@@ -3,13 +3,15 @@
 
 #with-margin-notes(enabled: false)[
 
-  #h1(numbered: false)[Introduction]
+  #h1(numbered: false, new-page: false)[Introduction]
 
-  In Unit 3 an expression was a rule: give it a value and it returns a value. An equation asks a different kind of question. When we write $3x + 5 = 20$ we are not asking for the value of an expression but stating a condition, and we want to know which values of $x$ make that condition true. Evaluating an expression and solving an equation are therefore different activities, even though they use the same notation.
+  A printer asks for CHF 5 to prepare a job and CHF 3 for each poster. If you order four posters, you can work out the bill. If you find a receipt for CHF 20, can you work out how many posters were ordered?
 
-  The central idea of this unit is that solving an equation is a process of *reasoning*, not a sequence of permitted moves memorised by habit. An equation is a statement about two quantities being equal. If the same operation is applied to both sides, and if that operation is reversible, the statement about equality remains a faithful description of the same situation. The balance scale is the right mental image: whatever we do to one pan we must do to the other, and we must never destroy information. Every method in this unit — isolating an unknown, rearranging a formula, eliminating an unknown from a pair of equations, isolating a square — is a special case of this single principle, and each is justified by the same argument about preserving solutions.
+  Both questions use the expression $3x+5$, where $x$ counts posters. In the first question you know the input and evaluate $3(4)+5$. In the second you know the output and ask which input satisfies $3x+5=20$. The five francs for preparation leave CHF 15 for printing, enough for five posters. You can check the answer by calculating the bill again.
 
-  Once the principle is clear, the methods follow almost mechanically, and their limits become visible. Some operations are not reversible: squaring both sides can introduce solutions that were not there, and multiplying by an expression that may be zero can lose or invent them. Inequalities add a further subtlety, since multiplying by a negative number reverses an ordering rather than preserving it. We therefore end the course by bringing everything together: constructing a model from a described situation, choosing an appropriate method, solving it, and then returning to the original problem to check that the answer is not merely mathematically correct but actually meaningful.
+  That last check tells us that five works. How do we know that we have found every possible answer? In this unit we shall follow what happens to the set of solutions at each step. A step that we can undo on the allowed inputs preserves the full set. Squaring both sides can introduce an extra candidate. Dividing by an expression containing the unknown can lose a solution if the expression vanishes there.
+
+  We shall use this reasoning to rearrange formulas, compare two conditions at once and solve quadratic equations. We shall also ask what changes when the receipt gives only a spending limit. A budget of CHF 20 permits several orders, and an inequality lets us describe them all. At the end of the unit you will bring these ideas together to model and check practical problems.
 
   #h2(numbered: false)[Unit learning outcomes]
 
@@ -26,6 +28,7 @@
   - Solve linear and compound inequalities, represent solution sets on the number line and in interval notation, and justify the reversal rule.
   - Verify solutions in the original equation or problem, and reject values that are invalid or meaningless in context.
 
+  #pagebreak(weak: true)
   #h2(numbered: false)[Structure of the unit]
 
   The unit is organised into seven learning sections:

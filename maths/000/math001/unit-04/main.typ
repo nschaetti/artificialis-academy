@@ -1,0 +1,82 @@
+#import "../../../../template/unit.typ": *
+#import "../../../../template/cover.typ": unit-cover
+#import "../../../../template/front-page.typ": unit-front-page
+#import "../../../../template/license.typ": license-page
+#import "../../../../template/contents.typ": contents-page
+
+// Import the MATH001 colour palette (Level 000 — green)
+#import "../theme.typ": palette
+
+
+// =========================================================
+// UNIT METADATA
+// =========================================================
+
+#let unit-info = (
+  course: "MATH001",
+  course-title: "Essential Mathematics",
+  title: "Equations and Inequalities",
+  unit-number: 4,
+)
+
+
+// =========================================================
+// DOCUMENT TEMPLATE
+// =========================================================
+
+#show: unit.with(
+  ..unit-info,
+  palette: palette,
+)
+
+
+// =========================================================
+// COVER
+// =========================================================
+
+// No artwork yet: the cover keeps the plain palette panel.
+// When an illustration is ready, save it as figures/cover.svg
+// and uncomment the artwork line below.
+#unit-cover(
+  ..unit-info,
+  ..palette.cover,
+  // artwork: read("figures/cover.svg", encoding: none),
+)
+
+// =========================================================
+// INNER TITLE PAGE
+// =========================================================
+
+#unit-front-page(
+  course: unit-info.course,
+  course-title: unit-info.course-title,
+  unit-label: "Unit " + str(unit-info.unit-number),
+  title: unit-info.title,
+)
+
+#license-page()
+
+#contents-page(
+  palette: palette,
+  first-page: 3,
+)
+
+
+// =========================================================
+// CONTENT
+// =========================================================
+
+// Unit introduction (unnumbered)
+#include "sections/introduction.typ"
+
+// Numbered sections
+#include "sections/section01/main.typ"
+#include "sections/02.typ"
+#include "sections/03.typ"
+#include "sections/04.typ"
+#include "sections/05.typ"
+#include "sections/06.typ"
+#include "sections/07.typ"
+
+#include "sections/solutions_activities.typ"
+#include "sections/solutions_exercises.typ"
