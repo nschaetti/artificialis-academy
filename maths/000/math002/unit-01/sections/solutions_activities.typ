@@ -117,5 +117,77 @@
     #block(breakable: false)[
       #solution([2.15])[The crossings are near $-2.2$ and 2.2. The heights at 2.2 and 2.3 are 5.84 and 6.29, bracketing 6. The curve lies below 6 between the crossings. Solving $x^2=5$ gives the exact interval $-sqrt(5)<x<sqrt(5)$.]
     ]
+
+    #block(breakable: false)[
+      #solution([3.1])[The pairs $(a,b)$ are $(0,7)$, $(1,0)$, $(-2,5)$ and $(0,0)$. Both $f$ and $k$ are constant. Only $g$ is the identity.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[The slope is $(-1-7)/(3-(-1))=-2$. From $7=2+b$ we get $b=5$. The line $y=-2x+5$ has the same slope and a different intercept, so the lines are parallel. Reversing both differences gives $8/(-4)=-2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[The rule $4s+0.5$ gives 8.5 and 16.5 metres. Doubling fails because the allowance stays fixed. A percentage gives $1.1(4s)=4.4s$, which is proportional to $s$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[Both widths lie 0.3 m from 3, so both give $9-0.3^2=8.91$ square metres. At 0 or 6 one side vanishes. A rectangle with positive sides requires $0<x<6$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[Completing the square gives $(x+3)^2-4$. The roots are $-3 plus.minus 2$, giving $(x+5)(x+1)$. Plot $(-5,0)$, $(-1,0)$, $(0,5)$ and the minimum $(-3,-4)$. Draw an upward parabola symmetric about $x=-3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[The equation is $(x+2)^2=k$. For $k>0$ the roots are $-2 plus.minus sqrt(k)$. At $k=0$ the vertex lies on the axis at $(-2,0)$. For $k<0$ even the maximum is negative.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.7])[The first is quartic with leading coefficient $-1$. The second simplifies to $x$, of degree 1 with coefficient 1. The constant 7 has degree 0 and coefficient 7. The last two involve powers $-1$ and $1/2$, outside the allowed exponents.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[The degree is 5 with leading coefficient $-1$. At $-1$ the triple root gives a crossing from positive to negative. At 2 the double root gives a touch from below. The signs are positive, negative, negative.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[Both ends eventually rise. At 5 we get $625-2500=-1875$. At 20 we get $160000-40000=120000$. The small window misses the zeros at $plus.minus 10$ and the eventual rise on both sides.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[The first row has constant ratio 3. The second has constant product 24. The third has ratios 5, 2 and $1/2$ and products 20, 32 and 32. Neither test holds for the whole third row.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[The values are $-298$, 302, 2.03 and 1.97. Near 1 the denominator approaches zero while the numerator stays 3, so $x=1$ is vertical. Far in either direction the fraction approaches zero, leaving the horizontal asymptote $y=2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[Exclude 1 and $-2$ first. Elsewhere $h(x)=1/(x+2)$. The missing point at 1 has height $1/3$, giving a hole at $(1,1/3)$. The remaining denominator gives $x=-2$ as a vertical asymptote. The horizontal asymptote is $y=0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.13])[At $1/2$ we get $1/16<1/4<1/2$. At 3 we get $3<9<81$. Each extra factor between 0 and 1 reduces a positive product, while a factor above 1 increases it. The ratio is $x^2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.14])[The first requires $x^2=1/9$, hence $x=plus.minus 1/3$. The second gives $x^3=-1/8$, so $x=-1/2$. Opposite numbers have equal squares and opposite cubes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.15])[The square root accepts $x>=0$ and reaches every $y>=0$. The cube root has domain and range $RR$ and contains $(-8,-2)$. The reciprocal square root requires $x>0$ and gives all positive outputs. It gives $1/sqrt(1/4)=2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.16])[The distance is $abs(T-(-2))=abs(T+2)$. The boundary temperatures are $-2-3=-5$ and $-2+3=1$. The strict condition is $-5<T<1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.17])[Use $0.20n$ up to 50 and $10+0.12(n-50)$ above 50. The bills are CHF 9.80, 10.00, 10.12 and 13.60. The rule $0.12n$ discounts the first 50 pages too, making 51 pages cheaper than 50.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.18])[Use 2 on $0<t<=1$, 5 on $1<t<=3$ and 8 on $3<t<=6$. Draw three horizontal segments with open left ends and filled right ends. The first two intervals together give $0<t<=3$.]
+    ]
   ]
 ]

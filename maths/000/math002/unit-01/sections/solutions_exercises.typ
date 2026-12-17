@@ -61,5 +61,37 @@
     #block(breakable: false)[
       #solution([2.8])[The first distance is constant at 300 m from minute 3 to minute 5. The second is 400 m throughout. The second boat could follow an arc of a circle centred on the jetty. Recording its direction from the jetty throughout the trip as well as its distance would determine its position over time.]
     ]
+
+    #block(breakable: false)[
+      #solution([3.1])[The slope is $(32-17)/(8-3)=3$ francs per kilometre. The fixed fee is $17-3(3)=8$ francs. Join $(0,8)$ to $(10,38)$ and $(0,0)$ to $(10,30)$. The rules $3x+8$ and $3x$ differ by 8 everywhere, so their lines are parallel.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[Completing the square gives $-2(x-2)^2+18$. Solving $(x-2)^2=9$ gives roots $-1$ and 5, so $f(x)=-2(x+1)(x-5)$. Draw a downward parabola with maximum $(2,18)$ through $(0,10)$. Its range is $y<=18$. From $-2x(x-4)>=0$ we get $0<=x<=4$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[The third side is $20-2x$, so $0<x<10$. Area is $20x-2x^2=50-2(x-5)^2$. The maximum is 50 square metres at width 5 m and length 10 m. For 48 we need $(x-5)^2=1$, giving widths 4 m and 6 m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[Degree 4 and leading coefficient 1 give two rising ends. The graph touches at $-3$, crosses at 1 and 4, and passes through $(0,36)$. It is negative only for $1<x<4$. Negation reverses the signs and turns both ends down. The zeros and multiplicities stay the same.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[Factor to get $((x-3)(x+3))/((x-3)(x+2))$. Exclude 3 and $-2$. Elsewhere $r(x)=1+1/(x+2)$. The hole is $(3,6/5)$ and the asymptotes are $x=-2$ and $y=1$. The intercepts are $(-3,0)$ and $(0,3/2)$. At 3 the original denominator is zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[For $u$, allow $x!=0$ and obtain all positive values. Solving $x^2=1/4$ gives $plus.minus 1/2$. For $v$, all real inputs are allowed and the range is non-negative. The cube root must be $plus.minus 2$, giving $x=plus.minus 8$. For $w$, require $x>=5$. Its range is non-negative and $x-5=16$ gives 21.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.7])[The distances are $abs(x+2)$ and $abs(x-6)$. Squaring preserves their order since both are non-negative. The difference of squares is $16x-32$. It vanishes at 2 and is negative for $x<2$. At $-4$ the distances are 2 and 10. At 5 they are 7 and 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[Use $A(t)=4t$. For B use 3 on $0<t<=1$, 6 on $1<t<=2$ and 9 on $2<t<=3$. Draw the line from an open origin to $(3,12)$ and the three steps with closed right ends. Solve $4t>3$, $4t>6$ and $4t>9$ within the matching bands. The answers are $0.75<t<=1$, $1.5<t<=2$ and $2.25<t<=3$. At 1, 2 and 3 hours B costs 3, 6 and 9 against 4, 8 and 12.]
+    ]
   ]
 ]
