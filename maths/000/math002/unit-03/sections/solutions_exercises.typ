@@ -271,5 +271,59 @@
     #block(breakable: false)[
       #solution([6.10])[Let $a=arcsin(0.6)$. The times are $6a/pi approx 1.23$ s and $6(pi-a)/pi approx 4.77$ s. The first is on the rising branch and the second on the falling branch. Using the exact second time, $30 sin(pi-a+pi/60) approx 16.72$ m, below 18 m. Thus $t approx 4.77$ s.]
     ]
+
+    #block(breakable: false)[
+      #solution([7.1])[The angle sum gives $C=30 degree$. Since $c/(sin C)=24$, the sides are $a=24 sin 110 degree approx 22.55$ cm and $b=24 sin 40 degree approx 15.43$ cm. The angles decrease in the order A, B, C and the sides in the order $a,b,c$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[The altitude is $14 sin 30 degree=7$ cm. The counts are 0, 1, 2 and 1. For $a=10$, $sin B=7/10$, so $B approx 44.4 degree$ or $135.6 degree$. Both leave a positive third angle.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[The squared distance is $81+144-216 cos 60 degree=117$, giving $3 sqrt(13)$ km. The area is $9 times 12 times sin 60 degree/2=27 sqrt(3)$ square kilometres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[The cosine of the largest angle is $(169+196-225)/(2 times 13 times 14)=5/13$. The angle is about $67.4 degree$. With $s=21$, the area is $sqrt(21 times 8 times 7 times 6)=84$ square metres. The height is $168/15=11.2$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[From $24=48 sin A$ we obtain $30 degree$ or $150 degree$. Their cosines have opposite signs, giving third sides $sqrt(208-96 sqrt(3))$ cm and $sqrt(208+96 sqrt(3))$ cm respectively. Supplementary angles have equal sines.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[The legs give $(10,0)$ and $(-5,5 sqrt(3))$ km. The sum is $(5,5 sqrt(3))$ km with magnitude $sqrt(25+75)=10$ km. The angle east of north is $30 degree$, so the bearing is $030 degree$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.7])[The required force is $(-40,-30)$ N with magnitude 50 N. It points south-west at $arctan(40/30) approx 53.1 degree$ west of south. The bearing is $233 degree$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[The circumference is $6 pi$ m. Dividing by speed gives 12 s per turn, hence $1/12$ Hz. In 9 s the marker travels $9 pi/2$ m, three quarters of a turn. The endpoint radii are perpendicular, giving a chord $3 sqrt(2)$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[The angle is $pi t/6$ and P is $(30 cos theta,30 sin theta)$. The cosine rule gives $30^2+50^2-2 times 30 times 50 cos theta$. In the second half-turn the interior angle is $2 pi-theta$ with the same cosine. At collinear positions the coordinate distance formula still gives the stated expression, as it does on every subsequent turn.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[Cosine is 1 at 0 s and $-1$ at 6 s, giving 20 m and 80 m respectively. The minima repeat every 12 s with no earlier repetition. A sinusoid with these extremes and timing would cross 50 m at 3 s. Instead $d(3)=sqrt(3400)=10 sqrt(34)$ m. The squared distance is sinusoidal but the distance is not.
+
+        #scale(x:59%,y:59%,reflow:true)[#g4.plot(0,12,10,90,((0,[0]),(3,[3]),(6,[6]),(9,[9]),(12,[12])),(20,50,80),((0,12,t=>calc.sqrt(3400 - 3000*g4.cs(g4.halfturn*t/6)),g4.ink),),guide:50,axis:[$t$])]
+        Distance in metres against time in seconds. The dashed line marks 50 m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[Squaring gives $1900=3400-3000 cos theta$, so $cos theta=1/2$. The angles $pi/3$ and $5 pi/3$ give 2 s and 10 s. Each area is $30 times 50 times sqrt(3)/4=375 sqrt(3)$ square metres. Reflection across OQ preserves the base and perpendicular height.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[The perpendicular height is $30 abs(sin(pi t/6))$, so $K(t)=750 abs(sin(pi t/6))$ square metres. The maximum 750 occurs at 3 and 9 seconds. The absolute sine repeats after a half-turn, giving a period of 6 seconds, half the distance period.
+
+        #scale(x:59%,y:59%,reflow:true)[#g4.plot(0,12,0,800,((0,[0]),(3,[3]),(6,[6]),(9,[9]),(12,[12])),(0,375,750),((0,12,t=>750*calc.abs(g4.sn(g4.halfturn*t/6)),g4.ink),),axis:[$t$])]
+        Area in square metres against time in seconds. At 6 s the distance is greatest but the three points are collinear, so the area is zero.]
+    ]
   ]
 ]

@@ -334,5 +334,69 @@
     #block(breakable: false)[
       #solution([6.15])[Squaring gives the four odd multiples of $pi/4$ in the interval. Only $pi/4$ and $5 pi/4$ have matching signs. If cosine were zero, sine would be $plus.minus 1$, so no solution has zero cosine. Division gives $tan x=1$ and the same two answers.]
     ]
+
+    #block(breakable: false)[
+      #solution([7.1])[We have $A H=sqrt(13^2-12^2)=5$ cm. For an interior foot, $H B=21-5=16$ cm and $a=sqrt(16^2+12^2)=20$ cm. Beyond A, $H B=21+5=26$ cm.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[Since $4+6=10$, the first data give a straight segment, not a triangle. The second gives one triangle by angle–side–angle. The third fixes shape but permits every positive scale factor.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[The third angle is $60 degree$. The distance from B is $a=(60 sin 45 degree)/(sin 60 degree)=20 sqrt(6)$ m. B is nearer because $a$ is opposite the smaller angle $45 degree$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[The height is 5. Radius 4 misses the line, 5 gives one right triangle, 8 gives two triangles, and 12 gives one because the second intersection is behind A.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[Only $a=10$ exceeds $b$, as required for the side opposite the obtuse angle. Then $B=arcsin(8 sin 120 degree/10) approx 43.85 degree$. Its supplement exceeds $90 degree$, leaving no room for A.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[The squared distance is $89-80(1/2)=49$, giving 7 m. As the angle approaches $180 degree$ its cosine approaches $-1$, so the distance approaches $sqrt(169)=13$ m. At exactly $180 degree$ the points are collinear.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.7])[The cosine opposite 7 is $(25+64-49)/80=1/2$, so the angle is $60 degree$. With 13 as longest side, $5+7<13$. The proposed cosine opposite 13 is $-95/70$, outside $[-1,1]$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[The area is $30 sin 60 degree=15 sqrt(3)$ square centimetres. The largest possible sine is 1, attained at $90 degree$. The maximum is therefore 30 square centimetres, ruling out 31.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[Here $s=8$ cm and $K=sqrt(8 times 3 times 3 times 2)=12$ square centimetres. From $12=6h/2$ we get $h=4$ cm. The altitude bisects the base, giving $sqrt(5^2-3^2)=4$ cm.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[The bearing is $90 degree-150 degree=-60 degree$, or $300 degree$. The reverse bearing is $120 degree$. Going out, the east component is negative and the north component positive.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[The components in kilometres are $(4,4 sqrt(3))$ and $(4,-4 sqrt(3))$. The sum is $(8,0)$, giving 8 km due east. The northward and southward movements cancel in the displacement but both count towards the 16 km walked.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[The magnitude is 5 km. The direction is $arctan(3/4) approx 36.87 degree$ west of north. The outward bearing is about $323 degree$ and the return bearing $143 degree$. A negative principal angle must be converted to the clockwise bearing convention.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.13])[The first two forces sum to $(-12,5)$ N. The balancing force is $(12,-5)$ N, of magnitude 13 N. It points $arctan(5/12) approx 22.6 degree$ below the positive horizontal axis.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.14])[The signed angular velocity is $-pi/4$ rad per second, so the speed is $pi/2$ metres per second. The angle is $-5 pi/2$, equivalent to $-pi/2$. The arc travelled is $5 pi$ m. The endpoints $(2,0)$ and $(0,-2)$ give displacement magnitude $2 sqrt(2)$ m.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.15])[The points in metres are $(3,6)$, $(5,4)$, $(3,2)$, $(1,4)$ and $(3,6)$. With uniform motion a reading of the horizontal coordinate at 2 seconds distinguishes the directions. Anticlockwise motion would give 1 instead of 5. The height alone is identical for both directions when starting at the top.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.16])[The next angle is $5 pi/4$, giving $t=5$ s and height $4-sqrt(2)$ m. The reflectors stay a quarter turn apart. At this instant their horizontal coordinates are $3-sqrt(2)$ and $3+sqrt(2)$ m, so they are distinct.]
+    ]
   ]
 ]
