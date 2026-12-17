@@ -93,5 +93,37 @@
     #block(breakable: false)[
       #solution([3.8])[Use $A(t)=4t$. For B use 3 on $0<t<=1$, 6 on $1<t<=2$ and 9 on $2<t<=3$. Draw the line from an open origin to $(3,12)$ and the three steps with closed right ends. Solve $4t>3$, $4t>6$ and $4t>9$ within the matching bands. The answers are $0.75<t<=1$, $1.5<t<=2$ and $2.25<t<=3$. At 1, 2 and 3 hours B costs 3, 6 and 9 against 4, 8 and 12.]
     ]
+
+    #block(breakable: false)[
+      #solution([4.1])[It increases strictly from 0 to 2 and decreases strictly from $-4$ to $-2$ and 2 to 5. Including the flat part extends the first non-increasing stretch to $-4<=x<=0$ and gives non-decrease for $-2<=x<=2$. The other non-increasing stretch is $2<=x<=5$. It is constant from $-2$ to 0. All endpoints are included.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[The difference is $(v-u)(6-u-v)$. For $u<v<=3$ the first factor is positive and $u+v<6$, so the function increases strictly. For $3<=u<v$ the sum exceeds 6, so it decreases strictly. The form $9-(x-3)^2$ confirms the peak at 3.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[The quotient $p$ is even since both powers are even and its domain is all real numbers. The domain of $q$ excludes only 0 and $q(-x)=-x+1/x=-q(x)$, so it is odd. The domain $x>=-1$ of $r$ contains 2 but excludes $-2$, giving neither. Expanding $s$ gives $x^2$, which is even only.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[The rule is $g(x)=6-3sqrt(x+2)$. The old origin moves to $(-2,6)$. At zero the height is $6-3sqrt(2)$. The equation $sqrt(x+2)=2$ gives $(2,0)$. The domain is $x>=-2$ and the range is $y<=6$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[Use $(u,v) arrow.r (3-u,1-2v)$. Join $(-1,-1)$, $(2,5)$ and $(4,-3)$. The domain is $-1<=x<=4$ and the range is $-3<=y<=5$. The lines have equations $2x+1$ and $13-4x$, giving zeros $-1/2$ and $13/4$. At $x=-1/2$ the argument is 3.5. The original rising segment gives $p(3.5)=0.5$, so the new height is zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[Shifting first gives $f(x+4)$ and reflecting gives $f(4-x)$. The point goes to $(-2,5)$ and then $(2,5)$. Reflecting first and moving left gives $f(-(x+4))$ and the point ends at $(-6,5)$. Reflecting first and moving right by 4 gives $f(-(x-4))=f(4-x)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.7])[Substitution gives $10=4a-2$, hence $a=3$. The zeros satisfy $(x-3)^2=2/3$, giving $3 plus.minus sqrt(2/3)$. Since $f(sqrt(3)(x-3))=3(x-3)^2$, compress horizontally by a factor $1/sqrt(3)$, move right by 3 and down by 2.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[The old time 0 becomes 7, so $h=7$. Old time 4 becomes $-1$, giving $7+4/b=-1$, hence $b=-1/2$. The old height 0 becomes 2, so $k=2$. From $4a+2=-6$ we get $a=-2$. Thus $g(x)=-2f((7-x)/2)+2$. At 3 the input is 2 and the output is $-6$. At 7 the input is 0 and the output is 0.]
+    ]
   ]
 ]

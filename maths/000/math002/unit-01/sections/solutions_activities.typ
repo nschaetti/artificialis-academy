@@ -189,5 +189,65 @@
     #block(breakable: false)[
       #solution([3.18])[Use 2 on $0<t<=1$, 5 on $1<t<=3$ and 8 on $3<t<=6$. Draw three horizontal segments with open left ends and filled right ends. The first two intervals together give $0<t<=3$.]
     ]
+
+    #block(breakable: false)[
+      #solution([4.1])[The modified trace is non-decreasing from $-2$ to 2. Times 0 and 1 have the same height, so strict increase fails. The strictly rising intervals are $-2<=t<=0$ and $1<=t<=2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[Equal first values exclude strict increase. The rise from 4 to 7 excludes both kinds of decrease. A flat segment followed by a rise is non-decreasing. Inserting $(0.5,3)$ and joining all points creates a fall and a rise, so the result is not monotonic.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[For $u<v$, $r(v)-r(u)=(u-v)/(u v)$. On either side separately the numerator is negative and the denominator positive. Across zero the denominator changes sign. In particular $r(-1)=-1<1=r(1)$, so strict decrease fails on the full domain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[An odd function defined at 0 would have value 0 there, so the value 3 excludes oddness. Evenness would give $f(-2)=-5$. The reciprocal $1/x$ is odd on the nonzero reals since $1/(-x)=-1/x$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[The quotient changes sign under $x arrow.r -x$ and its denominator is always positive, so it is odd. The restricted domain lacks $-3$ and fails the domain check. The zero function satisfies both tests. If both hold, $f(x)=-f(x)$ for every input, forcing every value to be zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[The new vertices are $(-2,-1)$, $(0,0)$, $(2,3)$ and $(4,-1)$. The range is $-1<=y<=3$. We need original height 1, first at 0 and then 1.5 seconds after the peak. The zeros are 0 and 3.5.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.7])[Use $g(t)=f(t+2)+1$. Subtract 2 from each time and add 1 to each height. The points are $(-4,1)$, $(-2,2)$, $(0,5)$ and $(2,1)$. The domain is $-4<=t<=2$ and the range is $1<=y<=5$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[The rule is $g(x)=1/(x+4)+3$. The asymptotes move to $x=-4$ and $y=3$. The point becomes $(-3,4)$, and $g(-3)=1/1+3=4$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[The vertices are $(-2,0)$, $(0,-1/2)$, $(2,-2)$ and $(4,0)$. The minimum is $-2$ at 2 and the range is $-2<=y<=0$. Both zeros stay fixed. A zero multiplier gives height 0 throughout the original domain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[The rule is $g(t)=f(t/3)$. All times triple, so the peak is $(6,4)$ and the interval is $-6<=t<=12$. The old input $-1$ is reached at $t=-3$, since $g(-3)=f(-1)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[Map $(u,v)$ to $(-u,-v)$ and reverse the list to read left to right. The result is $(-4,0)$, $(-2,-4)$, $(0,-1)$ and $(2,0)$. This is a half-turn about the origin. An odd function satisfies $-f(-x)=f(x)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[Right then stretch sends 2 to 5 to 10, giving peak $(10,4)$ and rule $f(x/2-3)$. Stretch then right sends 2 to 4 to 7, giving $(7,4)$ and $f((x-3)/2)$. Substitution at the two peaks gives $f(2)$ in each case.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.13])[Solve $4-2x=u$ to get $x=2-u/2$. The heights become $2v-1$. In order the points are $(0,-1)$, $(1,7)$, $(2,1)$ and $(3,-1)$. The domain is $0<=x<=3$ and the range is $-1<=y<=7$. Indeed $H(1)=2f(2)-1=7$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.14])[The width halves, so $x=1+u/2$ and $u=2(x-1)$. The new baseline is 1. The rise of 8 is twice the old rise of 4. Thus $g(x)=2f(2(x-1))+1$. B goes to $(1,3)$. The old peak time 2 gives $1+2/2=2$ and its height gives $2(4)+1=9$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.15])[Absolute value gives $abs(-3(x-2))=3abs(x-2)$, so $a=3$. Cubing gives $(-3)^3(x-2)^3=-27(x-2)^3$, so $a=-27$. The absolute-value function is even and the cube is odd.]
+    ]
   ]
 ]
