@@ -285,4 +285,98 @@
       #solution([4.21])[The difference of the side lengths is four and their sum is $2n+2$. The remaining area is $4(2n+2)=8(n+1)$ square metres. Adding one to $n$ adds eight square metres.]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([5.1])[Only the first and last qualify. Their denominators are constants. The second has an uncancelled variable denominator. The third contains $t^(-1)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[The forms are $t^2-4$ (binomial, $1,-4$), $3t^2$ (monomial, $3$) and $t^2+2t+2$ (trinomial, $1,2,2$).]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The degrees are $0,4,1,3$ since the last two simplify to $3u$ and $u^3-u$. Try $u^7-1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[Use $(0,-2,0,5)$. Any $a_3 != 0$ makes it cubic.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[$2t^4-6t^3+9$ gives $(2,-6,0,0,9)$. No square occurs, the linear terms cancel and $Q(0)=9$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[It is $3x^3-2x+5$. Multiplication gives $3x^5-2x^3+5x^2$, with list $(3,0,-2,5,0,0)$ and degree five.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.7])[They simplify to $0,-3,3x-3$. Their degrees are undefined, zero and one. At one their values are $0,-3,0$ respectively.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[$V(2)=64$ and $V(3)=36$ in cubic centimetres. Check $4(8)-40(4)+96(2)=64$. The taller box holds less.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[The fourth and second powers cancel. The sum is $t-2$, of degree one. At zero the original values give $7-9=-2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[The first difference is $x^3-2x^2+x+5$. The reverse is $-x^3+2x^2-x-5$. Every coefficient changes sign.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[We expect degree four and constant $-2$. The product is $3x^4+x^3-5x^2-2x-2$. The square term comes from $x^2(1)$ and $(-2)(3x^2)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[Product degree seven, sum degree four. Two cubics give a degree-six product, but their sum may lose leading terms or vanish.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.13])[$(t^2-2t+1)(t-1)=t^3-3t^2+3t-1$. The missing $3t(1-t)$ vanishes at zero and one. At two the values differ, one versus seven.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.14])[Since $3x+9=3(x+1)+6$, the quotient is $x+3$ and the remainder six. Only the degree matters.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.15])[$5y^2(2y^3-3y+1)$ restores the dividend exactly. The fraction excludes $y=0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.16])[First, $8t^4-4t^2+7=4t^2(2t^2-1)+7$. Next, the degree is already below two, giving quotient zero and remainder $3t+1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.17])[Subtract $x(x-5)$ to leave $3x-15$. This equals $3(x-5)$. Thus the quotient is $x+3$ with remainder zero. Indeed $(x-5)(x+3)=x^2-2x-15$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.18])[After subtracting $x^2(x+2)$ we have $-2x^2-4x+1$. Subtract $-2x(x+2)$ to leave one. Thus $x^3-4x+1=(x+2)(x^2-2x)+1$. At $-2$ the dividend is $-8+8+1=1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.19])[$F(1)=5$ and $F(-1)=3$. Each input makes its divisor zero, leaving the remainder.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.20])[$G(1)=G(4)=0$ gives factors $x-1,x-4$. Since $G(-1)=10$, $x+1$ fails.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.21])[Division gives $x^2+x-2=(x+2)(x-1)$. The zeros are $3,-2,1$. Multiplication gives $(x-3)(x^2+x-2)=x^3-2x^2-5x+6$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.22])[The zeros are zero with multiplicity one and $-4$ with multiplicity two. The degree is $1+2+2=5$. One factor repeats and $x^2+9$ is positive for every real input.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.23])[We obtain $x(14-2x)(10-2x)=4x^3-48x^2+140x$. Its zeros are $0,5,7$. The dimensions are positive for $0<x<5$. At two the volume is $2 times 10 times 6=120$ cubic centimetres.]
+    ]
+  ]
 ]

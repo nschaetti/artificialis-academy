@@ -159,4 +159,46 @@
       ]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([5.1])[
+        + The expression is $t^2-1-t^2+6=5$. Its degree is zero. The apparent square terms cancel.
+        + The coefficients are $1/5,-sqrt(3),0$. This is a quadratic binomial.
+        + The first term is $2t^(-1)$. We get $t C(t)=2+t^2$ only for $t != 0$, since $C(0)$ is undefined.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[
+        + We have $P(x)=2x^4-3x^2+1$. The leading coefficient is two and the constant is one.
+        + Both give $32-12+1=21$. Only even powers occur, so replacing $x$ by $-x$ leaves each term unchanged.
+        + The shorter list gives $2x^2-3x+1$. At zero both give one. At one both give zero.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[
+        + The sum is $2x^2-2$ and the difference is $4x$. The square terms reinforce in the sum and cancel in the difference.
+        + The product is $((x^2-1)+2x)((x^2-1)-2x)=(x^2-1)^2-4x^2=x^4-6x^2+1$.
+        + Multiply the sum by the difference to get $8x^3-8x$. At two this gives $48$, agreeing with $7^2-(-1)^2$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[
+        + Subtract $x^2(2x-1)$ to leave $2x^2-7x+5$. Subtract $x(2x-1)$ to leave $-6x+5$. Subtract $-3(2x-1)$ to leave two.
+        + We have $P(x)=(2x-1)(x^2+x-3)+2$. The constant remainder has degree zero, below one.
+        + At $x=1/2$ the divisor vanishes. We find $1/4+1/4-7/2+5=2$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[
+        + We need $F(-1)=-1-5-k+9=3-k=0$, giving $k=3$.
+        + Division gives $x^2-6x+9=(x-3)^2$. Hence $F(x)=(x+1)(x-3)^2$.
+        + The zeros are $-1$ once and $3$ twice. Removing $(x-3)^2$ leaves $x+1$, whose value at three is four. There is no third factor $x-3$.
+      ]
+    ]
+  ]
 ]
