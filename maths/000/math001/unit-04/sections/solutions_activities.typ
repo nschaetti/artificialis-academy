@@ -172,4 +172,94 @@
       #solution([2.22])[Exclude $-2$. The first gives $3t+2=2t+4$, so $t=2$ and $8/4=2$. The second gives $t=-2$, which is excluded. Its solution set is empty.]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([3.1])[Two extra setups cost CHF 2.40. One job costs CHF 11.70 and three cost $3(4.70)=14.10$ francs, confirming the prediction.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[With $n=6$ as input, $L=13$ metres. With $L=7$ as input, $18$ metres have been cut, so $n=9$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[B now needs to recover only CHF 1.50 at ten centimes per page. The matching order falls to fifteen pages. Both bills are CHF 6.95.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[Use $b+n m$ for one shared package and $n(b+m)$ for individually packed items. Matching units alone cannot distinguish the models.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[For $p != 0$, $r=(C-f)/p$. The rate is $10/40=0.25$ francs per page. Check $3+0.25(40)=13$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[For $g != -1$, $A=B/(1+g)$. The price was $72/0.8=90$ francs. At $g=-1$ every original price gives zero, so the starting price cannot be recovered.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.7])[We get $S+F=(r-c)n$, hence $n=(S+F)/(r-c)$ for $r != c$. Here $120/8=15$ tickets give the required surplus.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[Take the positive root $s=sqrt(d^2/2)=d/sqrt(2)$. This gives $12$ metres. Both squared expressions equal $288$ square metres.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[We need $v>=2$, then $u=(v-2)^2$. Five gives $u=9$ and $2+sqrt(9)=5$. One is excluded. Its apparent candidate $u=1$ would give three.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[The rate is $12$ envelopes per minute, so $N=12t$. The job takes $300/12=25$ minutes. Stops to reload labels would increase the time.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[The bills are CHF 15 and CHF 21. Doubling usage does not double the bill. Only the usage charge $2g$ is proportional to the number $g$ of gigabytes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[The total is $9$ kg, so $N=9/b$. We can fill twelve bags of $0.75$ kg. At $2$ kg the result is $4.5$, so the exact full-bag condition fails.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.13])[A has ratio three. B has changing ratios and products $20,32,32$, so neither model fits. C has product forty, consistent with inverse proportion.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.14])[With fixed time, output triples. With fixed order size, time falls to one third. This assumes a constant productive rate with no fixed setup time.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.15])[There are $18$ usable copies left. The unchanged rate is twelve per minute. From $18+12t=216$ we obtain $t=198/12=16.5$ minutes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.16])[Let A pack $x$ boxes. Then $x+(2x-12)=96$ gives $x=36$. B packs $60$. The sum is $96$ and $60=2(36)-12$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.17])[For $0.85P+8=68$, $P=60/0.85=1200/17$ francs, approximately CHF 70.59. The discount applies only to the goods.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.18])[Proportional billing gives $4(2.3)=9.20$ francs. Three started hundreds cost CHF 12. Ask how the shop charges for the final thirty sheets.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.19])[The total is $23.5$ minutes, or $23$ minutes $30$ seconds. Start at 08:36:30 at the latest. Set a whole-minute timer to 08:36 to finish on time.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.20])[Seven displays use $16.8$ metres and leave one metre. Two rolls supply only fourteen whole lengths. Sixteen displays require three rolls.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.21])[Fifteen minutes require $270$ labels. Thirteen minutes use $234$, leaving sixteen. A fourteenth complete minute would require two more labels than remain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.22])[The extra times are $1,2,3$ minutes. They grow with the job size. Each observed rate is ten copies per minute, so $T=N/10$ predicts $24$ minutes.]
+    ]
+  ]
 ]

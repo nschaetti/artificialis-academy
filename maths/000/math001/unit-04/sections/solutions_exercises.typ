@@ -89,4 +89,46 @@
       ]
     ]
   ]
+  #pagebreak(weak: true)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([3.1])[
+        + The fee $f$ is in francs per delivery and $r$ in francs per kilogram. The bill is $4.50+1.80(2.5)=9$ francs.
+        + For $r != 0$, $m=(C-f)/r$. We get $7.20/1.80=4$ kg.
+        + Each costs CHF 8.10, giving CHF 16.20 in total. The extra CHF 4.50 is a second delivery fee.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[
+        + The dimensions are $w+2b$ and $h+2b$. Thus $A=(w+2b)(h+2b)$ and $h=A/(w+2b)-2b$ for $w+2b != 0$.
+        + We get $h=1200/30-4=36$ cm. The outside measures $30$ cm by $40$ cm.
+        + Since $A=(s+2b)^2$, take the positive outer length. Then $s=sqrt(A)-2b$. We need $sqrt(A)>2b$, or $A>4b^2$.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[
+        + A takes $0.1$ minute per label throughout. B has ratios $0.15$, $0.125$ and $0.1125$, so direct proportion fails.
+        + The rules $T_A=N/10$ and $T_B=2+N/10$ fit. They predict $20$ and $22$ minutes respectively.
+        + Printing alone takes $200/r$ minutes. With the delay, $r T=200+2r$ varies, so total time is no longer inversely proportional to rate.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[
+        + Let $n$ count participants. Two notebooks cost CHF 9.60, so $12+9.60n=150$.
+        + We get $n=138/9.60=14.375$. Fourteen cost CHF 146.40. Fifteen cost CHF 156, exceeding the budget.
+        + CHF 138 buys five packs, since six cost CHF 144 before delivery. The $25$ notebooks supply twelve people with one notebook left.
+      ]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[
+        + Assume constant flows and no other losses. The net gain is five litres per minute, so $V=36+5t$ litres.
+        + From $36+5t=100$ we get $t=64/5=12.8$ minutes, or twelve minutes and $48$ seconds.
+        + The full tank holds $100$ litres. Inflow adds $120$ litres and the outlet removes $45$. The excess is $36+120-45-100=11$ litres, which overflows.
+      ]
+    ]
+  ]
 ]
