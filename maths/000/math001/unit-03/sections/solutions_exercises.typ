@@ -4,6 +4,8 @@
 
 #with-margin-notes(enabled: false)[
   #h1(numbered: false, new-page: false)[Solutions to Exercises]
+  #set par(leading: 0.43em)
+  #show enum: set enum(spacing: 0.18em)
   #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
     #solution([1.1])[
       + The sketches have two, three and four posts. Count one starting post and one new post per panel, giving $n+1$.
@@ -34,5 +36,45 @@
       + At $-5$ the square root has a negative input. At $-4$ we get $0/(-5)=0$. At zero we get $2/(-1)=-2$. At one the denominator vanishes. At five we get $3/4$.
       + The value $-2$ at zero disproves the claim. A positive numerator divided by a negative denominator gives a negative result.
     ]
+
+    #block(breakable: false)[
+    #solution([2.1])[
+      + $5 times 12-8=60-8=52$.
+      + The first link claims $60=52$. Symmetry gives $52=5 times 12-8$.
+      + Since $52=4 times 13$, we have $5 times 12-8=52=4 times 13$. The two classes have equally many notebooks.
+    ]
+  ]
+
+    #block(breakable: false)[
+    #solution([2.2])[
+      + At one lamp all three give three. At three lamps the values are five, five and eleven.
+      + The first two count the lamps and the two end hooks. By commutativity and associativity, $1+n+1=n+(1+1)=n+2$.
+      + No. One lamp gives agreement. Three lamps give a counterexample to the third rule.
+    ]
+  ]
+
+    #block(breakable: false)[
+    #solution([2.3])[
+      + They are $6$, $-2p(q+1)$, $p q$ and $-3p$. The second term has factors $-2$, $p$ and $q+1$.
+      + The second also contains the factor $q+1$. The terms have different variable parts as written.
+      + We get $6-2p q-2p+p q-3p=6-p q-5p$. The original gives $6-0-2-6=-2$ and the result gives $6+2-10=-2$.
+    ]
+  ]
+
+    #block(breakable: false)[
+    #solution([2.4])[
+      + Collect the two records by adding. The result is $(3-3)x^2+(-4+1)x+7-2=-3x+5$.
+      + The square terms cancel for every batch count. Increasing the count by one reduces the combined change by three.
+      + The changes are $27-12+7=22$ and $-27+3-2=-26$. Their sum is $-4$, agreeing with $-3(3)+5$. Stock falls by four items.
+    ]
+  ]
+
+    #block(breakable: false)[
+    #solution([2.5])[
+      + Both require $x != 0$. The first becomes $(12x)/(4x)=3$ on this set.
+      + At one both give three. At two the first gives three and the second gives $20/8=5/2$. This disproves equivalence.
+      + The term $4$ lacks the factor $x$. Divide each term by $4x$ to get $(8x)/(4x)+4/(4x)=2+1/x$, still with $x != 0$.
+    ]
+  ]
   ]
 ]
