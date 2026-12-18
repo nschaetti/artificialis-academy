@@ -273,4 +273,58 @@
       #solution([5.12])[The first is a tautology since a true conjunction guarantees its first part. The second requires both $P$ and $¬P$, so it is a contradiction. The last is contingent, true at TT and false at TF.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 6]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([6.1])[For integers, either $x<=0$ or $x>=1$. In both cases $x(x-1)>=0$, so $x^2>=x$. Over the reals $x=1/2$ fails since $1/4<1/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[The truth set is $\{-2,2\}$. It is nonempty, so existence holds. Zero prevents universality and the two distinct witnesses prevent uniqueness.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[The number $-3$ works since $5-2(-3)=11$. Any solution must satisfy $-2x=6$ and hence $x=-3$. This proves both parts.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[Some point on the graph has $y<=0$. The origin works. Excluding 0 removes it and leaves only points with $x^2>0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[Write $¬(∃ n in ZZ, 4<n<5)$ or $∀ n in ZZ, (n<=4 ∨ n>=5)$. An integer larger than 4 is at least the next integer, 5.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[The universal claim has no counterexample and is true. The existential claim has no witness and is false. The first asserts nothing about whether $D$ has members.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([6.7])[For each $x$ take $y=-x$. A fixed $y$ cannot work for all $x$. The negation is $∀ y in RR, ∃ x in RR, x+y!=0$. Choose $x=1-y$, giving sum 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[The member 5 bounds the interval above. There is no minimum. For any member $m$, the number $(2+m)/2$ lies strictly between 2 and $m$ and also belongs to the interval.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The claim is $∀ x in ZZ, (x in A → x in B)$. Its negation is $∃ x in ZZ, (x in A ∧ x in.not B)$. The difference is $\{1\}$, so 1 is the only witness.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[The pairs are $(0,0),(0,1),(0,2),(1,0),(1,1),(2,0)$. The choice $y=0$ works for every input. The relation fails uniqueness at 0 and 1, so it is not a function.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[The claim is $∀ x in L, ∀ y in L, (v(x)=v(y) → x=y)$. Its negation is $∃ x in L, ∃ y in L, (v(x)=v(y) ∧ x!=y)$. Take $a,b$. Their common class is $\{a,b,c,e\}$ since these are exactly the labels showing 2.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[The first claim is false. Four labels attain 2. Write $∃! m in v(K), ∀ y in K, v(y)<=m$. The image is $\{-2,2\}$. Only 2 bounds both values above, so the new claim is true.]
+    ]
+  ]
 ]

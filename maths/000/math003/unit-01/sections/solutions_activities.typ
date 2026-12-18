@@ -285,4 +285,58 @@
       #solution([5.12])[With $P$ false and $Q$ true, both assumptions hold but $P$ fails. For 8 the divisibility claim is false and evenness true. The proposed argument fails. The formula is contingent since it is true when both letters are true.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 6]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([6.1])[The claim is $∀ x in L, v(x)^2=4$. Remove $g$ since $3^2=9$. All remaining values are 2 or $-2$, each with square 4.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[The point $(1,0)$ lies on the circle and fails $x<1$. The point $(2,0)$ has $x^2+y^2=4$, so the hypothesis is false. It cannot refute the implication.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[The natural witnesses form $\{3\}$. Over the integers and reals they form $\{-3,3\}$ since $(x-3)(x+3)=0$. One witness suffices in each case. The number 3 works in all three.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[Take $x=(s+3)/2$. Then $2x-3=s+3-3=s$. For $s=0$ the result is $3/2$, which is not an integer. In fact the construction gives an integer exactly when the integer $s$ is odd.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[For $c=-1$ no real square works. For $c=0$ only 0 works because a product of two nonzero real numbers is nonzero. For $c=1$ both $-1$ and 1 work.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[The number $-a$ works since $a+(-a)=0$. If $a+b=0$, subtracting $a$ from both sides gives $b=-a$. Thus the proposed opposite exists and is unique.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([6.7])[The first becomes $∀ n in ZZ, n^2>=0$. Every integer square is non-negative, so it is true. The second becomes $∃ n in ZZ, n^2<=0$. Some integer has a non-positive square, which is true with witness 0.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[We need $∃ x in L, (v(x)<3 ∧ v(x)!=2)$. Exactly $d$ and $f$ work. Card $g$ differs from 2 but its value is 3, so it fails the first test.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The first is $∀ t in T, ∃ s in S, A(s,t)$. Each column has a tick, so it holds. The second is $∃ s in S, ∀ t in T, A(s,t)$. Every row has a gap, so it fails.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[The negation is $∀ t in T, ∃ s in S, ¬A(s,t)$. Ben misses Monday, Cleo misses Tuesday and Ada misses Friday. The student can depend on the time. No single student has to miss all three.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[Every target must be reached by at least one input. This is surjectivity for a function. The target 2 is missed. With target set $\{1\}$ the same relation is a surjective function.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[The endpoint 1 belongs and bounds the interval above. Since $n$ is a member and $m$ an upper bound, $n<=m$. Likewise $m<=n$. Antisymmetry gives $m=n$. Both comparisons use membership of the number being bounded.]
+    ]
+  ]
 ]
