@@ -167,4 +167,59 @@
       #solution([3.12])[The reported proportion 0.48 describes selected evenings. The first games in that record are all wins, while evenings starting with losses are absent. Decide the observation period in advance and record every game under the same rules, including all losses.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 4]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([4.1])[The three known weights sum to 0.80, leaving $x=0.20$. The largest possible pair has probability $0.35+0.27=0.62$, so 0.70 is impossible.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[The extra part has probability $0.61-0.38=0.23$. Since $A union B=B$, neither event has probability $1-0.61=0.39$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[The excluded pairs are $(5,6),(6,5),(6,6)$. Thus the probability is $1-3/36=11/12$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[There are $binom(8,3)=56$ teams. Neither sibling occurs in $binom(6,3)=20$, so the answer is $36/56=9/14$. Exactly one gives $2 binom(6,2)=30$ teams and both give six more.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[The total 5 is odd and cannot be 6, so $A$ is disjoint from both other events. $B$ and $C$ share $(3,3)$. There are $4+6+5-1=14$ winning pairs, giving $14/36=7/18$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[Their union has probability $0.12+0.33+0.40=0.85$. The missing region has probability 0.15, so the events cannot cover the whole space.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([4.7])[Concert only gives 0.40, workshop only 0.24 and both 0.18. The union has probability 0.82, leaving 0.18 for neither. Exactly one has probability $0.40+0.24=0.64$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[The overlap is $0.48+0.57-0.81=0.24$. Removing it from $B$ leaves $0.57-0.24=0.33$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[An overlap of 0.40 gives union probability 1.05. The minimum is 0.45, attained with regions 0.35, 0.45, 0.20 and 0 for first only, both, second only and neither. The maximum 0.65 occurs when the second event lies inside the first.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[Each split gives W with $4/6$ and B with $2/6$. In order WW, WB, BW, BB the weights are $16/36,8/36,8/36,4/36$. The two mixed paths give $16/36=4/9$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[The first split is unchanged. After W the next W and B weights are $3/5,2/5$. After B they are $4/5,1/5$. The mixed paths give $8/30+8/30=8/15$, greater than $4/9$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[The paths are G, SG and SSG. Their probabilities are $3/5$, $(2/5)(3/4)=3/10$ and $(2/5)(1/4)(3/3)=1/10$. They sum to 1. After two silvers only gold remains, so the last draw is certain to be gold.]
+    ]
+  ]
 ]

@@ -167,4 +167,59 @@
       #solution([3.12])[The last row and last column contain eleven different cells, including $(6,6)$ once. Only $(1,6)$ and $(6,1)$ give 7. The retained rolls favour a proportion of $2/11$ rather than $6/36$. A longer filtered record still omits the other 25 cells.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 4]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([4.1])[The total is 1 but the third weight is negative. Changing only one weight would change the total. One repair is to lower 0.65 to 0.60 and raise the last weight to zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[Take $A=\{u\}$ and $B=\{u,w\}$. Adding $w$ leaves the probability unchanged. With positive weights, every strict enlargement adds at least one positive amount, so equality would be impossible.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[The pairs $(1,3),(2,2),(3,1)$ now lose. There are six losses, so the probability of winning is $1-6/36=5/6$. The new winning set is smaller, as the decrease from $11/12$ confirms.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[There are $6^3=216$ triples. Avoiding 6 gives $5^3=125$, so at least one has probability $91/216$. Exactly one has probability $3 times 5^2 slash 216=75/216$. The difference $16/216$ covers two or three sixes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[$A=\{1,2\}$ is disjoint from both $B=\{5,6\}$ and $C=\{3,4,5,6\}$. Only $A$ and $C$ are complementary. Since $B subset.eq C$, those two overlap. The requested probability is $2/6+2/6=2/3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[There are $binom(6,2)=15$ pairs. The counts for zero, one and two reds are 3, 9 and 3. The probabilities are $3/15,9/15,3/15$. Matching has probability $6/15=2/5$, unchanged from $4/10$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([4.7])[The two outer parts of the circles give $0.25+0.15=0.40$. At least one has probability 0.70. The difference 0.30 is the intersection, where both games were played.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[A double has total $2k$, which is even. It cannot give 7. The intersection is empty, so the probability is $6/36+6/36=1/3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[The intersection is contained in the smaller event, so it has probability at most 0.60. Place that event inside the larger one, with 0.10 in the larger event alone and 0.30 outside. Subtracting overlaps from 1.30 gives union probabilities from 0.70 to 1 inclusive.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[The counts in tree order are 9, 6, 6 and 4, summing to 25. RB and BR give $12/25$. The four colour sequences have unequal weights, so their number alone cannot determine the answer.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[RR and BB give $6/20+2/20=8/20=4/10$. Each unordered pair of distinct counters occurs in exactly two orders. Both the favourable and total counts double, preserving the proportion.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[With replacement RR has probability $9/25=0.36$. Without replacement it has probability $6/20=0.30$. Returning the counter gains six percentage points. Now a first red is essential, and putting it back restores a red that would otherwise be missing.]
+    ]
+  ]
 ]
