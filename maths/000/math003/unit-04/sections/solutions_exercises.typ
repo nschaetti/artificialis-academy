@@ -167,4 +167,59 @@
       #solution([3.12])[Interchanging the inputs preserves both sides since $|y-x|=|x-y|$. Assume $|x|>=|y|$. If $x>=0$, then $-x<=y<=x$, so both $x+y$ and $x-y$ are non-negative and the sum is $2x$. If $x<0$, then $x<=y<=-x$, so both are non-positive and the sum is $-2x$. Each answer equals $2|x|$.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 4]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([4.1])[The converse says every multiple of 3 is divisible by 12, false at 3. The contrapositive says an integer not divisible by 3 cannot be divisible by 12, true since $12k=3(4k)$. The negation asserts some multiple of 12 fails divisibility by 3, which is false.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[The negation asserts a real $x$ such that every positive real $y$ satisfies $y<=x$. For any $x$, take $y=|x|+1$. It is positive and exceeds $x$, ruling out such a bound.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[Suppose $n$ is even. Then $n=2k$ for some integer $k$, so $n^2=2(2k^2)$ is even. This proves the contrapositive.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[Suppose the parities agree. If both are even their sum is $2r+2s=2(r+s)$. If both are odd the sum is $2(r+s+1)$. In either case the sum is even, as required.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[Suppose $r$ is the smallest such rational. Then $(r+2)/2$ is rational by closure under addition and division by 2. Since $r>2$, we have $2<(r+2)/2<r$, contradicting minimality.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[If neither is negative then $x>=0$ and $y>=0$, so $x+y>=0$, contradicting the hypothesis. Strict positivity omits the possibilities in which either input is zero.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([4.7])[Suppose $sqrt(3)=a/b$ in lowest terms with positive integers $a,b$. Then $a^2=3b^2$. Example 4.4 gives $3 ∣ a$, so write $a=3k$. Then $b^2=3k^2$. Applying the example again gives $3 ∣ b$. This contradicts lowest terms.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[Take $a=2$. Then 4 divides its square but not 2. The proposed implication fails. In fact $sqrt(4)=2=2/1$, so the assumption of rationality is true.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[Suppose a solution exists. Each square has remainder 0 or 1, so the sum has remainder 0, 1 or 2. The right side has remainder 3, an impossibility.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[Choose a prime divisor $q$ of $m!+1>1$. If $q<=m$, then $q$ also divides $m!$ and hence 1, impossible. Thus $q>m$. For $m=5$, $5!+1=121=11^2$ is composite.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[If all angles exceeded $60 degree$, their sum would exceed $180 degree$. If all were smaller, the sum would be below $180 degree$. Both contradict the angle sum. In an equilateral triangle every angle is $60 degree$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[Adding fractions proves the converse, that two rational numbers have rational sum. Take $a=sqrt(2)$ and $b=-sqrt(2)$. Their sum is zero, yet $a$ is irrational by Example 4.7. This refutes the claim.]
+    ]
+  ]
 ]

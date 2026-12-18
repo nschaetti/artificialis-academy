@@ -167,4 +167,59 @@
       #solution([3.12])[The first application gives $|a|<=|a-b|+|b|$, so $|a|-|b|<=|a-b|$. Exchanging the letters gives $|b|-|a|<=|b-a|=|a-b|$. Both a number and its negative are bounded above by $|a-b|$, so its absolute value is too.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 4]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([4.1])[The contrapositive is $x^2<=9 ==> x<=3$. At $-4$ its hypothesis is false, so this input cannot refute it. The converse is $x^2>9 ==> x>3$. At $-4$ the hypothesis holds and the conclusion fails.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[The negation is $exists x in RR, forall m in ZZ, m<=x$. We would need a single real upper bound for all integers. One unsuccessful choice of $m$ leaves the other integers untested.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[At least one factor is even. Write an even factor as $2k$ and the other as $m$. Then $a b=2(k m)$ is even, proving the contrapositive. We did not need both factors to be even.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[The squares of 1, 2 and 3 leave remainders 1, 0 and 1 on division by 4. The middle case breaks the proposed argument. Indeed $4 ∣ 2^2$ but 4 does not divide 2, so the statement is false.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[Suppose $s$ is the smallest positive real number. Then $s/2$ is real and $0<s/2<s$, contradicting minimality. For an integer $s$, the number $s/2$ need not be an integer. In particular, dividing 1 by 2 leaves the domain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[If the conclusion fails, $a<=5$ and $b<=5$. Adding gives $a+b<=10$, contradicting the hypothesis. Assuming only one bound would still allow the other number to be arbitrarily large.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([4.7])[It has shown that the fraction can be reduced. For example $6/4$ has two even entries and represents the rational number $3/2$. Choose $a/b$ in lowest terms at the start so that a common factor of 2 contradicts the choice.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[Since $14=4 times 3+2$, adding 14 changes a remainder of 0 or 1 into 2 or 3. Neither can occur for $a^2$. The even difference 8 is possible since $3^2-1^2=8$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[The product is 30030 and $N=30031=59 times 509$. Neither factor is on the list. In particular 59 is prime, as testing 2, 3, 5 and 7 shows. The proof requires a prime divisor outside the list. The number $N$ itself may be composite.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[A non-degenerate triangle must satisfy the strict triangle inequality, so $11<4+7$ would be required. This is false. On a line a point 4 cm from one endpoint and 7 cm from the other can split an 11 cm segment, but the three points are collinear.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[A direct proof suffices. Write $a=2k$ for an integer $k$. Then $a b=2(k b)$ is even. Assuming that $a b$ is odd would create a contradiction at the end but would play no part in the calculation.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[The claim about the decimal expansion needs justification. Even if established, non-termination alone is compatible with rationality. For example, $1/3=0.333 dots$. The parity argument in Example 4.7 avoids both gaps.]
+    ]
+  ]
 ]
