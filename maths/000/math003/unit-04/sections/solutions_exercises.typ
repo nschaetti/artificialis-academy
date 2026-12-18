@@ -112,4 +112,59 @@
       #solution([2.12])[Take $u,v in A$ with $h(u)=h(v)$. Then $g(f(u))=g(f(v))$. Since $f(u),f(v) in B$, injectivity of $g$ gives $f(u)=f(v)$. Injectivity of $f$ now gives $u=v$, proving the claim.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 3]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([3.1])[They are disjoint but omit 5. Replace the last case by $x>=5$ for a disjoint cover. Also changing the middle case to $2<=x<=5$ gives an exhaustive cover with overlap at 5.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[Let $x in A union B$. If $x in A$, the first inclusion gives $x in C$. If $x in B$, the second gives $x in C$. Membership in the union guarantees at least one case. Both arguments work on the intersection.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[Every integer has the form $2k$ or $2k+1$. For the first, $n^2+n=2(2k^2+k)$. For the second, $n^2+n=2(2k^2+3k+1)$. Each multiplier is an integer.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[Squaring preserves parity by Example 3.3. In the even–even and odd–odd cases the squares have even sum. In the even–odd and odd–even cases their sum is odd. The table of possibilities proves both directions.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[If $x>=2$, the expression inside is non-negative, so equality holds. If $x<2$, then $|x-2|=2-x>0>x-2$. Hence equality holds exactly for $x>=2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[For $x>=3/2$, $2x-3=x$ gives 3. For $x<3/2$, $3-2x=x$ gives 1. Both meet their case restrictions and give $|6-3|=3$ and $|2-3|=1$ respectively.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([3.7])[For $x< -1$ the sum is $1-2x>3$. For $-1<=x<=2$ it is $x+1+2-x=3$. For $x>2$ it is $2x-1>3$. The equality set is $[-1,2]$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[In increasing order the triples are 123, 124, 125, 134, 135, 145, 234, 235, 245, 345, with digits denoting entries. Their sums are 6, 7, 8, 8, 9, 10, 9, 10, 11, 12. The products in order are 6, 8, 10, 12, 15, 20, 24, 30, 40, 60. Only the first triple gives equality. The ten distinct triples exhaust $binom(5,3)=10$ choices.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[Write $n=3q+r$ with $r=0,1,2$. Since $n^2=3(3q^2+2q r)+r^2$, only the remainder of $r^2$ matters. The remainders are 0, 1, 1. Since $302=3 times 100+2$, it cannot be a square.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[The example shows at least one multiple in every triple. Two distinct multiples of 3 differ by a non-zero multiple of 3, with magnitude at least 3. Two members of the triple differ by at most 2 in magnitude. Thus at most one qualifies.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[Both sides are unchanged on exchanging $a,b$, so assume $a>=b$. Then $|a-b|=a-b$, giving $(a+b-a+b)/2=b=min(a,b)$. This includes equality.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[Interchanging the inputs preserves both sides since $|y-x|=|x-y|$. Assume $|x|>=|y|$. If $x>=0$, then $-x<=y<=x$, so both $x+y$ and $x-y$ are non-negative and the sum is $2x$. If $x<0$, then $x<=y<=-x$, so both are non-positive and the sum is $-2x$. Each answer equals $2|x|$.]
+    ]
+  ]
 ]

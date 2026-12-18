@@ -112,4 +112,59 @@
       #solution([2.12])[The difference is $(u-v) slash ((v+1)(u+1))$. The numerator is negative and both denominator factors are positive. Thus $h(v)<h(u)$ for every allowed pair, which proves strict decrease.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 3]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([3.1])[Use $x<0$ and $x>=0$, or use $x<0$, $x=0$ and $x>0$. The three-way split isolates zero, so division is available in each of the other two cases and its sign is known.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[A multiple $4k$ equals $2(2k)$ and a multiple $6k$ equals $2(3k)$, with integer multipliers. The premise covers both possibilities. The number 12 satisfies both, so either argument proves it even.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[We have $1234567=4 times 308641+3$. The remainder excludes a square. The number 5 leaves remainder 1 but lies strictly between $2^2$ and $3^2$, so the test cannot certify a square.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[Changing $b$ to $-b$ leaves us in the same parity row, so the sum column is unchanged. Alternatively $(a+b)-(a-b)=2b$. Adding an even integer preserves parity, so the two expressions have the same parity.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[For $x<0$, $|x|=-x$. For $x>=0$, $|x|=x>=-x$, with equality only at zero in this case. Altogether equality holds for $x<=0$. At zero, $x$, $-x$ and $|x|$ all coincide.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[Any real value works at zero because $0 times s(0)=0$. For instance $s(0)=1$ also works. With the original choice, $s(0)^2=0$, so the proposed square identity holds only away from zero.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([3.7])[The first formula gives $x=0$, valid since $0<1$. The middle gives the constant 3. The last gives $x=5$, valid since $5>=4$. The solution set is $\{0,5\}$. Between the stops the two distances always add to their separation.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[Reversing the pair changes the sign of its difference. A table of unordered products cannot establish this claim. In fact $1-3=-2$, so the claim is false.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[The student must justify that replacing $n$ by its remainder $r$ leaves the last digit of the square unchanged. The expansion above proves this. The last digit 8 excludes 2028. The digit 9 is allowed, so this test alone cannot rule out 2029.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[Factor $n^3-n=n(n-1)(n+1)$. Reorder the factors as $(n-1)n(n+1)$. They are consecutive integers starting at $n-1$, so the example applies.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[Exchanging the inputs reverses the sign of $a-b$ while leaving $|a-b|$ unchanged. For $a=1,b=3$ the two sides are $-2$ and 2. The equality holds exactly when $a>=b$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[The first application gives $|a|<=|a-b|+|b|$, so $|a|-|b|<=|a-b|$. Exchanging the letters gives $|b|-|a|<=|b-a|=|a-b|$. Both a number and its negative are bounded above by $|a-b|$, so its absolute value is too.]
+    ]
+  ]
 ]
