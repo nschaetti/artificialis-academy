@@ -112,4 +112,59 @@
       #solution([2.12])[Internal matches number $2n(n+1)-4n=2n(n-1)$. Comparing with $4n$ and dividing by $2n>0$ gives $n-1>2$. Thus the claim holds exactly from stage 4 onwards. At stage 3 the counts are equal.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 3]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([3.1])[The formula covers pairs starting with an even integer. Pairs starting with an odd integer give $(2k+1)(2k+2)$ for $k in ZZ$. The first product has an even first factor and the second has an even second factor.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[The sum equals $2n+d$, which has the parity of $d$. Thus every odd $d$ works and no even $d$ works.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[Use $f(x)=5+2x$. Visits are counted by non-negative integers. With constant flow, elapsed minutes may take non-negative real values while the tank has capacity. The input $1/2$ makes sense for the tank.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[Label the row in order. Its links are 12, 23 and 34, where 12 denotes the pair $(1,2)$. For the T, label the top row 1, 2, 3 and the lower cell 4. The links are 12, 23 and 24. Both use thirteen matches. Only the T has a vertex with three neighbours.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[For integers $r,s$, the sum and difference of $3r$ and $3s$ are $3(r+s)$ and $3(r-s)$. Both are multiples of 3. An identity $e$ would satisfy $3e=3$, forcing $e=1$, which is absent.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[The total is $(1,2)$, so use $(-1,-2)$. The sum in each coordinate is independent of order by commutativity and associativity.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([3.7])[Within rows there are $h(w-1)$ shared sides. Between rows there are $w(h-1)$. Subtract their sum from $4w h$ to obtain $2w h+w+h$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[For $n>=1$, $4n-(3n+1)=n-1>=0$. The first bound implies the second. They agree at 1 and the first gives a strictly smaller upper limit for every $n>1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[Both have area six square units and one connected component. The block uses seventeen matches and the row nineteen. These moves preserve the match count, so the transformation is impossible.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[Switch $(2,3)$, $(3,4)$ and $(4,5)$. The middle lamps change twice, leaving 2 and 5 lit. Three lit lamps are impossible since the parity of the count stays even.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[Both moves preserve parity, excluding 15. Add 6 three times to reach 20 and subtract 4 once to reach 16.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[The value $3x+y$ stays 10 because each exchange changes it by $-3+3$ or $3-3$. Non-negative solutions are $(3,1),(2,4),(1,7),(0,10)$. Successive forward exchanges reach every listed state.]
+    ]
+  ]
 ]

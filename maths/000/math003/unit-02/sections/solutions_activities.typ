@@ -112,4 +112,59 @@
       #solution([2.12])[The bottom and right edges contribute $2n$ and the two extensions add 2. Each new strip has $n-1$ internal dividers. The total is $(2n+2)+2(n-1)=4n$, the perimeter count. The numbers agree even though the collections differ.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 3]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([3.1])[The products $n(n+1)$ are 6 and 0. The first expression gives 12 and 0, both multiples of 4. The second gives 17 and 11, both odd. Neither input is a positive grid width. The algebra has a wider domain than the drawing.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[An odd $d$ makes the factors opposite in parity, so it suffices. If the product is even for every $n$, set $n=1$. Then $1+d$ is even, forcing $d$ to be odd. This also proves necessity.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[The panel count at zero is 0. The connector already costs 1, so the cost is $f(0)=1$. The shared formula works for positive inputs. The panel model needs a separate value at zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[Place four vertices at the corners of a square and link successive corners, including the last to the first. There are four links, so twelve matches suffice. Each vertex has two neighbours. In the chain the end vertices have only one.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[The extra link closes the chain into the four-link cycle of the block. Adjacent rooms need one door and opposite rooms need two. The greatest shortest distance is two.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[The sum and product of positive integers are positive integers. Subtraction fails, for example $2-5=-3$. Even equal inputs give 0, which is outside this set.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([3.7])[The identity is $(0,0)$ because adding zero in each coordinate changes nothing. The reverse of $(3,-5)$ is $(-3,5)$. In general $(a,b)+(-a,-b)=(0,0)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[The counts are $12-2=10$, $12-1=11$ and $12-0=12$. A row has $n-1$ shared sides, giving $4n-(n-1)=3n+1$. A common corner shares an endpoint but no match.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[The four-cell bend has three shared sides, giving thirteen matches. Two separated cells use eight, exceeding $3(2)+1=7$. For any arrangement $M<=4n$ because each cell needs at most four matches. Separated cells attain this bound.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[Both use thirteen matches, so this count cannot decide. The four cell centres in a row lie on one line. Those of the bend do not. All allowed moves preserve straight lines, so the change is impossible.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[Number the lamps from left to right. Switch pairs $(1,2)$, $(2,3)$, $(3,4)$ and $(4,5)$ in order. Each interior lamp changes twice and each end once. Even parity permits the target but does not by itself provide a way to reach it.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[We have $0<=x<=4$ and $y=8-2x$. The states are $(4,0),(3,2),(2,4),(1,6),(0,8)$. Each is one forward move from the previous state. The left box still contains a counter whenever the next move is needed.]
+    ]
+  ]
 ]
