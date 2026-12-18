@@ -167,4 +167,59 @@
       #solution([3.12])[The value $3x+y$ stays 10 because each exchange changes it by $-3+3$ or $3-3$. Non-negative solutions are $(3,1),(2,4),(1,7),(0,10)$. Successive forward exchanges reach every listed state.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 4]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([4.1])[A 1 by 9 rectangle and a 4 by 6 rectangle both have perimeter 20, yet the areas are 9 and 24. The perimeter alone does not determine the area.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[The positive numbers with that remainder begin 1, 8, 15. The first fails divisibility by 4 and $8=4 times 2$ works. Thus 8 is the smallest.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[Use $a(x-2)(x-5)$. At 1 the value is $4a$, so take $a=3$. The two factors vanish at 2 and 5 respectively, and $3(-1)(-4)=12$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[The base has length 5, so the height must be 4. Take $(1,6)$ or $(1,-2)$. Each lies four units from $y=2$, giving area $5 times 4/2=10$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[Take $\{(1,1),(2,2),(1,2)\}$. Both diagonal pairs are present. Adding $(2,1)$ supplies the missing reverse and makes the relation symmetric.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[The empty subset has no member to serve as its smallest. Every nonempty subset has a smallest member. It is 1 if present and otherwise 2.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([4.7])[The strict inequalities give $3<t<11$, so 5 works. The endpoints 3 and 11 give collinear configurations. With 12 the two shorter sides cannot span the longest.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[The converse holds. For final digits 0 through 9 of the absolute value, the square ends in 0, 1, 4, 9, 6, 5, 6, 9, 4, 1 respectively. Only 0 produces 0. The number 5 fails the hypothesis since its square is 25.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[Take $a=1$ and $b=-1$. The two sides are 0 and 2. For positive inputs all quantities inside absolute values are positive, so both sides reduce to $a+b$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[Zero is excluded and the reciprocal would be undefined. At $x=1$ both sides equal 1, so the strict inequality fails inside the domain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[Take 2 and $-2$. For non-negative $a,b$, taking the non-negative square root of both sides of $a^2=b^2$ gives $a=b$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[Four horizontal dominoes cover the shape, three above and one below. This refutes the claim. If either lower cell is paired vertically, the other must be too. The first cell in the top row then has no partner. Hence no tiling uses a vertical domino.]
+    ]
+  ]
 ]

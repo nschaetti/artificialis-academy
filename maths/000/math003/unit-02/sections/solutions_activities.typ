@@ -167,4 +167,59 @@
       #solution([3.12])[We have $0<=x<=4$ and $y=8-2x$. The states are $(4,0),(3,2),(2,4),(1,6),(0,8)$. Each is one forward move from the previous state. The left box still contains a counter whenever the next move is needed.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 4]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([4.1])[Pair the cells across each row or down each column. The top left cell has just two possible partners. Either choice forces the remaining pair, so there are exactly two tilings.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[Use three vertical dominoes for the first tiling. For the second, keep the leftmost vertical domino and cover each remaining row with a horizontal one. This establishes that a rectangle can admit a tiling using both orientations.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[The odd multiples of 7 below 50 are 7, 21, 35 and 49. Their digit sums are 7, 3, 8 and 13. Only 35 works. The complete list establishes uniqueness.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[Choose $C=(2,3)$ and $D=(6,3)$. Both areas are $4 times 3/2=6$. For $C$ the two sloping sides have squared length 13. For $D$ the three squared lengths are 16, 45 and 13, all different.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[Take $\{(1,1),(2,2),(1,2),(2,1)\}$. Every pair has its reverse. Only $(3,3)$ is missing from the diagonal. Adding it repairs reflexivity and preserves symmetry because it is its own reverse.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[In the stated order the universal answers are true, true, false. The last set contains $-1$. The existential answers are all false. The empty set supplies neither a counterexample to the universal claim nor a witness to the existential one.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([4.7])[The first gives an ordinary triangle, the second a degenerate configuration and the third cannot close. All three round to 5.0. The rounded value alone cannot settle the question.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[The block uses twelve matches, so the claim makes no prediction about it. The T has four cells and three shared sides, hence $16-3=13$ matches. It is connected and cannot be tiled, so it refutes the claim.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[The converse says that every multiple of 6 is a multiple of 12. Take 6. More generally, $12k+6=6(2k+1)$ for every integer $k>=0$. These numbers leave remainder 6 on division by 12.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[At $x=-1$ the left side is 1. The square root selects the non-negative root, so $sqrt(x^2)=abs(x)$. This equals $x$ precisely on $[0,infinity)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[At 1 both sides are 2. The difference is $(x-1)^2/x$, positive for every other positive $x$. For negative $x$ the difference is negative, so all negative inputs fail. Zero remains inadmissible.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[The six top cells give three of each colour. The bottom cells are five columns apart and have opposite colours. Put a vertical domino at each end, then pair columns 2 and 3 and columns 4 and 5 along the top. Equal colour counts are compatible with either outcome.]
+    ]
+  ]
 ]
