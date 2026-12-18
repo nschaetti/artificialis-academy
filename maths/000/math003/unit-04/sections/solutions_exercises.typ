@@ -57,4 +57,59 @@
       #solution([1.12])[Choose $n=c-1$, which is non-negative since $c>=2$. Then $(c-1)c+c=c^2$, a product of two integers greater than 1. This includes $c=2$, for which $n=1$ gives 4.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 2]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([2.1])[Write $n=2k+1$ with $k in ZZ$. There is an integer $r$ with $k(k+1)=2r$. Hence $n^2+7=4k(k+1)+8=8(r+1)$. The multiplier is an integer.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.2])[Write the middle odd integer as $2k+1$. The neighbours are $2k-1$ and $2k+3$. Their sum with the middle term is $6k+3=3(2k+1)$, three times the middle integer.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.3])[There exist integers $r,s$ with $b=a r$ and $c=b s$. Substitution gives $c=a(r s)$. Since $r s$ is an integer, $a$ divides $c$. The divisor is $a$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.4])[Take three times the first expression minus the second. This gives $3(2a+b)-(a-3b)=5a+6b$. Since 7 divides both expressions, it divides this integer linear combination.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.5])[Expanding gives $a^2+2a b+b^2-(a^2-2a b+b^2)=4a b$. Alternatively factor the difference as $((a+b)-(a-b))((a+b)+(a-b))=(2b)(2a)=4a b$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.6])[The difference $16-x(8-x)=x^2-8x+16=(x-4)^2$ is non-negative. Thus $x(8-x)<=16$. Equality occurs exactly when $x-4=0$, so only $x=4$ works.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([2.7])[Take $x in C without B$. Then $x in C$ and $x in.not B$. Since every element of $A$ belongs to $B$, we have $x in.not A$. Hence $x in C without A$. Removing the larger set leaves fewer or the same elements.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.8])[From the left, $x in A$ and $x in B inter C$, so $x in A inter B$ and $x in C$, giving the right side. From the right, $x in A inter B$ and $x in C$, so $x in A$ and $x in B inter C$, giving the left side.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.9])[If $3u-5=3v-5$, then $3u=3v$, hence $u=v$. For $y in RR$ take $g(y)=(y+5)/3 in RR$. Then $f(g(y))=y+5-5=y$, proving surjectivity, and $g(f(x))=(3x-5+5)/3=x$. Thus $g$ is the inverse.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.10])[Equal outputs still imply equal inputs by cancellation. The candidate $(y+5)/3$ need not lie in $ZZ$. For $y=0$ it is $5/3$, so zero has no integer preimage. Thus $g$ is injective but fails to be surjective.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.11])[Let $-1<=u<v$. Then $p(v)-p(u)=(v-u)(v+u+2)$. The first factor is positive. The second equals $(v+1)+(u+1)$, with $v+1>0$ and $u+1>=0$. Hence $p(v)>p(u)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.12])[Take $u,v in A$ with $h(u)=h(v)$. Then $g(f(u))=g(f(v))$. Since $f(u),f(v) in B$, injectivity of $g$ gives $f(u)=f(v)$. Injectivity of $f$ now gives $u=v$, proving the claim.]
+    ]
+  ]
 ]

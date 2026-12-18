@@ -57,4 +57,59 @@
       #solution([1.12])[The parity argument works for negative integers too. If $c=2s+1$, then $n(n+1)+c=2(r+s)+1$ is odd. Conversely, taking $n=0$ shows that the expression equals $c$, so the requirement forces $c$ to be odd.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 2]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([2.1])[By the example, $n^2-1=4(k^2+k)$. Adding 4 gives $n^2+3=4(k^2+k+1)$. The required integer is $t=k^2+k+1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.2])[Look for $a+b$ in the difference of squares. By hypothesis $a+b=5s$ for an integer $s$. Then $a^2-b^2=(a-b)5s=5((a-b)s)$, with integer multiplier $(a-b)s$. The sum supplies the factor of 5.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.3])[Write $a=2r+1$, $b=2s+1$ with $r,s in ZZ$. Then $a b=2(2r s+r+s)+1$ is odd. For an odd integer $c$, the result applied to the odd integers $a b$ and $c$ shows that $(a b)c$ is odd.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.4])[We have $8 times 22-5 times 35=1$. Any common divisor divides this integer linear combination, hence divides 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.5])[Replace $b$ by $-b$ in the expansion to get $(a-b)^2=a^2-2a b+b^2$. Adding cancels $2a b$ with $-2a b$ and gives $2a^2+2b^2$. The expansions hold for all reals, including negative $b$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.6])[Subtracting 2 gives $x^2+6x+9=(x+3)^2>=0$. At $x=-3$ the expression is exactly 2. Any larger proposed lower bound fails at that input.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([2.7])[Subtract 2 and use the common denominator $a b$ to obtain $(a-b)^2 slash (a b)$. Since $a b>0$, the quotient is non-negative. Equality holds exactly when $a=b$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.8])[Let $x in A inter C$. Then $x in A$ and $x in C$, so the hypotheses give $x in B$ and $x in D$. Hence $x in B inter D$. If the starting set is empty, there is no element that could violate the inclusion, so it still holds.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.9])[From the left, $x in A$, $x in B$ and $x in.not C$. The last two give $x in B without C$, hence membership on the right. Conversely the right gives $x in A$ and $x in B without C$. Thus $x in A inter B$ and $x in.not C$, giving the left side.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.10])[Take $u=2$ and $v=-2$. Both give 5 although $u!=v$. Equality of absolute values still follows, but without the sign restriction we cannot infer equality of the inputs.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.11])[For $y>=1$ the same calculation gives $h(g(y))=y$, so $h$ is surjective. But $g(h(-2))=g(5)=2$, which differs from $-2$. A selected preimage need not recover the original input when several inputs share an output.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.12])[The difference is $(u-v) slash ((v+1)(u+1))$. The numerator is negative and both denominator factors are positive. Thus $h(v)<h(u)$ for every allowed pair, which proves strict decrease.]
+    ]
+  ]
 ]
