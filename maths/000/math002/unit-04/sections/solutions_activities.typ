@@ -267,4 +267,54 @@
       #solution([5.12])[For 0.1 hour the estimate is $50 times 0.02=1$ g and the gain is $50(e^0.02-1) approx 1.0101$ g. For one hour the estimate is 10 g and the gain is about 11.0701 g. The shorter step gives a smaller error, both absolutely and relative to the gain.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 6]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([6.1])[Base 3 gives $4x-2=-x-2$, hence $x=0$. Both sides are $1/9$. With base 1 every real $x$ works, so matching exponents would lose all solutions except 4.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[Subtract 4 and divide by 30. Then $e^(-0.2t)=1/5$, giving $t=(ln 5)/0.2 approx 8.047$ time units. A reading of 4 requires a zero exponential, which is impossible. A reading of 40 requires a factor of 1.2 and hence a negative time. For $t>=0$ the largest reading is 34.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[We obtain $(x+1) ln 5=2x ln 2$, giving $x=(ln 5)/(ln 4-ln 5)$. Equivalently, $(4/5)^x=5$. The base is below 1 and the target exceeds 1, so $x$ must be negative. The denominator $ln(4/5)$ confirms this.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[The first domain is $x>1/2$. Equating arguments gives $x=5$, with both arguments equal to 9. The second domain is $x>4$. Equality of the arguments would require $x=-3$, where both arguments are $-7$. Neither logarithm exists there.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[For $x>0$ the ratio $(x+2)/x$ must equal 3, giving $x=1$. A ratio of $1/2$ instead gives $x=-4$, outside the domain. The numerator is larger than the positive denominator, so their ratio always exceeds 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[The sum requires $x>2$. The product condition is $x^2-4=5$, with candidates $3$ and $-3$. Only 3 survives. The single logarithm requires $x<-2$ or $x>2$, so both candidates survive. Each makes its argument 5.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([6.7])[Set $u=2^x>0$. Then $u^2+u-6=(u+3)(u-2)=0$. Reject $-3$ because no real power of 2 is negative. The value $u=2$ gives $x=1$, and $4+2-6=0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[We need $x>1$. Set $u=log_2 (x-1)$, giving $u=2$ or $u=-2$. Then $x-1=4$ or $x-1=1/4$. Both 5 and $5/4$ work. The argument $1/4$ is positive even though its logarithm is negative.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[Natural logarithms increase, so $t ln 0.85<ln 0.4$. Division by the negative number $ln 0.85$ reverses the sign. We get $t>(ln 0.4)/(ln 0.85) approx 5.638$. The first integer is 6. The factors at 5 and 6 are about 0.444 and 0.377.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[At hour 13 the reading is about 11.38. At hour 14 it is about 9.80. The first reading below 10 occurs at hour 14. Allowing equality makes no difference because $T$ is not an integer.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[Both arguments must be positive, so $-1/2<x<7$. Since $ln$ increases, $2x+1<7-x$, or $x<2$. Thus $-1/2<x<2$. At zero, $ln 1<ln 7$. The lower endpoint gives a zero argument and the upper gives equality.]
+    ]
+  ]
 ]

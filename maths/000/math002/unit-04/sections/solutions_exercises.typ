@@ -263,4 +263,58 @@
       #solution([5.12])[Use $k=ln 1.2$. The estimate is $300 times 0.01 times ln 1.2 approx 0.5470$ GB. The exact gain is $300(1.2^0.01-1) approx 0.5475$ GB.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 6]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([6.1])[Base 2 gives $3x-3=2x+4$, so $x=7$. Both exponents are then 18. In the second equation $-4x=3$, giving $x=-3/4$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[We need $2^(2x-1)=7$, so $x=(1+log_2 7)/2 approx 1.904$. A right side of 4 would require a zero exponential. There is no real solution in that case.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[Division gives $(5/2)^t=6$, so $t=(ln 6)/(ln(5/2)) approx 1.955$. The ratio grows strictly from 1 to values above 6, so there is exactly one solution.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[The first domain is $x>2/3$. Then $3x-2=8$, so $x=10/3$. The second domain is $x<4$ and $4-x=1$, so $x=3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[We require $x>1$. The equation becomes $x+5=9(x-1)$, giving $x=7/4$. The arguments are $27/4$ and $3/4$, whose ratio is 9.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[We need $x>3$. The quadratic $x^2-3x-10=(x-5)(x+2)=0$ gives 5 and $-2$. Only 5 survives, since $-2$ makes both arguments negative. At 5 the product is 10.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([6.7])[With $u=e^x>0$, we get $(u-5)(u+1)=0$. Only 5 is positive, giving $x=ln 5$. Substitution gives $25-20-5=0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[Here $x>0$ and $u=ln x$ may take any real value. Both 5 and $-1$ solve the same quadratic as before, so $x=e^5$ or $x=e^(-1)$. Each has the required logarithm.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The first requires $2x-1>3$, giving $x>2$. The second requires $2x-1<3$, giving $x<2$. Both exclude 2 because equality holds there.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[We need $x<5/2$. The decreasing logarithm gives $5-2x>=2$, so $x<=3/2$. At 1 the argument is 3 and the logarithm is below $-1$. At 2 the argument is 1 and the result is zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[The domain is $-1<x<5$. Compare arguments to get $x>=2$, so $2<=x<5$. The rising and falling curves meet at $(2,ln 3)$. Shade rightwards from a filled point at 2 to an open point at 5.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[Divide by 100 to obtain $2<=1.2^t<3$. Since the base exceeds 1, $log_(1.2) 2<=t<log_(1.2) 3$. The bounds are about 3.802 and 6.026 months. Checks 4, 5 and 6 qualify. At month 6 the archive still occupies only 298.5984 GB.]
+    ]
+  ]
 ]
