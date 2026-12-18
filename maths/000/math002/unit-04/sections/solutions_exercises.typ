@@ -209,4 +209,58 @@
       #solution([4.14])[Halfway between positions 3 and 5 is 4, giving $2^4=16$. In general the midpoint is $(log_2 p+log_2 q)/2=log_2 sqrt(p q)$. The corresponding value is the geometric mean $sqrt(p q)$.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 5]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([5.1])[The amount is $500(1.02)^6 approx 563.08$, a gain of about 12.62%. Six additions of 10 give 560, a gain of 12%.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[The monthly rate is $0.06/12=0.005$, or 0.5%. The effective rate is $1.005^12-1 approx 0.061678$, about 6.168%. After 24 periods the balance is $1000(1.005)^24 approx 1127.16$ francs.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[If the quarterly rate is $i$, then $(1+i)^4=1.05$. Thus $i=1.05^(1/4)-1 approx 0.012272$, giving a nominal annual rate of $4i approx 4.909%$ when expressed as a percentage.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[The three values are approximately 2.691588, 2.704814 and 2.718282. The second is closer to $e$. A finite table leaves infinitely many larger indices unchecked.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[Adding exponents gives $e^2$. Subtracting them gives $e^(-1)$. The positive square root is $e^(3x)$ because its square is $e^(6x)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[Plot $(-1,1/e)$, $(0,1)$ and $(1,e)$, then $(1/e,-1)$, $(1,0)$ and $(e,1)$. The exponential approaches $y=0$ to the left. The logarithm approaches $x=0$ from the right as its height decreases without bound.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([5.7])[The first equals $3-x$ for every real $x$. The second equals $3-x$ only for $x<3$, because the argument of $ln$ must be positive.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[The expansion is $4+1/2 ln u-3 ln v$. At the stated inputs this is $4+1-3=2$, matching $ln (e^2)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[The multiplier is 1.08, so $k=ln 1.08 approx 0.076961$ per day. Taking $k=0.08$ gives $e^0.08-1 approx 0.083287$, or about 8.329% daily growth.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[At minute 3 the value is $200e^(-0.24) approx 157.33$. The one-minute factor is $e^(-0.08) approx 0.923116$. The loss is about 7.688% of the starting value for that minute.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[Since $Q(0)=1$, evaluate $(e^(0.2h)-1)/h$. The results are about 0.202013, 0.200200 and 0.200020. These suggest 0.2, the coefficient of time in the exponent.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[Use $k=ln 1.2$. The estimate is $300 times 0.01 times ln 1.2 approx 0.5470$ GB. The exact gain is $300(1.2^0.01-1) approx 0.5475$ GB.]
+    ]
+  ]
 ]

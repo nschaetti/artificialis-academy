@@ -213,4 +213,58 @@
       #solution([4.14])[The first term requires $x<-2$ or $x>2$. The second requires $x> -2$. Their intersection is $x>2$. Factoring and cancelling gives $log_3 (x-2)$, which already requires $x>2$. No extra inputs appear.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 5]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([5.1])[The model gives $800 times 1.05^3=926.1$, about 926 plants. The overall increase is $1.05^3-1=0.157625$, or $15.7625%$. The second and third increases apply to populations larger than 800.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[The quarterly plan gives $1000(1.02)^4 approx 1082.43$ francs. The annual plan gives 1082 francs. The quarterly plan earns about 0.43 francs more, with an effective annual rate of about 8.2432%.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The values are about 2.653298 and 2.704814. Their gaps from $e$ are about 0.064984 and 0.013468. The second is closer. Each uses a finite number of periods and gives an approximation to $e$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[The value at 10 000 is about 2.718146. An increasing sequence can keep closing part of the remaining gap. For instance, $3-1/n$ increases towards 3 while staying strictly below it.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[Since $1<e<4$, its positive square root lies between 1 and 2. We get $exp(0.5)=sqrt(e) approx 1.648721$ and $exp(-0.5) approx 0.606531$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[The combined exponent is $2s+1+3-s-(s+4)=0$, giving 1. At $s=0$ the claim gives $1=2$. The correct rule is $exp(2s)=(exp(s))^2$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([5.7])[The first two arguments are $e^(1/2)$ and $e^(-1)$, giving $1/2$ and $-1$. Since $1<2<e$ and the logarithm increases, $0<ln 2<1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[We have $S(t)=80 exp(t ln 0.85)$ with $ln 0.85 approx -0.162519$. The factor lies below 1, so its logarithm is negative. At day 2 the value is $80 times 0.85^2=57.8$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[Expansion gives $2+3 ln x-1/2 ln y$. At the stated inputs this gives $2+3-2=3$. The original argument reduces to $e^3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[Since $0.05=1/20$, the factor is $(E_(20n))^(1/20)$. The continuous multiplier is $e^0.05 approx 1.051271$, giving about 5.1271% growth.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[The values are about 0.995017 and 1.005017. They lie on opposite sides of 1. At zero both numerator and denominator vanish, so the quotient is undefined. We study nearby steps instead.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[For 0.1 hour the estimate is $50 times 0.02=1$ g and the gain is $50(e^0.02-1) approx 1.0101$ g. For one hour the estimate is 10 g and the gain is about 11.0701 g. The shorter step gives a smaller error, both absolutely and relative to the gain.]
+    ]
+  ]
 ]
