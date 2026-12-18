@@ -165,4 +165,58 @@
       #solution([3.12])[Reflexivity and transitivity follow from $<=$ on numbers. Antisymmetry fails because $a$ and $c$ are distinct but both have value 2. Each class has a single shared value. Sorting by that value gives the total order $[d]$, then $[a]$, then $[g]$, corresponding to $-2,2,3$.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 4]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([4.1])[The first three are an expression, a question and a command. The last is a false proposition. The square root symbol denotes the non-negative root, 4.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[The die has a fixed outcome, so the first is a proposition whose truth we may not know. The second is open. Its truth set is $\{6\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[The length is $5-(-1)=6$, so the first is true. The midpoint $(2,2)$ makes the second false. The negations are “the length differs from 6” and “the midpoint is off the $y$-axis”.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[Factoring gives $x(x-1)=0$. The real truth set is $\{0,1\}$ and the positive integer set is $\{1\}$. Dividing by $x$ loses 0 in the real domain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[With $x=1$, we need $y^2=4$, giving $-2$ and 2. The pair $(2,2)$ gives 8, so the claim is false.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[The negation is $3x-1>8$, giving $x>3$. At 3 the left side is 8, making the original true and its negation false.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([4.7])[At least one card shows a value other than 2. The values 2 and 3 meet both requirements. The 3 confirms the negation and the 2 refutes “no card shows 2”.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[The lists are $\{2,4,6\}$ and $\{3,6\}$. Both tests pass at 6. At least one passes on $\{2,3,4,6\}$. Removing 6 gives $\{2,3,4\}$ for exactly one.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[The first column is F, F, F, T. The second is T, F, T, T. At TT the first is false while the second is true because $Q$ holds.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[The parts give T,F,F,F and F,T,F,F. Their OR gives T,T,F,F. When $P$ is true, one part succeeds whatever $Q$ is. When $P$ is false, both fail.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[Both open or both closed gives $(P ∧ Q) ∨ (¬P ∧ ¬Q)$. On 11, 10, 01, 00 the outputs are 1, 0, 0, 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[At $-1$ the first test fails and the second passes. At $-4$ the first passes because the value is even, while the second fails. Agreement on the original cards did not cover all integers.]
+    ]
+  ]
 ]

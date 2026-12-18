@@ -177,4 +177,58 @@
       #solution([3.14])[The inverse sends $y$ to $-sqrt(y)$. For instance $-sqrt((-3)^2)=-3$ and $(-sqrt(9))^2=9$. Allowing both signs destroys uniqueness for every positive target. The preimage of $\{9\}$ then has two members, $-3$ and 3.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 4]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([4.1])[The first is a command, the second an expression and the third a false proposition since $v(d)=-2$. The last is a question. The statement $v(d)=v(f)$ is true since both values are $-2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[The distances $A M$ and $M N$ both equal 2, so the first equality is true. The second is false since $A N=4$ and $N B=2$. For example, $A N=4$ is true and $A N=3$ is false.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[We have $-2<2$, so $R(d,a)$ is true. The strict inequality $2<2$ is false. In $R(a,y)$ only $y$ remains free. Only $g$ has value above 2, so the truth set is $\{g\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[Subtract 1 and divide by 2 to get $x<7/2$. Over the reals the truth set is $(-infinity,7/2)$. Intersecting this interval with $D$ gives $\{0,1,2,3\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[The negations are $x^2!=4$ and $x^2>=4$. The first gives $\{-3,-1,0,1,3\}$. The second gives $\{-3,-2,2,3\}$. The endpoints $-2$ and 2 belong only to the second list.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[The first is true because 0 is not positive. The second is false because neither value is negative. The last means “at least one value is positive”, which is true because of 2.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([4.7])[The sequence is F, T, F. Removing both negations gives the original false claim $3 in \{1,2\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.8])[Only $d,f,g$ pass exactly one test. The first two are even only and $g$ is positive only. A value of $-1$ is neither positive nor even, so it fails the exclusive test too.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[The first two sets are $\{0,1,2,3\}$ and $\{-1,0,1\}$. Intersect to get $\{0,1\}$ and take the union to get $\{-1,0,1,2,3\}$. Removing the second set from the first gives $\{2,3\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[There are three distinct letters, despite the repeated $P$. Use eight rows. In order the columns are TTTTFFFF, TTFFTTFF and TFTFTFTF. On (T,F,T) both parts fail. On (F,F,T) the second succeeds. The results are F and T.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[In the usual row order, $P ∨ Q$ gives T, T, T, F. Reversing gives F, F, F, T, exactly column $W$. The value must be non-positive and odd, for example $-3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[In table order the inner columns are 0,1,0,0 and 0,0,1,0. OR gives 0,1,1,0, matching the light. The first part detects only the first door open, the second only the second door open.]
+    ]
+  ]
 ]
