@@ -222,4 +222,59 @@
       #solution([4.12])[Adding fractions proves the converse, that two rational numbers have rational sum. Take $a=sqrt(2)$ and $b=-sqrt(2)$. Their sum is zero, yet $a$ is irrational by Example 4.7. This refutes the claim.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 5]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([5.1])[Take $-3$, whose square is 9. This proves existence. The only other candidates are $-2$ and $-1$, whose squares are 4 and 1. Neither works, so the witness is unique.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[Take $y=3x/2$. Both gaps equal $x/2>0$. A fixed positive $y$ fails when $x=y$, and a non-positive $y$ never exceeds a positive $x$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The left side is $2(3k+2)$, even for every integer $k$, whereas 15 is odd. The rational number $11/6$ works since $6(11/6)+4=15$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[The two remaining lengths sum to $16-8=8$. They must sum to more than the longest side by the strict triangle inequality. No such triangle exists.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[Existence follows by taking $(b+2)/3$, since substitution gives $b+2-2=b$. For uniqueness, if $3u-2=3v-2=b$, then $3u=3v$, so $u=v$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[Subtracting the equations gives $5(u-v)=0$, so at most one solution exists. Existence is missing and false. The only real candidate is $2/5$, which is not an integer.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([5.7])[If $n=2k+1$, then $n+1=2(k+1)$. Conversely, if $n+1=2r$, then $n=2(r-1)+1$ is odd. The reverse direction proves sufficiency.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[The reverse holds since $3^2=9$. The forward fails at $-3$. Since $(x-3)(x+3)=0$ exactly when one factor vanishes, $x^2=9 <=> (x=3 or x=-3)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[If the intersection is empty, a member of $A$ cannot belong to $B$, since it would belong to both. Conversely, if every member of $A$ lies outside $B$, no element belongs to both, so the intersection is empty.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[The negation says that for every real $x$ some positive real $y$ satisfies $y<=x$. This fails for $x=0$. Indeed 0 is a witness for the original statement.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[Take 2 and 3. Their product is 6, yet neither is divisible by 6. The converse is true. If one factor is $6k$ and the other is $r$, their product is $6(k r)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[Exactly when $a!=0$. If $a!=0$, dividing by $a$ forces $x=1$, which works. Conversely, if the solution is unique, $a$ cannot be zero since then both 0 and 1 would solve the equation.]
+    ]
+  ]
 ]

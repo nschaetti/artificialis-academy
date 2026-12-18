@@ -222,4 +222,59 @@
       #solution([4.12])[The claim about the decimal expansion needs justification. Even if established, non-termination alone is compatible with rationality. For example, $1/3=0.333 dots$. The parity argument in Example 4.7 avoids both gaps.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 5]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([5.1])[Both $5$ and $-5$ are integers, and each has square 25. Either one suffices for existence. Together they also show that the integer need not be unique.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[The calculation still proves existence. We must also show that every natural number whose double is ten equals 5. The calculation for 5 alone does not address other candidates.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[At $k=-3$ the proposal gives $-6$, which is too small. Take $2(|k|+1)$. It is twice an integer and is greater than $|k|$, hence greater than $k$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[For 20, one pair $(4,5)$ suffices. For 22 the complete list up to order is $(1,22),(2,11)$. Both need a face greater than 6, so 22 is impossible.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[The distance between the fixed points is at most $4+7=11$, excluding 12. At 11 the rods lie along one straight segment, so there is no triangle of positive area.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[The chain $2u=11=2v$ would still imply $u=v$. This proves at most one solution. Example 5.3 rules out existence, so there are zero solutions.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([5.7])[The origin has distance 2 from each endpoint. The point $(0,1)$ has distance $sqrt(5)$ from each. Both are allowed in the plane, so existence survives and uniqueness fails.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[In the reverse direction, after constructing $k$, let $u$ be any solution. Then $2u=m=2k$, so $u=k$. In the forward direction a unique solution is in particular a solution, which already implies evenness.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[The calculation proves the forward implication for any integer $k$. The reverse fails at $n=2$, since 4 divides $2^2$ but does not divide 2.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[If $A union B=B$, every member of $A$ belongs to the union and hence to $B$. Conversely, if $A subset.eq B$, every member of the union belongs to $B$. The inclusion $B subset.eq A union B$ always holds, giving equality.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[There is an integer $m$ such that every integer $n$ satisfies $3n!=m$. Take $m=1$. Every $3n$ has remainder 0 on division by 3, whereas 1 has remainder 1. Two trials alone leave other integers unchecked.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[Take $x=1$. Every positive integer is at least 1, so none is smaller. The proposed repair gives $1/2$, which is outside the domain.]
+    ]
+  ]
 ]
