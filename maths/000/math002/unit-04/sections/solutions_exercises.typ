@@ -317,4 +317,58 @@
       #solution([6.12])[Divide by 100 to obtain $2<=1.2^t<3$. Since the base exceeds 1, $log_(1.2) 2<=t<log_(1.2) 3$. The bounds are about 3.802 and 6.026 months. Checks 4, 5 and 6 qualify. At month 6 the archive still occupies only 298.5984 GB.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 7]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([7.1])[Use $Q_0=200$, $Q_(n+1)=1.1Q_n$ and $Q_n=200(1.1)^n$. At four months this gives 292.82 GB. Fractional inputs require the assumption of equal factors over equal time intervals within each month.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[The factor 4 represents two doublings in six hours. Thus $D=3$ hours and $Q(t)=18 times 2^((t-2)/3)$. At hour 5 the value is 36. This lies between the measurement times, so it is interpolation.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[The fraction is $0.85^5 approx 0.4437$. At year 4 it is $0.85^4 approx 0.5220$. Since the sequence decreases, the first review below half is year 5.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[The source falls from 100 to 25, two halvings in six hours. The half-life is three hours. A further halving gives 12.5 from the source, hence 17.5 counts per minute in total.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[Both times are $(ln 2)/0.08 approx 8.664$ days. The signs determine growth or decay, and the initial quantities cancel in the ratios.]
+    ]
+    #colbreak()
+    #block(breakable: false)[
+      #solution([7.6])[The ratio is $10^(15/10)=10^1.5 approx 31.62$. Its base-ten logarithm is 1.5, so the interval spans one and a half orders of magnitude.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.7])[The final to initial ratio is $10^(-4.7)/10^(-5.2)=10^0.5 approx 3.16$. The activity increases as pH falls.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[Exponentiation gives $Q=100 times 10^(-0.3t)$. The initial value is 100. Two time units give a factor $10^(-0.6) approx 0.2512$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[The slope is $(4-1)/2=1.5$ and the intercept is 1. Therefore $log_10 y=1+1.5 log_10 x$ and $y=10x^(3/2)$ for $x>0$. At 4 this gives 80.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[The affine rule $10+5t$ predicts 20 and 25. Its mean absolute error is $(2+10)/2=6$. The exponential $10(1.5)^t$ predicts 22.5 and 33.75. Its mean absolute error is $(0.5+1.25)/2=0.875$. The latter performs better on these two tests.]
+    ]
+  ]
+  #pagebreak()
+  #text(weight:"bold")[Solutions to the course synthesis problems]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([7.11])[(a) Put $theta=pi t/20$. Then $P(t)=(10 cos theta,10 sin theta)$ and $B(t)=96 times 2^(-t/60)$. (b) We need $sin theta=1/2$, giving $pi/6$ and $5pi/6$. The times are $10/3$ and $50/3$ seconds, with horizontal coordinates $5 sqrt(3)$ and $-5 sqrt(3)$ metres. (c) The chord is horizontal and has length $10 sqrt(3)$ m. The time gap is $40/3$ s, giving the ratio $2^(-2/9) approx 0.857$. (d) The vertical coordinate repeats but the brightness decreases strictly, so the pair cannot recur.]
+    ]
+    #colbreak()
+    #block(breakable: false)[
+      #solution([7.12])[(a) Use $r(t)=8 times 2^(-t/4)$ and $theta(t)=pi t/4$. The position is $(r(t) cos theta(t),r(t) sin theta(t))$. (b) The positions are $(8,0)$, $(0,4 sqrt(2))$ and $(-4,0)$. Dividing displacement by four gives $(-3,0)$ cm per second. (c) The radii are perpendicular, so the first area is $8 times 4 sqrt(2)/2=16 sqrt(2)$ square centimetres. Each new pair scales both lengths by $1/sqrt(2)$, halving the area. (d) Three halvings take 12 seconds. The direction repeats every eight seconds, but the strictly decreasing radius prevents any return to a previous position.]
+    ]
+  ]
 ]

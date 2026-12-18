@@ -317,4 +317,74 @@
       #solution([6.11])[Both arguments must be positive, so $-1/2<x<7$. Since $ln$ increases, $2x+1<7-x$, or $x<2$. Thus $-1/2<x<2$. At zero, $ln 1<ln 7$. The lower endpoint gives a zero argument and the upper gives equality.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 7]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([7.1])[The counts are 420 and 441. Continuous growth would give $400 sqrt(1.05) approx 409.88$. With no other changes, the actual count stays at 400 until the first update. The schedule determines which model applies.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[The daily factor is $sqrt(72/50)=1.2$, so the gain is 20% and $k=ln 1.2 approx 0.18232$ per day. Halving 44% gives 22%. This would predict $50(1.22)^2=74.42$ units, too high.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[The two-year factor is $900/1600=9/16$. Taking the positive square root gives $3/4$, so 25% is lost each year. The next valuation is $900 times 0.75=675$ francs.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[The fraction is $e^(-0.4) approx 0.6703$, a loss of about 32.97%. Losing 40% would leave 0.6 each hour and require $k=ln(0.6) approx -0.5108$ per hour.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[After three four-hour intervals the expected rate is $20+160/8=40$ counts per minute. The coefficient is $ln(1/2)/4 approx -0.1733$ per hour. Observed counts fluctuate. The asymptote describes an expected rate, so a single count below 20 is possible.]
+    ]
+    #colbreak()
+    #block(breakable: false)[
+      #solution([7.6])[The half-life is $(ln 2)/0.15 approx 4.621$ hours. The sequence 80, 40, 20, 10 takes three halvings. The time is $3(ln 2)/0.15=(ln 8)/0.15 approx 13.863$ hours, as in Section 6.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.7])[Six hours contain four 90-minute periods and three two-hour periods. The sizes are $12 times 16=192$ MB and $12 times 8=96$ MB. A 45-minute interval is half a doubling period, giving a factor $2^(1/2)=sqrt(2)$ under continuous growth.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[The coordinates are $log_10 250 approx 2.398$ and $log_10 25 approx 1.398$. Every coordinate falls by 1, so distances remain unchanged. In general $L_2-L_1=log_10 (Q_2/Q_1)$ because the reference cancels.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[The ratio is $10^5$, giving 50 dB. Doubling adds $10 log_10 2 approx 3.0103$ dB, independent of the starting intensity.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[Division by $10^3$ reduces the base-ten logarithm by 3. The minus sign makes the pH rise by 3, giving 6.5.]
+    ]
+  ]
+  #pagebreak()
+  #text(weight:"bold")[Section 7 activities continued]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #block(breakable: false)[
+      #solution([7.11])[Exponentiating gives $Q=50e^(-0.2t)$. The factor over five units is $e^(-1) approx 0.368$. Zero has no logarithm, so it cannot be plotted on that axis.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[The first follows $3x^2$, so use log-log axes. The second doubles at each unit step, so use a linear input axis and logarithmic output axis. Four points suggest models but cannot establish a universal law.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.13])[A possible model is $H(t)=5+2 sin(pi t/6)$ metres. It has midline 5, amplitude 2 and period 12 hours. Check additional cycles, including times between readings, for changes in amplitude, phase or average level. A short record cannot establish a permanent period.]
+    ]
+    #colbreak()
+    #block(breakable: false)[
+      #solution([7.14])[The estimates are $100(1.2)^2.5 approx 157.74$ GB and $100(1.2)^8 approx 429.98$ GB. Month 2.5 is inside the measured interval, so this is interpolation. Month 8 is extrapolation. The latter predicts storage demand. A 300 GB drive cannot actually hold that much without a change of equipment.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.15])[At 0, 6, 12, 18 and 24 seconds the positions alternate between $(7,5)$ and $(1,5)$, starting and ending at $(7,5)$. Brightness is $B_0 2^(-n/4)$. Clockwise motion at the same speed would give the same sampled positions. The images miss the top and bottom of the track.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.16])[For $0<B<=B_0$, the inverse gives $t=24 log_2 (B_0/B)$. At $B=B_0/4$ this gives 48 seconds or four turns. The light is back at $(7,5)$. Its average velocity is the zero vector, although it has travelled $24pi$ metres.]
+    ]
+  ]
 ]
