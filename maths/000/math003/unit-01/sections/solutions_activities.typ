@@ -3,7 +3,7 @@
 #import "../../../../../template/theme.typ"
 
 #with-margin-notes(enabled: false)[
-  #h1(numbered: false, new-page: false)[Solutions to Activities]
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 1]
   #set par(leading: 0.4em)
   #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
 
@@ -51,6 +51,68 @@
 
     #block(breakable: false)[
       #solution([1.11])[The interval $[2,5)$ is $\{x in RR "|" 2<=x<5\}$. Its integer members are 2, 3 and 4. With no upper bound use $[2,infinity)$. Infinity describes the absence of a bound and is never an endpoint we include.]
+    ]
+  ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 2]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([2.1])[Every member of $S$ has the form $6k=3(2k)$ for some integer $k$. Thus $S ⊆ T$. Since 3 belongs to $T$ but not to $S$, we have $S ⊊ T$. A finite sample alone leaves infinitely many integers unchecked.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.2])[Take $G=\{2,3,\{2,3\}\}$. Inclusion requires the two numbers 2 and 3. Membership requires a third object, the set containing those numbers. Since the three objects are distinct, two members cannot suffice.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.3])[Every integer strictly between $-2$ and 2 is one of $-1,0,1$, so $M ⊆ N$. Each listed integer satisfies the bounds, so $N ⊆ M$. With real inputs the first inclusion fails, since $1/2$ passes the bounds but is missing from $N$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.4])[The two lists contain $12+9-4=17$ distinct people. The other $20-17=3$ members do neither.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.5])[Every integer is even or odd and none is both, so the union is $ZZ$ and the intersection is empty. The integers divisible by both 2 and 3 are the multiples of 6. For example, 5 is divisible by neither 2 nor 3 and lies outside the new union.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.6])[The differences are $[0,2]$ and $(5,7)$. The number 2 belongs only to $I$, so it survives in the first difference. Both sets contain 5, so it survives in neither. Neither contains 7.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.7])[In $RR$ the complement is $(-infinity,-1] ∪ (3,infinity)$. Within $[-2,5]$ the complement is $[-2,-1] ∪ (3,5]$. Only the first contains 10. In both cases the left endpoint $-1$ returns and 3 stays excluded.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([2.8])[The union contains $18+13-7=24$ people. Removing the seven who do both leaves 17 who use exactly one method. Equivalently, 11 cycle only and 6 walk only.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.9])[With $C=\{3\}$ both expressions give $\{2,3\}$. With $C=\{4\}$ the first gives $\{2,3\}$ and the second $\{2,3,4\}$. An agreement for one choice does not justify regrouping a mixture of operations.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.10])[The first becomes $A ∩ (A ∪ B)=A$. The second becomes $A ∪ emptyset=A$. Adding all of $U$ gives $A ∪ U=U$. No object can belong to the empty set, so $A ∩ emptyset=emptyset$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.11])[The combined list is $\{1,2,4\}$. Keeping students gives $\{1,2\}$. Filtering separately gives $\{1\} ∪ \{2\}=\{1,2\}$. The clerk's rule gives $\{1,2,4\}$ because reader 4 enters through $R$ without the student test.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.12])[The applications needing correction form $(S ∩ D)^c=S^c ∪ D^c$. Checking $S^c ∩ D^c$ finds only those missing both items. It misses applications lacking just the date or just the signature.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.13])[The only subset of $emptyset$ is itself, so $cal(P)(emptyset)=\{emptyset\}$ has size $2^0=1$. The singleton has one member to include or exclude. Its power set is $\{emptyset,\{emptyset\}\}$, of size $2^1=2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.14])[The positive group is $\{a,b,c,e,g\}$ and the negative group is $\{d,f\}$. They form a partition. After adding $h$ they no longer cover every label, so include $\{h\}$ as a third group. An empty tray cannot be a block of a partition.]
     ]
   ]
 ]

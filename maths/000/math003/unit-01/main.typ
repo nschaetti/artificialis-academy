@@ -59,6 +59,7 @@
 #contents-page(
   palette: palette,
   first-page: 3,
+  depth: 2,
 )
 
 
@@ -71,6 +72,7 @@
 
 // Numbered sections
 #include "sections/section01/main.typ"
+#include "sections/section02/main.typ"
 
 #include "sections/solutions_activities.typ"
 #include "sections/solutions_exercises.typ"

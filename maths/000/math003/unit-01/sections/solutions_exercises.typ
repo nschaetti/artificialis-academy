@@ -3,7 +3,7 @@
 #import "../../../../../template/theme.typ"
 
 #with-margin-notes(enabled: false)[
-  #h1(numbered: false, new-page: false)[Solutions to Exercises]
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 1]
   #set par(leading: 0.4em)
   #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
 
@@ -55,6 +55,60 @@
 
     #block(breakable: false)[
       #solution([1.12])[The value set becomes $\{-2,2,3\}$, of size 3. The next 3 leaves this set unchanged. The label set gains a new element and grows from seven to eight members.]
+    ]
+  ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 2]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([2.1])[All except the second are true. The number 2 is a member, so its singleton is a subset. The singleton itself is absent. The empty set is always a subset. All members of $B$ lie in $U$ and 5 lies in $U$ alone.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.2])[Place 6 and 8 in $A$ alone, 2 and 4 in the overlap, 1 and 3 in $B$ alone, and 5 and 7 outside. The union is $\{1,2,3,4,6,8\}$ and the intersection is $\{2,4\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.3])[The sets are $\{6,8\}$, $\{1,3\}$, $\{1,3,6,8\}$ and $\{1,3,5,7\}$. Only the complement changes. It gains 9.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.4])[The union misses 5 and 7. The complements are $\{1,3,5,7\}$ and $\{5,6,7,8\}$, meeting at $\{5,7\}$. An element lies outside a union precisely when it belongs to neither set.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.5])[If $x^2<=1$, taking the nonnegative square root gives $abs(x)<=1$, so $-1<=x<=1$. Conversely, a number in that interval has absolute value at most 1, so its square is at most 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.6])[The union is $(-2,6)$ and the intersection is $\{3\}$, so the intervals are not disjoint. Removing the common point leaves $I ∖ J=(-2,3)$ and $J ∖ I=(3,6)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.7])[The union has $32-5=27$ students. The overlap has $19+15-27=7$. Subtracting those seven from the union leaves 20 studying exactly one.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([2.8])[Distribute to get $A ∩ (B ∪ B^c)=A ∩ U=A$. Each member of $A$ either belongs to $B$ or lies outside it. The two pieces collect all of $A$ and nothing else.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.9])[Take $A=\{1\}$ and $B=\{2\}$. The differences are distinct singletons. In general the differences are disjoint, so equality requires both to be empty. This is equivalent to mutual inclusion, hence to $A=B$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.10])[The subsets are $emptyset$, $\{a\}$, $\{b\}$, $\{c\}$, $\{a,b\}$, $\{a,c\}$, $\{b,c\}$ and $\{a,b,c\}$. Four contain $a$, since each of the other two elements can be included or excluded independently.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.11])[The groups are $\{3,6,9\}$, $\{1,4,7\}$ and $\{2,5,8\}$. Each is nonempty. Every integer in the list has exactly one remainder among 0, 1 and 2, giving coverage and pairwise disjointness.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.12])[One group gives $\{\{a,b,c\}\}$. Two groups require one singleton, giving $\{\{a\},\{b,c\}\}$, $\{\{b\},\{a,c\}\}$ or $\{\{c\},\{a,b\}\}$. Three groups give $\{\{a\},\{b\},\{c\}\}$. More groups are impossible because each must contain an element. There are five partitions.]
     ]
   ]
 ]
