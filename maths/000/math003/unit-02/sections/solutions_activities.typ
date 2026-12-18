@@ -222,4 +222,59 @@
       #solution([4.12])[The six top cells give three of each colour. The bottom cells are five columns apart and have opposite colours. Put a vertical domino at each end, then pair columns 2 and 3 and columns 4 and 5 along the top. Equal colour counts are compatible with either outcome.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 5]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([5.1])[The original convention ignores colours, so the answer stays the same. Under the revised convention each tiling has five possible positions for the blue domino. The count is multiplied by five.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[The lengths are positive integers, $2(5+7)=24$ and $5 times 7=35>=32$. We still need all other possibilities and a reason the list is complete. For the largest area we must exhibit a design and show that no admissible design has greater area.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The first has a vertical domino at the left end and two horizontal pairs after it. The second has the vertical domino at the right end. The top left cell has different partners. Each uses $1+2+2=5$ columns and five dominoes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[The set is $\{x in ZZ mid 1<=x<=6 ∧ x(12-x)>=32\}$. A strict inequality removes 4 because its area is exactly 32. The new set is $\{5,6\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[Starting with V gives VVVV, VVH and VHV. Starting with H gives HVV and HH. Thus there are $3+2=5$ tilings. The groups cannot overlap because their first letters differ.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[The counts are $T_6=8+5=13$ and $T_7=13+8=21$. Two fixed end columns leave five complete columns. Every tiling of these fits between the two Vs, so there are eight possibilities.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([5.7])[From 6 we obtain 12 and 11. From 8 we obtain 16 and 13. To reach 20 on the last move we would need 10 or 15. Neither occurs in $\{11,12,13,16\}$, so there is no solution.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[For 5 solve $2x+1=5$ and $2x+1=-5$, giving 2 and $-3$. Zero requires $2x+1=0$, giving only $-1/2$. A negative display is impossible because absolute values are non-negative.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[Two horizontal dominoes form one H. With four Vs this gives five positions for H. Two H blocks leave two Vs. The six orders are HHVV, HVHV, HVVH, VHHV, VHVH and VVHH.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[Stage 25 uses 1300. Stage 26 uses 1404 and stage 27 uses 1512. The largest side is 26 and 96 matches remain. Strict increase rules out any stage using exactly 1500.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[The inequality alone permits them. But $d$ was defined as a non-negative distance. Substituting $-2$ or $-1$ simply gives 8 by 4 or 7 by 5, repeating two designs with their sides exchanged.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[Write the sides as $s/2-d$ and $s/2+d$. Their product is $(s/2)^2-d^2$, largest at the smallest possible $d$. For $s=2k$ choose $d=0$ and sides $k,k$. For $s=2k+1$ choose $d=1/2$ and sides $k,k+1$.]
+    ]
+  ]
 ]

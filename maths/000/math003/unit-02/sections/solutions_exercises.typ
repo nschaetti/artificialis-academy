@@ -222,4 +222,59 @@
       #solution([4.12])[Four horizontal dominoes cover the shape, three above and one below. This refutes the claim. If either lower cell is paired vertically, the other must be too. The first cell in the top row then has no partner. Hence no tiling uses a vertical domino.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 5]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([5.1])[A cover needs six dominoes because there are twelve cells. Six vertical pieces give a tiling, so ten are enough. Using all ten would require twenty cells and is impossible without overlap.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[Solve $v+2h=7$ to obtain $(7,0),(5,1),(3,2),(1,3)$. Each pair can be realised by placing all Vs first. Horizontal dominoes come in pairs, so three are impossible.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The total is $T_7+T_6=21+13=34$. Removing a fixed H and V leaves width $8-2-1=5$. Any of the eight tilings of this width can fill the gap.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[With zero Hs there is one code. With one H there are five positions. With two Hs choose two of four positions, giving $4 times 3/2=6$. Three Hs give one code. The sum is 13, equal to $T_5+T_4=8+5$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[The first values are 7 and 8. From 7 we get 10 or 14, from 8 we get 11 or 16. The last move needs 17 or 10. Only 10 occurs, giving the unique route $4 → 7 → 10 → 20$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[We need $x^2-4=5$ or $x^2-4=-5$. The latter gives $x^2=-1$, impossible over the reals. The first gives $x=3$ or $x=-3$. Both yield $abs(9-4)=5$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([5.7])[Write the pair as $7-d,7+d$ with $d$ a non-negative integer. Then $49-d^2>=45$ gives $d<=2$. The pairs are $(7,7),(6,8),(5,9)$ with products 49, 48 and 45.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[The sides sum to 15. The closest integers to 7.5 are 7 and 8, giving 56 square metres. The next pair, 6 and 9, gives 54. Any greater deviation reduces the product further.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[Stage 16 needs $2(16)(17)=544$ and stage 17 needs $2(17)(18)=612$. The counts increase strictly, so 16 is the largest side. The supply is 12 short of the next stage.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[The square decreases as $n$ rises from 2 to 5. Failure at 2 does not exclude larger inputs. The condition is $-2<=n-5<=2$, giving $\{3,4,5,6,7\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[Encode each single step by V and each double step by H. A climb totalling five steps gives one width-five code and conversely. There are eight such codes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[Each group contains $T_4=5$ tilings. Those with V at both ends have three columns free, so $T_3=3$ occur twice. Subtract one copy to get $5+5-3=7$.]
+    ]
+  ]
 ]
