@@ -115,4 +115,66 @@
       #solution([2.14])[The positive group is $\{a,b,c,e,g\}$ and the negative group is $\{d,f\}$. They form a partition. After adding $h$ they no longer cover every label, so include $\{h\}$ as a third group. An empty tray cannot be a block of a partition.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 3]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([3.1])[For instance, $(3,3)$ is unchanged. Equality of $(x,y)$ and $(y,x)$ requires and is guaranteed by $x=y$. The corresponding real points form the line $y=x$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[The pairs are $(0,-1),(0,0),(0,1),(1,-1),(1,0),(1,1)$. They form two vertical columns of three points, one at each first coordinate. With no available second component the product is empty.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[The new relation is $\{(M,9),(M,11),(M,14)\}$. Tuesday remains in $D$. A relation may leave an element without an outgoing arrow because any subset of the product is allowed.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[The possible squares are 1, 4 and 9. To make 5 we need 1 and 4, so the circle gives $(1,2)$ and $(2,1)$. The disc also contains $(1,1)$. Every other pair gives a sum of at least 8.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[Every number is at most itself. Symmetry fails since $1<=2$ but $2<=1$ is false. Add $(2,1),(3,1),(3,2)$ to reverse all strict comparisons. The resulting relation is $S times S$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[Take $\{(1,2),(2,1),(2,3)\}$. The first two violate antisymmetry. The last lacks a reverse, so symmetry fails. Two pairs cannot suffice. Violating antisymmetry already uses a pair and its reverse, which together are symmetric.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.7])[The chain from 1 to 2 and back requires $(1,1)$. Starting from 2 requires $(2,2)$. Both are missing. Adding both gives the entire product, which contains every required pair.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([3.8])[Every square equals itself, equality works both ways and two successive equalities of squares give a third. The classes are $\{-3,3\}$, $\{-2,2\}$, $\{-1,1\}$ and $\{0\}$. Only the class of 0 is a singleton.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[The groups are $\{1,2\}$, $\{1,2,3\}$ and $\{2,3\}$. They overlap without being equal. The relation is reflexive and symmetric, but 1 is related to 2 and 2 to 3 while 1 is not related to 3. Transitivity fails.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[The usual order is total. Each positive integer divides itself. Two positive integers dividing each other must be equal. If $y=m x$ and $z=n y$ for positive integers $m,n$, then $z=(n m)x$. Thus divisibility is a partial order. Neither 2 nor 3 divides the other, so it is not total.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[Initially each input occurs exactly once as a first component, so the answer is yes. Adding $(2,1)$ assigns two outputs to the input 2. Enlarging the domain alone leaves 4 without an output. In each modified relation one requirement fails.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[The image is $\{0,4\}$. The preimages are $\{-2,2\}$ and $emptyset$ respectively. The range is $[0,infinity)$, since squares are nonnegative and each nonnegative real has a real square root.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.13])[Originally $a$ and $b$ share a value and 0 is unused, so neither property holds. The reduced codomain gives surjectivity but leaves repeated outputs. Taking the domain $\{a,d,g\}$ supplies each target exactly once, giving a bijection.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.14])[The inverse sends $y$ to $-sqrt(y)$. For instance $-sqrt((-3)^2)=-3$ and $(-sqrt(9))^2=9$. Allowing both signs destroys uniqueness for every positive target. The preimage of $\{9\}$ then has two members, $-3$ and 3.]
+    ]
+  ]
 ]

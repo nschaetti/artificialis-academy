@@ -111,4 +111,58 @@
       #solution([2.12])[One group gives $\{\{a,b,c\}\}$. Two groups require one singleton, giving $\{\{a\},\{b,c\}\}$, $\{\{b\},\{a,c\}\}$ or $\{\{c\},\{a,b\}\}$. Three groups give $\{\{a\},\{b\},\{c\}\}$. More groups are impossible because each must contain an element. There are five partitions.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 3]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([3.1])[Matching components gives $x=4$ and $y=5$. Reversal would require $y+3=7$ and $2x-1=2x$. The latter is impossible, so there is no solution to the reversed equation.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[The pairs are $(a,1),(a,2),(a,3),(b,1),(b,2),(b,3)$. The reverse product also has six pairs, all starting with numbers. For instance $(a,1)$ occurs only in the first product.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[Plot $(1,4),(2,3),(3,2),(4,1)$ on $y=5-x$. Every input has exactly one partner in $S$, so the relation defines a function.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[It lacks $(1,1)$, so reflexivity fails. Swapping the summands preserves the sum, giving symmetry. The distinct elements 1 and 4 are related both ways, violating antisymmetry. They also give a chain requiring the missing pair $(1,1)$, so transitivity fails.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[Add $(a,a),(b,b),(c,c)$ for reflexivity and $(a,c)$ for transitivity. All further chains already have their required pairs. No distinct elements are related both ways, so the result is antisymmetric.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[The classes are $\{0,3,6\}$, $\{1,4,7\}$ and $\{2,5\}$. Each remainder equals itself. Equality of remainders works in either direction and passes along a chain. This gives all three properties.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.7])[Place 1 below 2 and 3, then 6 above both, then 12 above 6. Join successive levels wherever the lower number divides the higher. Only 2 and 3 are incomparable.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([3.8])[Remove $(a,2)$ and add $(c,1)$, for instance. Each input now has one output and both targets are reached. Three inputs cannot reach distinct targets in a set of size two, so a bijection is impossible.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[The image is $\{1,4,9\}$. The integer inputs producing 1 or 9 are $-3,-1,1,3$. No integer square is 2, so the preimage is $\{-3,-1,1,3\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[Equal outputs give $2m+1=2n+1$, hence $m=n$. The map is injective but misses all even integers. With the odd integers as codomain it is bijective. The inverse sends an odd integer $y$ to $(y-1)/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[For any $x in S$, the output $f(x)$ belongs to $f(S)$, so $x$ belongs to its preimage. For real squaring and $S=\{2\}$, the image is $\{4\}$ and the preimage is $\{-2,2\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[Reflexivity and transitivity follow from $<=$ on numbers. Antisymmetry fails because $a$ and $c$ are distinct but both have value 2. Each class has a single shared value. Sorting by that value gives the total order $[d]$, then $[a]$, then $[g]$, corresponding to $-2,2,3$.]
+    ]
+  ]
 ]
