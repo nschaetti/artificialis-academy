@@ -277,4 +277,59 @@
       #solution([5.12])[Each group contains $T_4=5$ tilings. Those with V at both ends have three columns free, so $T_3=3$ occur twice. Subtract one copy to get $5+5-3=7$.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 6]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([6.1])[If $n=18k$, then $n=6(3k)$, so 6 divides $n$. If $n=6j$, then $n=3(2j)$, so 3 divides $n$. Both new multipliers are integers.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[A tiling would cover equal numbers of the two colours. Since $11!=9$, the necessary condition fails. By modus tollens no tiling exists, even though the total area is even.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[Oddness eliminates 12 and 18. The remaining squares are $15^2=225$ and $21^2=441$. Only 15 meets both requirements. The original list is exhaustive by assumption.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[This affirms the consequent. The value $-5$ also has square 25. If $x>=0$, only the positive root is admissible, so the conclusion follows with this extra information.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[This denies the antecedent. A rectangle with sides 2 and 3 is a rectangle but fails the equal-side condition for a square.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[The first step assumes exactly what is required. Write the numbers as $r,r+1,r+2$. Then $m=3r+3=3(r+1)$, supplying the integer $k=r+1$ independently.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([6.7])[A square of side 4 has perimeter 16 and area 16. A 1 by 9 rectangle has perimeter 20 and area 9. The larger perimeter accompanies a smaller area. The sample cannot establish the universal claim.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[Cancellation assumes $x!=1$. Factoring the difference gives $(x-1)(x+2)=0$. Both 1 and $-2$ work. The lost solution is 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[For $t!=0$ the expression is $t+4/t$. Agreement requires $4/t=4$, hence $t=1$. The exact set is $\{1\}$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[Squaring gives $(x-2)(x+1)=0$. The candidate $-1$ fails because $sqrt(1)=1$, whereas the right side is negative. The value 2 works since $sqrt(4)=2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[The denominator requires $x!=3$. With that condition cancellation is valid, but $x+3=6$ gives only the excluded value 3. The solution set is empty.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[The sum $4+5=9$ is composite. The examples do suggest a true parity claim. For every integer $k$, $k+(k+1)=2k+1$ is odd.]
+    ]
+  ]
 ]

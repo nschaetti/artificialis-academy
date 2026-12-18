@@ -277,4 +277,59 @@
       #solution([5.12])[Write the sides as $s/2-d$ and $s/2+d$. Their product is $(s/2)^2-d^2$, largest at the smallest possible $d$. For $s=2k$ choose $d=0$ and sides $k,k$. For $s=2k+1$ choose $d=1/2$ and sides $k,k+1$.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 6]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([6.1])[Assume a domino tiling exists. Its $m$ dominoes cover one dark cell each, giving $m$ dark cells. A T made from three cells in a row and one below the middle has a three-to-one colour split despite having four cells.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[If $n=12k$ with $k$ an integer, then $n=6(2k)$, so 6 divides $n$. If $n=6j$ with $j$ an integer, then $n=2(3j)$, so $n$ is even. Together the steps show that every multiple of 12 is even.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[Since $40=8(5)$, it is divisible by 4. Since 14 is not divisible by 4, it cannot be divisible by 8. Divisibility by 4 alone leaves both possibilities open, as 8 and 12 show.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[If 8 divides the number, then 4 divides it. If $n=4k$, then $n^2=16k^2$. Since 16 does not divide the square, 8 cannot divide the number. This excludes 24. Of 18 and 30 only 30 is divisible by 5, and $900=16(56)+4$ confirms the square condition.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[Affirming the consequent gives “6 is even, so it is a multiple of 10”. Denying the antecedent gives “6 is not a multiple of 10, so it is odd”. Both conclusions are false. The original implication remains true.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[Writing $n=2k$ already asserts evenness. If, for example, we know $n=6j$ for some integer $j$, then $k=3j$ supplies the required integer without assuming the conclusion.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([6.7])[The four values 11, 13, 17 and 23 are all prime. The wider claim covers infinitely many further inputs. At 10 the output is $100+10+11=121=11^2$, so the universal statement is false.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[At $x=1$ both expressions are 4. At $x=3$ the fraction is 4 but $x+3=6$. The original domain is $RR without \{0\}$. The term 3 in the numerator lacks a factor of $x$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The root is $abs(x-2)$. Thus $x-2=3$ or $x-2=-3$, giving 5 or $-1$. Using $x-2$ alone loses $-1$, for which $x-2$ is negative.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[The denominator excludes $-1$. For every other real input factoring gives $((x-1)(x+1))/(x+1)=x-1$. The solution set is $RR without \{-1\}$. Cancellation cannot define the original fraction at the excluded point.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[Now $a-b=1$, so cancellation by this factor would be allowed in a true equality. But line 1 already gives $4=2$, which is false. The changed inputs remove the original premise that justified line 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[Write the triple as $m-1,m,m+1$ with $m$ any integer. The sum is $3m$, a multiple of 3. The calculation holds without a sign restriction, so it also covers zero and negative entries.]
+    ]
+  ]
 ]
