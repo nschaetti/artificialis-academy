@@ -222,4 +222,59 @@
       #solution([4.12])[With replacement RR has probability $9/25=0.36$. Without replacement it has probability $6/20=0.30$. Returning the counter gains six percentage points. Now a first red is essential, and putting it back restores a red that would otherwise be missing.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 5]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([5.1])[A total of 5 leaves $(1,4),(2,3),(3,2),(4,1)$. None has red 6, so the answer is 0. A total of 12 leaves only $(6,6)$, so the answer is 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[On the left only $(6,2)$ works, giving $1/6$. On the right both $(6,2)$ and $(2,6)$ work, giving $2/11$. Since $2 times 6>11$, the second probability is larger.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[Below 3 the total weight is 0.50, so the answer is $0.30/0.50=3/5$. Above 3 the total weight is zero. Division by zero is undefined, so the formula gives no conditional probability.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[The 23 visitors who played neither give $23/80$ overall. Among the 35 who played no cards the fraction is $23/35$. Among the 50 who played no chess it is $23/50$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[Given an attempt, the probability of failure is $2/3$. The joint probability is $0.60 times 2/3=0.40$. Of 90 who tried, 30 solved the puzzle and 60 did not, giving $60/150$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[After RB there are two reds and one blue left. The complete sequence has probability $3/5 times 2/4 times 2/3=1/5$. Given RB, only the final branch remains, so the answer is $2/3$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([5.7])[The probabilities are $3/6$ and $2/6$. Only 6 belongs to both, giving $1/6=(3/6)(2/6)$. The events are independent. Of the two multiples 3 and 6, one is even, preserving the original probability $1/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[Take $B=\{2,4\}$. It overlaps $A$, but $P(A ∣ B)=1$ differs from $1/2$. For the second choice use $emptyset$. Both the intersection probability and the product vanish. No positive-probability disjoint event works.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[The probability is $(1/4)(2/5)+(3/4)(4/5)=14/20=0.70$. A weighted average with non-negative weights summing to one lies between the two rates. Here the higher rate has more weight.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[The blue path through A has weight $(3/4)(3/5)=9/20$. Through B it has weight $(1/4)(1/5)=1/20$. Thus $P(A ∣ "blue")=9/10$, above the prior $3/4$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[Among defective parts the miss rate is $10/100=10%$. Among unflagged parts the defect rate is $10/9415 approx 0.00106$, about $0.106%$. The same ten missed defects are compared with different groups.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[Out of 2000 parts, 100 are defective and 1900 sound. The flagged group contains 90 defective and 95 sound parts. Its defect fraction is $90/185=18/37$, just below one half.]
+    ]
+  ]
 ]

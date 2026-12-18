@@ -222,4 +222,59 @@
       #solution([4.12])[The paths are G, SG and SSG. Their probabilities are $3/5$, $(2/5)(3/4)=3/10$ and $(2/5)(1/4)(3/3)=1/10$. They sum to 1. After two silvers only gold remains, so the last draw is certain to be gold.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 5]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([5.1])[The pairs are $(3,6),(4,5),(5,4),(6,3)$. Two of four have even red, giving $1/2$. With even red there are 18 pairs, of which the same two qualify, giving $2/18=1/9$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[The remaining weight is 0.75, of which 0.25 belongs to B. The answer is $1/3$. If D had weight 1, its complement would have weight zero and the ratio would be undefined.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The counts for both, quiz only, puzzle only and neither are 30, 42, 20 and 28. The joint probability is $30/120=1/4$. Among quiz entrants $30/72=5/12$ entered the puzzle contest. Among puzzle entrants $30/50=3/5$ entered the quiz.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[The product gives $0.60 times 0.35=0.21$. Dividing by 0.50 gives $P(A ∣ B)=0.42$. The union has probability $0.60+0.50-0.21=0.89$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[The path has probability $(4/7)(3/6)=2/7$. Black second has probability $2/7+(3/7)(2/6)=3/7$. Hence white first given black second has probability $(2/7) slash (3/7)=2/3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[The paths WWB, WBW and BWW each have weight $(4 times 3 times 3)/(7 times 6 times 5)=6/35$. Their sum is $18/35$. Counting subsets gives $binom(4,2)binom(3,1) slash binom(7,3)=18/35$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([5.7])[Among 5 and 6, one of two is even. Thus $P(A ∣ B)=1/2=P(A)$ and the pair is independent. Among 4, 5 and 6, two of three are even. Hence $A$ and $C$ are dependent.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[Disjoint events give 0.65. Independence gives overlap $0.40 times 0.25=0.10$, hence union 0.55. The overlap cannot be both zero and 0.10.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[The contributions are $0.50 times 0.01=0.005$, $0.30 times 0.02=0.006$ and $0.20 times 0.05=0.010$. Their sum is 0.021. The third machine contributes the most defects despite its smaller output.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[Divide each contribution by 0.021. The results are $5/21,6/21,10/21$, summing to 1. The third machine supplies about 47.6% of defective parts, although it makes only 20% of all parts.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[There are 125 unwanted and 2375 ordinary messages. The filter flags 100 unwanted and 95 ordinary messages. Among 195 flags the unwanted fraction is $100/195=20/39$, about 51.3%.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[The two contributions must agree, so $0.90p=0.10(1-p)$. This gives $p=0.10$. Of 100 unwanted messages 90 are flagged, and of 900 ordinary messages 90 are flagged. Exactly half of the 180 flags are genuine.]
+    ]
+  ]
 ]
