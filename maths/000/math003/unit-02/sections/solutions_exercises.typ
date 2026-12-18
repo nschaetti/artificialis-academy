@@ -57,4 +57,59 @@
       #solution([1.12])[At least $18+r+c$ matches are needed. If $r+c<=5$, the possible maximal grids are $1 times 4$, $2 times 3$ and their rotations. None holds nine cells. Thus $r+c>=6$. A three-by-three block uses 24, attaining the bound.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 2]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([2.1])[The ratio is $2/3$, giving $16/3$ and $32/9$. The difference is $-6$, giving 0 and $-6$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.2])[From exponent 1 the digits are 7, 9, 3, 1. Multiplying the last digit by 7 determines the next one, so the cycle repeats. Since $53=4 times 13+1$, the powers end in 7 and 3. Their sum ends in 0.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.3])[Draw two rows with one, two and three columns. The counts are 7, 12 and 17. There are $3n$ horizontal and $2(n+1)$ vertical matches, so $T_n=5n+2$. Start at $T_1=7$ and add 5 for each extra column.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.4])[Fourteen cells have the area of seven dominoes. But the removed corners have the same colour, leaving six cells of one colour and eight of the other. Every domino covers one of each, so no tiling exists.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.5])[Start with $T_1=1$ and use $T_n=T_(n-1)+n$ for $n>=2$. Each row of length $k$ pairs with one of length $n+1-k$. The two copies form an $n$ by $n+1$ rectangle, giving $T_n=n(n+1)/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.6])[There are three starts in each direction for side 3, giving nine squares. Counting by side length gives $25+16+9+4+1=55$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([2.7])[A three-by-three grid has nine cells. For positive integer $n$, the count $n^2$ is even exactly when $n$ is even. Two odd factors give an odd product, while an even factor makes the product even.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.8])[The top and bottom give $2w$ cells and the remaining sides $2(h-2)$, making $2w+2h-4$. At $(1,5)$ this predicts 8, counting interior side cells twice. A single column has exactly $h$ boundary cells.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.9])[Take $n=16$. Then $n(n+1)+17=16 times 17+17=17^2$, a composite number. One admissible input refutes the conjecture.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.10])[Use $n^2$ and $n^2+(n-1)(n-2)(n-3)(n-4)$. One factor vanishes at each recorded index. At 5 the predictions are 25 and 49.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.11])[Stage 6 uses $2(6)(7)=84$. Stage 7 uses 112. The totals increase strictly, so 100 cannot occur between these consecutive stages. Both numbers are divisible by 4, so that condition is necessary but insufficient.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.12])[Internal matches number $2n(n+1)-4n=2n(n-1)$. Comparing with $4n$ and dividing by $2n>0$ gives $n-1>2$. Thus the claim holds exactly from stage 4 onwards. At stage 3 the counts are equal.]
+    ]
+  ]
 ]
