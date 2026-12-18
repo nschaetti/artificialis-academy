@@ -112,4 +112,59 @@
       #solution([2.12])[A team with two experienced players has two possible first choices, and one with three has three. The product counts teams with one designated experienced leader. It gives $60+2 times 45+3 times 6=168$ such appointments.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 3]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([3.1])[There is one roll and there are two observations of its result. Covering the die hides information but leaves the face unchanged. To obtain a second trial, roll the die again and record the new upper face.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[The ordered space is $\{"HH","HT","TH","TT"\}$. The count space is $\{0,1,2\}$. A count of one could come from HT or TH, so the order cannot be recovered.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[In the pair space, total 7 contains six pairs and is compound. Total 12 contains only $(6,6)$ and is elementary. In the total space the events are the singletons $\{7\}$ and $\{12\}$, so both are elementary.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[The first means at least one test fails, giving $\{1,2,3,5\}$. The second means both tests fail, giving $\{1,3\}$. For example, 2 passes the evenness test but fails the size test, so it belongs only to the first event.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[For 5 the remainder is 1, although $5>3$. For 6 it is zero and $6>3$, so 6 qualifies. Checking two winners proves that they qualify. To exclude every other face, observe that the only even faces are 2, 4 and 6 and that 2 fails the size test.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[The winning numbers are 4, 6, 8, 10 and 12. Each has weight $1/12$, giving $5/12$. Changing the sample space changes both the number of qualifying outcomes and the weight of each one.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([3.7])[The record $(1,3,5)$ has no win. Under the stated assumption that earlier rolls do not affect the next one, the probability on the third roll is still $1/3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[Only $(1,1)$ gives 2, so its probability is $1/36$. The pairs $(5,6)$ and $(6,5)$ give 11, so its probability is $2/36=1/18$. The friend assumes that the totals have equal weights. Counting their cells disproves this under our model.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[For example, exchange the weights of 4 and 6 to give 0.30 and 0.25. Another choice is 0.35 and 0.20. Leave the other four weights unchanged in each case. The combined probability alone cannot determine the individual weights.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[The second row contains one 8, giving $1/10=0.10$ for that block. The first row has two more, giving $3/20=0.15$ for the full record. The trial sets and denominators differ.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[There were $71-29=42$ sevens and $71-30=41$ eights in those 300 trials. The extra seven cancelled the one-roll lead held by eight after 200 trials.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[The last row and last column contain eleven different cells, including $(6,6)$ once. Only $(1,6)$ and $(6,1)$ give 7. The retained rolls favour a proportion of $2/11$ rather than $6/36$. A longer filtered record still omits the other 25 cells.]
+    ]
+  ]
 ]

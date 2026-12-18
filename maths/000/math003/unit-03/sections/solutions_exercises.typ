@@ -112,4 +112,59 @@
       #solution([2.12])[Two choices per person give $2^8=256$. Grouping by size gives $sum_(k=0)^8 binom(8,k)$. Setting $a=b=1$ in the binomial theorem gives the same equality since each power of 1 equals 1.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 3]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([3.1])[The calculation has a fixed answer, 1024. Repeating it may reveal an error. The tosses produce two trials whose results may differ even when both are recorded correctly.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.2])[The records are RR, RB and BR. Red counts are 1 and 2. Labelling the reds distinguishes six equally likely ordered draws. Each colour record occurs twice, so each has probability $1/3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.3])[The sets are $\{3,5\}$, $\{1,3,4,5,6\}$ and $\{1,2\}$ respectively. Only $B^c$ occurs on a 2.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.4])[For example, a total of 13 is impossible, a total between 2 and 12 inclusive is certain, and a total of 2 contains just $(1,1)$. An elementary event has one outcome, so it cannot contain two different pairs.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.5])[The favourable numbers are 9, 12, 15 and 18, giving $4/20=1/5$. Checking 12 establishes membership for one card. We need all favourable cards and their weights.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.6])[For 6 the pairs are $(1,5),(2,4),(3,3),(4,2),(5,1)$. For 10 they are $(4,6),(5,5),(6,4)$. The probabilities are $5/36$ and $3/36$ respectively.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([3.7])[There are $binom(5,3)=10$ teams. With Ana fixed we choose two from four, giving six teams and probability $6/10=3/5$. The $binom(4,3)=4$ teams without her account for the rest.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.8])[The known weights total 0.65, so $x=0.35$. Only A is a vowel, giving 0.15. The fraction $1/4$ assumes equal weights, which the model does not assign.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.9])[The weights sum to 1 but the third is negative. For example 0.6, 0.3 and 0.1 are non-negative and sum to 1. Other splits of the remaining 0.4 are possible.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.10])[The proportions are $9/20=0.45$ and $15/30=0.50$. Overall $24/50=0.48$. The simple average 0.475 gives equal weight to blocks of unequal sizes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.11])[The last 500 trials contain $141-71=70$ eights. The relative frequency $70/500=0.14$ is slightly above $5/36 approx 0.1389$. Finite runs can fluctuate, so this discrepancy alone does not establish a fault.]
+    ]
+
+    #block(breakable: false)[
+      #solution([3.12])[The reported proportion 0.48 describes selected evenings. The first games in that record are all wins, while evenings starting with losses are absent. Decide the observation period in advance and record every game under the same rules, including all losses.]
+    ]
+  ]
 ]
