@@ -1,0 +1,9 @@
+name = "math003"
+version = "1.0.0"
+defaultTargets = ["Examples", "Answers"]
+
+[[lean_lib]]
+name = "Examples"
+
+[[lean_lib]]
+name = "Answers"

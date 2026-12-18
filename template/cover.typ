@@ -11,6 +11,7 @@
   course: "",
   course-title: "",
   unit-number: 1,
+  unit-label: none,
   title: "",
   subtitle: none,
 
@@ -205,7 +206,7 @@
                       size: unit-size,
                       weight: "medium",
                       fill: header-text-color,
-                      "Unit " + str(unit-number),
+                      if unit-label == none { "Unit " + str(unit-number) } else { unit-label },
                     )
                   )
                 )
