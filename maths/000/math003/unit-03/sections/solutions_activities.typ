@@ -57,4 +57,59 @@
       #solution([1.12])[Of the six doubles, only $(4,4)$ lies on either diagonal. It already wins with a total of 8. Thus there are $11+6-1=16$ winners and $36-16=20$ losers.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 2]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([2.1])[The records are ABC, ABD, ACD and BCD. Each team omits exactly one player, respectively D, C, B and A. Every possible omission occurs once.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.2])[There are four choices of captain. Omit one of the three remaining people to determine the two teammates. This gives $4 times 3=12$. Either teammate can become deputy, giving $12 times 2=24$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.3])[There are $5! = 120$ orders. Fixing the book at the left leaves $4! = 24$ orders. The right gives another 24. One book cannot occupy both ends, so the total is 48.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.4])[Eight objects take 40320 seconds, or 11 hours 12 minutes. Nine take $9 times 40320=362880$ seconds, or 100 hours 48 minutes. One extra object multiplies the time by nine.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.5])[There are $6 times 5=30$ programmes. Each extends to $4!$ full orders, so $6! slash 4! = 30$. With no slots, $P(6,0)=6! slash 6! = 1$ counts the empty programme.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.6])[LEVEL contains two Ls, two Es and one V. There are $5! slash (2! times 2!)=30$ arrangements. Free choice gives $3^5=243$ strings, including strings such as VVVVV.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([2.7])[There are $binom(7,2)=7 times 6 slash 2=21$ pairs. Each has two possible first servers, giving 42 assignments. Equivalently, choose a server in seven ways and a partner in six.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.8])[Remove two of twelve, giving $binom(12,2)=66$. If a photograph is protected, both removals come from the other eleven. There are $binom(11,2)=55$ choices.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.9])[The row is $1,7,21,35,35,21,7,1$. With Ana there are $binom(6,2)=15$ teams and without her $binom(6,3)=20$. The next entry counts selections of four, the complements of selections of three.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.10])[Use $a=x$ and $b=-2$. The expansion is $x^3-6x^2+12x-8$. The term in $x$ contains $(-2)^2$, so its coefficient is positive. At 2 the result is $8-24+24-8=0$, as required.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.11])[The first digit excludes zero. The second excludes the first digit but allows zero. The third excludes two digits. Thus $9 times 9 times 8=648$ codes are available, giving $504 times 648=326592$ registrations.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.12])[A team with two experienced players has two possible first choices, and one with three has three. The product counts teams with one designated experienced leader. It gives $60+2 times 45+3 times 6=168$ such appointments.]
+    ]
+  ]
 ]

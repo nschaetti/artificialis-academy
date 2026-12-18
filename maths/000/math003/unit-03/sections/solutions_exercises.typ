@@ -57,4 +57,59 @@
       #solution([1.12])[Start with $10^4$. Subtract $9^4$ twice. Strings using neither 0 nor 1 were removed twice, so restore $8^4$. This gives $10000-13122+4096=974$.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 2]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([2.1])[There are $binom(5,2)=10$ pairs. Either member can chair, giving 20 assignments. Swapping the two names changes only the assignment with distinct roles.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.2])[Cancel $9!$ to get $12 times 11 times 10=1320$. This counts the possible first, second and third places among twelve runners without ties.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.3])[Treat the pair as a single block. The block and four other books have $5!$ orders. The pair has two internal orders, giving $2 times 5! = 240$. Each valid row determines its block uniquely.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.4])[Choose one of four slots and fill the rest in $P(6,3)=120$ ways. This gives 480. Equivalently, subtract the schedules omitting the speaker to get $P(7,4)-P(6,4)=840-360=480$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.5])[There are $4^5=1024$ unrestricted codes. With unequal neighbours the first letter has four choices and each later letter has three. This gives $4 times 3^4=324$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.6])[Three As and two Ns give $6! slash (3! times 2!)=60$. Choose three A positions in $binom(6,3)=20$ ways, then two N positions in $binom(3,2)=3$ ways. The last position holds B.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([2.7])[There are $binom(10,4)=210$ committees. With both particular people included, two others come from eight, giving 28 exclusions. This leaves 182.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.8])[Team first gives $binom(12,5) times 5$. Captain first gives $12 binom(11,4)$. Both count the same appointments, so $792 times 5=12 times 330=3960$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.9])[Teams of three including the player need two of the other seven, giving 21. Those excluding the player need three of seven, giving 35. Thus $binom(8,3)=21+35=56$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.10])[Row four gives $16x^4+32x^3 y+24x^2 y^2+8x y^3+y^4$. At $x=y=1$ the sum is $16+32+24+8+1=81=3^4$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.11])[Choose three of five factors to supply $-2x$. Each choice contributes $(-2)^3 x^3$, so the coefficient is $binom(5,3)(-2)^3=-80$. The odd number of negative factors gives the minus sign.]
+    ]
+
+    #block(breakable: false)[
+      #solution([2.12])[Two choices per person give $2^8=256$. Grouping by size gives $sum_(k=0)^8 binom(8,k)$. Setting $a=b=1$ in the binomial theorem gives the same equality since each power of 1 equals 1.]
+    ]
+  ]
 ]
