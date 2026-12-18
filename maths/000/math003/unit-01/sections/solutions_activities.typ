@@ -231,4 +231,58 @@
       #solution([4.12])[In table order the inner columns are 0,1,0,0 and 0,0,1,0. OR gives 0,1,1,0, matching the light. The first part detects only the first door open, the second only the second door open.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 5]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([5.1])[The hypothesis is negativity and the conclusion is evenness. Only $d$ and $f$ are negative. Both have value $-2$, so the rule holds on this collection. A new card showing $-3$ would refute it.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[The revised rule also holds vacuously on the original set. For $h$ both hypotheses are true and both conclusions false. Each rule now fails.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The second part of the conjunction gives $Q$, so $(P ∧ Q) → Q$. Card $d$ is even but negative, so $Q$ alone does not guarantee $P$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[Squaring 3 gives 9, so the condition is sufficient. The solution $-3$ shows that it is unnecessary over $RR$. On the non-negative domain only 3 remains, so the condition is both necessary and sufficient.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[Equal sides are necessary, but a rhombus with a $60°$ angle shows they are insufficient. In a parallelogram one right angle forces all four to be right angles, since opposite angles agree and adjacent angles sum to $180°$. The combined condition is both necessary and sufficient.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[The converse says that if $x^2>4$, then $x>2$. The inverse says that if $x<=2$, then $x^2<=4$. The contrapositive says that if $x^2<=4$, then $x<=2$. The value $-3$ refutes the converse and inverse since $9>4$ but $-3<=2$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([5.7])[The negation says that both are even. Write them as $2r$ and $2s$ for integers $r,s$. Their sum $2(r+s)$ is even. This proves the contrapositive.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[Every negative value on the desk is $-2$, and $-2$ is negative. Only the latter direction survives on all integers. For instance $-5$ is negative but differs from $-2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[The reduced equation implies the original by multiplication by $x$. The reverse fails at 0. Keep both factors and write $x(x-3)=0 ↔ (x=0) ∨ (x=3)$. Alternatively divide only after treating $x=0$ separately.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[Swap the inputs to obtain $P ∨ (Q ∧ R)$. Distribute to get $(P ∨ Q) ∧ (P ∨ R)$. With $P$ false, the original test requires both $Q$ and $R$, one from each clause.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[The outer negation gives $¬(¬P) ∧ ¬(Q ∧ R)$. Double negation and the first law give $P ∧ (¬Q ∨ ¬R)$. The record is public and fails at least one of the tests for being recent and reviewed.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[With $P$ false and $Q$ true, both assumptions hold but $P$ fails. For 8 the divisibility claim is false and evenness true. The proposed argument fails. The formula is contingent since it is true when both letters are true.]
+    ]
+  ]
 ]

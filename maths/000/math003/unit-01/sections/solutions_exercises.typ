@@ -219,4 +219,58 @@
       #solution([4.12])[At $-1$ the first test fails and the second passes. At $-4$ the first passes because the value is even, while the second fails. Agreement on the original cards did not cover all integers.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 5]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([5.1])[Only $g$ is odd and its value is 3. The converse fails at $a$, with value 2. The original fails on the integers at $-1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.2])[In the stated order TT, TF, FT and FF are possible statuses. Only TF violates the rule. FT describes a read-only file that is not archived, so this is allowed.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.3])[The number 6 is divisible by 6 but not by 4, so the condition is unnecessary. The number 4 is divisible by 4 but not by 6, so it is insufficient.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.4])[We have $x>0 → x^2>0$ since a product of positive numbers is positive. The converse fails at $-1$, whose square is 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.5])[The converse $x<3 → x<1$ and inverse $x>=1 → x>=3$ fail at 2. The contrapositive $x>=3 → x>=1$ holds by the order of the real numbers, as does the original.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.6])[If at least one factor is even, write it as $2k$ and the other as $m$. The product $2(k m)$ is even. This proves the contrapositive.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([5.7])[Factoring $x^2-4$ gives $x=2$ or $x=-2$, so $abs(x)=2$. Conversely, square $abs(x)=2$ and use $abs(x)^2=x^2$ to obtain $x^2=4$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.8])[We need $x>=0$. Squaring gives $(x-3)(x+2)=0$. The candidate $-2$ gives $2!=-2$ in the original. The value 3 works since $sqrt(9)=3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.9])[The hypothesis must hold and the conclusion must fail. This gives $x>0 ∧ x>=5$, with truth set $[5,infinity)$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.10])[De Morgan gives $¬(P ∨ ¬Q) ∨ ¬R$. Applying it again and cancelling the double negation gives $(¬P ∧ Q) ∨ ¬R$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.11])[In order TT, TF, FT, FF the implication gives T,F,T,T. The inner conjunction gives F,T,F,F, so its negation matches the implication. The biconditional is a tautology.]
+    ]
+
+    #block(breakable: false)[
+      #solution([5.12])[The first is a tautology since a true conjunction guarantees its first part. The second requires both $P$ and $¬P$, so it is a contradiction. The last is contingent, true at TT and false at TF.]
+    ]
+  ]
 ]
