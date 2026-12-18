@@ -147,4 +147,66 @@
       #solution([3.11])[The required factor is 5, giving $log_(1.2) 5$ months. At months 8 and 9 the sizes are about 429.98 GB and 515.98 GB. The first excess appears at month 9.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 4]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([4.1])[The exponent is $3/2-2+1/2=0$, giving 1. The cube root of $27/8$ is $3/2$, so the second result is $(2/3)^2=4/9$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[At $x=-5$ the left side is 5. The correct identity is $sqrt(x^2)=abs(x)$ because the principal square root is nonnegative.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[Add to obtain $2-3=-1$. Subtract to obtain $2-(-3)=5$. The last value is $2 times 2+3 times (-3)=-5$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[The quotient $48/3=16$ gives 4. The product $6 times 9/2=27$ gives 3.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[Since $72=2^3 times 3^2$, the estimate is $3(0.30103)+2(0.47712)=1.85733$. For $0.12=2^2 times 3/100$ we get $2(0.30103)+0.47712-2=-0.92082$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[The result is $4+3 log_2 x-1/2 log_2 y-2 log_2 z$. Both denominator terms are subtracted.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.7])[Since $2=log_3 9$, the result is $log_3 ((x^2 sqrt(y))/9)$ with $x>0$ and $y>0$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([4.8])[Exclude only $x=1/2$. The expansion is $2 log_5 abs(2x-1)$ on both sides of that point.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[We get $1/(log_10 3) approx 2.096$. Since $3^2=9<10<27=3^3$, the value lies between 2 and 3.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[Change all three factors to base 2. The intermediate logarithms cancel, leaving $log_2 8=3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[At 1 the two values are $log_2 5$ and 2. The right side equals $log_2 (4x)$. Equal outputs require $x+4=4x$, so only $x=4/3$ works.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[The original requires $x>2$. The formula $log_2 (x^2-4)$ also accepts $x<-2$, so retain the original condition $x>2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.13])[The difference is $log_(1.2) 5-log_(1.2) 3=log_(1.2) (5/3)$. Change of base gives $8.827469-6.025685 approx 2.80$ months to two decimal places.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.14])[Halfway between positions 3 and 5 is 4, giving $2^4=16$. In general the midpoint is $(log_2 p+log_2 q)/2=log_2 sqrt(p q)$. The corresponding value is the geometric mean $sqrt(p q)$.]
+    ]
+  ]
 ]

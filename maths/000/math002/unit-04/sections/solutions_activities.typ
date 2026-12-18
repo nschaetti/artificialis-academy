@@ -151,4 +151,66 @@
       #solution([3.10])[We need $s>4$. The boundary 4 is excluded. Arguments 1 and 2 give $s=7$ and $s=10$. The difference $s-4$ must double. Indeed, if the old argument is $2^t$, twice that argument is $2^(t+1)$, so the display rises by 2.]
     ]
   ]
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 4]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([4.1])[The exponent is $(2t+1)+(t-2)-2t=t-1$. The result is $5^(t-1)$. At $t=1$ the original expression is $(125 times 1/5)/25=1$, which agrees with $5^0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.2])[The product is $2^(-3) times 2^2=2^(-1)=1/2$. The square root of the product is $sqrt(36)=6$, but the individual square roots of $-4$ and $-9$ are not real.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.3])[The times are $log_(1.2) 1.5$ and $log_(1.2) 2$ months. Their sum is $log_(1.2) 3$. Adding the factors would give 3.5. The second multiplier acts on the intermediate amount, so the factors multiply.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.4])[Doubling 12 adds one more unit, giving about 4.585. The expansion is $3+log_2 x+log_2 y$. The factor 8 contributes the fixed shift $log_2 8=3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.5])[The difference is $log_2 144-log_2 18=log_2 8=3$. In bytes the ratio is $144000000/18000000=8$. The common conversion factor cancels, so the same three steps separate the sizes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.6])[The result is $3 log_5 x+1/2 log_5 y-2$. Substitution gives $3+1-2=2$. The original argument is $(125 times 5)/25=25$, whose base-5 logarithm is 2.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.7])[For $t!=0$ the expansion is $2+4 log_3 abs(t)$. At $-3$ it gives 6, matching $log_3 729$. For the odd power the argument is negative when $t<0$ and zero at 0, so the domain is $t>0$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([4.8])[Both base-10 logarithms are negative. The time is $(log_10 0.1)/(log_10 0.8) approx 10.319$ minutes. The fractions at 10 and 11 minutes are about 0.1074 and 0.0859, so minute 11 is the first below one tenth.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.9])[Change $log_a b$ to base $b$ to get $(log_b b)/(log_b a)=1/(log_b a)$. Thus $log_5 2 approx 1/2.321928 approx 0.430677$. Since $5^0<2<5^1$, the answer lies between 0 and 1.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.10])[The expansion is $3+1/2 log_3 x-2 log_3 y-log_3 (x+4)$. The check gives $1-log_3 5=log_3 (3/5)$, matching the original argument $27/(9 times 5)=3/5$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.11])[Use $1=log_2 2$ to obtain $log_2 ((2x)/y^2)$ with $x>0$ and $y>0$. The original $log_2 y$ rules out negative $y$ even though the combined expression would accept it.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.12])[The left side is $log_3 6$ and the right side is 1. Since $x-y=x(1-y/x)$, we can write $log_3 x+log_3 (1-y/x)$. Both factors are positive under the given conditions.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.13])[Change the second term to $(log_2 x)/(log_2 8)=1/3 log_2 x$. The sum is $4/3 log_2 x$. At 8 this gives 4, in agreement with $3+1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([4.14])[The first term requires $x<-2$ or $x>2$. The second requires $x> -2$. Their intersection is $x>2$. Factoring and cancelling gives $log_3 (x-2)$, which already requires $x>2$. No extra inputs appear.]
+    ]
+  ]
 ]
