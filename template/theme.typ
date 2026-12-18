@@ -109,6 +109,14 @@
 #let size-table = 10pt
 #let size-code = 10pt
 
+// Numbered listings use font-code and size-code for the source.
+#let listing-title-size = 12pt
+#let listing-title-gap = 2mm
+#let listing-number-size = 9pt
+#let listing-gutter = 3mm
+#let listing-line-padding = 3pt
+#let listing-rule-width = 1.2pt
+
 
 // =========================================================
 // FONT WEIGHTS

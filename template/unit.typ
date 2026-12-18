@@ -352,6 +352,48 @@
 }
 
 
+// Numbered code listings. Use a unique id within the unit.
+// #code-listing("5.1", title: "A first proof", ```lean
+// example (P : Prop) : P → P := by
+//   intro h
+//   exact h
+// ```)
+// In the explanation, use #code-line("5.1", 2) or #code-line("5.1", 2, body: [line 2]).
+#let listing-anchor(id, n) = label("code-" + str(id) + "-line-" + str(n))
+
+#let code-line(id, n, body: none) = link(
+  listing-anchor(id, n),
+  if body == none { [Line #n] } else { body },
+)
+
+#let code-listing(id, source, title: none, start: 1, breakable: false) = context {
+  let palette = current-palette.get()
+  let accent = palette.at("code-color", default: palette.accent)
+  let lines = if type(source) == str { source } else { source.text }
+  let rows = lines.replace("\r\n", "\n").split("\n")
+  let cells = ()
+  for (i, row) in rows.enumerate() {
+    let n = start + i
+    let number = text(font: theme.font-code, size: theme.listing-number-size,
+                      fill: theme.muted, str(n))
+    cells.push(grid.cell(align: right + horizon)[#number#listing-anchor(id, n)])
+    cells.push(grid.cell(align: left + horizon, raw(row)))
+  }
+
+  block(width: 100%, breakable: breakable, above: 3mm, below: 3mm)[
+    #set par(justify: false, first-line-indent: 0pt)
+    #block(sticky: true, below: theme.listing-title-gap)[
+      #text(size: theme.listing-title-size, weight: "bold", fill: accent)[Code #id#if title != none [:#h(0.4em)#title]]
+    ]
+    #grid(
+      columns: (auto, 1fr),
+      inset: (x: theme.listing-gutter, y: theme.listing-line-padding),
+      grid.vline(x: 1, stroke: theme.listing-rule-width + accent),
+      ..cells,
+    )
+  ]
+}
+
 // =========================================================
 // WORKED EXAMPLE
 //

@@ -73,20 +73,26 @@
     ])[How can we prove $(P ∧ Q) → P$ without checking four rows?]
   ]
 
-  Lean is a proof assistant. It checks that the steps we supply establish the stated result. Here is the same argument written in Lean 4.
+  Lean is a proof assistant. It checks that our proof establishes the stated result. Here is the argument from Example 5.3 in Lean 4.
 
-  #block(fill:pale,inset:10pt,width:100%)[
-    #raw("example (P Q : Prop) : P ∧ Q → P := by\n  intro h\n  exact h.left",block:true)
-  ]
+  #code-listing("5.1", title: "Extracting the first part of a conjunction", ```lean
+  example (P Q : Prop) : P ∧ Q → P := by
+    intro h
+    exact h.left
+  ```)
 
-  #raw("example") introduces an unnamed result. The letters #raw("P") and #raw("Q") have type #raw("Prop"), the type of propositions. The formula before #raw(":= by") is what we must prove. Lean groups the conjunction on the left of the arrow.
+  #code-line("5.1", 1) states the result. The keyword `example` introduces an unnamed result, and `P` and `Q` have type `Prop`, the type of propositions. Read the formula before `:= by` as $(P ∧ Q) → P$.
+
+  #code-line("5.1", 2) assumes the hypothesis and names its proof `h`. Our goal is now $P$.
+
+  #code-line("5.1", 3) supplies `h.left`, the first part of the proof of $P ∧ Q$. Lean checks that it proves exactly $P$.
 
   #chart(3,[*Stage*],[*Evidence available*],[*Goal*],
     [At the start],[None yet],[$(P ∧ Q) → P$],
     [After #raw("intro h")],[$h : P ∧ Q$],[$P$],
     [After #raw("exact h.left")],[$h : P ∧ Q$],[No goals left])
 
-  The name #raw("h") refers to the assumed proof of the conjunction. Its first part, #raw("h.left"), is a proof of exactly the required proposition. Lean checks this match. Installation and hands-on practice belong to the Computer Book.
+  Installation and hands-on practice are covered in the Computer Book.
 
   #block(breakable: false)[
     #activity([5.3])[On paper, explain why knowing both claims also establishes the second. Give a card showing why knowing the second alone need not establish the first.]
