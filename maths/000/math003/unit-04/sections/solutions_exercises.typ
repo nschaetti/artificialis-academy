@@ -332,4 +332,59 @@
       #solution([6.12])[One stone scores 0. Assume the formula through $k>=1$. For $a+b=k+1$ both sizes lie between 1 and $k$. Doubling the total gives $2a b+a(a-1)+b(b-1)=(a+b)(a+b-1)$. Halving gives the required score.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 7]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([7.1])[At $n=0$ the output is $c$, so $c$ must be even. Conversely, $n$ and $n+3$ have opposite parity, hence $n(n+3)$ is even. Adding any even $c$ gives an even output.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[Given any integer $n$, choose $m=n+1$, an integer exceeding $n$. The reversed claim requires one integer $m$ exceeding every integer $n$. Taking $n=m$ refutes it, including the choice 100.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[Writing the triple as $k-1,k,k+1$ gives sum $3k$. Conversely, any multiple $3k$ is obtained from that triple. The sum fixes its middle term at one third of the sum, so the triple is unique.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[At $-3<-2$ the conclusion fails. Since $y^2-x^2=(y-x)(y+x)$ and $y-x>0$, strict increase holds exactly when $y+x>0$. Equality holds when $y+x=0$ and the order reverses for a negative sum.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[Take $A=\{1\}$, $B=\{2\}$ and $C=\{3\}$. The intersections are empty. With both equalities, any element in $C$ has the same membership in $A$ and $B$ by the intersections. Outside $C$ this follows from the unions. Hence $A=B$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[Adding $2n+1$ and $2n+3$ to $n^2$ gives $(n+2)^2$. Starting at 1 reaches only odd indices. Check $1+3=4=2^2$ to start the even chain. The two chains cover all positive indices.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([7.7])[For $n=0,1,2$ the remainders are 0, 1, 4. If $n=2k$, then $4k^2$ has remainder 0 or 4 according as $k$ is even or odd. If $n=2k+1$, then $n^2=4k(k+1)+1$ has remainder 1 since $k(k+1)$ is even.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[For example, 2 and $1/2$ give $5/2$. For $u,v>0$, $h(u)-h(v)=(u-v)(u v-1)/(u v)$. For distinct inputs equality is equivalent to $u v=1$. Neither can equal 1, so one lies below 1 and the other above. Neither side contains both.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[With one element there is one of each. Fix an element and toggle its membership in each subset. This changes parity and repeating it restores the subset. Thus the subsets pair off, one of each parity. At zero only the empty subset remains, of even size.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[A pentagon has five diagonals. From each vertex exclude itself and both neighbours, leaving $n-3$ choices. Each diagonal has two ends, giving $(n(n-3))/2$. Alternatively, remove the $n$ sides from $binom(n,2)$ unordered pairs to get the same result.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[The terms $0,3,8,15$ suggest $(n+1)^2-1$. At zero this is 0. Adding $2n+3$ to the proposed term gives $(n+2)^2-1$, proving the step. Geometrically, the borders from side 2 through side $n+1$ fill the square except for its first tile.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[At $n=3$ there are six outcomes. Choose an unordered pair and any subset of the rest, giving $binom(n,2)2^(n-2)$. Equally, choose the group then its pair, giving $sum_(k=2)^n binom(n,k)binom(k,2)$. These are equal since each outcome fixes both the group and the pair.]
+    ]
+  ]
 ]

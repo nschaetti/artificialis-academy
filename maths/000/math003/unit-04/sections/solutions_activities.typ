@@ -332,4 +332,59 @@
       #solution([6.12])[A straight first break gives areas 2 and 4, or 3 and 3. No single square can be removed. Directly, we start with one piece and each break adds one. Ending with $n$ pieces therefore takes $n-1$ breaks.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 7]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([7.1])[At 0 the output 41 requires $q=20$. At 1 the output 43 requires $q=21$. The correct order is “for every integer $n>=0$ there exists an integer $q$ with $f(n)=2q+1$”.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[At $n=0$ the output is $c$, so $c$ must be odd. Conversely, $n(n+1)$ is even, so adding an odd $c$ always gives an odd output. Thus oddness of $c$ is necessary and sufficient.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[At 1 we get $t=0$, an integer but not positive. At 8 we get $t=7/2$, positive but not an integer. Allowing consecutive non-negative integers admits $1=1^2-0^2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[Suppose $t,t+1$ is another such pair. Then $2t+1=(t+1)^2-t^2=m=2k+1$. Subtracting 1 and dividing by 2 gives $t=k$, so both entries agree.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[Taking square roots gives $|x|=|y|$. For instance $-2$ and 2 disprove the proposed conclusion. If both numbers are non-negative, their absolute values equal the numbers themselves and the conclusion follows.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[Each odd term is twice its index minus 1, so $O_n=2T_n-n=n(n+1)-n=n^2$ by Example 6.4. We can omit the base case and inductive step already proved there.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([7.7])[The width is $(k+1)-k=1$. The length is $(k+1)+k=2k+1$. Thus the new border has area $2k+1$, exactly the next odd number of unit tiles.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[Adding 2 always works. Tripling fails at $-1$ because $-3<-1$. But a greatest odd integer would be at least 1 since 1 is odd. It would therefore be positive and the contradiction still works.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[Every odd integer greater than 1 works by Example 7.4, and $1=1^2-0^2$. Example 7.9 covers exactly the positive multiples of 4 among even targets. The excluded numbers are precisely $4k+2$ for integers $k>=0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[Two numbers at least 2 with sum 4 must both equal 2. Hence distinct inputs cannot agree in output. On $x>1$, the distinct inputs $3/2$ and $5/2$ sum to 4 and do agree.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[Choosing officers first gives $n(n-1)2^(n-2)$. Choosing the committee first gives $sum_(k=2)^n k(k-1) binom(n,k)$. The counts are equal. Swapping officers changes who holds each post, so we count ordered pairs.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[Three diameters form six sectors. All pass through the centre, so the third chord meets the first two at one point. Its two crossings are not distinct. It adds two regions instead of three.]
+    ]
+  ]
 ]

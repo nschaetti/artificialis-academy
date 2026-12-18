@@ -56,6 +56,7 @@
 
 #license-page()
 
+#show outline.entry: set text(size: 11pt)
 #contents-page(
   palette: palette,
   first-page: 3,
@@ -77,6 +78,7 @@
 #include "sections/section04/main.typ"
 #include "sections/section05/main.typ"
 #include "sections/section06/main.typ"
+#include "sections/section07/main.typ"
 
 #include "sections/solutions_activities.typ"
 #include "sections/solutions_exercises.typ"
