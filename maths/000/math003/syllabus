@@ -18,6 +18,8 @@ The course also introduces combinatorial reasoning, probability and descriptive 
 
 Particular attention is given to the distinction between intuition and mathematical certainty, between examples and proofs, and between discovering a mathematical result and establishing its validity.
 
+Six short worked examples introduce Lean 4 as a proof assistant. Each begins with a mathematical argument in ordinary language. Learners then see how the same reasoning can be expressed precisely enough for a computer to check. No programming experience is assumed.
+
 This course completes the preparatory mathematics curriculum of The Artificialis Academy and establishes the intellectual foundations required for university-level mathematics.
 
 ## Course learning outcomes
@@ -47,6 +49,15 @@ Upon successful completion of MATH003, learners should be able to:
 - Apply direct proof, proof by contrapositive and proof by contradiction.
 - Understand and apply mathematical induction.
 - Communicate mathematical reasoning precisely and coherently.
+- Explain what a proof assistant checks and why a checked statement must still be compared with the intended mathematical claim.
+
+## Learning materials and proof checking
+
+- **Units 1–4.** Present each Lean example after its mathematical explanation in a short, self-contained “Proof check” box. Explain the symbols and connect each step to a hypothesis or goal. All activities, exercises and their solutions remain theoretical and can be completed on paper.
+- **Exercise Book.** Use mathematical questions and written solutions throughout. No task requires reading, writing, executing or debugging Lean code.
+- **Computer Book — First Steps with Lean 4.** Provide installation instructions, guided practice, starter files and worked Lean solutions in a separate companion. Its practical tasks follow the mathematics already introduced in the units.
+
+A learner chooses a statement and supplies an argument. Lean checks that the formal proof establishes that statement from the stated assumptions. A tactic is an instruction that advances a proof. Some tactics can find a complete proof automatically, which Lean then checks. The learner must still judge whether the formal statement captures the intended question. No assessed mathematical exercise depends on installing Lean or memorising tactic names.
 
 ---
 
@@ -284,6 +295,18 @@ The general theory of relations and functions is developed further in MATH101.
 - Logical implication.
 - Distinguishing implication from causation.
 - Understanding when an implication is false.
+
+**Proof check in Lean 4 — Reading a first proof**
+
+If both P and Q hold, then P holds. The first part of the hypothesis already gives the conclusion.
+
+```lean
+example (P Q : Prop) : P ∧ Q → P := by
+  intro h
+  exact h.left
+```
+
+`example` introduces an unnamed result. The statement comes before `:= by`, and the indented lines give its proof. Read `Prop` as the type of propositions. The arrow expresses implication. After `intro h`, the assumption `h` is the conjunction and the goal is `P`. The last line supplies its first component.
 
 ### 5.2 Necessary and sufficient conditions
 
@@ -662,6 +685,19 @@ Formal definitions of groups, rings, fields and vector spaces are deferred to su
 - Identifying the justification for each step.
 - Reaching a supported conclusion.
 
+**Proof check in Lean 4 — Following a chain**
+
+Suppose P implies Q and Q implies R. Starting with P, we obtain Q and then R.
+
+```lean
+example (P Q R : Prop) (f : P → Q) (g : Q → R) : P → R := by
+  intro hP
+  have hQ : Q := f hP
+  exact g hQ
+```
+
+The intermediate fact has a name, `hQ`, and a justification, `f hP`. Each implication is used in its stated direction. Starting from R instead would leave us without a way to use either implication.
+
 ### 6.2 Recognising valid arguments
 
 - Modus ponens.
@@ -912,6 +948,17 @@ Formal proofs involving induction are developed in Unit 4.
 - Impossible events.
 - Certain events.
 - Union, intersection and complement of events.
+
+**Proof check in Lean 4 — Checking one outcome**
+
+For a six-sided die, the event “even and greater than three” contains 4 and 6. In particular, 4 is even because dividing it by 2 leaves remainder zero, and 4 exceeds 3.
+
+```lean
+example : 4 % 2 = 0 ∧ 4 > 3 := by
+  decide
+```
+
+Here `%` gives the remainder. The tactic `decide` settles both concrete tests. The statement checks membership for one outcome. It says nothing about the fairness of the die or the probability of the event.
 
 ### 3.3 Interpreting probability
 
@@ -1302,6 +1349,19 @@ Explain that mathematics is not simply concerned with obtaining correct answers,
 - Collectively exhaustive cases.
 - Why every admissible case must be covered.
 
+**Proof check in Lean 4 — Covering both alternatives**
+
+If P or Q holds, then Q or P holds. In the P case we establish the right alternative of the conclusion. In the Q case we establish the left alternative.
+
+```lean
+example (P Q : Prop) (h : P ∨ Q) : Q ∨ P := by
+  cases h with
+  | inl hP => exact Or.inr hP
+  | inr hQ => exact Or.inl hQ
+```
+
+The two branches cover the two ways to establish the premise. The labels `inl` and `inr` refer to the left and right alternatives. The reasoning still works when both propositions are true.
+
 ### 3.2 Proofs using parity
 
 - Even and odd integers.
@@ -1390,6 +1450,17 @@ Explain that mathematics is not simply concerned with obtaining correct answers,
 - Verifying required properties.
 - Constructive existence arguments.
 
+**Proof check in Lean 4 — Giving a witness**
+
+There is a natural number whose double is ten. The number 5 is a witness because 5 + 5 = 10.
+
+```lean
+example : ∃ n : Nat, n + n = 10 := by
+  exact ⟨5, rfl⟩
+```
+
+The pair supplies a number and a proof of its required property. Here the two sides compute to the same numeral, so `rfl` closes the equality. Existence alone does not establish uniqueness.
+
 ### 5.2 Non-existence and impossibility
 
 - Establishing that no admissible object exists.
@@ -1445,6 +1516,19 @@ Explain that mathematics is not simply concerned with obtaining correct answers,
 - Why the base case is indispensable.
 
 Introduce induction as a fundamental principle of the natural numbers. Its axiomatic foundations are developed in MATH101.
+
+**Proof check in Lean 4 — One step for every natural number**
+
+Adding zero on the left leaves a natural number unchanged. At zero this follows by calculation. If zero plus n is n, taking successors on both sides gives the next case.
+
+```lean
+example (n : Nat) : 0 + n = n := by
+  induction n with
+  | zero => rfl
+  | succ n ih => exact congrArg Nat.succ ih
+```
+
+Lean computes addition on natural numbers by recursion on the second argument. In the step, `ih` states the equality for n. `congrArg Nat.succ ih` applies the successor function to both sides of that equality. This gives precisely the equality needed for the next number.
 
 ### 6.3 Proving identities by induction
 
@@ -1566,6 +1650,31 @@ For mathematical investigations, provide representative solutions and explicit c
 
 ---
 
+# Computer Book — First Steps with Lean 4
+
+This companion introduces proof checking through short practical sessions. Each session starts with a proof in words, provides a small working example, and ends with a variation for independent practice and a complete solution. Use Lean 4 with its standard environment. No additional mathematics library or previous programming experience is needed.
+
+## Getting started
+
+- Follow the [official Lean installation guide](https://lean-lang.org/install/) for the learner’s operating system. Cover the editor, Lean extension, toolchain and opening the supplied project folder.
+- Open the first Lean file, locate the goal display and check a complete proof. Change one line, read the resulting message and restore the proof.
+- Explain the difference between a completed proof, an unfinished goal and a placeholder such as `sorry`. Supply complete solutions without placeholders.
+
+## Practical sessions
+
+1. **Read a goal — Unit 1, Section 5.** Identify assumptions and conclusion. Adapt the first example to obtain the second component of a conjunction. Compare the goal before and after `intro`.
+2. **Repair an argument — Unit 2, Section 6.** Complete a chain of implications. Try to use an implication backwards, inspect the mismatch and repair the argument. Explain why an unsuccessful attempt alone does not disprove a claim.
+3. **Check a finite claim — Unit 3, Section 3.** Use `decide` on concrete die outcomes. Replace 4 by 6 and then by 2. Identify which condition fails and distinguish a checked instance from a statement about all outcomes.
+4. **Follow both branches — Unit 4, Section 3.** Open a disjunction with `cases`, inspect each branch and complete both. Observe the remaining goal when one branch is omitted.
+5. **Supply a witness — Unit 4, Section 5.** Adapt the worked existence proof to a different even number. Compare a correct witness with an incorrect one and explain what the equality certifies.
+6. **Read an induction proof — Unit 4, Section 6.** Identify the base case and induction hypothesis in a supplied proof. Restore a missing step using the hypothesis, then compare the completed proof with its written counterpart.
+
+## Practical completion check
+
+Given a short argument already understood on paper, the learner can open the supplied file, identify the goal, complete a missing proof step and explain exactly what Lean has checked. Keep this practical check in the Computer Book. Leave advanced automation, tactic programming, type theory and extensive library use to later study.
+
+---
+
 # Course completion criteria
 
 A learner is ready to complete MATH003 when they can independently:
@@ -1594,6 +1703,7 @@ A learner is ready to complete MATH003 when they can independently:
 22. Apply mathematical induction.
 23. Select appropriate proof strategies.
 24. Communicate mathematical reasoning clearly and rigorously.
+25. Explain in ordinary language the difference between checking a formal proof and deciding whether its statement expresses the intended claim.
 
 Successful completion requires the ability to independently reason about unfamiliar mathematical situations.
 
