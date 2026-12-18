@@ -277,4 +277,59 @@
       #solution([5.12])[Take $x=1$. Every positive integer is at least 1, so none is smaller. The proposed repair gives $1/2$, which is outside the domain.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 6]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([6.1])[At each of 1, 2, 3 and 4 one factor vanishes. At 5 the rule predicts $25+24=49$, whereas adding 9 tiles to 16 gives 25.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[It reaches $0,2,4,dots$. Adding $P(1)$ starts a second chain through $1,3,5,dots$. Together these cover every non-negative integer.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[The rule gives $0+s(2)=s(0+2)$. The hypothesis $0+2=2$ gives $s(0+2)=s(2)$. Together they give $0+3=3$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[At 1 both sides equal 2. Assuming the formula at $k>=1$, add $2(k+1)$ to get $k(k+1)+2(k+1)=(k+1)(k+2)$. This completes induction and agrees with twice $(n(n+1))/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[The term $2k-1$ is the last border already included. At $k=3$ it adds 5 again, giving 14. The new border has $4+3=7$ tiles, giving 16.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[At zero, both sides equal $r-1$. From the identity at $k$, the new left side is $r^(k+1)-1+(r-1)r^(k+1)=r^(k+2)-1$. For $r=1$ we get only $0=0$. The sum has $n+1$ ones, hence equals $n+1$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([6.7])[Start at 5 since $32>25$. If $2^k>k^2$ with $k>=5$, then $2^(k+1)>2k^2>=(k+1)^2$ by the same comparison. Equality at 4 excludes all smaller starts.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[At zero, $6^0-1=0$. Assuming $6^k-1=5q$ at $k>=0$, we get $6^(k+1)-1=6(6^k-1)+5=5(6q+1)$. The new quotient is $6q+1$, an integer.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[Writing $b_n=4 times 2^n-1$ gives $2b_n+1=4 times 2^(n+1)-1=b_(n+1)$. But $b_0=3$, whereas $a_0=2$. The initial condition distinguishes the two sequences.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[We have $x_(n+1)-x_n=(6-x_n)/2>0$. With only $x_n<=6$, we could conclude only that the difference is non-negative. Equality would be possible at 6.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[Use $P(7)$ and $P(12)$, giving $7 times 2 times 2 times 3$. In the second split, 1 is below the starting index and 84 is the very case still to be proved.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[A straight first break gives areas 2 and 4, or 3 and 3. No single square can be removed. Directly, we start with one piece and each break adds one. Ending with $n$ pieces therefore takes $n-1$ breaks.]
+    ]
+  ]
 ]

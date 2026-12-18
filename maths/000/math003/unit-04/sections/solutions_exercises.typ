@@ -277,4 +277,59 @@
       #solution([5.12])[Exactly when $a!=0$. If $a!=0$, dividing by $a$ forces $x=1$, which works. Conversely, if the solution is unique, $a$ cannot be zero since then both 0 and 1 would solve the equation.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 6]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([6.1])[At 1, $u_1=1=3-2$. The target is $u_(k+1)=3(k+1)-2$. Assuming $u_k=3k-2$ for $k>=1$, we get $u_(k+1)=3k-2+3=3(k+1)-2$. This proves the claim.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[The chain begins $2,5,8,11$. Add $P(3)$ and $P(4)$ to start the other two chains. Every integer from 2 onwards is 2, 3 or 4 plus a non-negative multiple of 3.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[At 1 both sides equal 2. Assume the identity at $k>=1$. Adding $3k+2$ gives $(3k^2+7k+4)/2=((k+1)(3k+4))/2$, as required at $k+1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[At zero, $(3-1)/2=1$. Assuming the formula at $k>=0$, add $3^(k+1)$. The new total is $(3 times 3^(k+1)-1)/2=(3^(k+2)-1)/2$, proving the step.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[At zero, $1=1$. Assuming $2^k>=k+1$, we get $2^(k+1)>=2k+2>=k+2$. The last difference is $k$, non-negative by the index condition.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[At zero the expression is 0. If $3^(2k)-1=8q$ for an integer $q$ at $k>=0$, then $3^(2(k+1))-1=9(8q+1)-1=8(9q+1)$, the required multiple.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([6.7])[At zero the formula gives $2-1=1$. Assume it at $k>=0$. Then $b_(k+1)=3(2 times 3^k-1)+2=2 times 3^(k+1)-1$, completing induction.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[Initially $0<1<4$. If $0<y_k<4$ at $k>=0$, then $0<8/3<y_(k+1)<12/3=4$. Hence the bounds hold by induction. Also $y_(n+1)-y_n=(8-2y_n)/3>0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[We have $0<=1$ and $1<=2$. Assume all bounds through $k>=1$. Then $f_(k+1)<=2^k+2^(k-1)<=2^(k+1)$. Both preceding indices are needed, so this step first applies to $f_2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[Use $4+4+4$, $4+4+5$, $4+5+5$ and $5+5+5$. Assume all cases from 12 through $k>=15$. Then $12<=k+1-4<=k$. Append a 4 to a representation of this earlier number to obtain $k+1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[For $k=1$ the two subgroups are disjoint singletons. No shared person connects their birthdays. The step from 1 to 2 fails, so the induction cannot start propagating.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[One stone scores 0. Assume the formula through $k>=1$. For $a+b=k+1$ both sizes lie between 1 and $k$. Doubling the total gives $2a b+a(a-1)+b(b-1)=(a+b)(a+b-1)$. Halving gives the required score.]
+    ]
+  ]
 ]
