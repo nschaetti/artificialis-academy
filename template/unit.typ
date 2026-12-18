@@ -380,7 +380,12 @@
     cells.push(grid.cell(align: left + horizon, raw(row)))
   }
 
-  block(width: 100%, breakable: breakable, above: 3mm, below: 3mm)[
+  block(
+    width: 100%,
+    breakable: breakable,
+    above: theme.listing-spacing-before,
+    below: theme.listing-spacing-after,
+  )[
     #set par(justify: false, first-line-indent: 0pt)
     #block(sticky: true, below: theme.listing-title-gap)[
       #text(size: theme.listing-title-size, weight: "bold", fill: accent)[Code #id#if title != none [:#h(0.4em)#title]]

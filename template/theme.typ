@@ -110,6 +110,8 @@
 #let size-code = 10pt
 
 // Numbered listings use font-code and size-code for the source.
+#let listing-spacing-before = 6mm
+#let listing-spacing-after = 6mm
 #let listing-title-size = 12pt
 #let listing-title-gap = 2mm
 #let listing-number-size = 9pt
