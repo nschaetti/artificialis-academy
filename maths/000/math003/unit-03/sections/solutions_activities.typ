@@ -277,4 +277,59 @@
       #solution([5.12])[Out of 2000 parts, 100 are defective and 1900 sound. The flagged group contains 90 defective and 95 sound parts. Its defect fraction is $90/185=18/37$, just below one half.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 6]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([6.1])[In the stated order the values are 2, 1, 1 and 0. Every draw is either red or blue, so $X+Y=2$ and $Y=2-X$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[BB, BR, RB and RR score 0, 1, 2 and 3 respectively. The event $S>=2$ means the first counter is red. Each score has just one colour record, so the score determines the order.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[For scores 0, 1, 2 and 3 the masses are respectively 0.10, 0.30, 0.30 and 0.30. They sum to 1. The last two give $P(S>=2)=0.60$. No record gives 4, so $P(S=4)=0$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[The first gives $q=1-0.16-0.36=0.48$. The second would require $q=-0.05$, which violates non-negativity. A sum of 1 alone is insufficient.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[The mean is $0(0.16)+1(0.48)+2(0.36)=1.20$. The first shift reduces the mean by 0.06 points and the second increases it by 0.06. The changes cancel.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[The total is $7+5=12$, giving 1.2 points per game. There are two zeros, four ones and four twos. The proportions 0.20, 0.40 and 0.40 differ from 0.10, 0.60 and 0.30 despite the equal means.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([6.7])[For $Z$ the signed average is $-0.192-0.096+0.288=0$. The absolute distances give $0.12+0.12+0.24=0.48$ for $X$ and $0.192+0.096+0.288=0.576$ for $Z$. Replacement gives the larger average distance.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[Both games have mean 1.2 and the same possible scores. Thus the squared distances are unchanged. The sum is $1.44(0.16)+0.04(0.48)+0.64(0.36)=0.2304+0.0192+0.2304=0.48$ square points.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The mean doubles to 2.4. Every deviation doubles, so every squared distance is multiplied by four. The variance is $4 times 0.36=1.44$ square points. Its square root is 1.2 points, twice the old standard deviation.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[The new success probability is 0.60, so the mean is 0.60. The variance is $(0-0.60)^2(0.40)+(1-0.60)^2(0.60)=0.24$. Scores 0 and 2 both become failures.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[The numerators sum to $8+36+54+27=125$. At least two reds have probability $81/125$. The mean is $(36+108+81)/125=225/125=1.8$, equal to $3 times 0.60$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[One trial is a complete two-draw game. Each has success probability 0.60. The four games are independent, so the required probability is $binom(4,3)(0.60)^3(0.40)=0.3456$. Dependence within a game does not prevent independence between games.]
+    ]
+  ]
 ]

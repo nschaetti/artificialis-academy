@@ -277,4 +277,59 @@
       #solution([5.12])[The two contributions must agree, so $0.90p=0.10(1-p)$. This gives $p=0.10$. Of 100 unwanted messages 90 are flagged, and of 900 ordinary messages 90 are flagged. Exactly half of the 180 flags are genuine.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 6]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([6.1])[In order TT, TH, HT, HH the values of $X$ are 0, 1, 1, 2 and those of $Y$ are 1, 0, 0, 1. When $Y=1$, either zero or two heads occurred, so $X$ cannot always be recovered.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.2])[The values are 1 through 6. Both dice must be at most 3, giving $9/36$. Four pairs have both values at most 2. Removing these gives $P(M=3)=5/36$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.3])[The total gives $3q+0.4=1$, so $q=0.2$. Draw separate bars of heights 0.2, 0.4 and 0.4 at $-1,0,2$. The last two masses give 0.8.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.4])[The masses at 0, 2 and 6 are $3/6,2/6,1/6$. The mean is $(0+4+6)/6=5/3$ points. A fixed fee of $5/3$ points subtracts that amount from every award and makes the mean net gain zero.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.5])[The prediction is $2(0.5)+3(0.3)+5(0.2)=2.9$ minutes. The record gives $(8+15+5)/10=2.8$ minutes. The observed average is 0.1 minute lower.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.6])[Both means are 3. Game A has no spread. In B both deviations have magnitude 3, so the variance is 9 and the standard deviation is 3 points. Only B can pay at least 5, with probability $1/2$.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([6.7])[The mean is $0.50+1=1.5$. The weighted squared distances are 0.5625, 0.125 and 1.5625. They sum to 2.25, giving standard deviation 1.5. The largest contribution comes from 4.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.8])[The values become 5, 6 and 9. The mean rises by five to 6.5. Each value and the mean move together, so all deviations are unchanged. The standard deviation remains 1.5 points.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.9])[The mean is $p$. The variance is $(1-p)p^2+p(1-p)^2=p(1-p)(p+1-p)=p(1-p)$. At 0.20 the variance is 0.16 and the standard deviation is 0.40.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.10])[The count ranges from 0 to 5. Choose the two hit positions in $binom(5,2)=10$ ways. The probability is $10(0.4)^2(0.6)^3=0.3456$. At least one hit has probability $1-(0.6)^5=0.92224$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.11])[The red count ranges from 0 to 4. The prediction is $(0.6)^4=0.1296$. After a red, the next red probability falls to $5/9$. The actual probability is $binom(6,4) slash binom(10,4)=15/210=1/14$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([6.12])[For 0, 1, 2 and 3 successes the masses are $27/64,27/64,9/64,1/64$. They sum to 1. The mean is $(27+18+3)/64=3/4$. Zero and one tie for the largest probability. The mean lies between them.]
+    ]
+  ]
 ]
