@@ -332,4 +332,59 @@
       #solution([6.12])[One trial is a complete two-draw game. Each has success probability 0.60. The four games are independent, so the required probability is $binom(4,3)(0.60)^3(0.40)=0.3456$. Dependence within a game does not prevent independence between games.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 7]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([7.1])[Room and colour are categorical. Player count is discrete numerical. Changing room labels from names to numbers does not give the differences between codes any physical meaning, so an average code would be uninformative.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[The bar counts stay fixed. The new line starts at $(1,2),(2,1),(3,0)$. Joining room categories would suggest an order that the room names do not supply. Separate bars would show their counts.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[The counts are 3, 6, 0 and 1. The second bar combines 4, 5, 6 and 7 minutes. We cannot recover the count at 4 from the grouped data.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[The total falls to 40, giving a mean of 4. The median and mode stay at 4. A verified error warrants correction. A genuine long game should remain in a description of all ten games.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[The total is $50+15 times 6=140$ minutes, giving $140/25=5.6$ minutes. The group means do not determine the ordered observations. For instance, fifteen sixes and a group of eight fours, six eights and one ten both total 90 but give pooled medians of 6 and 4 respectively.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[The ranks are $ceil(9)=9$ and $ceil(9.5)=10$. The times are 6 and 14 minutes. The sample is small and the last two observations are separated by eight minutes.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([7.7])[The mean is 4 and the squared deviations sum to 8. The descriptive variance is $8/3$ and its square root is about 1.63. The corrected variance is $8/2=4$. The positive numerator is divided by a smaller number.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[One player practised five rounds and solved six puzzles. Sorting each column gives 1 through 7, so all new points lie on $y=x$. The procedure has given some players other people's scores, manufacturing a perfect straight line.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[Experienced players might both choose more practice and solve more puzzles. Check that zero was a real score rather than a code for absence. If genuine, retain it and describe how the conclusion depends on it.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[Select visitors at random from a complete entry list and offer the same timed puzzle. Record refusals. Both 4 minutes 50 seconds and 5 minutes 10 seconds round to 5, but only the first meets the limit. Record finer times near the boundary.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[Successes rose from 80 to 90, but the success rate fell from 40% to $90/250=36%$, a fall of four percentage points or 10% relative to the original rate.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[The last 800 rolls include $157-29=128$ sevens and $141-30=111$ eights. Their relative frequencies are 0.16 and 0.13875. Under the independent-roll model the later dice have no obligation to correct an earlier imbalance.]
+    ]
+  ]
 ]

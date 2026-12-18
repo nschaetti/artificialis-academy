@@ -332,4 +332,59 @@
       #solution([6.12])[For 0, 1, 2 and 3 successes the masses are $27/64,27/64,9/64,1/64$. They sum to 1. The mean is $(27+18+3)/64=3/4$. Zero and one tie for the largest probability. The mean lies between them.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 7]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([7.1])[The unit is a loan. The population is all loans that month and the sample consists of 40 Monday loans. Code is categorical, renewals discrete and duration continuous. Monday borrowers may have different borrowing habits from weekend borrowers.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[For 0, 1 and 2 the counts are 2, 4 and 2 and the proportions are 0.25, 0.50 and 0.25. A bar chart compares counts. A line graph in trial order reveals consecutive ones on trials 4 and 5.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[Divide by widths 2, 4 and 2 to obtain 3, 2 and 2 observations per minute. The first interval has the greatest density. The second contains more observations over twice the width.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[The mean is $42/6=7$, median 4.5 and mode 4 minutes. The revised mean is $30/6=5$ minutes, with median and mode unchanged. Only the mean always recovers the total when multiplied by the count.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[There are $12 times 7+8 times 12=180$ points for 20 players, giving 9 points each on average. The simple average 9.5 gives the smaller, higher-scoring room too much weight.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[The median is 6. Omitting it gives half medians 2.5 and 10. The range is $19-1=18$ and the interquartile range is 7.5. Rank $ceil(0.8 times 9)=8$ gives 11.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([7.7])[The mean is 3 minutes. Absolute deviations sum to 4 and squares to 8. The mean absolute deviation is 1 minute. Descriptive variance is 2 square minutes and standard deviation $sqrt(2)$ minutes. Corrected variance is $8/3$ square minutes.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[The first four dots lie on $y=2x$. The distant low point at $(9,1)$ weakens and reverses the direction of the linear association. Check the record and the circumstances. Its influence alone does not justify removal.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[Completers may differ from those who left. Self-reports do not measure a causal effect. Randomly assign new volunteers to training and comparison groups, use the same performance tests before and after, and track dropout in both groups.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[The gain is 12 percentage points, or $12/60=20%$ relative to the starting rate. The visible heights are 6 and 18 points, a ratio of 3. The real ratio is $72/60=1.2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[The ten pairs split into 1, 6 and 3 by $binom(2,2)$, $3 times 2$ and $binom(3,2)$. The model mean is 1.2. The data give $(32+28)/50=1.2$. One red occurred in $32/50=0.64$ of games against a model probability of 0.60.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[The eight sequences give masses $1/8,3/8,3/8,1/8$ by choosing head positions. The model mean is 1.5. The observed mean is $(28+68+30)/80=1.575$. A finite record can exceed 1.5 under the fair model. This difference alone proves no bias.]
+    ]
+  ]
 ]
