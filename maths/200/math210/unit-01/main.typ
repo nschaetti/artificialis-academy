@@ -16,7 +16,7 @@
 // Unit information
 #let unit-info = (
   course: "MATH210",
-  course-title: "Methods in mathematics for modelling",
+  course-title: "Differential Equations",
   title: "First- and second-order differential equations",
   unit-number: 1,
 )

@@ -2,7 +2,7 @@
 
 // =========================================================
 // MATH210
-// Methods in mathematics for modelling
+// Differential Equations
 // =========================================================
 
 #let palette = make-palette(

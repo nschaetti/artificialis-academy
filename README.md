@@ -6,24 +6,28 @@ An English-language library of self-study courses in mathematics, science and co
 
 ## Course catalogue
 
-| Subject | Tier | Course |
+| Subject | Levels | Catalogue |
 | --- | --- | --- |
-| [Maths](maths/) | Intermediate | [MATH210 · Methods in mathematics for modelling](maths/200/math210/) |
-| [Maths](maths/) | Advanced | [MATH310 · Differential Geometry](maths/300/math310/) |
+| [Maths](maths/) | 000–500 | [60 courses](maths/README.md) |
 | [Sciences](sciences/) | | |
 | [Computer Science](computer-science/) | | |
 
-Courses live under `maths/`, `sciences/` or `computer-science/`, then under their tier directory and course code. The first digit in a course number identifies the tier.
+Courses live under `maths/`, `sciences/` or `computer-science/`, then under their level directory and course code. The first digit in a course number identifies the level.
 
-| Numbers | Tier | Directory |
+| Numbers | Level | Directory |
 | --- | --- | --- |
+| 0XX | Preparatory | `000/` |
 | 1XX | Introductory | `100/` |
 | 2XX | Intermediate | `200/` |
 | 3XX | Advanced | `300/` |
+| 4XX | Graduate | `400/` |
+| 5XX | Advanced Graduate | `500/` |
 
-A course contains numbered units. Each unit is a self-contained PDF with concept sections, worked examples, in-text activities, end-of-section exercises, and summaries. Each course page describes what a reader should know before starting.
+A course contains numbered units. Each authored unit is a self-contained PDF with concept sections, worked examples, in-text activities, end-of-section exercises, and summaries. New mathematics courses have empty syllabus and Typst files, ready for authoring; see the [course structure](maths/README.md#course-structure).
 
 ## Build the first unit
+
+MATH210 — Differential Equations:
 
 From the repository root, with Typst 0.14 or later:
 

@@ -1,9 +1,119 @@
 # Maths
 
+The mathematics catalogue contains 60 courses, organised by level. Existing course material is retained; new course files are empty placeholders.
+
+## Preparatory · 0XX
+
+| Code | Title |
+| --- | --- |
+| [MATH001](000/math001/) | Essential Mathematics |
+| [MATH002](000/math002/) | Functions and Geometry |
+| [MATH003](000/math003/) | Mathematical Thinking |
+
+## Introductory · 1XX
+
+| Code | Title |
+| --- | --- |
+| [MATH101](100/math101/) | Foundations of Mathematics |
+| [MATH110](100/math110/) | Differential Calculus |
+| [MATH111](100/math111/) | Integral Calculus |
+| [MATH120](100/math120/) | Linear Algebra |
+| [MATH130](100/math130/) | Discrete Mathematics |
+| [MATH140](100/math140/) | Probability and Statistics |
+| [MATH160](100/math160/) | Computational Mathematics |
+
 ## Intermediate · 2XX
 
-- [MATH210 · Methods in mathematics for modelling](200/math210/)
+| Code | Title |
+| --- | --- |
+| [MATH210](200/math210/) | Differential Equations |
+| [MATH211](200/math211/) | Multivariable Calculus |
+| [MATH212](200/math212/) | Vector Calculus |
+| [MATH220](200/math220/) | Abstract Algebra |
+| [MATH230](200/math230/) | Real Analysis |
+| [MATH240](200/math240/) | Probability Theory |
+| [MATH250](200/math250/) | Mathematical Statistics |
+| [MATH260](200/math260/) | Numerical Analysis |
+| [MATH270](200/math270/) | Geometry |
+| [MATH271](200/math271/) | Topology |
+| [MATH280](200/math280/) | Number Theory |
 
 ## Advanced · 3XX
 
-- [MATH310 · Differential Geometry](300/math310/)
+| Code | Title |
+| --- | --- |
+| [MATH310](300/math310/) | Differential Geometry |
+| [MATH311](300/math311/) | Dynamical Systems |
+| [MATH312](300/math312/) | Partial Differential Equations |
+| [MATH313](300/math313/) | Complex Analysis |
+| [MATH314](300/math314/) | Fourier and Harmonic Analysis |
+| [MATH320](300/math320/) | Advanced Algebra |
+| [MATH330](300/math330/) | Measure Theory |
+| [MATH331](300/math331/) | Functional Analysis |
+| [MATH340](300/math340/) | Stochastic Processes |
+| [MATH350](300/math350/) | Advanced Statistics |
+| [MATH360](300/math360/) | Mathematical Optimization |
+| [MATH361](300/math361/) | Calculus of Variations |
+| [MATH370](300/math370/) | Algebraic Topology |
+| [MATH380](300/math380/) | Advanced Discrete Mathematics |
+| [MATH390](300/math390/) | Mathematical Physics |
+
+## Graduate · 4XX
+
+| Code | Title |
+| --- | --- |
+| [MATH401](400/math401/) | Mathematical Logic and Foundations |
+| [MATH402](400/math402/) | Category Theory |
+| [MATH410](400/math410/) | Riemannian Geometry |
+| [MATH411](400/math411/) | Advanced Dynamical Systems |
+| [MATH412](400/math412/) | Advanced Partial Differential Equations |
+| [MATH413](400/math413/) | Lie Groups and Lie Algebras |
+| [MATH414](400/math414/) | Symplectic Geometry |
+| [MATH415](400/math415/) | Optimal Transport |
+| [MATH420](400/math420/) | Algebraic Geometry |
+| [MATH430](400/math430/) | Operator Theory |
+| [MATH440](400/math440/) | Stochastic Calculus |
+| [MATH450](400/math450/) | Advanced Probability |
+| [MATH451](400/math451/) | Advanced Statistical Inference |
+| [MATH460](400/math460/) | Scientific Computing |
+| [MATH461](400/math461/) | Advanced Optimization |
+| [MATH462](400/math462/) | Control Theory |
+| [MATH463](400/math463/) | Inverse Problems |
+| [MATH470](400/math470/) | Differential Topology |
+
+## Advanced Graduate · 5XX
+
+| Code | Title |
+| --- | --- |
+| [MATH510](500/math510/) | Geometric Analysis |
+| [MATH511](500/math511/) | Advanced Geometric Dynamics |
+| [MATH530](500/math530/) | Nonlinear Functional Analysis |
+| [MATH540](500/math540/) | Stochastic Analysis |
+| [MATH550](500/math550/) | Information Theory and Geometry |
+| [MATH560](500/math560/) | Mathematical Learning Theory |
+
+## Course structure
+
+Each course directory contains the following files and directories. New files are intentionally empty, including the syllabus and Typst entry points. They are ready for future authoring.
+
+| Path relative to the course | Purpose |
+| --- | --- |
+| `README.md` | Course overview |
+| `syllabus` | Course syllabus |
+| `theme.typ` | Course palette |
+| `exercise-book.typ` | Exercise book entry point |
+| `computer-book/main.typ` | Computer Book entry point |
+| `computer-book/sections/introduction.typ` | Computer Book introduction |
+| `computer-book/sections/solutions.typ` | Computer Book solutions |
+| `computer-book/figures/` | Computer Book figures |
+| `unit-NN/main.typ` | Unit entry point |
+| `unit-NN/sections/introduction.typ` | Unit introduction |
+| `unit-NN/sections/solutions_activities.typ` | Activity solutions |
+| `unit-NN/sections/solutions_exercises.typ` | Section exercise solutions |
+| `unit-NN/sections/exercises-book.typ` | Additional exercise book problems |
+| `unit-NN/sections/solutions-book.typ` | Exercise book solutions |
+| `unit-NN/figures/` | Unit figures |
+
+The standard scaffold has `unit-01/` through `unit-04/`. MATH310 retains its existing plan of 20 units. Numbered sections will be added as each syllabus is developed. Empty figures directories contain an empty `.gitkeep` so that Git preserves them.
+
+Existing naming and content are preserved: MATH001 uses `course_syllabus`; MATH310 Unit 1 also has its existing `workbook.typ`. The shared templates remain in [`template/`](../template/).
