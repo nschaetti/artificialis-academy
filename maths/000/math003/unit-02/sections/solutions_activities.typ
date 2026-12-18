@@ -332,4 +332,59 @@
       #solution([6.12])[Write the triple as $m-1,m,m+1$ with $m$ any integer. The sum is $3m$, a multiple of 3. The calculation holds without a sign restriction, so it also covers zero and negative entries.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Activities — Section 7]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([7.1])[The outside takes $3+3+2=8$ panels. Two dividers bring the total to ten. Use the outside length, $8 times 2=16$ metres. For a uniform border, ask for the cost per metre and check whether any openings must be left clear.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[We need $2r<=7$ and $2c<=11$. Integer values give $r<=3$ and $c<=5$. Three rows of five fit, giving 15 plots. A metre remains in each direction.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[There are eight outside panels and four dividers. Alternatively count three horizontal runs of two and three vertical runs of two. Both give 12, whereas the rule gives 13. The last corner plot can share two sides with plots already in place.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[The old bottom edge becomes a divider. We add four panels below and five upright, giving nine. In general we add $c+(c+1)=2c+1$. Subtracting the formulas gives $2(r+1)c+r+1+c-(2r c+r+c)=2c+1$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[For $c=1$ we get $3r+1$, the familiar row count after rotation. With $r=0$ the expression gives $c$. The grid count would retain a single line of panels. A garden with no plots needs no enclosure, and zero rows lie outside the stated domain.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[With two rows $5c+2<=30$, so five columns fit, using 27 panels for ten plots. A sixth column needs five extra panels, bringing the total to 32.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([7.7])[The minimum available length is 8.03 metres. Four panels could span $4 times 2.01=8.04$ metres. They might exceed the available length by 0.01 metres. Measuring the actual four panels would reduce the uncertainty.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[Adding $F(a,c)+F(r-a,c)$ gives $2r c+r+2c$, an increase of $c$. We need the path width $w$ in metres. The required distance across the rows is now $2r+w$ metres, ignoring posts.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[Two rows of seven give 14 plots with 37 panels. Three rows of five give 15 with 38, so both fit. Thirteen would require 40. This refutes the conjecture that every smaller positive count must also be feasible.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[Four rows remain impossible with $r<=c$. For one, two and three rows the largest column counts are 9, 5 and 3. The unique optimum up to rotation is two by five with ten plots. The three-by-three square has nine. Minimising the difference between dimensions alone can miss the best use of a budget.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[With shared dividers and no paths, 31 panels can enclose twelve plots in three rows of four, the maximum for a filled rectangle. Before inviting the families, check whether the site can accommodate the plan and whether everyone can reach their plot.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[Start with a three-by-three plan using $18+3+3=24$ panels. Remove its centre plot. Each of its four edges borders a remaining plot, so all 24 panels stay. We require a fence around the hole wherever it touches a plot.]
+    ]
+  ]
 ]

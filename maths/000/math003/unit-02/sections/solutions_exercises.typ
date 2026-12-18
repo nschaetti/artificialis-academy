@@ -332,4 +332,59 @@
       #solution([6.12])[The sum $4+5=9$ is composite. The examples do suggest a true parity claim. For every integer $k$, $k+(k+1)=2k+1$ is odd.]
     ]
   ]
+
+  #pagebreak()
+  #h1(numbered:false,new-page:false)[Solutions to Exercises — Section 7]
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+    #block(breakable: false)[
+      #solution([7.1])[The outside has $2(3+5)=16$ panels. The complete grid needs $30+3+5=38$. The missing 22 consist of two runs of five and four runs of three.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.2])[At most three plots fit across 5 metres and five along 8 metres. A three-by-five grid fits, using $30+3+5=38$ panels for 15 plots.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.3])[The cost is $24+8(3n+1)=24n+32$ francs. Doubling $n$ gives $48n+32$, which is 32 francs less than twice the original cost.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.4])[The pairs up to rotation are $(1,18),(2,9),(3,6)$. No larger smaller factor works since $4$ does not divide 18 and $5^2>18$. Adding 36 to each pair sum gives 55, 47 and 45. Three by six wins.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.5])[The requirement is $9c+4$. Six columns cost 58 and seven cost 67. The budgets are all integers from 58 through 66 inclusive.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.6])[The strip may be as short as 10.03 metres and the panels together as long as 10.05 metres. A fit is possible but the worst case is short by 0.02 metres.]
+    ]
+
+    #colbreak()
+
+    #block(breakable: false)[
+      #solution([7.7])[The joined grid uses $48+4+6=58$. The row cut duplicates six edges and the column cut duplicates four. The cuts meet at a vertex of the original grid, so no edge is duplicated twice. Any such pair of cuts gives 68 panels.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.8])[For each shape put the longer side against the wall. Subtracting 12, 6 and 4 from 37, 32 and 31 gives 25, 26 and 27 respectively. A single row along the wall wins. The three factor pairs exhaust the options.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.9])[Take $r<=c$. Five rows require at least 60 panels. For $r=1,2,3,4$ the largest column counts are 13, 7, 5 and 4. The plot counts are 13, 14, 15 and 16. A four-by-four square attains the maximum of 16.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.10])[The products are 9, 16, 21, 24 and 25 up to rotation. The gain $(r+1)(c-1)-r c=c-r-1$ is positive whenever $c>=r+2$. Repeating gives the greatest product when the dimensions differ by at most one.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.11])[A pair in a row gives $(N,p,F)=(2,6,7)$ and a two-by-two square gives $(4,8,12)$. With $s$ shared edges, $4N=2s+p$ and $F=s+p$. Eliminating $s$ gives $F=2N+p/2$.]
+    ]
+
+    #block(breakable: false)[
+      #solution([7.12])[Removing a corner from three by four gives 11 plots and 29 panels. In general each occupied row exposes at least two ends, and each column at least two more. Thus $F>=2N+r+c$. For $N>=13$ we need $r c>=13$, so $r+c>=8$ since a sum of seven allows at most $3 times 4=12$. Hence at least 34 panels are needed. Twelve remains optimal.]
+    ]
+  ]
 ]
