@@ -11,7 +11,7 @@ An English-language library of self-study courses in mathematics, science, compu
 | [Maths](maths/) | 000–500 | [60 courses](maths/README.md) |
 | [Sciences](sciences/) | | |
 | [Computer Science](computer-science/) | | |
-| [Artificial Intelligence](ia/) | 000–500 | [Curriculum in development](ia/README.md) |
+| [Artificial Intelligence](ia/) | 000–500 | [7 courses with initial syllabuses](ia/README.md) |
 
 Courses live under `maths/`, `sciences/`, `computer-science/` or `ia/`, then under their level directory and course code. The first digit in a course number identifies the level.
 

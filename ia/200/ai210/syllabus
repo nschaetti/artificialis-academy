@@ -1,0 +1,229 @@
+# AI210 — Differentiable Programming I — Foundations and Automatic Differentiation
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Artificial Intelligence  
+**Academic level:** 200 — Intermediate  
+**Number of units:** 4  
+**Language:** English  
+**Last updated:** 2026-12-19  
+**Status:** Initial four-unit programme accepted. Coolen supplies the motivation for gradient-based learning; the automatic-differentiation coverage awaits receipt and analysis of the Alice PDF.
+
+## Course description
+
+Learn to express a model as a composition of differentiable computations, compute its derivatives and use them to adjust parameters. The course moves from hand calculations to a small autodiff engine and then to established libraries. Neural networks are one application alongside simpler parametric models.
+
+## Prerequisites
+
+- MATH120 — Linear Algebra: vectors, matrices and compatible dimensions.
+- MATH110 — Differential Calculus and the multivariable differentiation material of MATH211 — Multivariable Calculus, or equivalent knowledge.
+- Basic Python programming.
+
+### Recommended preparation
+
+- AI110 — Foundations of Neural Networks, especially multilayer forward computations and learning objectives.
+- NumPy array operations before the Computer Book.
+
+## Course learning outcomes
+
+- Express a parametric model and loss as a computation graph.
+- Apply the chain rule while tracking the dimensions of intermediate quantities.
+- Distinguish automatic differentiation from symbolic differentiation and finite differences.
+- Explain forward mode, reverse mode, Jacobian-vector products and vector-Jacobian products.
+- Implement a small automatic-differentiation engine and verify it on known derivatives.
+- Use gradients in a learning loop and diagnose common derivative or optimisation errors.
+
+## Scope and connections
+
+Derivative computation and parameter optimisation are distinct operations. This course develops the derivative machinery and basic learning loops; implicit differentiation, long iterative systems and differentiable simulation belong to AI310. Broad architecture surveys will be mapped separately when further books are analysed.
+
+## Source mapping
+
+Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination of the published volume. Source identifiers are defined in the [AI source register](../../README.md#source-register). A pending source is not treated as already analysed.
+
+| Source | PDF pages | Contribution or status |
+| --- | --- | --- |
+| C01, §5.2 | 39–43 | Motivation: smooth multilayer models, a loss, gradient-based parameter evolution and discretised learning. This is not a source for a full autodiff algorithm. |
+| A01, announced source | Pending supplied PDF | Simone Scardapane, Alice's Adventures in a Differentiable Wonderland. The author's overview indicates automatic differentiation and model-design material; precise chapter/page assignments remain pending. |
+| Additional references as needed | — | Complete and check engine implementation, derivative verification and numerical details after source analysis. |
+
+## Unit overview
+
+| Unit | Title | Authoring file |
+| --- | --- | --- |
+| 1 | Differentiable Models and Computation Graphs | [unit-01/main.typ](unit-01/main.typ) |
+| 2 | Automatic Differentiation | [unit-02/main.typ](unit-02/main.typ) |
+| 3 | Learning with Gradients | [unit-03/main.typ](unit-03/main.typ) |
+| 4 | Building Differentiable Programs | [unit-04/main.typ](unit-04/main.typ) |
+
+## Unit 1 — Differentiable Models and Computation Graphs
+
+### Unit purpose
+
+Turn an explicit numerical computation into a graph whose dependencies and local derivatives are visible.
+
+### Source coverage
+
+Motivation: C01 §5.2, pp. 39–43. Detailed graph and differentiation treatment awaits A01.
+
+### Section 1 — Models, parameters and losses
+
+- Identify data, learnable parameters, intermediate states and outputs.
+- Start with scalar examples and then introduce vector and matrix dimensions.
+
+Authoring file: [unit-01/sections/section01/main.typ](unit-01/sections/section01/main.typ).
+
+### Section 2 — Composition and local derivatives
+
+- Review the chain rule just in time.
+- Explain every symbol and distinguish partial derivatives from total dependencies.
+
+Authoring file: [unit-01/sections/section02/main.typ](unit-01/sections/section02/main.typ).
+
+### Section 3 — Computation graphs
+
+- Trace a forward evaluation and record local operations.
+- Account for branching dependencies and reused intermediate values.
+
+Authoring file: [unit-01/sections/section03/main.typ](unit-01/sections/section03/main.typ).
+
+### Planned practical activity
+
+Evaluate and differentiate a small shared-intermediate computation by hand, then check the result numerically.
+
+## Unit 2 — Automatic Differentiation
+
+### Unit purpose
+
+Derive forward and reverse propagation of derivative information and implement them on a small graph.
+
+### Source coverage
+
+Planned programme awaiting A01 and complementary implementation references.
+
+### Section 1 — What automatic differentiation computes
+
+- Compare autodiff, symbolic differentiation and finite differences.
+- Discuss floating-point arithmetic and nonsmooth points.
+
+Authoring file: [unit-02/sections/section01/main.typ](unit-02/sections/section01/main.typ).
+
+### Section 2 — Forward mode and Jacobian-vector products
+
+- Propagate values and directional derivatives through local rules.
+- Track tangent dimensions and seed choices.
+
+Authoring file: [unit-02/sections/section02/main.typ](unit-02/sections/section02/main.typ).
+
+### Section 3 — Reverse mode and vector-Jacobian products
+
+- Accumulate contributions from all downstream uses of a value.
+- Relate the scalar-loss case to backpropagation.
+
+Authoring file: [unit-02/sections/section03/main.typ](unit-02/sections/section03/main.typ).
+
+### Section 4 — A small autodiff engine
+
+- Implement a limited set of primitives and a graph traversal.
+- Check gradients on functions with independently known answers.
+
+Authoring file: [unit-02/sections/section04/main.typ](unit-02/sections/section04/main.typ).
+
+### Planned practical activity
+
+Build a small scalar autodiff engine, test a branched graph and extend selected operations to arrays.
+
+## Unit 3 — Learning with Gradients
+
+### Unit purpose
+
+Use correct derivatives in a complete parameter-learning loop and inspect failure modes.
+
+### Source coverage
+
+C01 §5.2, pp. 39–43, supports the motivation. Practical optimisation and debugging require the forthcoming sources.
+
+### Section 1 — Gradient-based parameter updates
+
+- Separate the loss definition, derivative calculation and optimiser.
+- Compare a continuous gradient-flow picture with discrete steps.
+
+Authoring file: [unit-03/sections/section01/main.typ](unit-03/sections/section01/main.typ).
+
+### Section 2 — Stochastic learning
+
+- Introduce sample and minibatch objectives.
+- Observe the effect of the learning rate and noisy gradient estimates.
+
+Authoring file: [unit-03/sections/section02/main.typ](unit-03/sections/section02/main.typ).
+
+### Section 3 — Gradient verification and diagnosis
+
+- Use analytical checks and finite differences with appropriate step sizes.
+- Inspect shapes, reused variables, non-finite values and learning curves.
+
+Authoring file: [unit-03/sections/section03/main.typ](unit-03/sections/section03/main.typ).
+
+### Planned practical activity
+
+Fit a small model with full-batch and minibatch updates; deliberately introduce a derivative error and diagnose it.
+
+## Unit 4 — Building Differentiable Programs
+
+### Unit purpose
+
+Apply the same derivative machinery to several model families before adopting a library workflow.
+
+### Source coverage
+
+Planned synthesis to be refined with A01; library-workflow references remain to be assigned.
+
+### Section 1 — Regression as a differentiable program
+
+- Implement an explicit parametric predictor and loss.
+- Compare hand-derived derivatives with autodiff.
+
+Authoring file: [unit-04/sections/section01/main.typ](unit-04/sections/section01/main.typ).
+
+### Section 2 — A small multilayer network
+
+- Build the forward computation, loss and training loop.
+- Keep the architecture small enough to inspect every intermediate shape.
+
+Authoring file: [unit-04/sections/section02/main.typ](unit-04/sections/section02/main.typ).
+
+### Section 3 — A parametric model beyond a neural network
+
+- Fit a simple interpretable function to observations.
+- Reproduce selected examples using an established autodiff library.
+
+Authoring file: [unit-04/sections/section03/main.typ](unit-04/sections/section03/main.typ).
+
+### Planned practical activity
+
+Deliver a reproducible notebook comparing a hand-derived implementation, the small autodiff engine and a library implementation on the same task.
+
+## Computer Book
+
+Use a gradual sequence: scalar Python, explicit NumPy computations, a small autodiff engine, then selected PyTorch/JAX examples after the relevant source and software versions have been checked.
+
+The entry point is [computer-book/main.typ](computer-book/main.typ). Its Typst source and solution files are empty placeholders at this stage.
+
+## Teaching and exercise design
+
+- Explain notation, dimensions and modelling assumptions before using a formula.
+- Pair every new concept with a worked example and an activity; include at least one activity in each subsection.
+- Begin with small calculations that a learner can trace, then connect them to visualisations and code.
+- End each section with a summary and exercises. Place activity and section-exercise solutions in the separate end-of-unit files.
+- Use the separate exercise book for additional practice, with its own solutions.
+- State proof assumptions and distinguish exact results, approximations, limiting arguments and observations from simulations.
+- Prefer a coherent incremental explanation over a fixed page target. These initial outlines will be expanded as sources are integrated.
+
+## Material still to establish
+
+- Analyse the actual Alice PDF and record its version, chapter mapping and page ranges.
+- Choose and document the teaching-library versions when executable course material is written.
+- Keep convolutional, attention, graph and recurrent architecture surveys separate from the core derivative machinery unless a specific example is needed.
+
+## Authoring status
+
+This file records the initial programme and its source coverage. The unit, section, theme, exercise-book and Computer Book Typst files are intentionally empty. Course text, executable examples and solutions have not yet been written.

@@ -1,0 +1,221 @@
+# AI230 — Unsupervised Learning and Self-Organization
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Artificial Intelligence  
+**Academic level:** 200 — Intermediate  
+**Number of units:** 4  
+**Language:** English  
+**Last updated:** 2026-12-19  
+**Status:** Initial four-unit programme. Coolen directly supports competitive learning and map formation; the broader unsupervised-learning and evaluation material awaits complementary references.
+
+## Course description
+
+Explore how models organise unlabelled observations into prototypes and neighbourhood-preserving representations. Begin with simple data geometry and explicit local update rules, then build and evaluate self-organising maps. The present source contribution is one part of a wider course.
+
+## Prerequisites
+
+- Vectors, distances and matrix operations from MATH120 — Linear Algebra.
+- Basic probability and summary statistics from MATH140 — Probability and Statistics.
+- AI110 — Foundations of Neural Networks, or equivalent knowledge of weighted models and learning updates.
+
+### Recommended preparation
+
+- Basic Python/NumPy and plotting.
+- MATH211 — Multivariable Calculus for optional analytical extensions.
+
+## Course learning outcomes
+
+- Explain a learning task without target labels and identify the representation it produces.
+- Implement a basic competitive prototype update.
+- Describe the roles of neighbourhood cooperation and competition in map formation.
+- Visualise a learned map and identify folds, uneven coverage or other defects.
+- Evaluate a representation using an explicit criterion and state what the criterion does not establish.
+
+## Scope and connections
+
+The practical map-formation material belongs here. Coolen's continuum limits, nonlinear PDEs and analytical magnetic-system analogy in §4.2 become an optional AI420 study. Broader unsupervised methods require further references before their coverage is fixed.
+
+## Source mapping
+
+Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination of the published volume. Source identifiers are defined in the [AI source register](../../README.md#source-register). A pending source is not treated as already analysed.
+
+| Source | PDF pages | Contribution or status |
+| --- | --- | --- |
+| C01, §4 introduction and §4.1 | 26–29 | Sensor-space representations, competitive learning, neighbourhoods and visualising a learned map. |
+| C01, §4.2 | 29–34 | Advanced analytical extension: assigned primarily to AI420 rather than required for this course. |
+| Additional sources required | — | Broader unlabelled-data methods, established map algorithms and quantitative evaluation. |
+
+## Unit overview
+
+| Unit | Title | Authoring file |
+| --- | --- | --- |
+| 1 | Learning from Unlabelled Data | [unit-01/main.typ](unit-01/main.typ) |
+| 2 | Competitive Learning and Prototypes | [unit-02/main.typ](unit-02/main.typ) |
+| 3 | Self-Organizing Maps | [unit-03/main.typ](unit-03/main.typ) |
+| 4 | Representations, Geometry and Evaluation | [unit-04/main.typ](unit-04/main.typ) |
+
+## Unit 1 — Learning from Unlabelled Data
+
+### Unit purpose
+
+Introduce what can be learned from observations when target answers are not supplied.
+
+### Source coverage
+
+Conceptual motivation in C01 §4, p. 26; the broader treatment requires additional sources.
+
+### Section 1 — Observations and representations
+
+- Distinguish observed coordinates, latent structure and the chosen model output.
+- Use small two-dimensional examples.
+
+Authoring file: [unit-01/sections/section01/main.typ](unit-01/sections/section01/main.typ).
+
+### Section 2 — Distances and neighbourhoods
+
+- Inspect the effect of feature scales and normalisation.
+- State the assumptions encoded by a distance measure.
+
+Authoring file: [unit-01/sections/section02/main.typ](unit-01/sections/section02/main.typ).
+
+### Section 3 — Learning objectives without target labels
+
+- Describe grouping, prototype coverage and representation goals.
+- Distinguish a useful objective from an unsupported claim of discovered truth.
+
+Authoring file: [unit-01/sections/section03/main.typ](unit-01/sections/section03/main.typ).
+
+### Planned practical activity
+
+Visualise a small dataset under two feature scalings and explain how the apparent neighbourhoods change.
+
+## Unit 2 — Competitive Learning and Prototypes
+
+### Unit purpose
+
+Derive a concrete competition-and-update procedure from a simple representation goal.
+
+### Source coverage
+
+Core motivation and local rules: C01 §4.1, pp. 26–29; complementary algorithm references pending.
+
+### Section 1 — Prototype representations
+
+- Interpret a prototype as a location in input space.
+- Compare the responses of a few competing units.
+
+Authoring file: [unit-02/sections/section01/main.typ](unit-02/sections/section01/main.typ).
+
+### Section 2 — Winner selection and adaptation
+
+- Trace the selection of a responsive unit.
+- Follow how its update changes future responses.
+
+Authoring file: [unit-02/sections/section02/main.typ](unit-02/sections/section02/main.typ).
+
+### Section 3 — Learning rates and data distribution
+
+- Inspect initialisation, learning-step choices and uneven input sampling.
+- State the rule being simulated rather than conflating different variants.
+
+Authoring file: [unit-02/sections/section03/main.typ](unit-02/sections/section03/main.typ).
+
+### Planned practical activity
+
+Train a small set of prototypes and visualise how initialisation and sample density affect their final locations.
+
+## Unit 3 — Self-Organizing Maps
+
+### Unit purpose
+
+Introduce an internal neighbourhood structure and observe the organisation it produces.
+
+### Source coverage
+
+Core: C01 §4.1, pp. 26–29. The exact standard map variants will be checked with complementary sources.
+
+### Section 1 — Neighbourhood cooperation
+
+- Distinguish distance in input space from neighbourhood relations on the map.
+- Specify the cooperation and competition rules.
+
+Authoring file: [unit-03/sections/section01/main.typ](unit-03/sections/section01/main.typ).
+
+### Section 2 — Visualising a learned map
+
+- Represent prototype locations as a connected net.
+- Inspect coverage, folds and local ordering.
+
+Authoring file: [unit-03/sections/section02/main.typ](unit-03/sections/section02/main.typ).
+
+### Section 3 — Comparing model choices
+
+- Vary the grid, neighbourhood and learning schedule.
+- Keep the historical model and any modern variants explicitly separated.
+
+Authoring file: [unit-03/sections/section03/main.typ](unit-03/sections/section03/main.typ).
+
+### Planned practical activity
+
+Build a small map, plot its successive states and investigate a configuration in which the map folds or leaves part of the data poorly represented.
+
+## Unit 4 — Representations, Geometry and Evaluation
+
+### Unit purpose
+
+Assess what a learned representation preserves and where it fails.
+
+### Source coverage
+
+Planned synthesis; the map goals in C01 §4.1 motivate it, but evaluation references remain to be selected.
+
+### Section 1 — Reconstruction and quantisation
+
+- Measure how well prototypes cover observations.
+- Compare the map with an appropriate simpler baseline.
+
+Authoring file: [unit-04/sections/section01/main.typ](unit-04/sections/section01/main.typ).
+
+### Section 2 — Neighbourhood preservation
+
+- Choose and explain a local-structure diagnostic.
+- Identify distortions that a single aggregate score can hide.
+
+Authoring file: [unit-04/sections/section02/main.typ](unit-04/sections/section02/main.typ).
+
+### Section 3 — Interpretation and reproducibility
+
+- Repeat experiments and report variability.
+- Discuss whether a visual pattern supports the intended scientific claim.
+
+Authoring file: [unit-04/sections/section03/main.typ](unit-04/sections/section03/main.typ).
+
+### Planned practical activity
+
+Compare two representations using explicit coverage and neighbourhood criteria, plots and repeated initialisations.
+
+## Computer Book
+
+Use synthetic point clouds before larger datasets. Show prototype movement and map geometry throughout training; define every plotted metric and compare several initialisations.
+
+The entry point is [computer-book/main.typ](computer-book/main.typ). Its Typst source and solution files are empty placeholders at this stage.
+
+## Teaching and exercise design
+
+- Explain notation, dimensions and modelling assumptions before using a formula.
+- Pair every new concept with a worked example and an activity; include at least one activity in each subsection.
+- Begin with small calculations that a learner can trace, then connect them to visualisations and code.
+- End each section with a summary and exercises. Place activity and section-exercise solutions in the separate end-of-unit files.
+- Use the separate exercise book for additional practice, with its own solutions.
+- State proof assumptions and distinguish exact results, approximations, limiting arguments and observations from simulations.
+- Prefer a coherent incremental explanation over a fixed page target. These initial outlines will be expanded as sources are integrated.
+
+## Material still to establish
+
+- Select references for the broader unsupervised-learning scope and quantitative evaluation.
+- Verify the exact relationship between Coolen's illustrative learning rule and any standard self-organising-map algorithm introduced later.
+- Keep the four-unit outline open to revision when the next relevant sources arrive.
+
+## Authoring status
+
+This file records the initial programme and its source coverage. The unit, section, theme, exercise-book and Computer Book Typst files are intentionally empty. Course text, executable examples and solutions have not yet been written.

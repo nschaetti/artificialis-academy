@@ -1,0 +1,223 @@
+# AI220 — Neural Dynamics and Associative Memory
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Artificial Intelligence  
+**Academic level:** 200 — Intermediate  
+**Number of units:** 4  
+**Language:** English  
+**Last updated:** 2026-12-19  
+**Status:** Initial four-unit syllabus mapped primarily to Coolen §3. Rigorous macroscopic and high-load analysis is reserved for AI420.
+
+## Course description
+
+Study computation as the evolution of a network state. Build associative memories from explicit learning rules, investigate retrieval through attractors, and relate selected symmetric models to an energy function. Small simulations accompany every new dynamical idea.
+
+## Prerequisites
+
+- AI110 — Foundations of Neural Networks, or equivalent neuron and weight-matrix knowledge.
+- MATH120 — Linear Algebra.
+- Basic probability from MATH140 — Probability and Statistics for the noisy examples.
+
+### Recommended preparation
+
+- MATH210 — Differential Equations for the continuous-time comparisons.
+- MATH311 — Dynamical Systems for later theoretical study.
+- Basic Python and NumPy.
+
+## Course learning outcomes
+
+- Represent a network state and simulate specified synchronous or asynchronous updates.
+- Construct a Hebbian associative memory and measure retrieval quality.
+- Identify fixed points, attraction basins and spurious retrieval states in small examples.
+- Derive a simple energy-change argument with its symmetry and update assumptions stated.
+- Explain how storing transitions differs from storing static patterns.
+- Investigate the effects of corruption, noise and memory load without confusing empirical results with universal capacity claims.
+
+## Scope and connections
+
+State evolution during recall is different from parameter learning. AI220 owns the concrete algorithms and finite-network experiments; AI420 develops macroscopic closures, thermodynamic limits and advanced capacity calculations.
+
+## Source mapping
+
+Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination of the published volume. Source identifiers are defined in the [AI source register](../../README.md#source-register). A pending source is not treated as already analysed.
+
+| Source | PDF pages | Contribution or status |
+| --- | --- | --- |
+| C01, §3 and §3.1 | 14–19 | Hebbian storage, associative recall, spurious states and pattern sequences. |
+| C01, §3.2 | 19–20 | Symmetry, energy and the distinction between fixed-point dynamics and more general behaviour. |
+| C01, §3.3 | 20–25 | Noise, overlaps and examples of collective dynamics. Use the observable and simulation ideas here; defer the full analytical derivation to AI420. |
+
+## Unit overview
+
+| Unit | Title | Authoring file |
+| --- | --- | --- |
+| 1 | States, Dynamics and Attractors | [unit-01/main.typ](unit-01/main.typ) |
+| 2 | Hebbian Learning and Associative Memory | [unit-02/main.typ](unit-02/main.typ) |
+| 3 | Energy, Stability and Retrieval | [unit-03/main.typ](unit-03/main.typ) |
+| 4 | Sequences, Noise and Memory Limits | [unit-04/main.typ](unit-04/main.typ) |
+
+## Unit 1 — States, Dynamics and Attractors
+
+### Unit purpose
+
+Make dynamical evolution explicit before introducing a memory-learning rule.
+
+### Source coverage
+
+C01 §3, pp. 14–15, and §3.2, pp. 19–20.
+
+### Section 1 — Network state and an update rule
+
+- Specify binary states, weights and thresholds.
+- Choose an explicit convention for zero input.
+
+Authoring file: [unit-01/sections/section01/main.typ](unit-01/sections/section01/main.typ).
+
+### Section 2 — Synchronous and asynchronous evolution
+
+- Trace identical networks under different update schedules.
+- State which variables are updated at each step.
+
+Authoring file: [unit-01/sections/section02/main.typ](unit-01/sections/section02/main.typ).
+
+### Section 3 — Fixed points, cycles and attraction basins
+
+- Enumerate small state spaces.
+- Distinguish a stable stored pattern from a trajectory leading towards it.
+
+Authoring file: [unit-01/sections/section03/main.typ](unit-01/sections/section03/main.typ).
+
+### Planned practical activity
+
+Enumerate the trajectories of a small binary network and draw its attraction basins for two update schedules.
+
+## Unit 2 — Hebbian Learning and Associative Memory
+
+### Unit purpose
+
+Construct a memory and observe when a corrupted input is successfully recalled.
+
+### Source coverage
+
+C01 §3.1, pp. 15–19, with the single-pattern construction on pp. 14–15.
+
+### Section 1 — Storing a single pattern
+
+- Build weights from a simple pattern.
+- Calculate the local fields and one complete retrieval step.
+
+Authoring file: [unit-02/sections/section01/main.typ](unit-02/sections/section01/main.typ).
+
+### Section 2 — Storing several patterns
+
+- Add the contributions of several memories with explicit normalisation.
+- Inspect interference and specify the diagonal convention.
+
+Authoring file: [unit-02/sections/section02/main.typ](unit-02/sections/section02/main.typ).
+
+### Section 3 — Retrieval and spurious states
+
+- Measure overlap and Hamming distance.
+- Test corrupted inputs and identify outcomes that are not stored memories.
+
+Authoring file: [unit-02/sections/section03/main.typ](unit-02/sections/section03/main.typ).
+
+### Planned practical activity
+
+Store small binary pictures and measure recall as the corruption level and number of stored patterns change.
+
+## Unit 3 — Energy, Stability and Retrieval
+
+### Unit purpose
+
+Connect a selected retrieval dynamics to an energy argument without discarding the conditions under which it applies.
+
+### Source coverage
+
+C01 §3.2, pp. 19–20.
+
+### Section 1 — An energy for a symmetric network
+
+- Define the energy and explain the double-counting factor.
+- Keep state variables distinct from the fixed weights.
+
+Authoring file: [unit-03/sections/section01/main.typ](unit-03/sections/section01/main.typ).
+
+### Section 2 — Energy change under a local update
+
+- Derive the change for an asynchronous update.
+- State symmetry, self-interaction and tie-handling assumptions.
+
+Authoring file: [unit-03/sections/section02/main.typ](unit-03/sections/section02/main.typ).
+
+### Section 3 — Local minima and retrieval
+
+- Compare stored patterns, spurious minima and the lowest-energy state.
+- Check what changes under synchronous updates or asymmetric weights.
+
+Authoring file: [unit-03/sections/section03/main.typ](unit-03/sections/section03/main.typ).
+
+### Planned practical activity
+
+Track the state and energy after every update; compare a case satisfying the assumptions with a deliberately altered update scheme.
+
+## Unit 4 — Sequences, Noise and Memory Limits
+
+### Unit purpose
+
+Extend the experiments to temporal associations and stochastic updates.
+
+### Source coverage
+
+C01 §3.1, pp. 17–19, and §3.3, pp. 20–25. Advanced capacity theory belongs to AI420.
+
+### Section 1 — Storing transitions and sequences
+
+- Construct transition weights and inspect their asymmetry.
+- Relate update conventions to successful sequence recall.
+
+Authoring file: [unit-04/sections/section01/main.typ](unit-04/sections/section01/main.typ).
+
+### Section 2 — Noisy retrieval
+
+- Introduce a specified stochastic update rule.
+- Observe overlap, repeated trials and variability.
+
+Authoring file: [unit-04/sections/section02/main.typ](unit-04/sections/section02/main.typ).
+
+### Section 3 — Empirical memory limits
+
+- Vary network size, number of patterns and corruption.
+- State the model and success criterion alongside every capacity estimate.
+
+Authoring file: [unit-04/sections/section03/main.typ](unit-04/sections/section03/main.typ).
+
+### Planned practical activity
+
+Compare static and sequential memories, then produce a retrieval-success plot with uncertainty from repeated trials.
+
+## Computer Book
+
+Implement explicit update schedules and reproducible stochastic trials. Begin with tiny state spaces and later use binary images; include trajectories, overlap plots and energy traces with labelled assumptions.
+
+The entry point is [computer-book/main.typ](computer-book/main.typ). Its Typst source and solution files are empty placeholders at this stage.
+
+## Teaching and exercise design
+
+- Explain notation, dimensions and modelling assumptions before using a formula.
+- Pair every new concept with a worked example and an activity; include at least one activity in each subsection.
+- Begin with small calculations that a learner can trace, then connect them to visualisations and code.
+- End each section with a summary and exercises. Place activity and section-exercise solutions in the separate end-of-unit files.
+- Use the separate exercise book for additional practice, with its own solutions.
+- State proof assumptions and distinguish exact results, approximations, limiting arguments and observations from simulations.
+- Prefer a coherent incremental explanation over a fixed page target. These initial outlines will be expanded as sources are integrated.
+
+## Material still to establish
+
+- Check any supplemental statements about Hopfield variants or storage capacity against model-specific sources.
+- Develop larger applications only after the small update-by-update examples are complete.
+- Keep the full §3.3 master-equation derivation in AI420 rather than making it an entry requirement here.
+
+## Authoring status
+
+This file records the initial programme and its source coverage. The unit, section, theme, exercise-book and Computer Book Typst files are intentionally empty. Course text, executable examples and solutions have not yet been written.

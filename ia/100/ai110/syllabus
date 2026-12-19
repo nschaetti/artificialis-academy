@@ -1,0 +1,224 @@
+# AI110 — Foundations of Neural Networks
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Artificial Intelligence  
+**Academic level:** 100 — Introductory  
+**Number of units:** 4  
+**Language:** English  
+**Last updated:** 2026-12-19  
+**Status:** Initial four-unit syllabus. The neuron and perceptron core is mapped to Coolen; evaluation and generalisation need additional sources.
+
+## Course description
+
+Develop neural networks from explicit small models to trainable multilayer functions. Learners connect arithmetic, geometry, simple proofs and experiments. The course distinguishes what an architecture can represent, what a learning rule can find, and how a fitted model performs on new examples.
+
+## Prerequisites
+
+- MATH001 — Essential Mathematics and MATH002 — Functions and Geometry, or equivalent algebra and function knowledge.
+- Vectors, dot products and simple matrix operations from MATH120 — Linear Algebra, or a preparatory bridge.
+
+### Recommended preparation
+
+- MATH003 — Mathematical Thinking for elementary proofs.
+- MATH110 — Differential Calculus for the gradient motivation in Unit 4.
+- MATH140 — Probability and Statistics for the evaluation material.
+- Basic Python and NumPy for the Computer Book.
+
+## Course learning outcomes
+
+- Translate a small neuron diagram into an explicit weighted-sum model.
+- Represent elementary Boolean functions and explain the XOR obstruction for a single linear separator.
+- Implement the perceptron update and explain the assumptions behind its convergence argument.
+- Construct and evaluate a small multilayer network.
+- Distinguish expressivity, successful optimisation and generalisation.
+- Design a small evaluation with separate fitting and held-out examples.
+
+## Scope and connections
+
+AI110 introduces gradient-based learning conceptually. The chain-rule machinery, automatic differentiation engine and systematic gradient debugging belong to AI210. Recurrent retrieval dynamics belong to AI220.
+
+## Source mapping
+
+Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination of the published volume. Source identifiers are defined in the [AI source register](../../README.md#source-register). A pending source is not treated as already analysed.
+
+| Source | PDF pages | Contribution or status |
+| --- | --- | --- |
+| C01, §2 | 6–13 | Model neurons, Boolean constructions, expressivity and the distinction between operation and learning. |
+| C01, §5.1 | 35–38 | Perceptron learning, convergence under separability assumptions, geometric interpretation and XOR. |
+| C01, §5.2 | 39–43 | Multilayer models, smooth responses and gradient-based learning as a motivation. |
+| Additional sources required | — | A fuller treatment of empirical evaluation, regularisation and generalisation. |
+
+## Unit overview
+
+| Unit | Title | Authoring file |
+| --- | --- | --- |
+| 1 | Neurons and Network Models | [unit-01/main.typ](unit-01/main.typ) |
+| 2 | Perceptrons and Linear Classification | [unit-02/main.typ](unit-02/main.typ) |
+| 3 | Multilayer Networks and Expressivity | [unit-03/main.typ](unit-03/main.typ) |
+| 4 | Learning, Evaluation and Generalization | [unit-04/main.typ](unit-04/main.typ) |
+
+## Unit 1 — Neurons and Network Models
+
+### Unit purpose
+
+Build a mathematical network from fully explained local computations.
+
+### Source coverage
+
+Core: C01 §2, pp. 6–13.
+
+### Section 1 — From biological inspiration to a model
+
+- Inputs, weights, thresholds and outputs.
+- State explicitly which biological details are omitted.
+
+Authoring file: [unit-01/sections/section01/main.typ](unit-01/sections/section01/main.typ).
+
+### Section 2 — Weighted sums and network computations
+
+- Scalar calculations before vector notation.
+- Trace several connected neurons by hand.
+
+Authoring file: [unit-01/sections/section02/main.typ](unit-01/sections/section02/main.typ).
+
+### Section 3 — Boolean functions and expressive power
+
+- AND, OR and NOT constructions.
+- Separate the existence of a representation from its size or learnability.
+
+Authoring file: [unit-01/sections/section03/main.typ](unit-01/sections/section03/main.typ).
+
+### Planned practical activity
+
+Calculate the outputs of a small threshold network, then implement the same computations and compare them.
+
+## Unit 2 — Perceptrons and Linear Classification
+
+### Unit purpose
+
+Connect a geometric decision boundary to a concrete learning rule and its proof assumptions.
+
+### Source coverage
+
+Core: C01 §5.1, pp. 35–38.
+
+### Section 1 — Linear separation
+
+- Weights, bias and decision boundaries in two dimensions.
+- Separable and nonseparable examples, including XOR.
+
+Authoring file: [unit-02/sections/section01/main.typ](unit-02/sections/section01/main.typ).
+
+### Section 2 — The perceptron learning rule
+
+- Trace mistakes and weight updates.
+- Specify the treatment of ties and the data presentation order.
+
+Authoring file: [unit-02/sections/section02/main.typ](unit-02/sections/section02/main.typ).
+
+### Section 3 — Why convergence can hold
+
+- A guided finite-data argument with bounded inputs and a positive separating margin.
+- Explain what fails when the separability assumption is removed.
+
+Authoring file: [unit-02/sections/section03/main.typ](unit-02/sections/section03/main.typ).
+
+### Planned practical activity
+
+Train a perceptron on a separable dataset and on XOR; record the updates and explain the different outcomes.
+
+## Unit 3 — Multilayer Networks and Expressivity
+
+### Unit purpose
+
+Build richer functions by composing simple neuron models.
+
+### Source coverage
+
+Core: C01 §2.2 and §5.2, pp. 9–12 and 39–43.
+
+### Section 1 — Hidden layers and composition
+
+- Construct a network for XOR.
+- Explain intermediate activations and parameter dimensions.
+
+Authoring file: [unit-03/sections/section01/main.typ](unit-03/sections/section01/main.typ).
+
+### Section 2 — Smooth activations and multilayer functions
+
+- Move from binary responses to graded responses.
+- Write scalar and matrix forms of a small forward pass.
+
+Authoring file: [unit-03/sections/section02/main.typ](unit-03/sections/section02/main.typ).
+
+### Section 3 — Expressivity and its limits
+
+- Introduce approximation statements with their assumptions.
+- Distinguish representability from efficient training and generalisation.
+
+Authoring file: [unit-03/sections/section03/main.typ](unit-03/sections/section03/main.typ).
+
+### Planned practical activity
+
+Construct a two-layer XOR model, inspect its hidden activations and compare it with a single perceptron.
+
+## Unit 4 — Learning, Evaluation and Generalization
+
+### Unit purpose
+
+Introduce learning objectives and evaluate whether a fitted network succeeds beyond its fitting examples.
+
+### Source coverage
+
+Partial: C01 §5.2, pp. 39–43, motivates the loss and gradient. Evaluation and generalisation coverage awaits additional sources.
+
+### Section 1 — Parameters, predictions and losses
+
+- Define an objective and inspect how changing one parameter affects it.
+- Introduce the gradient direction without assuming an autodiff implementation.
+
+Authoring file: [unit-04/sections/section01/main.typ](unit-04/sections/section01/main.typ).
+
+### Section 2 — Fitting and evaluation
+
+- Separate fitting, validation and test examples.
+- Compare predictions with a simple baseline and a suitable metric.
+
+Authoring file: [unit-04/sections/section02/main.typ](unit-04/sections/section02/main.typ).
+
+### Section 3 — Generalisation and experimental care
+
+- Observe underfitting and overfitting in a small experiment.
+- Record data choices, random seeds and the limits of the result.
+
+Authoring file: [unit-04/sections/section03/main.typ](unit-04/sections/section03/main.typ).
+
+### Planned practical activity
+
+Compare small and larger models on a simple dataset using held-out examples; interpret the results rather than reporting only training error.
+
+## Computer Book
+
+Start with small Python/NumPy implementations of threshold neurons, perceptrons and forward passes. Use the same examples in the course text and notebooks; postpone reliance on autodiff until the AI210 handoff.
+
+The entry point is [computer-book/main.typ](computer-book/main.typ). Its Typst source and solution files are empty placeholders at this stage.
+
+## Teaching and exercise design
+
+- Explain notation, dimensions and modelling assumptions before using a formula.
+- Pair every new concept with a worked example and an activity; include at least one activity in each subsection.
+- Begin with small calculations that a learner can trace, then connect them to visualisations and code.
+- End each section with a summary and exercises. Place activity and section-exercise solutions in the separate end-of-unit files.
+- Use the separate exercise book for additional practice, with its own solutions.
+- State proof assumptions and distinguish exact results, approximations, limiting arguments and observations from simulations.
+- Prefer a coherent incremental explanation over a fixed page target. These initial outlines will be expanded as sources are integrated.
+
+## Material still to establish
+
+- Select complementary references for evaluation and generalisation.
+- Use the forthcoming Alice PDF to refine the handoff from multilayer models to AI210 without duplicating the autodiff course.
+- Expand these initial section outlines into subsections, worked examples and activities during authoring.
+
+## Authoring status
+
+This file records the initial programme and its source coverage. The unit, section, theme, exercise-book and Computer Book Typst files are intentionally empty. Course text, executable examples and solutions have not yet been written.

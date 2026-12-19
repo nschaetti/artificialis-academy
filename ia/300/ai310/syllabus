@@ -1,0 +1,223 @@
+# AI310 — Differentiable Programming II — Differentiable Models and Systems
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Artificial Intelligence  
+**Academic level:** 300 — Advanced  
+**Number of units:** 4  
+**Language:** English  
+**Last updated:** 2026-12-19  
+**Status:** Initial four-unit programme accepted. Its main technical source coverage is still pending; the current Coolen PDF supplies context rather than the advanced algorithms.
+
+## Course description
+
+Extend differentiable programming to computations whose outputs are produced by iteration, equilibrium equations or numerical simulation. Learners compare alternative differentiation strategies and assemble small end-to-end systems with explicit assumptions and numerical checks.
+
+## Prerequisites
+
+- AI210 — Differentiable Programming I — Foundations and Automatic Differentiation.
+- MATH210 — Differential Equations and multivariable calculus from MATH211.
+- Linear algebra, chain-rule fluency and basic numerical programming.
+
+### Recommended preparation
+
+- MATH260 — Numerical Analysis, especially iterative methods and numerical integration.
+- Relevant optimisation topics from MATH360 — Mathematical Optimization.
+- AI220 — Neural Dynamics and Associative Memory for additional intuition about states and fixed points.
+
+## Course learning outcomes
+
+- Differentiate a finite iterative computation and explain the effect of its stopping rule.
+- Compare unrolled and implicit derivatives under their respective assumptions.
+- Explain time, memory and numerical-accuracy tradeoffs in a differentiable computation.
+- Compute and check sensitivities for a simple numerically integrated dynamical model.
+- Distinguish the derivative of a discretised algorithm from a sensitivity of a continuous model.
+- Assemble and evaluate a small system combining mechanistic and learned components.
+
+## Scope and connections
+
+The focus is on differentiation through computation and systems. This initial syllabus does not assign a full architecture survey to the course. Advanced source material is required before deriving algorithms or making convergence claims in the course text.
+
+## Source mapping
+
+Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination of the published volume. Source identifiers are defined in the [AI source register](../../README.md#source-register). A pending source is not treated as already analysed.
+
+| Source | PDF pages | Contribution or status |
+| --- | --- | --- |
+| C01, selected §3.3 and §5.4 | 20–25 and 47–51 | Context for states, dynamics and learning. These sections do not establish modern differentiation-through-simulation methods. |
+| A01 and its advanced companion material | Pending | Possible coverage of advanced autodiff and implicit differentiation must be checked against the exact supplied version. |
+| Additional sources required | — | Iterative differentiation, numerical simulation, sensitivity methods and end-to-end systems. |
+
+## Unit overview
+
+| Unit | Title | Authoring file |
+| --- | --- | --- |
+| 1 | Differentiating Iterative Computations | [unit-01/main.typ](unit-01/main.typ) |
+| 2 | Implicit Differentiation | [unit-02/main.typ](unit-02/main.typ) |
+| 3 | Differentiable Dynamics and Simulation | [unit-03/main.typ](unit-03/main.typ) |
+| 4 | End-to-End Differentiable Systems | [unit-04/main.typ](unit-04/main.typ) |
+
+## Unit 1 — Differentiating Iterative Computations
+
+### Unit purpose
+
+Treat a sequence of state updates as a differentiable program and study the consequences of unrolling it.
+
+### Source coverage
+
+Planned material; technical references still to be assigned.
+
+### Section 1 — Unrolled updates and recurrence
+
+- Track state and parameter dependencies across a fixed number of iterations.
+- Connect this construction to backpropagation through time.
+
+Authoring file: [unit-01/sections/section01/main.typ](unit-01/sections/section01/main.typ).
+
+### Section 2 — Stopping and truncation
+
+- Distinguish fixed-step computations from data-dependent stopping rules.
+- Compare a finite unrolling with a converged-state objective.
+
+Authoring file: [unit-01/sections/section02/main.typ](unit-01/sections/section02/main.typ).
+
+### Section 3 — Time and memory
+
+- Study saved intermediates, recomputation and checkpointing.
+- Measure the cost of alternative implementations on a small example.
+
+Authoring file: [unit-01/sections/section03/main.typ](unit-01/sections/section03/main.typ).
+
+### Planned practical activity
+
+Differentiate a simple recurrence for several sequence lengths and compare full storage with recomputation.
+
+## Unit 2 — Implicit Differentiation
+
+### Unit purpose
+
+Obtain sensitivities from equations defining a solution rather than only from an unrolled solver.
+
+### Source coverage
+
+Planned material; A01 companion material and further references must be checked.
+
+### Section 1 — Differentiating a fixed-point equation
+
+- Identify the solution relation and the regularity assumptions.
+- Separate existence of a state, solver convergence and differentiability.
+
+Authoring file: [unit-02/sections/section01/main.typ](unit-02/sections/section01/main.typ).
+
+### Section 2 — Solving for sensitivities
+
+- Express the derivative using an appropriate linear solve.
+- Compare with finite unrolling and finite differences on a small system.
+
+Authoring file: [unit-02/sections/section02/main.typ](unit-02/sections/section02/main.typ).
+
+### Section 3 — Optimisation as a model component
+
+- Use optimality conditions to describe a solution map.
+- State assumptions explicitly and inspect residuals.
+
+Authoring file: [unit-02/sections/section03/main.typ](unit-02/sections/section03/main.typ).
+
+### Planned practical activity
+
+Implement a small fixed-point layer and compare implicit, unrolled and finite-difference derivative estimates.
+
+## Unit 3 — Differentiable Dynamics and Simulation
+
+### Unit purpose
+
+Learn how numerical integration and derivative estimation interact.
+
+### Source coverage
+
+Planned material requiring additional numerical-analysis and sensitivity references.
+
+### Section 1 — Differentiating a numerical integrator
+
+- Start with a scalar ODE and a simple discrete update.
+- Track dependence on parameters and initial conditions.
+
+Authoring file: [unit-03/sections/section01/main.typ](unit-03/sections/section01/main.typ).
+
+### Section 2 — Continuous and discrete sensitivities
+
+- Explain which mathematical object each method differentiates.
+- Compare sensitivities as the integration step changes.
+
+Authoring file: [unit-03/sections/section02/main.typ](unit-03/sections/section02/main.typ).
+
+### Section 3 — Accuracy and stability
+
+- Inspect solver tolerances, long trajectories and gradient behaviour.
+- Document the limits of a numerical comparison.
+
+Authoring file: [unit-03/sections/section03/main.typ](unit-03/sections/section03/main.typ).
+
+### Planned practical activity
+
+Infer a parameter of a simple ODE from synthetic observations and compare gradient estimates across integration step sizes.
+
+## Unit 4 — End-to-End Differentiable Systems
+
+### Unit purpose
+
+Combine several differentiable components in one interpretable, reproducible project.
+
+### Source coverage
+
+Planned synthesis; source and application choices remain open.
+
+### Section 1 — Composing learned and mechanistic components
+
+- Define interfaces, units, shapes and parameter ownership.
+- Construct a loss that matches the intended observation process.
+
+Authoring file: [unit-04/sections/section01/main.typ](unit-04/sections/section01/main.typ).
+
+### Section 2 — Diagnosing system-level gradients
+
+- Check intermediate sensitivities and identify poorly scaled components.
+- Compare against a simpler baseline and targeted ablations.
+
+Authoring file: [unit-04/sections/section02/main.typ](unit-04/sections/section02/main.typ).
+
+### Section 3 — A complete differentiable modelling project
+
+- Record assumptions, optimisation choices and numerical checks.
+- Report predictive performance together with failure cases.
+
+Authoring file: [unit-04/sections/section03/main.typ](unit-04/sections/section03/main.typ).
+
+### Planned practical activity
+
+Build a small hybrid model with a mechanistic component and a learned correction, including reproducible derivative checks.
+
+## Computer Book
+
+Extend AI210's small examples before using large models. Include explicit reference calculations and compare derivative strategies on controlled numerical problems.
+
+The entry point is [computer-book/main.typ](computer-book/main.typ). Its Typst source and solution files are empty placeholders at this stage.
+
+## Teaching and exercise design
+
+- Explain notation, dimensions and modelling assumptions before using a formula.
+- Pair every new concept with a worked example and an activity; include at least one activity in each subsection.
+- Begin with small calculations that a learner can trace, then connect them to visualisations and code.
+- End each section with a summary and exercises. Place activity and section-exercise solutions in the separate end-of-unit files.
+- Use the separate exercise book for additional practice, with its own solutions.
+- State proof assumptions and distinguish exact results, approximations, limiting arguments and observations from simulations.
+- Prefer a coherent incremental explanation over a fixed page target. These initial outlines will be expanded as sources are integrated.
+
+## Material still to establish
+
+- Select primary sources for implicit differentiation, iterative algorithms and differentiable numerical simulation.
+- Check which advanced topics the supplied Alice version and companion material actually cover.
+- Choose a modest end-to-end project once the source set is available.
+
+## Authoring status
+
+This file records the initial programme and its source coverage. The unit, section, theme, exercise-book and Computer Book Typst files are intentionally empty. Course text, executable examples and solutions have not yet been written.

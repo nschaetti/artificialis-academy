@@ -1,0 +1,154 @@
+# AI001 — Introduction to Artificial Intelligence
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Artificial Intelligence  
+**Academic level:** 000 — Preparatory  
+**Number of units:** 4  
+**Language:** English  
+**Last updated:** 2026-12-19  
+**Status:** Partial starting syllabus. Four unit slots are reserved; their titles and the wider AI programme await additional sources.
+
+## Course description
+
+An accessible first encounter with artificial intelligence. The currently mapped material introduces neural information processing as one family of approaches to AI. It provides examples of inputs, outputs, adjustable parameters and learning, and distinguishes a simplified mathematical model from the biological system that inspired it. Coolen alone does not establish the full scope of this introductory course.
+
+## Prerequisites
+
+- Elementary arithmetic and the ability to read a simple graph; no calculus or prior machine learning is assumed.
+
+### Recommended preparation
+
+- MATH001 — Essential Mathematics, alongside the course if needed.
+
+## Course learning outcomes
+
+- Identify the inputs, outputs and intended task of a simple learning system.
+- Describe how examples can be used to adjust a model's parameters.
+- Follow a small weighted-sum and threshold example with all symbols explained.
+- Explain why an artificial neuron is a modelling choice rather than a literal account of a biological neuron.
+- Recognise neural networks as one part of the broader subject of artificial intelligence.
+
+## Scope and connections
+
+The material below is an introductory block to place within the eventual course. It is not a complete AI curriculum. The formal perceptron, convergence arguments and multilayer models belong to AI110.
+
+## Source mapping
+
+Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination of the published volume. Source identifiers are defined in the [AI source register](../../README.md#source-register). A pending source is not treated as already analysed.
+
+| Source | PDF pages | Contribution or status |
+| --- | --- | --- |
+| C01, §1 | 2–5 | Examples and motivations for neural information processing; adapt the historical discussion to an introductory account. |
+| C01, selected §2.1–2.3 | 6–13 | A qualitative introduction to model neurons, parameters, operation and learning. Reserve formal constructions for AI110. |
+
+## Unit overview
+
+| Unit | Title | Authoring file |
+| --- | --- | --- |
+| 1 | To be defined | [unit-01/main.typ](unit-01/main.typ) |
+| 2 | To be defined | [unit-02/main.typ](unit-02/main.typ) |
+| 3 | To be defined | [unit-03/main.typ](unit-03/main.typ) |
+| 4 | To be defined | [unit-04/main.typ](unit-04/main.typ) |
+
+## Currently mapped introductory block
+
+The following content is available for later placement within the four-unit programme. It does not determine the wider course sequence.
+
+### Tasks, examples and representations
+
+Describe a task through concrete inputs and outputs, before introducing formal notation.
+
+### A first model neuron
+
+Use a handful of weighted inputs and a threshold; trace its output with small numbers.
+
+### Parameters and learning
+
+Distinguish running a model with fixed parameters from changing those parameters using examples.
+
+### Models and their limits
+
+State what the neuron abstraction retains, what it omits, and which claims are only biological analogies.
+
+
+## Unit 1 — To be defined
+
+### Unit purpose
+
+Reserved unit slot. Its title and section sequence will be set after broader introductory AI references are analysed.
+
+### Source coverage
+
+No unit-level allocation yet; retain the neural-network introductory block below for later placement.
+
+### Planned practical activity
+
+To be specified after the unit scope is established.
+
+## Unit 2 — To be defined
+
+### Unit purpose
+
+Reserved unit slot. Its title and section sequence will be set after broader introductory AI references are analysed.
+
+### Source coverage
+
+No unit-level allocation yet; retain the neural-network introductory block below for later placement.
+
+### Planned practical activity
+
+To be specified after the unit scope is established.
+
+## Unit 3 — To be defined
+
+### Unit purpose
+
+Reserved unit slot. Its title and section sequence will be set after broader introductory AI references are analysed.
+
+### Source coverage
+
+No unit-level allocation yet; retain the neural-network introductory block below for later placement.
+
+### Planned practical activity
+
+To be specified after the unit scope is established.
+
+## Unit 4 — To be defined
+
+### Unit purpose
+
+Reserved unit slot. Its title and section sequence will be set after broader introductory AI references are analysed.
+
+### Source coverage
+
+No unit-level allocation yet; retain the neural-network introductory block below for later placement.
+
+### Planned practical activity
+
+To be specified after the unit scope is established.
+
+## Computer Book
+
+Begin with diagrams, tables and hand calculations. A short optional notebook can reproduce the same threshold-neuron examples; programming is not an entry requirement.
+
+The entry point is [computer-book/main.typ](computer-book/main.typ). Its Typst source and solution files are empty placeholders at this stage.
+
+## Teaching and exercise design
+
+- Explain notation, dimensions and modelling assumptions before using a formula.
+- Pair every new concept with a worked example and an activity; include at least one activity in each subsection.
+- Begin with small calculations that a learner can trace, then connect them to visualisations and code.
+- End each section with a summary and exercises. Place activity and section-exercise solutions in the separate end-of-unit files.
+- Use the separate exercise book for additional practice, with its own solutions.
+- State proof assumptions and distinguish exact results, approximations, limiting arguments and observations from simulations.
+- Prefer a coherent incremental explanation over a fixed page target. These initial outlines will be expanded as sources are integrated.
+
+## Material still to establish
+
+- Establish the breadth and four-unit sequence of a general introduction to AI from additional sources.
+- Place the currently mapped neural-network block within that sequence.
+- Define the full course outcomes and practical assessment after that broader scope is available.
+
+## Authoring status
+
+This file records the initial programme and its source coverage. The unit, section, theme, exercise-book and Computer Book Typst files are intentionally empty. Course text, executable examples and solutions have not yet been written.

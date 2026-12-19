@@ -1,0 +1,225 @@
+# AI420 — Statistical Mechanics of Learning
+
+**Institution:** The Artificialis Academy  
+**Discipline:** Artificial Intelligence  
+**Academic level:** 400 — Graduate  
+**Number of units:** 4  
+**Language:** English  
+**Last updated:** 2026-12-19  
+**Status:** Initial graduate-level syllabus. Coolen maps the principal themes; detailed proofs, contemporary qualifications and a fuller replica-method treatment require additional sources.
+
+## Course description
+
+Study neural models through macroscopic observables, probabilistic dynamics and statistical-mechanical descriptions. The course develops the passage from microscopic rules to selected large-system predictions, then examines capacity, disorder and replica methods with explicit model assumptions.
+
+## Prerequisites
+
+- AI110 — Foundations of Neural Networks and AI220 — Neural Dynamics and Associative Memory, or equivalent knowledge.
+- MATH120 — Linear Algebra and MATH211 — Multivariable Calculus.
+- MATH210 — Differential Equations and probability at the level of MATH240 — Probability Theory.
+
+### Recommended preparation
+
+- MATH311 — Dynamical Systems and MATH340 — Stochastic Processes.
+- AI230 — Unsupervised Learning and Self-Organization for the optional map-formation study.
+- Relevant mathematical optimisation material; a short statistical-mechanics introduction will be provided within the course.
+
+## Course learning outcomes
+
+- Define microscopic states, probability laws and appropriate macroscopic observables for a specified model.
+- Explain the assumptions behind a closed large-system description.
+- Compare predicted learning or retrieval dynamics with finite-network simulations.
+- Interpret a capacity statement in terms of its pattern distribution, parameter constraints and success criterion.
+- Recognise disorder and frustration in a concrete network model.
+- Explain the motivation and formal steps of a replica calculation while distinguishing heuristic steps from justified results.
+
+## Scope and connections
+
+This course owns the advanced analytical developments deferred from AI110, AI220 and AI230. It does not turn a model-specific capacity result into a universal statement about all neural networks. The supplied guide is historical; further sources must support any present-day account of the mathematical status of replica methods.
+
+## Source mapping
+
+Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination of the published volume. Source identifiers are defined in the [AI source register](../../README.md#source-register). A pending source is not treated as already analysed.
+
+| Source | PDF pages | Contribution or status |
+| --- | --- | --- |
+| C01, §2.3 and §3.3 | 12–13 and 20–25 | Microscopic/macroscopic descriptions, noisy dynamics, overlaps and a large-system closure. |
+| C01, §5.4 | 47–51 | Teacher-student perceptron dynamics and comparisons with finite-size simulations. |
+| C01, §5.3 | 43–46 | Feasibility, partition-function reasoning and model-dependent capacity calculations. |
+| C01, §6 | 52–58 | Frustration, disorder, plasticity and an introductory discussion of replicas. |
+| C01, §4.2 | 29–34 | Optional analytical map-formation case study involving a continuum description and a physical analogy. |
+
+## Unit overview
+
+| Unit | Title | Authoring file |
+| --- | --- | --- |
+| 1 | Microscopic and Macroscopic Descriptions | [unit-01/main.typ](unit-01/main.typ) |
+| 2 | Mean-Field Dynamics and Learning | [unit-02/main.typ](unit-02/main.typ) |
+| 3 | Capacity, Disorder and Frustration | [unit-03/main.typ](unit-03/main.typ) |
+| 4 | Replica Methods and Their Assumptions | [unit-04/main.typ](unit-04/main.typ) |
+
+## Unit 1 — Microscopic and Macroscopic Descriptions
+
+### Unit purpose
+
+Identify the variables and observables needed to formulate a statistical-mechanical model of neural computation.
+
+### Source coverage
+
+C01 §2.3, pp. 12–13; §3.3, pp. 20–25; introductory use of §5.3, pp. 43–46.
+
+### Section 1 — States, parameters and stochastic rules
+
+- Distinguish neuronal states from synaptic parameters and their time scales.
+- Define a probability law and the update assumptions.
+
+Authoring file: [unit-01/sections/section01/main.typ](unit-01/sections/section01/main.typ).
+
+### Section 2 — Collective observables
+
+- Introduce overlaps, normalisation and averaging.
+- Explain what information is retained or discarded by a macroscopic description.
+
+Authoring file: [unit-01/sections/section02/main.typ](unit-01/sections/section02/main.typ).
+
+### Section 3 — Energy and statistical-mechanical descriptions
+
+- Introduce the role of a distribution over states or parameters and a partition function.
+- Keep equilibrium assumptions separate from general stochastic dynamics.
+
+Authoring file: [unit-01/sections/section03/main.typ](unit-01/sections/section03/main.typ).
+
+### Planned practical activity
+
+Enumerate a small network's states and observables, then compare exact finite sums with sampled quantities.
+
+## Unit 2 — Mean-Field Dynamics and Learning
+
+### Unit purpose
+
+Derive selected aggregate evolution laws and test their relationship to finite simulations.
+
+### Source coverage
+
+C01 §3.3, pp. 20–25, and §5.4, pp. 47–51.
+
+### Section 1 — From transition rules to evolution equations
+
+- Explain probability bookkeeping in a simple master equation.
+- Identify the terms entering the evolution of an observable.
+
+Authoring file: [unit-02/sections/section01/main.typ](unit-02/sections/section01/main.typ).
+
+### Section 2 — Large-system closure
+
+- State the scaling of network size, stored patterns and learning rate.
+- Separate assumptions of independence or concentration from conclusions.
+
+Authoring file: [unit-02/sections/section02/main.typ](unit-02/sections/section02/main.typ).
+
+### Section 3 — Teacher-student learning dynamics
+
+- Track alignment, weight scale and prediction error.
+- Compare the resulting evolution with simulations at several finite sizes.
+
+Authoring file: [unit-02/sections/section03/main.typ](unit-02/sections/section03/main.typ).
+
+### Planned practical activity
+
+Compare a macroscopic prediction with finite-network simulations, documenting the assumptions and observed discrepancies.
+
+## Unit 3 — Capacity, Disorder and Frustration
+
+### Unit purpose
+
+Understand what is being counted or optimised in a capacity calculation and why disorder changes the analysis.
+
+### Source coverage
+
+C01 §5.3, pp. 43–46, and §6.1, pp. 52–55.
+
+### Section 1 — Feasibility and capacity
+
+- Specify the task ensemble, allowed parameters and success criterion.
+- Separate representational feasibility from finding a solution by a given training rule.
+
+Authoring file: [unit-03/sections/section01/main.typ](unit-03/sections/section01/main.typ).
+
+### Section 2 — Disorder and frustration
+
+- Construct small networks with competing interactions.
+- Inspect multiple stable or metastable states and dependence on microscopic choices.
+
+Authoring file: [unit-03/sections/section02/main.typ](unit-03/sections/section02/main.typ).
+
+### Section 3 — Interpreting large-system statements
+
+- Record the loading regime and symmetry constraints.
+- Distinguish optimal storage constructions from a particular Hebbian storage rule.
+
+Authoring file: [unit-03/sections/section03/main.typ](unit-03/sections/section03/main.typ).
+
+### Planned practical activity
+
+Explore a small model across several loads or interaction patterns and report which theoretical assumptions the experiment does or does not meet.
+
+## Unit 4 — Replica Methods and Their Assumptions
+
+### Unit purpose
+
+Introduce the purpose and formal structure of replica reasoning with careful attention to its mathematical status.
+
+### Source coverage
+
+C01 §6.2, pp. 55–58, provides the initial motivation. A fuller and current treatment requires additional sources.
+
+### Section 1 — Averages of logarithms
+
+- Explain why a quenched average can be difficult.
+- Motivate replicated quantities using elementary finite examples.
+
+Authoring file: [unit-04/sections/section01/main.typ](unit-04/sections/section01/main.typ).
+
+### Section 2 — Formal replica calculations
+
+- Describe integer copies, order parameters and the continuation step.
+- Identify where additional justification or an ansatz enters.
+
+Authoring file: [unit-04/sections/section02/main.typ](unit-04/sections/section02/main.typ).
+
+### Section 3 — Interpretation and validation
+
+- Discuss overlap distributions and competing states at an introductory level.
+- Compare exact small-system results, simulation evidence and claims from further sources.
+
+Authoring file: [unit-04/sections/section03/main.typ](unit-04/sections/section03/main.typ).
+
+### Planned practical activity
+
+Use a small explicitly computable model to compare averaging a logarithm with taking the logarithm of an average; write a commentary separating exact steps from formal extrapolation.
+
+## Computer Book
+
+Use tiny exactly enumerable models, controlled stochastic simulations and finite-size comparisons. Require labelled assumptions and uncertainty estimates alongside plots.
+
+The entry point is [computer-book/main.typ](computer-book/main.typ). Its Typst source and solution files are empty placeholders at this stage.
+
+## Teaching and exercise design
+
+- Explain notation, dimensions and modelling assumptions before using a formula.
+- Pair every new concept with a worked example and an activity; include at least one activity in each subsection.
+- Begin with small calculations that a learner can trace, then connect them to visualisations and code.
+- End each section with a summary and exercises. Place activity and section-exercise solutions in the separate end-of-unit files.
+- Use the separate exercise book for additional practice, with its own solutions.
+- State proof assumptions and distinguish exact results, approximations, limiting arguments and observations from simulations.
+- Prefer a coherent incremental explanation over a fixed page target. These initial outlines will be expanded as sources are integrated.
+
+## Material still to establish
+
+- Select modern mathematical and statistical-physics references for the detailed replica material.
+- Expand every limit calculation with explicit assumptions; avoid inheriting broad historical claims without checking them.
+- Treat C01 §4.2 as an optional guided case study after its continuum argument has been verified.
+
+## Authoring status
+
+This file records the initial programme and its source coverage. The unit, section, theme, exercise-book and Computer Book Typst files are intentionally empty. Course text, executable examples and solutions have not yet been written.
