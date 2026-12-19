@@ -1,0 +1,102 @@
+# MATH331 — Functional Analysis
+
+**Status:** Initial four-unit outline; source-based and open to later additions.
+
+An initial four-unit Hilbert-space strand. This provides a coherent starting programme, but Roman alone does not supply a complete course in Banach-space functional analysis.
+
+## Prerequisites
+
+- MATH120 — Linear Algebra and finite-dimensional inner products.
+- MATH230 — Real Analysis, especially sequences, series and limits.
+- The metric-space strand in MATH271, or an equivalent treatment before Unit 2.
+- MATH330 is needed for later measure-theoretic function-space examples; it is not required for the first sequence-space examples.
+
+## Initial learning outcomes
+
+- Separate inner-product, normed, complete and Hilbert-space structures.
+- Use convergence and closedness when extending finite-dimensional arguments.
+- Explain orthogonal approximation and orthonormal expansions.
+- Distinguish algebraic bases from Hilbert bases.
+- Interpret continuous linear functionals through the Hilbert-space Riesz theorem.
+
+## Source basis
+
+Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in Mathematics 135. Source ID: **ROMAN1992**. See the [source register and allocation](../../sources/roman-1992-advanced-linear-algebra.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 9 | Real and Complex Inner Product Spaces | 157–174 | 163–180 |
+| 12 | Metric Spaces | 239–261 | 243–265 |
+| 13 | Hilbert Spaces | 263–290 | 266–293 |
+
+The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
+
+## Initial four-unit progression
+
+### Unit 1 — From Inner Products to Normed Spaces
+
+**Roman chapters:** 9, 12, 13.
+
+1. Review real and complex inner products and their induced norms.
+2. Finite-dimensional projection and the limits of algebraic arguments.
+3. Function and sequence examples, beginning with finite-support and square-summable sequences.
+4. Explain why completeness and closedness are additional assumptions.
+
+**Anchor activity:** Construct a Cauchy sequence of finite-support sequences whose limit leaves that space.
+
+### Unit 2 — Completeness and Hilbert-Space Geometry
+
+**Roman chapters:** 12, 13.
+
+1. Cauchy sequences, completeness and isometric completion; use the fuller treatment in MATH271.
+2. Hilbert spaces and closed linear subspaces.
+3. Orthogonal complements and the best-approximation problem.
+4. Projection onto a closed subspace and the role of completeness.
+
+**Anchor activity:** Compare approximation in a closed subspace with approximation in a dense proper subspace.
+
+### Unit 3 — Orthonormal Systems and Hilbert Bases
+
+**Roman chapters:** 13.
+
+1. Convergent series of vectors and orthonormal systems.
+2. Fourier coefficients, Bessel's inequality and Parseval's identity under the appropriate hypotheses.
+3. Complete orthonormal systems and norm-convergent expansions.
+4. Hilbert dimension, separability and the distinction from Hamel dimension.
+
+**Anchor activity:** Approximate a square-summable sequence with orthogonal truncations and track the norm of the error.
+
+### Unit 4 — Continuous Duality and Riesz Representation
+
+**Roman chapters:** 9, 13.
+
+1. Boundedness and continuity of linear functionals.
+2. The continuous dual and its difference from the unrestricted algebraic dual.
+3. Hilbert-space Riesz representation, with a fixed complex inner-product convention.
+4. Geometric interpretation through kernels, orthogonality and norm estimates.
+
+**Anchor activity:** Represent an explicit continuous functional by an inner product and compute its norm.
+
+## Course boundaries and coordination
+
+MATH271 owns the general metric-space completion construction. MATH314 uses orthogonal expansions for Fourier analysis. MATH430 develops operator theory. State which slot of a complex inner product is linear before identifying vectors and functionals.
+
+## Further sources and programme decisions
+
+- Add sources for general Banach spaces, Hahn-Banach, uniform boundedness, open mapping and closed graph theorems.
+- Add weak topologies and broader duality as the full course is assembled.
+- Function-space examples involving Lebesgue integration require support from MATH330; do not infer their construction from Roman alone.
+
+## Teaching and authoring requirements
+
+- Introduce each concept with a concrete example, then a worked example and an activity. Every subsection must contain at least one activity.
+- Explain notation and proof steps gradually. State the scalar field, dimension, characteristic, continuity and completeness assumptions whenever they matter.
+- Progress from direct calculations to interpretation, proof and counterexamples. Do not turn the source's omitted proofs into unexplained jumps.
+- End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
+- Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
+- Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
+- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+
+## Files
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

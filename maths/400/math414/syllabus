@@ -1,0 +1,67 @@
+# MATH414 — Symplectic Geometry
+
+**Status:** Partial syllabus contribution; the complete four-unit programme is still to be assembled.
+
+The linear-algebra prerequisite for symplectic geometry: alternating forms, nondegeneracy, symplectic bases and linear isometries. Roman does not supply the manifold theory.
+
+## Prerequisites
+
+- MATH120 — Linear Algebra.
+- The bilinear-form material in MATH320, or an equivalent treatment.
+- MATH310 — Differential Geometry for the subsequent manifold part, not for the first linear examples.
+
+## Learning outcomes for the Roman contribution
+
+- Distinguish alternating, skew-symmetric and symmetric forms, including the characteristic-two qualification.
+- Work with symplectic orthogonals and nondegeneracy.
+- Construct a symplectic basis from hyperbolic pairs in small examples.
+- Recognise linear transformations that preserve an alternating form.
+
+## Source basis
+
+Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in Mathematics 135. Source ID: **ROMAN1992**. See the [source register and allocation](../../sources/roman-1992-advanced-linear-algebra.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 11 | Metric Vector Spaces | 205–237 | 210–242 |
+
+The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
+
+## Source contribution awaiting unit allocation
+
+The four existing unit directories remain available. The following blocks are not a replacement four-unit course and will be placed once the broader programme has suitable sources.
+
+### Alternating Forms and Linear Symplectic Geometry
+
+**Roman chapters:** 11.
+
+1. Bilinear forms, their matrices and radicals.
+2. Alternating forms and the relation with skew-symmetry; real spaces for geometric applications.
+3. Symplectic orthogonality, isotropic subspaces and hyperbolic pairs.
+4. Nondegenerate alternating spaces, even dimension, symplectic bases and form-preserving linear maps.
+
+**Anchor activity:** Build a symplectic basis in a four-dimensional real example and test whether several linear maps preserve the form.
+
+## Course boundaries and coordination
+
+MATH320 owns the general algebraic classification. This course reuses it for real symplectic vector spaces. A linear normal form must not be presented as the manifold Darboux theorem.
+
+## Further sources and programme decisions
+
+- Add sources for symplectic manifolds, differential forms, Darboux's theorem and Hamiltonian dynamics.
+- Add geometric examples such as cotangent bundles from the differential-geometric sources.
+- Allocate the complete programme to the four existing unit slots after these sources are integrated.
+
+## Teaching and authoring requirements
+
+- Introduce each concept with a concrete example, then a worked example and an activity. Every subsection must contain at least one activity.
+- Explain notation and proof steps gradually. State the scalar field, dimension, characteristic, continuity and completeness assumptions whenever they matter.
+- Progress from direct calculations to interpretation, proof and counterexamples. Do not turn the source's omitted proofs into unexplained jumps.
+- End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
+- Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
+- Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
+- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+
+## Files
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

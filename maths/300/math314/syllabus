@@ -1,0 +1,78 @@
+# MATH314 — Fourier and Harmonic Analysis
+
+**Status:** Partial syllabus contribution; the complete four-unit programme is still to be assembled.
+
+A Hilbert-space foundation for Fourier analysis: coefficients, orthogonal approximation and norm-convergent expansions. This is a preparatory strand, not the full Fourier and Harmonic Analysis programme.
+
+## Prerequisites
+
+- MATH111 — Integral Calculus and MATH230 — Real Analysis.
+- The orthonormal-expansion strand of MATH331, which can be taken as a prerequisite or coordinated companion.
+- MATH330 for later L2 spaces and integration-based Fourier theory.
+
+## Learning outcomes for the Roman contribution
+
+- Interpret Fourier coefficients as orthogonal coordinates.
+- Explain energy identities and truncation errors in Hilbert norm.
+- Distinguish completeness of an orthonormal system from convergence of a particular expansion.
+- Separate abstract Hilbert-space results from analytic claims about trigonometric series.
+
+## Source basis
+
+Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in Mathematics 135. Source ID: **ROMAN1992**. See the [source register and allocation](../../sources/roman-1992-advanced-linear-algebra.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 13 | Hilbert Spaces | 263–290 | 266–293 |
+
+The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
+
+## Source contribution awaiting unit allocation
+
+The four existing unit directories remain available. The following blocks are not a replacement four-unit course and will be placed once the broader programme has suitable sources.
+
+### Orthogonal Expansions and Approximation
+
+**Roman chapters:** 13.
+
+1. Orthonormal systems, coefficients and finite orthogonal projections.
+2. Bessel's inequality and Parseval's identity with explicit completeness assumptions.
+3. Hilbert bases and convergence in the Hilbert norm.
+4. Best approximation by a finite set of modes and its error.
+
+**Anchor activity:** Choose an orthonormal system in a sequence space, truncate an expansion and verify the squared-error identity.
+
+### Bridge to Fourier Series
+
+**Roman chapters:** 13.
+
+1. Translate the Hilbert-space viewpoint into the language of coefficients and modes.
+2. Distinguish norm convergence, pointwise convergence and uniform convergence.
+3. Identify which analytic results are still needed to establish a trigonometric Fourier theory.
+4. Use MATH331 for the underlying Hilbert proofs, then develop Fourier-specific examples from further sources.
+
+**Anchor activity:** Classify a list of proposed Fourier claims by the type of convergence they require.
+
+## Course boundaries and coordination
+
+Roman provides abstract Fourier expansions. It does not by itself supply trigonometric completeness proofs, pointwise convergence theorems, Fourier transforms, convolution theory or general harmonic analysis.
+
+## Further sources and programme decisions
+
+- Add sources for trigonometric Fourier series and the different convergence theorems.
+- Add Fourier transforms, convolution and applications to differential equations.
+- Place this prerequisite strand within the four existing unit slots when the full programme is assembled.
+
+## Teaching and authoring requirements
+
+- Introduce each concept with a concrete example, then a worked example and an activity. Every subsection must contain at least one activity.
+- Explain notation and proof steps gradually. State the scalar field, dimension, characteristic, continuity and completeness assumptions whenever they matter.
+- Progress from direct calculations to interpretation, proof and counterexamples. Do not turn the source's omitted proofs into unexplained jumps.
+- End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
+- Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
+- Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
+- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+
+## Files
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

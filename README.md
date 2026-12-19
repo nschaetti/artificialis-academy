@@ -24,7 +24,7 @@ Courses live under `maths/`, `sciences/`, `computer-science/` or `ia/`, then und
 | 4XX | Graduate | `400/` |
 | 5XX | Advanced Graduate | `500/` |
 
-A course contains numbered units. Each authored unit is a self-contained PDF with concept sections, worked examples, in-text activities, end-of-section exercises, and summaries. New mathematics courses have empty syllabus and Typst files, ready for authoring; see the [course structure](maths/README.md#course-structure).
+A course contains numbered units. Each authored unit is a self-contained PDF with concept sections, worked examples, in-text activities, end-of-section exercises, and summaries. Mathematics syllabuses are assembled progressively from source books, while unwritten Typst files remain available for authoring; see the [programme development](maths/README.md#source-based-programme-development) and [course structure](maths/README.md#course-structure).
 
 ## Build the first unit
 

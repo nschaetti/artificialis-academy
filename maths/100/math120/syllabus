@@ -1,0 +1,104 @@
+# MATH120 — Linear Algebra
+
+**Status:** Initial four-unit outline; source-based and open to later additions.
+
+A gradual finite-dimensional course built around systems, vector spaces, linear maps, eigenstructure and inner-product geometry. Roman supplies a mathematical backbone; his compressed elementary review will be expanded into taught material.
+
+## Prerequisites
+
+- MATH001 and MATH002, or equivalent algebra, equations and functions.
+- Elementary proof reading from MATH003 is useful. Abstract algebra and choice principles are not prerequisites.
+
+## Initial learning outcomes
+
+- Solve and interpret small linear systems.
+- Work with spans, bases, dimension and coordinates.
+- Relate maps, matrices, kernels, images and change of basis.
+- Use eigenvalues and diagonalisation under explicit assumptions.
+- Compute projections and explain finite-dimensional spectral geometry.
+
+## Source basis
+
+Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in Mathematics 135. Source ID: **ROMAN1992**. See the [source register and allocation](../../sources/roman-1992-advanced-linear-algebra.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 0 | Preliminaries | 1–24 | 13–36 |
+| 1 | Vector Spaces | 27–43 | 38–54 |
+| 2 | Linear Transformations | 45–62 | 55–72 |
+| 3 | The Isomorphism Theorems | 63–81 | 73–91 |
+| 8 | Eigenvalues and Eigenvectors | 135–156 | 141–162 |
+| 9 | Real and Complex Inner Product Spaces | 157–174 | 163–180 |
+| 10 | The Spectral Theorem for Normal Operators | 175–202 | 181–208 |
+
+The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
+
+## Initial four-unit progression
+
+### Unit 1 — Systems, Matrices and Vector Spaces
+
+**Roman chapters:** 0, 1.
+
+1. Linear systems and row operations, starting with two and three unknowns.
+2. Matrix operations, invertibility and elementary determinants.
+3. Vector spaces, subspaces, spans and direct sums.
+4. Linear independence, bases, coordinates, row and column spaces.
+
+**Anchor activity:** Solve a small system by hand, interpret its solution set and verify the result with exact computations.
+
+### Unit 2 — Linear Maps, Bases and Duality
+
+**Roman chapters:** 2, 3.
+
+1. Linear maps, compositions and matrix representations.
+2. Kernels, images and rank-nullity.
+3. Change of basis and similarity.
+4. Finite-dimensional quotients and the first isomorphism theorem; dual bases, annihilators and finite-dimensional reflexivity.
+
+**Anchor activity:** Represent the same map in two bases and compare its kernel, image and dual coordinates.
+
+### Unit 3 — Eigenvalues, Diagonalization and Applications
+
+**Roman chapters:** 8.
+
+1. Characteristic polynomials and real or complex eigenvectors.
+2. Algebraic and geometric multiplicity; criteria for an eigenbasis.
+3. Diagonalisation, projections and decompositions.
+4. Powers and simple recurrences; introduction to Cayley-Hamilton. Full module-based proofs and Jordan theory continue in MATH320.
+
+**Anchor activity:** Compare a diagonalizable matrix and a defective matrix through their powers and associated recurrences.
+
+### Unit 4 — Inner Products and Spectral Geometry
+
+**Roman chapters:** 9, 10.
+
+1. Norms, orthogonality, Gram-Schmidt and finite-dimensional projection.
+2. Best approximation, with a small least-squares application developed from projection.
+3. Finite-dimensional Riesz representation, inner-product adjoints and real symmetric or complex Hermitian matrices.
+4. The real self-adjoint and complex normal spectral theorems, with their different hypotheses.
+
+**Anchor activity:** Compute a projection and inspect small spectral decompositions, including a real rotation as a boundary case.
+
+## Course boundaries and coordination
+
+Keep arbitrary-dimensional basis existence out of the entry requirements. MATH320 owns full canonical forms; MATH331 owns Hilbert-space topology; MATH430 owns the advanced normal-operator chapter.
+
+## Further sources and programme decisions
+
+- Add accessible references and worked examples for matrix arithmetic, systems and determinants, which Roman assumes.
+- Determine numerical linear algebra and SVD coverage from additional sources.
+- The source-based four-unit plan may be balanced further as books are integrated.
+
+## Teaching and authoring requirements
+
+- Introduce each concept with a concrete example, then a worked example and an activity. Every subsection must contain at least one activity.
+- Explain notation and proof steps gradually. State the scalar field, dimension, characteristic, continuity and completeness assumptions whenever they matter.
+- Progress from direct calculations to interpretation, proof and counterexamples. Do not turn the source's omitted proofs into unexplained jumps.
+- End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
+- Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
+- Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
+- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+
+## Files
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

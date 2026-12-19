@@ -1,0 +1,110 @@
+# MATH320 — Advanced Algebra
+
+**Status:** Initial four-unit outline; source-based and open to later additions.
+
+The principal home of Roman's advanced algebraic core: modules, structure over principal ideal domains, canonical forms, tensor constructions and bilinear-form classification.
+
+## Prerequisites
+
+- MATH120 — Linear Algebra.
+- MATH220 — Abstract Algebra, especially rings, polynomial arithmetic, ideals and quotients.
+- Relevant MATH101 set-theoretic background for optional infinite-rank arguments.
+
+## Initial learning outcomes
+
+- Use free, torsion and noetherian module examples.
+- Apply finitely generated module structure over a PID.
+- Derive rational and Jordan forms through polynomial modules.
+- Distinguish similarity, equivalence and congruence.
+- Use universal properties for tensor and exterior constructions.
+- Analyse bilinear forms with explicit field and characteristic assumptions.
+
+## Source basis
+
+Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in Mathematics 135. Source ID: **ROMAN1992**. See the [source register and allocation](../../sources/roman-1992-advanced-linear-algebra.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 1 | Vector Spaces | 27–43 | 38–54 |
+| 2 | Linear Transformations | 45–62 | 55–72 |
+| 3 | The Isomorphism Theorems | 63–81 | 73–91 |
+| 4 | Modules I | 83–95 | 92–104 |
+| 5 | Modules II | 97–106 | 105–114 |
+| 6 | Modules over Principal Ideal Domains | 107–119 | 115–127 |
+| 7 | The Structure of a Linear Operator | 121–133 | 128–140 |
+| 8 | Eigenvalues and Eigenvectors | 135–156 | 141–162 |
+| 11 | Metric Vector Spaces | 205–237 | 210–242 |
+| 14 | Tensor Products | 291–314 | 294–317 |
+
+The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
+
+## Initial four-unit progression
+
+### Unit 1 — Modules, Quotients and Finiteness
+
+**Roman chapters:** 1, 3, 4, 5.
+
+1. Review algebraic bases and the subspace lattice; then modules over commutative rings with identity, submodules, homomorphisms, direct sums and quotients.
+2. Free modules, generators and independence; quotient rings and maximal ideals.
+3. Noetherian modules and the Hilbert basis theorem.
+4. Basis cardinality for free modules over commutative rings; arbitrary-rank arguments as a guided extension. Explain why noncommutative examples can fail this property, and distinguish an algebraic basis from a Hilbert-space basis.
+
+**Anchor activity:** Compare free and torsion examples and identify vector-space arguments that fail over rings.
+
+### Unit 2 — Modules over Principal Ideal Domains
+
+**Roman chapters:** 6.
+
+1. Free submodules and the role of the PID hypothesis.
+2. Torsion and primary components.
+3. Cyclic decomposition and finite-generation assumptions.
+4. Uniqueness and equivalent descriptions of structural invariants.
+
+**Anchor activity:** Reconcile primary and cyclic descriptions of a small module.
+
+### Unit 3 — Canonical Forms of Linear Operators
+
+**Roman chapters:** 2, 7, 8.
+
+1. Operators as polynomial modules; invariant and cyclic subspaces, reducing pairs, similarity and matrix equivalence.
+2. Minimal polynomials, companion blocks and rational canonical form.
+3. Characteristic polynomials and Cayley-Hamilton.
+4. Jordan form under a splitting hypothesis; multiplicities, diagonalisation and projections.
+5. Algebra of projections, resolutions of the identity and the link between invariance and diagonalisation.
+
+**Anchor activity:** Construct canonical descriptions of small operators and explain the scalar-field requirement for each.
+
+### Unit 4 — Multilinear Algebra and Bilinear Forms
+
+**Roman chapters:** 3, 11, 14.
+
+1. Algebraic duals, annihilators, dual maps and the limits of reflexivity; free objects and universal properties.
+2. Tensor products of spaces and maps, scalar extension, alternating maps and exterior products.
+3. Bilinear and quadratic forms; radicals, complements and hyperbolic pieces.
+4. Field-dependent classification, isometries and symmetries; Witt cancellation, Witt extension and maximal hyperbolic subspaces, with characteristic-two qualifications.
+
+**Anchor activity:** Compare similarity with congruence in small examples, then explain a tensor or exterior construction by its defining property.
+
+## Course boundaries and coordination
+
+This is a source-based advanced algebra programme. Real geometric applications continue in MATH270, linear symplectic prerequisites in MATH414, and tensor applications in MATH310. MATH430 owns the full finite-dimensional normal spectral chapter.
+
+## Further sources and programme decisions
+
+- Expand the dense multilinear/forms unit carefully; quality takes priority over a fixed page target.
+- Rebalance the initial programme as further representation-theory or field-theory sources are integrated.
+- State the base field, characteristic and dimension assumptions with every classification result.
+
+## Teaching and authoring requirements
+
+- Introduce each concept with a concrete example, then a worked example and an activity. Every subsection must contain at least one activity.
+- Explain notation and proof steps gradually. State the scalar field, dimension, characteristic, continuity and completeness assumptions whenever they matter.
+- Progress from direct calculations to interpretation, proof and counterexamples. Do not turn the source's omitted proofs into unexplained jumps.
+- End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
+- Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
+- Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
+- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+
+## Files
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

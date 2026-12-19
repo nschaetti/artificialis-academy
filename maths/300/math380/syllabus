@@ -1,0 +1,78 @@
+# MATH380 — Advanced Discrete Mathematics
+
+**Status:** Partial syllabus contribution; the complete four-unit programme is still to be assembled.
+
+An algebraic strand on formal power series, polynomial sequences and umbral calculus. The chapter's operator viewpoint connects generating functions with advanced linear algebra.
+
+## Prerequisites
+
+- MATH130 — Discrete Mathematics, especially basic counting and generating functions.
+- MATH120 — Linear Algebra and the relevant polynomial-algebra material from MATH220.
+- Algebraic dual maps from MATH320 for the advanced operator block.
+
+## Learning outcomes for the Roman contribution
+
+- Calculate with formal series while separating formal operations from analytic convergence.
+- Relate linear functionals, polynomial sequences and umbral operators.
+- Work with Sheffer sequences and elementary examples.
+- Explain how adjoints and continuity are used in the formal-series setting.
+
+## Source basis
+
+Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in Mathematics 135. Source ID: **ROMAN1992**. See the [source register and allocation](../../sources/roman-1992-advanced-linear-algebra.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 16 | The Umbral Calculus | 329–352 | 332–355 |
+
+The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
+
+## Source contribution awaiting unit allocation
+
+The four existing unit directories remain available. The following blocks are not a replacement four-unit course and will be placed once the broader programme has suitable sources.
+
+### Formal Series and Polynomial Sequences
+
+**Roman chapters:** 16.
+
+1. Formal power series over a characteristic-zero field; coefficientwise operations.
+2. The pairing between formal series and polynomials; the umbral algebra.
+3. Formal series acting as operators on polynomials.
+4. Sheffer sequences, including Appell and binomial-type examples where appropriate.
+
+**Anchor activity:** Compute the first few polynomials associated with a chosen generating relation and verify a defining identity.
+
+### Umbral Operators and Their Structure
+
+**Roman chapters:** 16.
+
+1. Umbral operators and umbral shifts.
+2. Continuous operators on the umbral algebra, with its formal-series notion of convergence stated explicitly.
+3. Adjoints relative to the polynomial/formal-series pairing.
+4. Automorphisms and derivations; compare operator identities on low-degree examples.
+
+**Anchor activity:** Determine an operator on a polynomial basis, inspect its adjoint on truncated formal series and check which identities survive truncation.
+
+## Course boundaries and coordination
+
+These are algebraic formal-series constructions. Their continuity is not an assertion of analytic convergence, and their differentiation language is distinct from automatic differentiation in the AI courses.
+
+## Further sources and programme decisions
+
+- Add a combinatorics source for applications and a wider collection of generating-function examples; Roman chiefly develops the algebra.
+- Integrate other advanced discrete topics before fixing the four-unit programme.
+- Use original examples and exercises, including explicit warnings about information lost under truncation.
+
+## Teaching and authoring requirements
+
+- Introduce each concept with a concrete example, then a worked example and an activity. Every subsection must contain at least one activity.
+- Explain notation and proof steps gradually. State the scalar field, dimension, characteristic, continuity and completeness assumptions whenever they matter.
+- Progress from direct calculations to interpretation, proof and counterexamples. Do not turn the source's omitted proofs into unexplained jumps.
+- End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
+- Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
+- Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
+- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+
+## Files
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

@@ -1,0 +1,98 @@
+# MATH220 — Abstract Algebra
+
+**Status:** Initial four-unit outline; source-based and open to later additions.
+
+An initial algebra strand covering groups, rings, quotients, fields and a first encounter with modules. Roman's preliminaries support this strand but require a fuller first-course treatment.
+
+## Prerequisites
+
+- MATH003 and relevant set/proof material from MATH101, or equivalent.
+- Basic linear algebra from MATH120 for the worked examples.
+
+## Initial learning outcomes
+
+- Recognise groups, rings, ideals and fields in explicit examples.
+- Use kernels, images and well-defined quotient constructions.
+- Carry out elementary polynomial division and divisibility arguments.
+- Explain how modules extend the vector-space viewpoint.
+
+## Source basis
+
+Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in Mathematics 135. Source ID: **ROMAN1992**. See the [source register and allocation](../../sources/roman-1992-advanced-linear-algebra.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 0 | Preliminaries | 1–24 | 13–36 |
+| 3 | The Isomorphism Theorems | 63–81 | 73–91 |
+| 4 | Modules I | 83–95 | 92–104 |
+
+The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
+
+## Initial four-unit progression
+
+### Unit 1 — Groups and Structure-Preserving Maps
+
+**Roman chapters:** 0.
+
+1. Operations, axioms and examples.
+2. Subgroups and homomorphisms.
+3. Kernels and images.
+4. Short proof exercises connecting examples with general statements.
+
+**Anchor activity:** Compare several operations on one set and determine which group properties hold.
+
+### Unit 2 — Rings, Ideals and Polynomial Arithmetic
+
+**Roman chapters:** 0.
+
+1. Rings, units, zero divisors and integral domains.
+2. Ideals and principal ideal domains.
+3. Polynomial division, greatest common divisors and Bezout identities.
+4. Irreducibility and factorisation statements with the scalar field specified.
+
+**Anchor activity:** Compute a polynomial Bezout identity and interpret its generated ideal.
+
+### Unit 3 — Quotients and Isomorphism Theorems
+
+**Roman chapters:** 0, 3.
+
+1. Equivalence classes and independence of representatives.
+2. Concrete vector-space quotient examples.
+3. Kernels, images and factorisation through a quotient.
+4. Transfer the viewpoint to algebraic structures with supporting references.
+
+**Anchor activity:** Construct two quotients and explain why their operations are well-defined.
+
+### Unit 4 — Fields and the First Examples of Modules
+
+**Roman chapters:** 0, 4.
+
+1. Fields, scalar choices and characteristic.
+2. Integer and polynomial modules.
+3. Submodules, generators and homomorphisms.
+4. Freeness and torsion as a bridge to MATH320.
+
+**Anchor activity:** Compare a vector space, an integer module with torsion and a polynomial-module example.
+
+## Course boundaries and coordination
+
+MATH320 develops noetherian modules, the Hilbert basis theorem, PID structure and operator canonical forms. This introductory course prepares their ring-theoretic language.
+
+## Further sources and programme decisions
+
+- Add a fuller source for group theory, group actions and systematic first proofs.
+- Refine the overall four-unit balance when further algebra sources arrive.
+
+## Teaching and authoring requirements
+
+- Introduce each concept with a concrete example, then a worked example and an activity. Every subsection must contain at least one activity.
+- Explain notation and proof steps gradually. State the scalar field, dimension, characteristic, continuity and completeness assumptions whenever they matter.
+- Progress from direct calculations to interpretation, proof and counterexamples. Do not turn the source's omitted proofs into unexplained jumps.
+- End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
+- Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
+- Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
+- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+
+## Files
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

@@ -1,6 +1,6 @@
 # Maths
 
-The mathematics catalogue contains 60 courses, organised by level. Existing course material is retained; new course files are empty placeholders.
+The mathematics catalogue contains 60 courses, organised by level. Existing course material is retained. Syllabuses are assembled progressively from source books; unwritten Typst files remain empty placeholders.
 
 ## Preparatory · 0XX
 
@@ -92,9 +92,44 @@ The mathematics catalogue contains 60 courses, organised by level. Existing cour
 | [MATH550](500/math550/) | Information Theory and Geometry |
 | [MATH560](500/math560/) | Mathematical Learning Theory |
 
+## Source-based programme development
+
+### Advanced Linear Algebra — Steven Roman (1992)
+
+The supplied first edition is allocated across twelve existing courses. MATH120 and MATH320 carry the main introductory and advanced algebraic sequences. The other contributions develop supporting strands without treating this book as a complete source for every course.
+
+See the [chapter-by-chapter source register](sources/roman-1992-advanced-linear-algebra.md) for printed/PDF page ranges, teaching roles, mathematical qualifications and remaining source needs.
+
+| Course | Contribution | Status |
+| --- | --- | --- |
+| [MATH101 — Foundations of Mathematics](100/math101/syllabus) | Foundational language; equivalence, cardinality and optional maximality arguments. | Partial syllabus strand |
+| [MATH120 — Linear Algebra](100/math120/syllabus) | Main introductory linear algebra sequence, with selected finite-dimensional spectral results. | Initial four-unit outline |
+| [MATH220 — Abstract Algebra](200/math220/syllabus) | Algebraic structures, polynomial arithmetic, quotients and a first module viewpoint. | Initial four-unit outline |
+| [MATH270 — Geometry](200/math270/syllabus) | Affine, real quadratic and elementary projective geometry. | Initial four-unit outline |
+| [MATH271 — Topology](200/math271/syllabus) | Metric topology, completeness and completion. | Partial syllabus strand |
+| [MATH310 — Differential Geometry](300/math310/syllabus) | Targeted affine, dual, tensor and bilinear support within the existing twenty units. | Existing twenty-unit plan retained |
+| [MATH314 — Fourier and Harmonic Analysis](300/math314/syllabus) | Orthogonal expansions and Hilbert-norm approximation before Fourier-specific theory. | Partial syllabus strand |
+| [MATH320 — Advanced Algebra](300/math320/syllabus) | Main advanced algebraic sequence: modules, canonical forms, tensors and bilinear classification. | Initial four-unit outline |
+| [MATH331 — Functional Analysis](300/math331/syllabus) | Inner-product and Hilbert-space foundations of functional analysis. | Initial four-unit outline |
+| [MATH380 — Advanced Discrete Mathematics](300/math380/syllabus) | Formal series, Sheffer sequences and the umbral operator calculus. | Partial syllabus strand |
+| [MATH414 — Symplectic Geometry](400/math414/syllabus) | Alternating forms and linear symplectic prerequisites. | Partial syllabus strand |
+| [MATH430 — Operator Theory](400/math430/syllabus) | Full finite-dimensional normal spectral chapter, functional calculus and polar decomposition. | Partial syllabus strand |
+
+The initial four-unit outlines are:
+
+| Course | Unit 1 | Unit 2 | Unit 3 | Unit 4 |
+| --- | --- | --- | --- | --- |
+| MATH120 | Systems, Matrices and Vector Spaces | Linear Maps, Bases and Duality | Eigenvalues, Diagonalization and Applications | Inner Products and Spectral Geometry |
+| MATH220 | Groups and Structure-Preserving Maps | Rings, Ideals and Polynomial Arithmetic | Quotients and Isomorphism Theorems | Fields and the First Examples of Modules |
+| MATH270 | Points, Vectors and Affine Spaces | Inner Products and Quadratic Geometry | Projective Points and Homogeneous Coordinates | Transformations and Geometric Invariants |
+| MATH320 | Modules, Quotients and Finiteness | Modules over Principal Ideal Domains | Canonical Forms of Linear Operators | Multilinear Algebra and Bilinear Forms |
+| MATH331 | From Inner Products to Normed Spaces | Completeness and Hilbert-Space Geometry | Orthonormal Systems and Hilbert Bases | Continuous Duality and Riesz Representation |
+
+These are initial source-based plans. Full course writing and missing subject-specific references remain separate work. The existing MATH310 progression and all authored material are retained.
+
 ## Course structure
 
-Each course directory contains the following files and directories. New files are intentionally empty, including the syllabus and Typst entry points. They are ready for future authoring.
+Each course directory contains the following files and directories. The scaffold was created with empty placeholders. Syllabuses and course overviews are populated as sources are integrated; unwritten Typst entry points remain ready for future authoring.
 
 | Path relative to the course | Purpose |
 | --- | --- |

@@ -1,0 +1,78 @@
+# MATH430 — Operator Theory
+
+**Status:** Partial syllabus contribution; the complete four-unit programme is still to be assembled.
+
+A finite-dimensional spectral-theory foundation and reference block for later operator theory. Roman's normal-operator chapter is studied here in full beyond the selected introductory results used in MATH120.
+
+## Prerequisites
+
+- MATH120 — Linear Algebra, especially inner products, adjoints and eigenstructure.
+- Canonical forms from MATH320 are useful for comparisons.
+- MATH331 — Functional Analysis for the subsequent infinite-dimensional programme.
+
+## Learning outcomes for the Roman contribution
+
+- State the finite-dimensional spectral theorem with its field and normality assumptions.
+- Use orthogonal spectral projections and resolutions of the identity.
+- Construct functions of a finite-dimensional normal operator.
+- Explain positivity, positive square roots and finite-dimensional polar decomposition.
+
+## Source basis
+
+Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in Mathematics 135. Source ID: **ROMAN1992**. See the [source register and allocation](../../sources/roman-1992-advanced-linear-algebra.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 10 | The Spectral Theorem for Normal Operators | 175–202 | 181–208 |
+
+The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
+
+## Source contribution awaiting unit allocation
+
+The four existing unit directories remain available. The following blocks are not a replacement four-unit course and will be placed once the broader programme has suitable sources.
+
+### Normal Operators and Spectral Decomposition
+
+**Roman chapters:** 10.
+
+1. Inner-product adjoints; self-adjoint, unitary and normal operators.
+2. Complex normal operators and orthonormal diagonalisation.
+3. Real self-adjoint operators; real normality alone does not imply a real diagonal eigenbasis.
+4. Orthogonal projections, reducing decompositions and spectral resolutions of the identity.
+
+**Anchor activity:** Compare a Hermitian matrix, a real rotation and a nonnormal matrix, recording exactly which spectral conclusions hold.
+
+### Functional Calculus, Positivity and Polar Decomposition
+
+**Roman chapters:** 10.
+
+1. Functional calculus on a finite spectrum.
+2. Positive operators and positive square roots.
+3. Polar decomposition, distinguishing invertible and singular cases.
+4. How decomposition and functional calculus depend on the hypotheses.
+
+**Anchor activity:** Compute a positive square root and a polar decomposition for small matrices, then examine the nonuniqueness associated with a singular case.
+
+## Course boundaries and coordination
+
+All source results in these blocks are finite-dimensional. The infinite-dimensional spectral theorem, spectral measures, unbounded operators and operator-algebra theory require additional sources.
+
+## Further sources and programme decisions
+
+- Add sources for bounded operators on Banach and Hilbert spaces, spectrum and resolvent.
+- Add compact-operator theory and appropriately scoped infinite-dimensional spectral results.
+- Decide the place of unbounded operators and operator algebras before fixing the four-unit programme.
+
+## Teaching and authoring requirements
+
+- Introduce each concept with a concrete example, then a worked example and an activity. Every subsection must contain at least one activity.
+- Explain notation and proof steps gradually. State the scalar field, dimension, characteristic, continuity and completeness assumptions whenever they matter.
+- Progress from direct calculations to interpretation, proof and counterexamples. Do not turn the source's omitted proofs into unexplained jumps.
+- End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
+- Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
+- Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
+- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+
+## Files
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

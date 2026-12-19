@@ -1,0 +1,100 @@
+# MATH270 — Geometry
+
+**Status:** Initial four-unit outline; source-based and open to later additions.
+
+An initial four-unit strand in affine, Euclidean and projective geometry. Roman supplies the linear and affine framework; visual explanations and elementary geometric applications will be developed explicitly.
+
+## Prerequisites
+
+- MATH002 — Functions and Geometry.
+- MATH120 — Linear Algebra, including linear maps, bases and inner products.
+- Proof skills from MATH003 or equivalent.
+
+## Initial learning outcomes
+
+- Distinguish points from displacement vectors and use affine coordinates.
+- Construct affine hulls and use affine independence.
+- Interpret real bilinear and quadratic forms geometrically.
+- Relate linear, affine, Euclidean and projective transformations.
+
+## Source basis
+
+Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in Mathematics 135. Source ID: **ROMAN1992**. See the [source register and allocation](../../sources/roman-1992-advanced-linear-algebra.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 9 | Real and Complex Inner Product Spaces | 157–174 | 163–180 |
+| 11 | Metric Vector Spaces | 205–237 | 210–242 |
+| 15 | Affine Geometry | 315–328 | 318–331 |
+
+The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
+
+## Initial four-unit progression
+
+### Unit 1 — Points, Vectors and Affine Spaces
+
+**Roman chapters:** 15.
+
+1. Points and displacement vectors; affine subspaces and translations.
+2. Affine combinations, affine hulls and intersections of flats.
+3. Affine independence and affine coordinate frames.
+4. Barycentric descriptions in small geometric examples.
+
+**Anchor activity:** Describe a triangle and its affine hull using two different origins; identify which statements are independent of the origin.
+
+### Unit 2 — Inner Products and Quadratic Geometry
+
+**Roman chapters:** 9, 11.
+
+1. Euclidean inner products, orthogonality and changes of orthonormal coordinates.
+2. Real symmetric bilinear forms, quadratic forms and their matrix representations.
+3. Degeneracy, radicals and orthogonal complements.
+4. Signature and elementary examples of positive, indefinite and degenerate geometry.
+
+**Anchor activity:** Compare three quadratic forms through their level sets and changes of coordinates; distinguish a form from a distance.
+
+### Unit 3 — Projective Points and Homogeneous Coordinates
+
+**Roman chapters:** 15.
+
+1. Projective points as one-dimensional linear subspaces.
+2. Homogeneous coordinates and equivalence under nonzero rescaling.
+3. Projective subspaces, incidence and an affine chart.
+4. Small examples connecting affine and projective descriptions.
+
+**Anchor activity:** Recover an affine picture from homogeneous coordinates and identify the points outside the chosen chart.
+
+### Unit 4 — Transformations and Geometric Invariants
+
+**Roman chapters:** 11, 15.
+
+1. Affine transformations and their linear parts.
+2. Euclidean isometries and real orthogonal geometry.
+3. Projective transformations induced by invertible linear maps.
+4. Compare preserved quantities: incidence, parallelism, affine combinations, lengths and forms.
+
+**Anchor activity:** Classify a collection of transformations by the geometric data they preserve.
+
+## Course boundaries and coordination
+
+The general field-dependent classification of bilinear forms and Witt theory belong to MATH320. MATH414 develops the linear symplectic viewpoint. MATH310 supplies smooth manifolds and differential geometry.
+
+## Further sources and programme decisions
+
+- Add a dedicated geometry source for fuller Euclidean and projective development; Roman's projective section is brief.
+- Treat visual constructions and applications as original teaching additions, not as chapters already supplied by Roman.
+- Rebalance the four-unit outline when the wider Geometry programme is developed.
+
+## Teaching and authoring requirements
+
+- Introduce each concept with a concrete example, then a worked example and an activity. Every subsection must contain at least one activity.
+- Explain notation and proof steps gradually. State the scalar field, dimension, characteristic, continuity and completeness assumptions whenever they matter.
+- Progress from direct calculations to interpretation, proof and counterexamples. Do not turn the source's omitted proofs into unexplained jumps.
+- End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
+- Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
+- Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
+- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+
+## Files
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

@@ -1,0 +1,75 @@
+# MATH101 — Foundations of Mathematics
+
+**Status:** Partial syllabus contribution; the complete four-unit programme is still to be assembled.
+
+A source contribution on functions, equivalence and set-theoretic foundations. It deepens the language introduced in MATH003 without replacing that course's proof and Lean progression.
+
+## Prerequisites
+
+- MATH003 — Mathematical Thinking, or equivalent elementary logic, sets and proof techniques.
+
+## Learning outcomes for the Roman contribution
+
+- Use injectivity, surjectivity and inverse maps precisely.
+- Pass between equivalence relations, classes and representative-based descriptions.
+- Distinguish an invariant from a complete invariant.
+- Explain the purpose of cardinality and maximality arguments.
+
+## Source basis
+
+Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in Mathematics 135. Source ID: **ROMAN1992**. See the [source register and allocation](../../sources/roman-1992-advanced-linear-algebra.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 0 | Preliminaries | 1–24 | 13–36 |
+
+The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
+
+## Source contribution awaiting unit allocation
+
+The four existing unit directories remain available. The following blocks are not a replacement four-unit course and will be placed once the broader programme has suitable sources.
+
+### Functions, Equivalence and Classification
+
+**Roman chapters:** 0.
+
+1. Functions, composition, inverse maps and the different meanings of one-to-one and onto.
+2. Equivalence relations, equivalence classes and partitions.
+3. Representative choices, canonical forms and complete invariants through elementary examples.
+4. Well-defined constructions as preparation for quotients in MATH120 and MATH220.
+
+**Anchor activity:** Compare two proposed invariants and determine whether either classifies the objects up to the chosen equivalence.
+
+### Cardinality and Maximality — Guided Extension
+
+**Roman chapters:** 0.
+
+1. Finite and infinite cardinality, countable sets and comparisons.
+2. Partially ordered sets, chains, upper bounds and maximal elements.
+3. Zorn's lemma as a stated choice principle, with explicit discussion of its role.
+4. A guided basis-existence application after vector spaces have been introduced; optional for beginning linear algebra.
+
+**Anchor activity:** Identify the partially ordered set and chain-upper-bound condition in a basis-existence argument.
+
+## Course boundaries and coordination
+
+Keep computational finite-dimensional linear algebra accessible without Zorn's lemma. The basis-existence application requires the vector-space vocabulary from MATH120; it does not create a circular prerequisite for that course.
+
+## Further sources and programme decisions
+
+- Place these blocks within the four-unit Foundations course after its broader sources are selected.
+- Add fuller foundational and proof references; Roman's short preliminaries are reference material rather than a complete first course.
+
+## Teaching and authoring requirements
+
+- Introduce each concept with a concrete example, then a worked example and an activity. Every subsection must contain at least one activity.
+- Explain notation and proof steps gradually. State the scalar field, dimension, characteristic, continuity and completeness assumptions whenever they matter.
+- Progress from direct calculations to interpretation, proof and counterexamples. Do not turn the source's omitted proofs into unexplained jumps.
+- End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
+- Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
+- Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
+- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+
+## Files
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

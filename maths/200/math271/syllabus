@@ -1,0 +1,77 @@
+# MATH271 — Topology
+
+**Status:** Partial syllabus contribution; the complete four-unit programme is still to be assembled.
+
+The metric-space strand that prepares the topology needed for Hilbert spaces. The four-unit Topology programme remains open beyond this source contribution.
+
+## Prerequisites
+
+- MATH101 or equivalent set, function and proof language.
+- MATH230 — Real Analysis, or equivalent familiarity with sequences and limits.
+
+## Learning outcomes for the Roman contribution
+
+- Use open and closed sets, closure and density in metric spaces.
+- Prove continuity and convergence claims from definitions.
+- Distinguish completeness from closedness in a larger space.
+- Explain completion through isometric embedding and Cauchy sequences.
+
+## Source basis
+
+Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in Mathematics 135. Source ID: **ROMAN1992**. See the [source register and allocation](../../sources/roman-1992-advanced-linear-algebra.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 12 | Metric Spaces | 239–261 | 243–265 |
+
+The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
+
+## Source contribution awaiting unit allocation
+
+The four existing unit directories remain available. The following blocks are not a replacement four-unit course and will be placed once the broader programme has suitable sources.
+
+### Metric Spaces, Convergence and Continuity
+
+**Roman chapters:** 12.
+
+1. Metrics, open balls and examples.
+2. Open and closed sets, closure and dense subsets.
+3. Sequences, convergence and continuity.
+4. Isometries and metric descriptions of the same underlying set.
+
+**Anchor activity:** Examine a subset under two metrics and compare convergence, open sets and continuity.
+
+### Completeness and Completion
+
+**Roman chapters:** 12.
+
+1. Cauchy sequences and complete metric spaces.
+2. Closed subspaces of complete spaces; the ambient-space hypothesis.
+3. An isometric embedding into a completion.
+4. Construction with equivalence classes of Cauchy sequences, built in guided stages.
+
+**Anchor activity:** Work through a simple completion example, explaining both the new points and the embedding of the original space.
+
+## Course boundaries and coordination
+
+Roman's Chapter 11, despite its title Metric Vector Spaces, treats bilinear forms and belongs to algebra and geometry. Chapter 12 is the source for metric topology. MATH331 reuses these results instead of repeating the full completion construction.
+
+## Further sources and programme decisions
+
+- Add sources for general topological spaces, bases, products and quotient topologies.
+- Develop compactness, connectedness and separation properties from additional references.
+- Allocate the completed Topology programme to the four existing unit slots.
+
+## Teaching and authoring requirements
+
+- Introduce each concept with a concrete example, then a worked example and an activity. Every subsection must contain at least one activity.
+- Explain notation and proof steps gradually. State the scalar field, dimension, characteristic, continuity and completeness assumptions whenever they matter.
+- Progress from direct calculations to interpretation, proof and counterexamples. Do not turn the source's omitted proofs into unexplained jumps.
+- End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
+- Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
+- Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
+- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+
+## Files
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

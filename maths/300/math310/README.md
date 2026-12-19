@@ -64,3 +64,7 @@ Units 2–20 are planned.
 | 20 | Geometry and Semisimple Lie Algebras | 7.6 |
 
 Units 1–16 form the main progression. Units 17–20 deepen it with the final chapter's advanced topics.
+
+## Additional linear algebra source
+
+The [syllabus](syllabus) records the unchanged twenty-unit progression and the contribution from [Roman, Advanced Linear Algebra (1992)](../../sources/roman-1992-advanced-linear-algebra.md): affine/projective background for Unit 1, duality for Unit 2, tensor and exterior algebra for Units 5 and 7, and bilinear forms for Unit 8. These are prerequisite and pointwise algebraic supports; the differential-geometric results continue to use the established source.
