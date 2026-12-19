@@ -2,7 +2,7 @@
 
 *A lifetime of learning, from foundations to frontiers.*
 
-An English-language library of self-study courses in mathematics, science and computer science. Courses are written in Typst and published as PDFs.
+An English-language library of self-study courses in mathematics, science, computer science and artificial intelligence. Courses are written in Typst and published as PDFs.
 
 ## Course catalogue
 
@@ -11,8 +11,9 @@ An English-language library of self-study courses in mathematics, science and co
 | [Maths](maths/) | 000–500 | [60 courses](maths/README.md) |
 | [Sciences](sciences/) | | |
 | [Computer Science](computer-science/) | | |
+| [Artificial Intelligence](ia/) | 000–500 | [Curriculum in development](ia/README.md) |
 
-Courses live under `maths/`, `sciences/` or `computer-science/`, then under their level directory and course code. The first digit in a course number identifies the level.
+Courses live under `maths/`, `sciences/`, `computer-science/` or `ia/`, then under their level directory and course code. The first digit in a course number identifies the level.
 
 | Numbers | Level | Directory |
 | --- | --- | --- |
