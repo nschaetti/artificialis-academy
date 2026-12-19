@@ -1,0 +1,121 @@
+# MATH340 — Stochastic Processes
+
+**Status:** Initial four-unit stochastic-processes strand, centred on discrete states and elementary jump models.
+
+An initial four-unit programme on random walks, Markov chains, branching and renewal, and elementary continuous-time jump processes. Feller supplies a substantial foundation at the level of discrete state spaces.
+
+## Prerequisites
+
+- MATH240 — Probability Theory, particularly conditioning, expectation and generating functions.
+- MATH120 — Linear Algebra for finite transition matrices.
+- MATH111 and MATH210 for series, exponential waiting times and elementary differential equations.
+- Use the introductory MATH450 source blocks only for optional advanced proofs; they are not entry prerequisites.
+
+## Learning outcomes for this contribution
+
+- Formulate a process by specifying states, time, transitions and initial data.
+- Analyse basic hitting, return and absorption questions.
+- Distinguish recurrence, positive recurrence, periodicity and stationarity.
+- Use generating functions in branching and renewal examples.
+- Build elementary Poisson and birth-death models while checking nonexplosion and stability conditions.
+- Compare simulation with exact small-model calculations and explain what finite experiments cannot establish.
+
+## Source basis — FELLER1968V1
+
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume I, third edition, John Wiley & Sons, 1968. The supplied scan contains 525 PDF pages. See the [source register and allocation](../../sources/feller-1968-probability-volume-1.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| III | Fluctuations in Coin Tossing and Random Walks | 67–97 | 83–113 |
+| XI | Integral Valued Variables. Generating Functions | 264–285 | 280–301 |
+| XII | Compound Distributions. Branching Processes | 286–302 | 302–318 |
+| XIII | Recurrent Events. Renewal Theory | 303–341 | 319–357 |
+| XIV | Random Walk and Ruin Problems | 342–371 | 358–387 |
+| XV | Markov Chains | 372–427 | 388–443 |
+| XVI | Algebraic Treatment of Finite Markov Chains | 428–443 | 444–459 |
+| XVII | The Simplest Time-Dependent Stochastic Processes | 444–482 | 460–498 |
+
+The table locates whole chapters, not a requirement to study each chapter in full at this level. PDF page positions are one-based and equal the printed body page plus 16 in this scan. The numbered source chapters retain Feller's Roman numerals; the opening Introduction is separate.
+
+## Initial four-unit progression
+
+### Unit 1 — Random Walks, Fluctuations and First Passage
+
+**Feller chapters:** III, XIV.
+
+**Coverage:** Elementary walk theory with selected fluctuation results.
+
+1. Coin-tossing paths, increments and the reflection principle.
+2. Returns, first passages, maxima and long leads; introduce the source's counterintuitive fluctuation examples gradually.
+3. Ruin and absorption probabilities through boundary-value recurrences; expected hitting durations under their assumptions.
+4. Distinguish a diffusion scaling heuristic from a constructed diffusion process. Detailed fluctuation asymptotics and higher-dimensional recurrence can be developed in the advanced strand.
+
+**Planned activity:** Enumerate short paths exactly, then simulate longer walks to compare endpoint, maximum and first-passage statistics.
+
+### Unit 2 — Markov Chains and Finite-State Linear Algebra
+
+**Feller chapters:** XV, XVI.
+
+**Coverage:** Core chain theory; advanced countable-state refinements are deferred.
+
+1. Transition laws and the Markov property; matrix powers and multi-step probabilities.
+2. Communication classes, closed classes, absorption, recurrence and transience.
+3. Stationary distributions and positive recurrence; periodicity matters for convergence of the distribution at a fixed time.
+4. Finite-state matrix methods, transient-state calculations and absorption or recurrence times.
+5. Use an explicit periodic example to separate a stationary law from convergence to it; advanced ratio limits and boundary constructions continue in MATH450.
+6. When using the finite-chain algebra in Chapter XVI, retain its special-case restrictions; do not silently assume that every transition matrix is diagonalizable.
+
+**Planned activity:** Analyse a small absorbing chain and a periodic chain, checking theoretical probabilities against direct matrix calculations.
+
+### Unit 3 — Branching, Random Sums and Renewal
+
+**Feller chapters:** XI, XII, XIII.
+
+**Coverage:** Discrete branching and arithmetic renewal theory.
+
+1. Review the generating-function tools needed for random sums and compound laws.
+2. Galton-Watson-style generation models, extinction probabilities and total progeny, with offspring assumptions stated.
+3. Recurrent events, renewal sequences and the role of span or periodicity.
+4. Delayed renewals, pattern waiting and the memorylessness of geometric waiting times.
+5. Distinguish generation counts, elapsed time and population size; defer the most technical renewal-limit proofs to MATH450.
+
+**Planned activity:** Compare two offspring models through extinction calculations and simulations, then model a simple pattern-waiting problem as a renewal example.
+
+### Unit 4 — Poisson, Birth-Death and Queueing Models
+
+**Feller chapters:** XII, XVII.
+
+**Coverage:** Elementary continuous-time processes with discrete states.
+
+1. Poisson counting processes and independent increments; distinguish a Poisson-distributed count from a whole process.
+2. Exponential holding times, transition rates and the construction of a small jump model.
+3. Pure-birth and birth-death examples; recognise the possibility of explosion rather than assuming unlimited rates are harmless.
+4. Simple queueing/service models, equilibrium conditions and the meaning of a stationary queue length.
+5. Forward and backward equations under the appropriate assumptions; general countable-state and explosion issues are advanced extensions.
+
+**Planned activity:** Simulate a small birth-death or queueing system in stable and unstable regimes and compare time averages with an available stationary calculation.
+
+## Course boundaries and coordination
+
+The Markov property is not independence of successive states. Stationarity is not automatically convergence, and recurrence is not positive recurrence. This source gives jump/counting processes and a connection to diffusion, but it does not replace a Brownian-motion construction, stochastic integration or stochastic differential equations.
+
+## Further sources and programme decisions
+
+- Add sources for Brownian motion, general state spaces, martingales and modern stochastic-process foundations.
+- Keep the four-unit workload manageable by sending detailed renewal, fluctuation and countable-state proofs to MATH450.
+- Add practical references before selecting simulation libraries; use original small models and full solution explanations.
+- Chapter XVII explicitly does not construct the full continuous-time path-space theory; supply a separate rigorous construction where required.
+
+## Teaching and authoring requirements
+
+- Introduce outcomes, events and modelling assumptions before formulas. Explain every symbol and distinguish the sample space from the state space of a process.
+- Pair each new concept with a worked example and an activity. Every subsection contains at least one activity, starting with cases the learner can enumerate or calculate by hand.
+- Move from exact small examples to simulation and proof. A finite simulation can illustrate a limit theorem but cannot prove it, and a rare event may be absent from a sample without being impossible.
+- End each section with a summary and exercises. Put activity and exercise solutions in the separate end-of-unit files; use the Exercise Book for further practice.
+- Use original explanations, data and exercises. Historical applications can motivate new models, but their assumptions and terminology must be explained afresh.
+- Keep independence, moment conditions, modes of convergence, recurrence, periodicity and nonexplosion explicit wherever they matter.
+- Write the Computer Book gradually using exact enumeration, distribution calculations and reproducible simulations. Record simulation size, numerical error and uncertainty rather than relying on a plot alone.
+- Treat approximately 60 pages per unit as a planning guide; explanations and practice take priority. The activities listed here are design anchors, not a complete exercise collection.
+- This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

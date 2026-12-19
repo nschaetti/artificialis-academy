@@ -1,0 +1,71 @@
+# MATH350 — Advanced Statistics
+
+**Status:** Partial sequential-sampling contribution; the full Advanced Statistics programme remains open.
+
+A small source contribution on sequential sampling viewed as a first-passage problem. Feller supplies a mathematical example, not the full theory of modern sequential inference.
+
+## Prerequisites
+
+- MATH250 — Mathematical Statistics, or equivalent understanding of sampling models and statistical decisions.
+- MATH240 — Probability Theory.
+- The random-walk and hitting-probability strand of MATH340, which can be studied alongside this block.
+
+## Learning outcomes for this contribution
+
+- Translate a sequential sampling rule into a stopped random walk.
+- Distinguish the stopping rule, model assumptions and acceptance/rejection events.
+- Account for jumps across a boundary rather than assuming that every boundary is hit exactly.
+- Separate a model-specific crossing calculation from a general statistical guarantee.
+
+## Source basis — FELLER1968V1
+
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume I, third edition, John Wiley & Sons, 1968. The supplied scan contains 525 PDF pages. See the [source register and allocation](../../sources/feller-1968-probability-volume-1.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| XIV | Random Walk and Ruin Problems | 342–371 | 358–387 |
+
+The table locates whole chapters, not a requirement to study each chapter in full at this level. PDF page positions are one-based and equal the printed body page plus 16 in this scan. The numbered source chapters retain Feller's Roman numerals; the opening Introduction is separate.
+
+**Exact contribution:** Section XIV.8, printed pp. 363–366 / PDF pp. 379–382. The rest of Chapter XIV is assigned principally to MATH340.
+
+## Source blocks awaiting unit allocation
+
+The four existing unit slots remain available. These blocks are contributions to the future course, not a complete four-unit plan.
+
+### Sequential Sampling Through First Passage
+
+**Feller chapters:** XIV.
+
+**Coverage:** Only Section XIV.8, printed pp. 363–366 / PDF pp. 379–382.
+
+1. Independent sampled increments and accumulation between two decision boundaries.
+2. The quality-inspection example as a motivating model, followed by an original small example.
+3. Boundary crossing probabilities, overshoots and the corresponding finite difference or linear equations.
+4. Compare exact small-model calculations and the source's approximate bounds under their stated bounded-jump assumptions.
+
+**Planned activity:** Specify a toy inspection procedure, compute or enumerate its crossing probabilities and explain which parts of its statistical interpretation still require an inference theorem.
+
+## Course boundaries and coordination
+
+The source discusses sequential sampling and a quality-inspection scheme. It is not a complete derivation of the sequential probability ratio test, Wald optimality, confidence sequences or general optional-stopping inference. Those claims must not be inferred from a ruin calculation.
+
+## Further sources and programme decisions
+
+- Add dedicated sources for sequential testing and estimation, including validity under the intended stopping rules.
+- Allocate this block only after the wider Advanced Statistics programme is established; the four unit slots remain unassigned.
+- Retain the distinction between the random-walk probability calculation and the design or calibration of a statistical decision.
+
+## Teaching and authoring requirements
+
+- Introduce outcomes, events and modelling assumptions before formulas. Explain every symbol and distinguish the sample space from the state space of a process.
+- Pair each new concept with a worked example and an activity. Every subsection contains at least one activity, starting with cases the learner can enumerate or calculate by hand.
+- Move from exact small examples to simulation and proof. A finite simulation can illustrate a limit theorem but cannot prove it, and a rare event may be absent from a sample without being impossible.
+- End each section with a summary and exercises. Put activity and exercise solutions in the separate end-of-unit files; use the Exercise Book for further practice.
+- Use original explanations, data and exercises. Historical applications can motivate new models, but their assumptions and terminology must be explained afresh.
+- Keep independence, moment conditions, modes of convergence, recurrence, periodicity and nonexplosion explicit wherever they matter.
+- Write the Computer Book gradually using exact enumeration, distribution calculations and reproducible simulations. Record simulation size, numerical error and uncertainty rather than relying on a plot alone.
+- Treat approximately 60 pages per unit as a planning guide; explanations and practice take priority. The activities listed here are design anchors, not a complete exercise collection.
+- This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

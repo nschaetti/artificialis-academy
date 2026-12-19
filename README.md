@@ -28,6 +28,8 @@ A course contains numbered units. Each authored unit is a self-contained PDF wit
 
 The [convex optimisation source allocation](maths/sources/vishnoi-2020-algorithms-for-convex-optimization.md) connects the mathematics programme with selected neural-learning, differentiable-programming and maximum-entropy topics in AI.
 
+The [Feller probability allocation](maths/sources/feller-1968-probability-volume-1.md) develops the probability-to-stochastic-processes sequence and supporting combinatorial, advanced-probability and sequential-sampling strands.
+
 ## Build the first unit
 
 MATH210 — Differential Equations:

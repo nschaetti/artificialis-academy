@@ -1,0 +1,89 @@
+# MATH130 — Discrete Mathematics
+
+**Status:** Partial combinatorial source contribution; the complete four-unit programme remains open.
+
+A partial combinatorial strand: counting models, inclusion-exclusion and generating functions motivated by discrete probability. Other parts of Discrete Mathematics remain to be sourced.
+
+## Prerequisites
+
+- MATH003 — Mathematical Thinking, including elementary sets, counting and proofs.
+- Algebra from MATH001/MATH002; introductory probability can be studied alongside MATH140.
+- MATH111 is useful for the asymptotic and analytic extensions but is not needed for the first counting examples.
+
+## Learning outcomes for this contribution
+
+- Distinguish ordered and unordered samples and the effect of replacement.
+- Use occupancy, partition and inclusion-exclusion arguments without assuming an incorrect uniform model.
+- Connect combinatorial coefficients with probability models.
+- Distinguish a formal generating series from a probability generating function with analytic properties.
+
+## Source basis — FELLER1968V1
+
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume I, third edition, John Wiley & Sons, 1968. The supplied scan contains 525 PDF pages. See the [source register and allocation](../../sources/feller-1968-probability-volume-1.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| II | Elements of Combinatorial Analysis | 26–66 | 42–82 |
+| IV | Combination of Events | 98–113 | 114–129 |
+| XI | Integral Valued Variables. Generating Functions | 264–285 | 280–301 |
+
+The table locates whole chapters, not a requirement to study each chapter in full at this level. PDF page positions are one-based and equal the printed body page plus 16 in this scan. The numbered source chapters retain Feller's Roman numerals; the opening Introduction is separate.
+
+## Source blocks awaiting unit allocation
+
+The four existing unit slots remain available. These blocks are contributions to the future course, not a complete four-unit plan.
+
+### Counting, Sampling and Occupancy
+
+**Feller chapters:** II.
+
+1. Ordered samples, subsets, partitions and hypergeometric counting.
+2. Occupancy models, runs and waiting-count examples.
+3. Binomial coefficients and identities; Stirling's approximation as a guided extension with its assumptions.
+4. Different physical occupancy conventions illustrate different models; they are not derived merely by assuming that all visible configurations are equally likely.
+
+**Planned activity:** Count a small allocation problem in two ways and identify which objects are labelled in each count.
+
+### Inclusion-Exclusion and Matching Problems
+
+**Feller chapters:** IV.
+
+1. Unions of events and the combinatorial inclusion-exclusion principle.
+2. Occupancy and the number of events realised.
+3. Matching, derangements and related elementary counting examples.
+4. Use symmetry only after specifying the underlying experiment.
+
+**Planned activity:** Solve a tiny derangement problem by explicit enumeration and inclusion-exclusion, then explain the equivalence.
+
+### Generating Functions as a Bridge
+
+**Feller chapters:** XI.
+
+1. Coefficient sequences, generating functions and convolution in small examples.
+2. Probability generating functions and independent sums as an application of the algebra.
+3. Keep convergence and moment questions in MATH240; the advanced umbral strand already belongs to MATH380.
+
+**Planned activity:** Multiply two finite generating polynomials and interpret the coefficients both combinatorially and probabilistically.
+
+## Course boundaries and coordination
+
+This is not a complete four-unit Discrete Mathematics course. The probability applications link to MATH140/MATH240, while Feller's random-walk and Markov-chain theory belongs to MATH340.
+
+## Further sources and programme decisions
+
+- Add sources for graph theory, recurrences and the wider discrete-mathematics programme before fixing all four units.
+- Expand optional asymptotic counting only after the necessary analysis has been taught.
+
+## Teaching and authoring requirements
+
+- Introduce outcomes, events and modelling assumptions before formulas. Explain every symbol and distinguish the sample space from the state space of a process.
+- Pair each new concept with a worked example and an activity. Every subsection contains at least one activity, starting with cases the learner can enumerate or calculate by hand.
+- Move from exact small examples to simulation and proof. A finite simulation can illustrate a limit theorem but cannot prove it, and a rare event may be absent from a sample without being impossible.
+- End each section with a summary and exercises. Put activity and exercise solutions in the separate end-of-unit files; use the Exercise Book for further practice.
+- Use original explanations, data and exercises. Historical applications can motivate new models, but their assumptions and terminology must be explained afresh.
+- Keep independence, moment conditions, modes of convergence, recurrence, periodicity and nonexplosion explicit wherever they matter.
+- Write the Computer Book gradually using exact enumeration, distribution calculations and reproducible simulations. Record simulation size, numerical error and uncertainty rather than relying on a plot alone.
+- Treat approximately 60 pages per unit as a planning guide; explanations and practice take priority. The activities listed here are design anchors, not a complete exercise collection.
+- This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

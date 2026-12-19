@@ -146,6 +146,27 @@ This source spans Maths and AI. MATH360 and MATH461 carry its main theory and al
 
 The AI applications go to [AI110](../ia/100/ai110/syllabus), [AI210](../ia/200/ai210/syllabus), [AI310](../ia/300/ai310/syllabus) and [AI420](../ia/400/ai420/syllabus). They use the mathematical material at different depths; the source does not replace the forthcoming autodiff reference. MATH380 retains its earlier umbral-calculus contribution.
 
+### Probability Theory — William Feller, Volume I (third edition, 1968)
+
+The supplied volume contributes to six existing courses. The progression runs from elementary probability in MATH140 through proof-based discrete probability in MATH240 to stochastic processes in MATH340. The [source register](sources/feller-1968-probability-volume-1.md) maps the Introduction and all seventeen chapters, with printed/PDF pages and selected section-level handoffs.
+
+| Course | Contribution | Status |
+| --- | --- | --- |
+| [MATH130 — Discrete Mathematics](100/math130/syllabus) | Counting, occupancy, inclusion-exclusion and a generating-function bridge. | Partial source strand |
+| [MATH140 — Probability and Statistics](100/math140/syllabus) | Introductory probability models, conditioning, discrete laws and approximation; statistics remains to be sourced. | Initial four-unit outline; statistics still needs sources |
+| [MATH240 — Probability Theory](200/math240/syllabus) | Proof-based discrete probability, expectation, generating functions and limit arguments. | Initial four-unit outline |
+| [MATH340 — Stochastic Processes](300/math340/syllabus) | Random walks, Markov chains, branching, renewal, Poisson and birth-death models. | Initial four-unit outline |
+| [MATH350 — Advanced Statistics](300/math350/syllabus) | A limited first-passage view of sequential sampling from XIV.8. | Partial source strand |
+| [MATH450 — Advanced Probability](400/math450/syllabus) | Sharper fluctuation/strong-law results, renewal and countable-state refinements, and explosion questions. | Partial source strand |
+
+| Course | Unit 1 | Unit 2 | Unit 3 | Unit 4 |
+| --- | --- | --- | --- | --- |
+| MATH140 | Events, Counting and Conditional Probability | Discrete Random Variables and Probability Models | Sums, Variability and Approximation | From Probability Models to Statistical Questions |
+| MATH240 | Probability Spaces, Conditioning and Independence | Random Variables, Expectation and Inequalities | Generating Functions, Sums and Compound Laws | Laws of Large Numbers and Normal Approximation |
+| MATH340 | Random Walks, Fluctuations and First Passage | Markov Chains and Finite-State Linear Algebra | Branching, Random Sums and Renewal | Poisson, Birth-Death and Queueing Models |
+
+MATH140 Unit 4 is a partial bridge to statistics, not a completed inference syllabus. MATH240 is currently centred on discrete probability; MATH340 on discrete states and elementary continuous-time jump models. General continuous probability, measure-based theory, Brownian motion and stochastic integration need complementary sources.
+
 ## Course structure
 
 Each course directory contains the following files and directories. The scaffold was created with empty placeholders. Syllabuses and course overviews are populated as sources are integrated; unwritten Typst entry points remain ready for future authoring.

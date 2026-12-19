@@ -1,0 +1,117 @@
+# MATH240 — Probability Theory
+
+**Status:** Initial four-unit discrete-probability strand; continuous and general measure-theoretic coverage remains to be added.
+
+An initial four-unit discrete-probability strand, progressing from conditional structure and expectation to generating functions and limit arguments. General continuous and measure-theoretic probability remain to be integrated from other sources.
+
+## Prerequisites
+
+- MATH140 — Probability and Statistics: the probability core; statistical inference is not a prerequisite.
+- MATH110 and MATH111 for limits, integration, sequences and series.
+- Proof skills at the level of MATH003/MATH101; MATH230 is useful for convergence arguments.
+- MATH330 will be needed for a later general measure-theoretic extension, not for the finite and countable examples here.
+
+## Learning outcomes for this contribution
+
+- Work precisely with finite and countable probability models.
+- Use joint and conditional distributions and distinguish different independence assumptions.
+- Compute expectations and control fluctuations under explicit moment conditions.
+- Use generating functions for nonnegative integer-valued sums and compound models.
+- Distinguish convergence in probability, almost-sure behaviour and normal approximation in the cases treated.
+- State where a discrete result stops short of general probability theory.
+
+## Source basis — FELLER1968V1
+
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume I, third edition, John Wiley & Sons, 1968. The supplied scan contains 525 PDF pages. See the [source register and allocation](../../sources/feller-1968-probability-volume-1.md).
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| I | The Sample Space | 7–25 | 23–41 |
+| V | Conditional Probability. Stochastic Independence | 114–145 | 130–161 |
+| VI | The Binomial and the Poisson Distributions | 146–173 | 162–189 |
+| VII | The Normal Approximation to the Binomial Distribution | 174–195 | 190–211 |
+| VIII | Unlimited Sequences of Bernoulli Trials | 196–211 | 212–227 |
+| IX | Random Variables; Expectation | 212–242 | 228–258 |
+| X | Laws of Large Numbers | 243–263 | 259–279 |
+| XI | Integral Valued Variables. Generating Functions | 264–285 | 280–301 |
+| XII | Compound Distributions. Branching Processes | 286–302 | 302–318 |
+
+The table locates whole chapters, not a requirement to study each chapter in full at this level. PDF page positions are one-based and equal the printed body page plus 16 in this scan. The numbered source chapters retain Feller's Roman numerals; the opening Introduction is separate.
+
+## Initial four-unit progression
+
+### Unit 1 — Probability Spaces, Conditioning and Independence
+
+**Feller chapters:** I, V, VIII.
+
+**Coverage:** Discrete foundations with a careful bridge to infinite trials.
+
+1. Finite and countable sample spaces, events and probability rules.
+2. Conditioning, total probability and Bayes' rule; consistent multi-stage models.
+3. Joint laws, product models, pairwise versus mutual independence.
+4. Infinite Bernoulli trials through finite-dimensional/cylinder descriptions and limiting events; explain that a space of infinite paths is not countable merely because each trial has two outcomes.
+
+**Planned activity:** Construct examples separating pairwise from mutual independence and compare finite-trial events with an event depending on an infinite sequence.
+
+### Unit 2 — Random Variables, Expectation and Inequalities
+
+**Feller chapters:** IX, X.
+
+**Coverage:** Discrete expectation and elementary fluctuation bounds.
+
+1. Discrete random variables, joint laws and conditional expectation by summation.
+2. Existence of expectations, absolute summability and the limits of interchanging sums.
+3. Variance, covariance, correlations and sums; uncorrelated variables need not be independent.
+4. Chebyshev's inequality, indicators and selected examples with heavy tails or infinite mean. The maximal inequality and advanced strong-law proofs continue in MATH450.
+
+**Planned activity:** Compare two models with similar typical outcomes but different expectation behaviour, recording every integrability assumption.
+
+### Unit 3 — Generating Functions, Sums and Compound Laws
+
+**Feller chapters:** VI, XI, XII.
+
+**Coverage:** Integer-valued distribution methods; branching-process dynamics continue in MATH340.
+
+1. Probability generating functions for nonnegative integer-valued variables; coefficient recovery and moment conditions at the boundary.
+2. Convolution and sums of independent variables; distinguish ordinary algebra from justified analytic manipulations.
+3. Bivariate generating functions and a guided continuity-theorem extension.
+4. Random sums, compound Poisson laws and the generating-function setup that prepares branching processes.
+
+**Planned activity:** Obtain the law of a small random sum both by conditioning and through its generating function, then check the agreement.
+
+### Unit 4 — Laws of Large Numbers and Normal Approximation
+
+**Feller chapters:** VI, VII, VIII, X.
+
+**Coverage:** Feller's discrete limit results, with full hypothesis tracking.
+
+1. Bernoulli frequencies and a first weak law; compare theoretical probability with empirical frequency.
+2. The de Moivre-Laplace theorem and normal approximation to binomial sums; this is a special central-limit result.
+3. Borel-Cantelli lemmas and a guided strong-law treatment in the cases established by the source.
+4. Convergence in probability versus almost sure convergence; keep sharper fluctuation results, iterated logarithms and generalisations for MATH450.
+
+**Planned activity:** Study one sequence of increasingly long samples and several independent repetitions, then explain why the two experiments illustrate different probabilistic questions.
+
+## Course boundaries and coordination
+
+This programme does not yet provide general densities, general characteristic-function theory, a general central limit theorem, conditional expectation as a measure-theoretic construction or martingale theory. The normal law appearing in the binomial approximation is not a substitute for those topics.
+
+## Further sources and programme decisions
+
+- Add sources for continuous and multivariate distributions, transformations and the general central limit theorem.
+- Coordinate the later measure-theoretic treatment with MATH330 and the advanced probability programme.
+- Verify every infinite-sum, limiting and differentiation step when expanding the source into lessons.
+
+## Teaching and authoring requirements
+
+- Introduce outcomes, events and modelling assumptions before formulas. Explain every symbol and distinguish the sample space from the state space of a process.
+- Pair each new concept with a worked example and an activity. Every subsection contains at least one activity, starting with cases the learner can enumerate or calculate by hand.
+- Move from exact small examples to simulation and proof. A finite simulation can illustrate a limit theorem but cannot prove it, and a rare event may be absent from a sample without being impossible.
+- End each section with a summary and exercises. Put activity and exercise solutions in the separate end-of-unit files; use the Exercise Book for further practice.
+- Use original explanations, data and exercises. Historical applications can motivate new models, but their assumptions and terminology must be explained afresh.
+- Keep independence, moment conditions, modes of convergence, recurrence, periodicity and nonexplosion explicit wherever they matter.
+- Write the Computer Book gradually using exact enumeration, distribution calculations and reproducible simulations. Record simulation size, numerical error and uncertainty rather than relying on a plot alone.
+- Treat approximately 60 pages per unit as a planning guide; explanations and practice take priority. The activities listed here are design anchors, not a complete exercise collection.
+- This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).
