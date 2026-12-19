@@ -1,0 +1,78 @@
+# MATH260 — Numerical Analysis
+
+**Status:** Partial source contribution; the full four-unit programme remains to be assembled.
+
+A partial source strand on numerical linear systems and Newton iterations. The wider Numerical Analysis course still needs references for approximation, numerical integration, floating-point error and other core methods.
+
+## Prerequisites
+
+- MATH120 — Linear Algebra.
+- MATH110 and MATH211 for derivatives, gradients, Hessians and Taylor models.
+- Basic programming; MATH360 supplies optional optimisation background, not a prerequisite for the first linear-system examples.
+
+## Learning outcomes for this contribution
+
+- Relate a positive-definite linear system to quadratic minimisation.
+- Distinguish residual, solution error and objective error.
+- Explain how conditioning affects iterative behaviour.
+- Compare Newton root finding with Newton minimisation under explicit assumptions.
+
+## Source basis — VISHNOI2020
+
+Nisheeth K. Vishnoi, *Algorithms for Convex Optimization*, supplied pre-publication version with preface dated 28 August 2020, 328 PDF pages. The [shared source register](../../sources/vishnoi-2020-algorithms-for-convex-optimization.md) maps the full book across Maths and AI and records exercise-based topics.
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 2 | Preliminaries | 15–31 | 27–43 |
+| 6 | Gradient Descent | 81–104 | 93–116 |
+| 8 | Accelerated Gradient Descent | 137–154 | 149–166 |
+| 9 | Newton's Method | 155–179 | 167–191 |
+
+These are whole-chapter locator ranges. Selected sections are specified below. PDF positions are one-based; printed pages follow the body of the supplied PDF. Its table of contents is one page behind the body at Chapters 12 and 13.
+
+## Source blocks awaiting unit allocation
+
+The four existing unit slots remain available; these blocks do not yet constitute the whole course.
+
+### Iterative Linear Solvers and Quadratic Models
+
+**VISHNOI2020 chapters:** 2, 6, 8.
+
+1. Norms, symmetric positive-definite matrices and spectral conditioning.
+2. Linear solves through gradient descent and the selected accelerated-gradient application in Section 8.6.
+3. Conjugate-gradient and Krylov-space ideas from Exercise 8.2, with full numerical-analysis support still to be added.
+4. Singular graph Laplacians require compatibility and removal or restriction of the nullspace; do not treat them as invertible positive-definite matrices.
+
+**Planned activity:** Compare residual and solution error for two small systems with different condition numbers.
+
+### Newton Iterations and Local Accuracy
+
+**VISHNOI2020 chapters:** 9.
+
+1. Scalar root finding and the tangent approximation.
+2. Multivariate root finding through Jacobian linear solves.
+3. Newton minimisation through gradient and Hessian; positive-definiteness and local assumptions.
+4. Starting values, convergence regions and stopping criteria; safeguards and finite-precision analysis need supporting numerical references.
+
+**Planned activity:** Compare successful and unsuccessful Newton starts and diagnose whether failure comes from the model, the initial point or the linear solve.
+
+## Course boundaries and coordination
+
+MATH360 develops convex optimisation interpretation; MATH461 owns the advanced convergence and local-norm proofs. This strand does not yet define the complete four-unit Numerical Analysis course.
+
+## Further sources and programme decisions
+
+- Add a dedicated numerical-analysis source for floating-point arithmetic, stability, error propagation and robust implementation.
+- Add approximation, interpolation, quadrature and numerical differential-equation material before allocating all four units.
+
+## Teaching and authoring requirements
+
+- Explain the model, notation and assumptions before formal derivations. Every new concept receives a worked example and an activity; every subsection contains at least one activity.
+- Progress from small calculations and pictures to proof and implementation. The planned activities listed above are anchors for a larger exercise sequence.
+- End sections with summaries and exercises; place activity and exercise solutions in separate end-of-unit files.
+- Distinguish objective error, distance to a solution, feasibility residual, gradient norm, duality gap and statistical prediction error.
+- State convexity, smoothness, strong convexity, oracle access and stochastic assumptions separately. Complete and check the hypotheses of draft exercises before using them as theorems.
+- Write original explanations and examples. Approximately 60 pages per unit is a planning guide; clarity and practice take priority.
+- This update plans course content. It does not provide executable implementations or populate the Typst course bodies.
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

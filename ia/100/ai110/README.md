@@ -24,3 +24,7 @@ Read the [syllabus](syllabus) for prerequisites, learning outcomes, the first se
 The Typst files are empty authoring placeholders. The populated syllabus records what is planned and which source material is still needed.
 
 Return to the [Artificial Intelligence programme](../../README.md).
+
+## Convex optimisation source
+
+Initial four-unit syllabus. Coolen supplies the neuron/perceptron core; Vishnoi adds an elementary optimisation example. Evaluation and generalisation still need additional sources. See the [shared allocation](../../../maths/sources/vishnoi-2020-algorithms-for-convex-optimization.md) and the updated [syllabus](syllabus) for the precise contribution.

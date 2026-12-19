@@ -1,0 +1,110 @@
+# MATH461 — Advanced Optimization
+
+**Status:** Initial four-unit convex-optimisation programme; further sources may broaden it.
+
+An initial four-unit advanced convex-optimisation programme. The emphasis is on algorithm geometry, quantified convergence, interior-point methods and the relationship between representations, oracles and running time.
+
+## Prerequisites
+
+- MATH360 — Mathematical Optimization, or equivalent convexity, duality, first-order methods and introductory Newton theory.
+- MATH260 — Numerical Analysis for linear solves, conditioning and numerical error.
+- MATH120, MATH211 and proof-based analysis.
+- MATH130 for graph examples; the associated MATH380 applications may be studied alongside this course.
+
+## Learning outcomes for this contribution
+
+- Explain the role of geometry and regularisation in mirror descent.
+- Derive and interpret an accelerated method under its stated assumptions.
+- Use local norms and Newton-decrement ideas in path-following analysis.
+- Distinguish logarithmic barriers, self-concordant barriers and their complexity parameters.
+- Analyse oracle-based optimisation while accounting for representation, accuracy and evaluation costs.
+- Connect continuous algorithms to discrete applications without assuming that every convex problem is efficiently solvable.
+
+## Source basis — VISHNOI2020
+
+Nisheeth K. Vishnoi, *Algorithms for Convex Optimization*, supplied pre-publication version with preface dated 28 August 2020, 328 PDF pages. The [shared source register](../../sources/vishnoi-2020-algorithms-for-convex-optimization.md) maps the full book across Maths and AI and records exercise-based topics.
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 4 | Convex Optimization and Efficiency | 47–66 | 59–78 |
+| 7 | Mirror Descent and Multiplicative Weights Update | 105–136 | 117–148 |
+| 8 | Accelerated Gradient Descent | 137–154 | 149–166 |
+| 9 | Newton's Method | 155–179 | 167–191 |
+| 10 | An Interior Point Method for Linear Programming | 180–209 | 192–221 |
+| 11 | Variants of the Interior Point Method and Self-Concordance | 210–243 | 222–255 |
+| 12 | Ellipsoid Method for Linear Programming | 244–273 | 256–285 |
+| 13 | Ellipsoid Method for Convex Optimization | 274–303 | 286–315 |
+
+These are whole-chapter locator ranges. Selected sections are specified below. PDF positions are one-based; printed pages follow the body of the supplied PDF. Its table of contents is one page behind the body at Chapters 12 and 13.
+
+## Initial four-unit progression
+
+### Unit 1 — Mirror Descent, Multiplicative Weights and Acceleration
+
+**VISHNOI2020 chapters:** 7, 8.
+
+1. Regularisation as a local optimisation principle; Bregman divergences and their convexity assumptions.
+2. Exponentiated gradients and multiplicative weights; Euclidean versus entropy geometry.
+3. Mirror-descent convergence and the role of the primal and dual norms.
+4. Accelerated gradient descent via estimate sequences, with a gradual proof structure.
+5. Linear-system application and comparison with heavy-ball or conjugate-gradient ideas in selected exercises; link online regret to MATH560.
+
+**Planned activity:** Compare methods on small quadratic and simplex-constrained examples, keeping geometry, step-size assumptions and error measures visible.
+
+### Unit 2 — Newton Geometry and Path Following
+
+**VISHNOI2020 chapters:** 9, 10.
+
+1. Newton as steepest descent in a local Hessian metric; distinguish this metric from a global Euclidean one.
+2. Local-norm and Euclidean-norm analyses, damping and convergence regions.
+3. Barrier reductions, strict feasibility and the central path.
+4. Path-following invariants, progress and total work for linear programming.
+5. Primal-dual path following as a guided extension from Exercise 10.6.
+
+**Planned activity:** Trace a tiny primal-dual problem, checking feasibility, complementarity and the cost of the Newton solves.
+
+### Unit 3 — Self-Concordance and Semidefinite Optimisation
+
+**VISHNOI2020 chapters:** 11.
+
+1. Interior-point variants and the minimum-cost-flow case study.
+2. Self-concordance and its role in controlling the changing Hessian geometry.
+3. Self-concordant barriers, barrier parameters and convergence bounds.
+4. Semidefinite constraints and a logarithmic-determinant barrier.
+5. Separate the existence of a barrier from its efficient evaluation; use general convex-set extensions only under the supplied assumptions.
+
+**Planned activity:** Inspect a small positive-definite matrix constraint and track how the barrier and local metric change near the boundary.
+
+### Unit 4 — Separation Oracles, Ellipsoids and Discrete Applications
+
+**VISHNOI2020 chapters:** 4, 12, 13.
+
+1. Representation length, arithmetic versus bit models, oracle access and approximation notions.
+2. Cutting planes and the ellipsoid method; volume reduction with all geometric assumptions stated.
+3. Linear programmes with many implicit constraints and optimisation over 0-1 polytopes.
+4. Convex optimisation with first-order and separation oracles; variants of cutting-plane methods.
+5. Applications: submodular minimisation, maximum entropy and matrix scaling (Exercise 13.16). Coordinate full combinatorial examples with MATH380 and finite-state entropy examples with AI420.
+
+**Planned activity:** Implement a small geometric cutting-plane illustration and audit a larger theoretical example by listing every oracle, its cost and the required bounds.
+
+## Course boundaries and coordination
+
+This is an advanced convex strand. It does not establish general nonconvex, geodesically convex or stochastic deep-learning theory. Polynomial iteration counts must be distinguished from total running time, and theoretical methods should not be presented as universal practical winners.
+
+## Further sources and programme decisions
+
+- Add sources for nonconvex optimisation and practical large-scale implementations if these enter the eventual programme.
+- Develop the dense final unit carefully; move application details to the paired courses and prioritise explanation over a fixed page count.
+- Check all theorem hypotheses and draft exercise statements before turning them into Academy results.
+
+## Teaching and authoring requirements
+
+- Explain the model, notation and assumptions before formal derivations. Every new concept receives a worked example and an activity; every subsection contains at least one activity.
+- Progress from small calculations and pictures to proof and implementation. The planned activities listed above are anchors for a larger exercise sequence.
+- End sections with summaries and exercises; place activity and exercise solutions in separate end-of-unit files.
+- Distinguish objective error, distance to a solution, feasibility residual, gradient norm, duality gap and statistical prediction error.
+- State convexity, smoothness, strong convexity, oracle access and stochastic assumptions separately. Complete and check the hypotheses of draft exercises before using them as theorems.
+- Write original explanations and examples. Approximately 60 pages per unit is a planning guide; clarity and practice take priority.
+- This update plans course content. It does not provide executable implementations or populate the Typst course bodies.
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

@@ -6,7 +6,7 @@
 **Number of units:** 4  
 **Language:** English  
 **Last updated:** 2026-12-19  
-**Status:** Initial four-unit programme accepted. Coolen supplies the motivation for gradient-based learning; the automatic-differentiation coverage awaits receipt and analysis of the Alice PDF.
+**Status:** Initial four-unit programme. Coolen supplies gradient-learning motivation and Vishnoi supplies convex-optimisation support; automatic differentiation still awaits analysis of the Alice PDF.
 
 ## Course description
 
@@ -38,13 +38,15 @@ Derivative computation and parameter optimisation are distinct operations. This 
 
 ## Source mapping
 
-Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination of the published volume. Source identifiers are defined in the [AI source register](../../README.md#source-register). A pending source is not treated as already analysed.
+For C01, page ranges refer to the supplied 61-page Coolen PDF. For VISHNOI2020, they refer to the supplied 328-page convex-optimisation PDF. Source identifiers are defined in the [AI source register](../../README.md#source-register); the [Vishnoi allocation](../../../maths/sources/vishnoi-2020-algorithms-for-convex-optimization.md) also records printed page ranges and exact exercise locations. A pending source is not treated as already analysed.
 
 | Source | PDF pages | Contribution or status |
 | --- | --- | --- |
 | C01, §5.2 | 39–43 | Motivation: smooth multilayer models, a loss, gradient-based parameter evolution and discretised learning. This is not a source for a full autodiff algorithm. |
 | A01, announced source | Pending supplied PDF | Simone Scardapane, Alice's Adventures in a Differentiable Wonderland. The author's overview indicates automatic differentiation and model-design material; precise chapter/page assignments remain pending. |
 | Additional references as needed | — | Complete and check engine implementation, derivative verification and numerical details after source analysis. |
+| VISHNOI2020, Chapters 3 and 6; selected Chapters 7–8 | 44–58; 93–166 | Convex optimisation background for learning loops, step sizes and optional geometry/acceleration comparisons; no autodiff implementation is supplied. |
+| VISHNOI2020, Exercise 7.11 | 142–143 | SGD and empirical squared-loss motivation, to be expanded with complete stochastic hypotheses. |
 
 ## Unit overview
 
@@ -140,12 +142,14 @@ Use correct derivatives in a complete parameter-learning loop and inspect failur
 
 ### Source coverage
 
-C01 §5.2, pp. 39–43, supports the motivation. Practical optimisation and debugging require the forthcoming sources.
+C01 §5.2, pp. 39–43, supplies the motivation. VISHNOI2020 Chapters 3 and 6 supply convex gradient-descent background; Exercise 7.11 (PDF pp. 142–143) supports stochastic-gradient learning. Selected material from Chapters 7–8 gives optional comparisons. Autodiff and implementation-specific debugging still require their own sources.
 
 ### Section 1 — Gradient-based parameter updates
 
 - Separate the loss definition, derivative calculation and optimiser.
 - Compare a continuous gradient-flow picture with discrete steps.
+- Use a convex quadratic to relate step size, curvature and behaviour; distinguish smoothness from strong convexity.
+- Compare gradient descent with a small acceleration or entropy-geometry example only as a guided extension; proofs live in MATH360/MATH461.
 
 Authoring file: [unit-03/sections/section01/main.typ](unit-03/sections/section01/main.typ).
 
@@ -153,6 +157,8 @@ Authoring file: [unit-03/sections/section01/main.typ](unit-03/sections/section01
 
 - Introduce sample and minibatch objectives.
 - Observe the effect of the learning rate and noisy gradient estimates.
+- Motivate stochastic gradients using sampled empirical losses; distinguish conditional unbiasedness from control of the conditional second moment.
+- State domain and moment assumptions before quoting a convex expected-error bound; do not transfer that bound unchanged to deep-network training.
 
 Authoring file: [unit-03/sections/section02/main.typ](unit-03/sections/section02/main.typ).
 
@@ -175,12 +181,13 @@ Apply the same derivative machinery to several model families before adopting a 
 
 ### Source coverage
 
-Planned synthesis to be refined with A01; library-workflow references remain to be assigned.
+Planned synthesis to be refined with A01. VISHNOI2020 supports the convex regression optimisation baseline; autodiff and library-workflow references remain to be assigned.
 
 ### Section 1 — Regression as a differentiable program
 
 - Implement an explicit parametric predictor and loss.
 - Compare hand-derived derivatives with autodiff.
+- Use a small linear or regularised least-squares example as a controlled optimisation baseline. The example is an Academy application of the source ideas.
 
 Authoring file: [unit-04/sections/section01/main.typ](unit-04/sections/section01/main.typ).
 

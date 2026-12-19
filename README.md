@@ -26,6 +26,8 @@ Courses live under `maths/`, `sciences/`, `computer-science/` or `ia/`, then und
 
 A course contains numbered units. Each authored unit is a self-contained PDF with concept sections, worked examples, in-text activities, end-of-section exercises, and summaries. Mathematics syllabuses are assembled progressively from source books, while unwritten Typst files remain available for authoring; see the [programme development](maths/README.md#source-based-programme-development) and [course structure](maths/README.md#course-structure).
 
+The [convex optimisation source allocation](maths/sources/vishnoi-2020-algorithms-for-convex-optimization.md) connects the mathematics programme with selected neural-learning, differentiable-programming and maximum-entropy topics in AI.
+
 ## Build the first unit
 
 MATH210 — Differential Equations:

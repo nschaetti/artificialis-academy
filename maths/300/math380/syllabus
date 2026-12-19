@@ -2,13 +2,15 @@
 
 **Status:** Partial syllabus contribution; the complete four-unit programme is still to be assembled.
 
-An algebraic strand on formal power series, polynomial sequences and umbral calculus. The chapter's operator viewpoint connects generating functions with advanced linear algebra.
+Two current strands: Roman provides formal power series, polynomial sequences and umbral calculus; Vishnoi supplies continuous methods for discrete optimisation. Their place in the complete four-unit programme remains to be settled.
 
 ## Prerequisites
 
 - MATH130 — Discrete Mathematics, especially basic counting and generating functions.
 - MATH120 — Linear Algebra and the relevant polynomial-algebra material from MATH220.
 - Algebraic dual maps from MATH320 for the advanced operator block.
+
+For the discrete-optimisation strand, use MATH360 for convexity and duality. Advanced algorithm analyses from MATH461 can be studied alongside the corresponding applications. The algebraic prerequisites above primarily support the Roman strand.
 
 ## Learning outcomes for the Roman contribution
 
@@ -62,6 +64,50 @@ These are algebraic formal-series constructions. Their continuity is not an asse
 - Add a combinatorics source for applications and a wider collection of generating-function examples; Roman chiefly develops the algebra.
 - Integrate other advanced discrete topics before fixing the four-unit programme.
 - Use original examples and exercises, including explicit warnings about information lost under truncation.
+
+## Source basis — VISHNOI2020
+
+Nisheeth K. Vishnoi, *Algorithms for Convex Optimization*, supplied pre-publication version with preface dated 28 August 2020, 328 PDF pages. The [shared source register](../../sources/vishnoi-2020-algorithms-for-convex-optimization.md) maps the full book across Maths and AI and records exercise-based topics.
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 1 | Bridging continuous and discrete optimization | 1–14 | 13–26 |
+| 6 | Gradient Descent | 81–104 | 93–116 |
+| 7 | Mirror Descent and Multiplicative Weights Update | 105–136 | 117–148 |
+| 11 | Variants of the Interior Point Method and Self-Concordance | 210–243 | 222–255 |
+| 12 | Ellipsoid Method for Linear Programming | 244–273 | 256–285 |
+| 13 | Ellipsoid Method for Convex Optimization | 274–303 | 286–315 |
+
+These are whole-chapter locator ranges. Selected sections are specified below. PDF positions are one-based; printed pages follow the body of the supplied PDF. Its table of contents is one page behind the body at Chapters 12 and 13.
+
+### Graph Optimisation Through Continuous Methods
+
+- Revisit graph incidence matrices, flows, cuts and matchings as needed; basic graph language is a prerequisite from MATH130.
+- Use Chapters 1 and 6.4 for maximum-flow formulations and their gradient-based viewpoint.
+- Use Section 7.6 for the bipartite-matching application of multiplicative weights.
+- Use Sections 11.1–11.3 for the minimum-cost-flow interior-point case study. Coordinate the algorithm analysis with MATH461.
+
+**Planned activity:** Formulate a tiny flow or matching problem in discrete and continuous language, then compare feasible outputs and certificates.
+
+### Polytopes, Separation and Discrete Optimisation
+
+- Use Chapter 12 to represent families of discrete objects by 0-1 polytopes.
+- Distinguish an explicit constraint list from an efficiently implemented separation oracle.
+- Study the role of integrality and the hypotheses needed to recover discrete solutions.
+- Keep geometric complexity proofs in MATH461 and develop the combinatorial examples here.
+
+**Planned activity:** List the vertices of a small combinatorial polytope and test a proposed separating inequality.
+
+### Submodularity, Entropy and Counting Connections
+
+- Use Section 13.2 for submodular set functions and the Lovasz extension.
+- Use Section 13.3 for maximum-entropy distributions over a discrete family, including the spanning-tree case under its explicit oracle and interiority assumptions.
+- Relate a normalising sum to a counting or weighted-counting task; do not assume that an efficient evaluation oracle is automatically available.
+- Treat matrix scaling from Exercise 13.16 as an optional additional example, coordinated with MATH461.
+
+**Planned activity:** Enumerate a tiny graph's spanning trees and compare direct finite sums with the proposed compact description; use the example to explain the oracle requirements.
+
+**Coordination:** MATH360 supplies convexity and duality. MATH461 supplies the advanced algorithms. AI420 uses finite-state entropy for a different teaching goal. These are additional source blocks, not four newly assigned units and not replacements for the umbral strand.
 
 ## Teaching and authoring requirements
 

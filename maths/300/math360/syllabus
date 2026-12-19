@@ -1,0 +1,111 @@
+# MATH360 — Mathematical Optimization
+
+**Status:** Initial four-unit convex-optimisation programme; further sources may broaden it.
+
+An initial four-unit programme in mathematical optimisation centred on convex models, optimality, first-order algorithms and a first treatment of Newton and barrier methods. The course builds the foundations used by both advanced optimisation and gradient-based learning.
+
+## Prerequisites
+
+- MATH120 — Linear Algebra: inner products, eigenvalues and positive-definite matrices.
+- MATH211 — Multivariable Calculus: gradients, Hessians and Taylor approximation.
+- MATH230 — Real Analysis, or equivalent proof, limit and continuity skills.
+- Basic probability from MATH140 for the stochastic-gradient extension; graph terminology from MATH130 for optional discrete examples.
+
+## Learning outcomes for this contribution
+
+- Formulate an optimisation problem and distinguish feasibility, attainment and optimality.
+- Recognise convexity, smoothness and strong convexity and state their different consequences.
+- Use duality and KKT conditions with explicit constraint qualifications.
+- Select and analyse introductory gradient and Newton methods.
+- Interpret objective gaps, feasibility residuals and dual certificates.
+- Explain what a theoretical convergence guarantee assumes about the objective and the oracle.
+
+## Source basis — VISHNOI2020
+
+Nisheeth K. Vishnoi, *Algorithms for Convex Optimization*, supplied pre-publication version with preface dated 28 August 2020, 328 PDF pages. The [shared source register](../../sources/vishnoi-2020-algorithms-for-convex-optimization.md) maps the full book across Maths and AI and records exercise-based topics.
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 1 | Bridging continuous and discrete optimization | 1–14 | 13–26 |
+| 2 | Preliminaries | 15–31 | 27–43 |
+| 3 | Convexity | 32–46 | 44–58 |
+| 4 | Convex Optimization and Efficiency | 47–66 | 59–78 |
+| 5 | Duality and Optimality | 67–80 | 79–92 |
+| 6 | Gradient Descent | 81–104 | 93–116 |
+| 7 | Mirror Descent and Multiplicative Weights Update | 105–136 | 117–148 |
+| 9 | Newton's Method | 155–179 | 167–191 |
+| 10 | An Interior Point Method for Linear Programming | 180–209 | 192–221 |
+
+These are whole-chapter locator ranges. Selected sections are specified below. PDF positions are one-based; printed pages follow the body of the supplied PDF. Its table of contents is one page behind the body at Chapters 12 and 13.
+
+## Initial four-unit progression
+
+### Unit 1 — Convex Models, Geometry and Solution Concepts
+
+**VISHNOI2020 chapters:** 1, 2, 3, 4.
+
+1. Readiness bridge: gradients, Hessians, norms, eigenvalues and quadratic models.
+2. Convex sets, convex functions, epigraphs, separating hyperplanes and subgradients.
+3. Smoothness and strong convexity; local versus global minima, existence and uniqueness as separate questions.
+4. Linear and quadratic programmes; a small network-flow example linking discrete and continuous models.
+5. Feasibility, approximate solutions and elementary oracle models; defer detailed bit-complexity theory to MATH461.
+
+**Planned activity:** Formulate a small constrained problem, draw its feasible set, test convexity and state exactly what a reported solution must satisfy.
+
+### Unit 2 — Duality, Conjugates and Optimality
+
+**VISHNOI2020 chapters:** 5.
+
+1. Lagrangians, weak duality and lower or upper bounds with a consistent minimisation convention.
+2. Convex conjugates and examples worked from the definition.
+3. KKT conditions: feasibility, stationarity and complementary slackness.
+4. Slater's condition and the role of constraint qualifications in strong duality.
+5. Use primal-dual gaps and residuals as certificates; distinguish a necessary condition from a sufficient one.
+
+**Planned activity:** Solve a small constrained quadratic problem and compare its direct solution, KKT equations and dual certificate.
+
+### Unit 3 — First-Order Methods and Learning Objectives
+
+**VISHNOI2020 chapters:** 6, 7.
+
+1. Gradient descent from a local model; step sizes and the Lipschitz-gradient hypothesis.
+2. A guided smooth-convex convergence argument, and the different strong-convexity regime.
+3. Nonsmooth objectives and subgradients; projected and regularised viewpoints where their assumptions apply.
+4. An introduction to mirror descent through Euclidean and entropy regularisers; the full analysis continues in MATH461.
+5. Guided extensions: coordinate descent (Exercise 6.7), Frank-Wolfe (6.8) and stochastic gradients (7.11), with complete probabilistic hypotheses.
+
+**Planned activity:** Compare small deterministic and stochastic optimisation experiments, recording objective gaps, feasibility and the assumptions needed to interpret the curves.
+
+### Unit 4 — Newton Steps, Constraints and Barrier Methods
+
+**VISHNOI2020 chapters:** 9, 10.
+
+1. From a local quadratic model to a Newton linear solve; connect with MATH260.
+2. Positive-definite Hessians, local convergence and damping or safeguards when required.
+3. Turn inequality constraints into a barrier objective and explain strict feasibility.
+4. Logarithmic barriers, the central path and a small path-following example.
+5. Introduce stopping based on residuals and duality gaps; detailed complexity, self-concordance and SDP continue in MATH461.
+
+**Planned activity:** Follow a barrier parameter on a two-variable linear programme and inspect the interior iterates, residuals and approach to the boundary.
+
+## Course boundaries and coordination
+
+MATH260 teaches numerical linear solves and root-finding behaviour. MATH461 develops acceleration, full mirror-descent analysis, self-concordance and oracle-based algorithms. MATH380 owns the discrete application strands. AI210 reuses the optimisation ideas in learning loops; convex guarantees do not automatically apply to a multilayer network.
+
+## Further sources and programme decisions
+
+- Add sources for a broader nonlinear-optimisation programme and practical algorithm choices.
+- Add application references for statistical objectives and software workflows; the supplied book mainly uses discrete applications.
+- Expand exercises into independently written, guided lessons rather than relying on missing proof steps.
+
+## Teaching and authoring requirements
+
+- Explain the model, notation and assumptions before formal derivations. Every new concept receives a worked example and an activity; every subsection contains at least one activity.
+- Progress from small calculations and pictures to proof and implementation. The planned activities listed above are anchors for a larger exercise sequence.
+- End sections with summaries and exercises; place activity and exercise solutions in separate end-of-unit files.
+- Distinguish objective error, distance to a solution, feasibility residual, gradient norm, duality gap and statistical prediction error.
+- State convexity, smoothness, strong convexity, oracle access and stochastic assumptions separately. Complete and check the hypotheses of draft exercises before using them as theorems.
+- Write original explanations and examples. Approximately 60 pages per unit is a planning guide; clarity and practice take priority.
+- This update plans course content. It does not provide executable implementations or populate the Typst course bodies.
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

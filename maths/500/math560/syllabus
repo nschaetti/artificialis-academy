@@ -1,0 +1,77 @@
+# MATH560 — Mathematical Learning Theory
+
+**Status:** Partial source contribution; the full four-unit programme remains to be assembled.
+
+A partial optimisation-based learning-theory strand from the book's exercises: stochastic gradients, multiplicative classification updates and online convex optimisation.
+
+## Prerequisites
+
+- MATH360 — Mathematical Optimization.
+- Mirror descent and multiplicative weights from MATH461, or an equivalent focused bridge.
+- MATH240 — Probability Theory for conditional expectations and stochastic assumptions.
+- AI110 and AI210 are useful for interpreting learning examples but are not substitutes for the mathematical prerequisites.
+
+## Learning outcomes for this contribution
+
+- Separate an optimisation guarantee, an online-regret statement and a statistical generalisation claim.
+- State the conditional unbiasedness and moment assumptions needed for stochastic-gradient analysis.
+- Compare additive and multiplicative update viewpoints under their respective data assumptions.
+- Formulate regret against a specified comparator and time horizon.
+
+## Source basis — VISHNOI2020
+
+Nisheeth K. Vishnoi, *Algorithms for Convex Optimization*, supplied pre-publication version with preface dated 28 August 2020, 328 PDF pages. The [shared source register](../../sources/vishnoi-2020-algorithms-for-convex-optimization.md) maps the full book across Maths and AI and records exercise-based topics.
+
+| Chapter | Topic | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| 7 | Mirror Descent and Multiplicative Weights Update | 105–136 | 117–148 |
+
+These are whole-chapter locator ranges. Selected sections are specified below. PDF positions are one-based; printed pages follow the body of the supplied PDF. Its table of contents is one page behind the body at Chapters 12 and 13.
+
+## Source blocks awaiting unit allocation
+
+The four existing unit slots remain available; these blocks do not yet constitute the whole course.
+
+### Stochastic Optimisation and Classification Updates
+
+**VISHNOI2020 chapters:** 7.
+
+1. Exercise 7.11 as a starting point for expected optimisation-error analysis; provide complete conditional moment bounds.
+2. Empirical squared-loss examples and what stochastic sampling changes computationally.
+3. Winnow in Exercise 7.14: simplex geometry, nonnegative separators and margin assumptions.
+4. Compare these claims with the perceptron viewpoint from AI110 without identifying their hypotheses.
+
+**Planned activity:** Analyse a tiny separable example under additive and multiplicative updates, then state which conclusions concern optimisation and which do not establish generalisation.
+
+### Online Convex Optimisation and Regret
+
+**VISHNOI2020 chapters:** 7.
+
+1. Changing loss functions, the comparator and cumulative regret.
+2. Follow-the-regularised-leader in Exercise 7.16.
+3. Bounded gradients, feasible-domain geometry and the role of regularisation.
+4. Distinguish a vanishing average regret statement from convergence to a fixed minimiser or a population-risk bound.
+
+**Planned activity:** Construct a short sequence of convex losses and compare online decisions with the best fixed decision in hindsight.
+
+## Course boundaries and coordination
+
+These exercise-based blocks are a foundation for a broader learning-theory syllabus. They do not supply PAC/VC theory, uniform convergence, information-theoretic learning bounds or modern neural-network generalisation results.
+
+## Further sources and programme decisions
+
+- Add a complete online-learning reference and verify the probabilistic hypotheses before deriving stochastic bounds.
+- Add sources for statistical learning theory and determine the four-unit balance.
+- Keep the exercise provenance explicit while developing original examples, proofs and activities.
+
+## Teaching and authoring requirements
+
+- Explain the model, notation and assumptions before formal derivations. Every new concept receives a worked example and an activity; every subsection contains at least one activity.
+- Progress from small calculations and pictures to proof and implementation. The planned activities listed above are anchors for a larger exercise sequence.
+- End sections with summaries and exercises; place activity and exercise solutions in separate end-of-unit files.
+- Distinguish objective error, distance to a solution, feasibility residual, gradient norm, duality gap and statistical prediction error.
+- State convexity, smoothness, strong convexity, oracle access and stochastic assumptions separately. Complete and check the hypotheses of draft exercises before using them as theorems.
+- Write original explanations and examples. Approximately 60 pages per unit is a planning guide; clarity and practice take priority.
+- This update plans course content. It does not provide executable implementations or populate the Typst course bodies.
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

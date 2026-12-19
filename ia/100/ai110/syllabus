@@ -6,7 +6,7 @@
 **Number of units:** 4  
 **Language:** English  
 **Last updated:** 2026-12-19  
-**Status:** Initial four-unit syllabus. The neuron and perceptron core is mapped to Coolen; evaluation and generalisation need additional sources.
+**Status:** Initial four-unit syllabus. Coolen supplies the neuron/perceptron core; Vishnoi adds an elementary optimisation example. Evaluation and generalisation still need additional sources.
 
 ## Course description
 
@@ -39,7 +39,7 @@ AI110 introduces gradient-based learning conceptually. The chain-rule machinery,
 
 ## Source mapping
 
-Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination of the published volume. Source identifiers are defined in the [AI source register](../../README.md#source-register). A pending source is not treated as already analysed.
+For C01, page ranges refer to the supplied 61-page Coolen PDF. For VISHNOI2020, they refer to the supplied 328-page convex-optimisation PDF. Source identifiers are defined in the [AI source register](../../README.md#source-register); the [Vishnoi allocation](../../../maths/sources/vishnoi-2020-algorithms-for-convex-optimization.md) also records printed page ranges and exact exercise locations. A pending source is not treated as already analysed.
 
 | Source | PDF pages | Contribution or status |
 | --- | --- | --- |
@@ -47,6 +47,7 @@ Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination o
 | C01, §5.1 | 35–38 | Perceptron learning, convergence under separability assumptions, geometric interpretation and XOR. |
 | C01, §5.2 | 39–43 | Multilayer models, smooth responses and gradient-based learning as a motivation. |
 | Additional sources required | — | A fuller treatment of empirical evaluation, regularisation and generalisation. |
+| VISHNOI2020, selected Chapters 3 and 6 | 44–58; 93–116 | Unit 4: a simple convex loss, gradient steps and the limits of transferring convex guarantees to neural-network training. |
 
 ## Unit overview
 
@@ -170,12 +171,14 @@ Introduce learning objectives and evaluate whether a fitted network succeeds bey
 
 ### Source coverage
 
-Partial: C01 §5.2, pp. 39–43, motivates the loss and gradient. Evaluation and generalisation coverage awaits additional sources.
+C01 §5.2, pp. 39–43, motivates loss and gradient. VISHNOI2020 Chapters 3 and 6 provide a simple convex optimisation comparison. Evaluation and generalisation still need additional sources.
 
 ### Section 1 — Parameters, predictions and losses
 
 - Define an objective and inspect how changing one parameter affects it.
 - Introduce the gradient direction without assuming an autodiff implementation.
+- Introduce a one-parameter quadratic loss and compare several step sizes before using a multilayer model.
+- Explain that reducing a training loss, finding a global minimiser and generalising are different claims; convexity of a loss in predictions does not establish convexity in network parameters.
 
 Authoring file: [unit-04/sections/section01/main.typ](unit-04/sections/section01/main.typ).
 

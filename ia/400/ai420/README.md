@@ -24,3 +24,7 @@ Read the [syllabus](syllabus) for prerequisites, learning outcomes, the first se
 The Typst files are empty authoring placeholders. The populated syllabus records what is planned and which source material is still needed.
 
 Return to the [Artificial Intelligence programme](../../README.md).
+
+## Convex optimisation source
+
+Initial graduate-level syllabus. Coolen supplies the main themes and Vishnoi adds finite-domain maximum entropy. Detailed replica and statistical-physics references remain necessary. See the [shared allocation](../../../maths/sources/vishnoi-2020-algorithms-for-convex-optimization.md) and the updated [syllabus](syllabus) for the precise contribution.

@@ -6,7 +6,7 @@
 **Number of units:** 4  
 **Language:** English  
 **Last updated:** 2026-12-19  
-**Status:** Initial four-unit programme accepted. Its main technical source coverage is still pending; the current Coolen PDF supplies context rather than the advanced algorithms.
+**Status:** Initial four-unit programme. Vishnoi now supplies solver and optimality background; implicit differentiation, unrolling analysis and differentiable simulation still require technical sources.
 
 ## Course description
 
@@ -35,17 +35,18 @@ Extend differentiable programming to computations whose outputs are produced by 
 
 ## Scope and connections
 
-The focus is on differentiation through computation and systems. This initial syllabus does not assign a full architecture survey to the course. Advanced source material is required before deriving algorithms or making convergence claims in the course text.
+The focus is on differentiation through computation and systems. Vishnoi supplies optimisation algorithms and optimality conditions, while dedicated differentiation and sensitivity sources remain necessary. This initial syllabus does not assign a full architecture survey to the course.
 
 ## Source mapping
 
-Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination of the published volume. Source identifiers are defined in the [AI source register](../../README.md#source-register). A pending source is not treated as already analysed.
+For C01, page ranges refer to the supplied 61-page Coolen PDF. For VISHNOI2020, they refer to the supplied 328-page convex-optimisation PDF. Source identifiers are defined in the [AI source register](../../README.md#source-register); the [Vishnoi allocation](../../../maths/sources/vishnoi-2020-algorithms-for-convex-optimization.md) also records printed page ranges and exact exercise locations. A pending source is not treated as already analysed.
 
 | Source | PDF pages | Contribution or status |
 | --- | --- | --- |
 | C01, selected §3.3 and §5.4 | 20–25 and 47–51 | Context for states, dynamics and learning. These sections do not establish modern differentiation-through-simulation methods. |
 | A01 and its advanced companion material | Pending | Possible coverage of advanced autodiff and implicit differentiation must be checked against the exact supplied version. |
 | Additional sources required | — | Iterative differentiation, numerical simulation, sensitivity methods and end-to-end systems. |
+| VISHNOI2020, Chapters 5, 6, 9 and 10 | 79–116; 167–221 | Optimality conditions, gradient/Newton solver examples and barrier/path-following background. The differentiation of these solvers or solution maps still requires another source. |
 
 ## Unit overview
 
@@ -64,12 +65,13 @@ Treat a sequence of state updates as a differentiable program and study the cons
 
 ### Source coverage
 
-Planned material; technical references still to be assigned.
+VISHNOI2020 Chapters 6 and 9 supply gradient and Newton solver examples. Derivatives of unrolled computations, checkpointing and truncation analysis still need separate technical references.
 
 ### Section 1 — Unrolled updates and recurrence
 
 - Track state and parameter dependencies across a fixed number of iterations.
 - Connect this construction to backpropagation through time.
+- Use fixed-step gradient descent or Newton iterations as controlled solver examples; source convergence statements are not automatically statements about the computed derivative.
 
 Authoring file: [unit-01/sections/section01/main.typ](unit-01/sections/section01/main.typ).
 
@@ -99,7 +101,7 @@ Obtain sensitivities from equations defining a solution rather than only from an
 
 ### Source coverage
 
-Planned material; A01 companion material and further references must be checked.
+VISHNOI2020 Chapter 5 supplies duality and optimality conditions; Chapters 9–10 supply solver and barrier background. The implicit-function theorem, sensitivity analysis and differentiable optimisation layers still require dedicated references.
 
 ### Section 1 — Differentiating a fixed-point equation
 
@@ -119,6 +121,9 @@ Authoring file: [unit-02/sections/section02/main.typ](unit-02/sections/section02
 
 - Use optimality conditions to describe a solution map.
 - State assumptions explicitly and inspect residuals.
+- Use a small convex quadratic programme to identify the solution relation before differentiating it.
+- Check uniqueness, constraint qualifications, nonsingularity of the relevant linearisation and possible active-set changes; strong duality alone does not imply a differentiable solution map.
+- Separate an approximate numerical solver output from an exact optimum and record the residuals that matter for a later sensitivity calculation.
 
 Authoring file: [unit-02/sections/section03/main.typ](unit-02/sections/section03/main.typ).
 

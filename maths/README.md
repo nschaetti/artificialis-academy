@@ -127,6 +127,25 @@ The initial four-unit outlines are:
 
 These are initial source-based plans. Full course writing and missing subject-specific references remain separate work. The existing MATH310 progression and all authored material are retained.
 
+### Algorithms for Convex Optimization — Nisheeth K. Vishnoi (2020 draft)
+
+This source spans Maths and AI. MATH360 and MATH461 carry its main theory and algorithms; selected numerical, discrete and learning-theory strands feed the existing courses below. See the [shared chapter and exercise register](sources/vishnoi-2020-algorithms-for-convex-optimization.md) for exact PDF and printed page locations, including corrections to the draft's table-of-contents pagination.
+
+| Mathematics course | Contribution | Status |
+| --- | --- | --- |
+| [MATH260](200/math260/syllabus) | Numerical strand: conditioning, iterative linear solves and Newton root finding. | Partial source strand |
+| [MATH360](300/math360/syllabus) | Main foundations: convex models, duality, first-order methods and introductory Newton/barrier methods. | Initial four-unit plan |
+| [MATH380](300/math380/syllabus) | Discrete applications: flows, matchings, polytopes, submodularity, maximum entropy and matrix scaling. | Partial source strand |
+| [MATH461](400/math461/syllabus) | Advanced algorithms: mirror descent, acceleration, self-concordance, SDP and ellipsoid methods. | Initial four-unit plan |
+| [MATH560](500/math560/syllabus) | Learning-theory strand: stochastic assumptions, Winnow and online regret. | Partial source strand |
+
+| Course | Unit 1 | Unit 2 | Unit 3 | Unit 4 |
+| --- | --- | --- | --- | --- |
+| MATH360 | Convex Models, Geometry and Solution Concepts | Duality, Conjugates and Optimality | First-Order Methods and Learning Objectives | Newton Steps, Constraints and Barrier Methods |
+| MATH461 | Mirror Descent, Multiplicative Weights and Acceleration | Newton Geometry and Path Following | Self-Concordance and Semidefinite Optimisation | Separation Oracles, Ellipsoids and Discrete Applications |
+
+The AI applications go to [AI110](../ia/100/ai110/syllabus), [AI210](../ia/200/ai210/syllabus), [AI310](../ia/300/ai310/syllabus) and [AI420](../ia/400/ai420/syllabus). They use the mathematical material at different depths; the source does not replace the forthcoming autodiff reference. MATH380 retains its earlier umbral-calculus contribution.
+
 ## Course structure
 
 Each course directory contains the following files and directories. The scaffold was created with empty placeholders. Syllabuses and course overviews are populated as sources are integrated; unwritten Typst entry points remain ready for future authoring.

@@ -6,7 +6,7 @@
 **Number of units:** 4  
 **Language:** English  
 **Last updated:** 2026-12-19  
-**Status:** Initial graduate-level syllabus. Coolen maps the principal themes; detailed proofs, contemporary qualifications and a fuller replica-method treatment require additional sources.
+**Status:** Initial graduate-level syllabus. Coolen supplies the main themes and Vishnoi adds finite-domain maximum entropy. Detailed replica and statistical-physics references remain necessary.
 
 ## Course description
 
@@ -39,7 +39,7 @@ This course owns the advanced analytical developments deferred from AI110, AI220
 
 ## Source mapping
 
-Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination of the published volume. Source identifiers are defined in the [AI source register](../../README.md#source-register). A pending source is not treated as already analysed.
+For C01, page ranges refer to the supplied 61-page Coolen PDF. For VISHNOI2020, they refer to the supplied 328-page convex-optimisation PDF. Source identifiers are defined in the [AI source register](../../README.md#source-register); the [Vishnoi allocation](../../../maths/sources/vishnoi-2020-algorithms-for-convex-optimization.md) also records printed page ranges and exact exercise locations. A pending source is not treated as already analysed.
 
 | Source | PDF pages | Contribution or status |
 | --- | --- | --- |
@@ -48,6 +48,7 @@ Page ranges below refer to the supplied 61-page Coolen PDF, not the pagination o
 | C01, §5.3 | 43–46 | Feasibility, partition-function reasoning and model-dependent capacity calculations. |
 | C01, §6 | 52–58 | Frustration, disorder, plasticity and an introductory discussion of replicas. |
 | C01, §4.2 | 29–34 | Optional analytical map-formation case study involving a continuum description and a physical analogy. |
+| VISHNOI2020, Section 13.3 and Exercise 13.12; Chapter 5 as background | 295–301; 312; 79–92 | Finite-domain maximum entropy, its convex dual and exponential-family representation under the stated assumptions. |
 
 ## Unit overview
 
@@ -66,7 +67,7 @@ Identify the variables and observables needed to formulate a statistical-mechani
 
 ### Source coverage
 
-C01 §2.3, pp. 12–13; §3.3, pp. 20–25; introductory use of §5.3, pp. 43–46.
+C01 §2.3, pp. 12–13; §3.3, pp. 20–25; introductory use of §5.3, pp. 43–46. VISHNOI2020 §13.3 (PDF pp. 295–301) and Exercise 13.12 (PDF p. 312) add finite-domain maximum entropy and duality.
 
 ### Section 1 — States, parameters and stochastic rules
 
@@ -86,6 +87,10 @@ Authoring file: [unit-01/sections/section02/main.typ](unit-01/sections/section02
 
 - Introduce the role of a distribution over states or parameters and a partition function.
 - Keep equilibrium assumptions separate from general stochastic dynamics.
+- Add a maximum-entropy model with explicit moment constraints and a finite state space.
+- Relate the convex dual, log-partition function and exponential-family representation under the stated feasibility and interiority assumptions.
+- Work in the appropriate affine hull when moment constraints are redundant; separate finite-sum calculations from large-system limits.
+- Compare exact enumeration with a constrained maximum-entropy fit on a tiny model; this does not justify replica calculations or arbitrary equilibrium assumptions.
 
 Authoring file: [unit-01/sections/section03/main.typ](unit-01/sections/section03/main.typ).
 

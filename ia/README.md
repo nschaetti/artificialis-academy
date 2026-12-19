@@ -52,7 +52,7 @@ The four unit directories are reserved. Their titles and sequence will be establ
 
 Develop neural networks from explicit small models to trainable multilayer functions. Learners connect arithmetic, geometry, simple proofs and experiments. The course distinguishes what an architecture can represent, what a learning rule can find, and how a fitted model performs on new examples.
 
-**Current source coverage:** Core mapped to Coolen; evaluation and generalisation need further sources.
+**Current source coverage:** Core mapped to Coolen, with a simple convex-optimisation comparison from Vishnoi; evaluation and generalisation need further sources.
 
 | Unit | Title |
 | --- | --- |
@@ -67,7 +67,7 @@ Develop neural networks from explicit small models to trainable multilayer funct
 
 Learn to express a model as a composition of differentiable computations, compute its derivatives and use them to adjust parameters. The course moves from hand calculations to a small autodiff engine and then to established libraries. Neural networks are one application alongside simpler parametric models.
 
-**Current source coverage:** Gradient-learning motivation from Coolen; autodiff source mapping pending.
+**Current source coverage:** Gradient-learning motivation from Coolen and convex-optimisation/SGD support from Vishnoi; autodiff source mapping pending.
 
 | Unit | Title |
 | --- | --- |
@@ -112,7 +112,7 @@ Explore how models organise unlabelled observations into prototypes and neighbou
 
 Extend differentiable programming to computations whose outputs are produced by iteration, equilibrium equations or numerical simulation. Learners compare alternative differentiation strategies and assemble small end-to-end systems with explicit assumptions and numerical checks.
 
-**Current source coverage:** Programme outlined; advanced technical sources still to assign.
+**Current source coverage:** Solver and optimality background from Vishnoi; differentiation-through-solutions and simulation references still to assign.
 
 | Unit | Title |
 | --- | --- |
@@ -127,7 +127,7 @@ Extend differentiable programming to computations whose outputs are produced by 
 
 Study neural models through macroscopic observables, probabilistic dynamics and statistical-mechanical descriptions. The course develops the passage from microscopic rules to selected large-system predictions, then examines capacity, disorder and replica methods with explicit model assumptions.
 
-**Current source coverage:** Main themes mapped to Coolen; detailed and current references still needed.
+**Current source coverage:** Main themes mapped to Coolen, with finite-domain maximum entropy from Vishnoi; detailed replica references still needed.
 
 | Unit | Title |
 | --- | --- |
@@ -168,6 +168,21 @@ The working source is the user-supplied `10.1.1.161.3556.pdf`, 61 PDF pages. All
 | §4.2 | 29–34 | AI420, optional study | Analytical map formation and the continuum/physical analogy. |
 
 The same source passage can support different learning outcomes at different levels. For example, AI220 introduces retrieval and overlap measurements through simulations; AI420 develops the corresponding analytical description.
+
+### VISHNOI2020 — Vishnoi
+
+Nisheeth K. Vishnoi, *Algorithms for Convex Optimization*, supplied pre-publication draft, preface dated 28 August 2020. The working file is `ACO-v1.pdf`, 328 PDF pages. The [shared source register](../maths/sources/vishnoi-2020-algorithms-for-convex-optimization.md) records all chapters, printed/PDF page locations and exercise-based material.
+
+The main mathematical programmes are [MATH360 — Mathematical Optimization](../maths/300/math360/syllabus) and [MATH461 — Advanced Optimization](../maths/400/math461/syllabus). [MATH560](../maths/500/math560/syllabus) receives the stochastic/online-learning theory strand; numerical and discrete applications also feed MATH260 and MATH380.
+
+| AI course | Placement | Contribution |
+| --- | --- | --- |
+| [AI110](100/ai110/syllabus) | Unit 4 | A simple loss and gradient-step comparison; distinguish fitting from global optimality and generalisation. |
+| [AI210](200/ai210/syllabus) | Unit 3; Unit 4 regression examples | Step sizes, curvature, stochastic gradients and optional comparisons with acceleration or mirror geometry. |
+| [AI310](300/ai310/syllabus) | Units 1–2 | Gradient/Newton solver examples and optimality conditions before differentiating a solution map. |
+| [AI420](400/ai420/syllabus) | Unit 1 | Finite-domain maximum entropy, convex duality and the partition function. |
+
+SGD is developed in Exercise 7.11 (PDF pp. 142–143); it needs a complete set of stochastic hypotheses in the Academy treatment. This source supplies optimisation material, while autodiff, implicit differentiation and differentiable simulation retain their separate source needs. Existing unit titles remain unchanged.
 
 ### A01 — Alice, forthcoming
 
