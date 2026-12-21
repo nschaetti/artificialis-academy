@@ -1,0 +1,94 @@
+# MATH250 — Mathematical Statistics
+
+**Status:** Partial probability and sampling-distribution strands; the full four-unit inference programme remains open.
+
+Volume II supplies distributions of statistics, order statistics and Gaussian sampling calculations. These are foundations for inference; estimation, testing and statistical decision principles still need dedicated sources.
+
+## Prerequisites
+
+- MATH240 for joint densities, conditioning, moments and transformations.
+- MATH120 for covariance and orthogonal transformations; multivariable integration from MATH211 or an explicit bridge.
+- The introductory data/model distinction in MATH140.
+
+## Learning outcomes for this contribution
+
+- Derive and interpret selected sampling distributions from stated independence and distribution assumptions.
+- Use order statistics and empirical distribution functions without confusing them with the population distribution.
+- Explain the Gaussian basis of chi-square, Student and F laws, including the relevant degrees of freedom.
+- Recognise which additional statistical arguments are needed to turn a distribution into an interval or test.
+
+## Source basis — FELLER1971V2
+
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume II, second edition (1971). The supplied image scan has 683 PDF pages. See the [Volume II source register](../../sources/feller-1971-probability-volume-2.md) for edition evidence, the full chapter map and source limitations.
+
+| Selected sections | Contribution | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| I.6 | Waiting times and order statistics | 17–21 | 33–37 |
+| I.12 | Empirical distribution functions | 36–39 | 52–55 |
+| II.2–4 | Gamma, chi-square, Student, F and beta distributions | 47–53 | 63–69 |
+| II.5 | Randomization and mixtures | 53–55 | 69–71 |
+| III.1–2 | Joint densities, transformations and conditional densities | 66–74 | 82–90 |
+| III.5–6 | Covariance matrices and multivariate Gaussian laws | 80–87 | 96–103 |
+
+These ranges locate selected material, not compulsory whole-section assignments. Boundary pages can contain adjacent sections. PDF positions are one-based; the scan has no single pagination offset and printed p. 345 is displaced. Use the source register's page map when reading Chapter X.
+
+## Source blocks awaiting unit allocation
+
+The four existing unit slots remain available. These contributions do not yet constitute a complete four-unit syllabus.
+
+### Order Statistics and Empirical Distributions
+
+**Sources:** Volume II: I.6, I.12, III.1–3.
+
+1. Form a statistic as a function of a sample; distinguish ordered observations from independent observations.
+2. Derive the law of a minimum, maximum and selected uniform order statistics before general formulas.
+3. Construct an empirical CDF and connect pointwise sample frequencies with probability laws.
+4. Keep the source's uniform empirical-distribution result as a guided extension; a full empirical-process and distribution-free-testing theory is not supplied here.
+
+**Planned activity:** Derive the distribution of a sample maximum and compare its empirical CDF across several sample sizes, explaining the dependence among order statistics.
+
+### Gamma, Chi-Square, Student and F Sampling Laws
+
+**Sources:** Volume II: II.2–4, selected III.6.
+
+1. Build gamma sums and the chi-square law from independent centred Gaussian squares.
+2. Derive Student and F ratios from independent normal and chi-square quantities; track scaling and degrees of freedom.
+3. Distinguish a sum of squares around a known mean from residual sums after estimating the mean. Do not silently assign n degrees of freedom to a sample variance based on an estimated mean.
+4. Relate beta laws to appropriate ratios and order-statistic examples; reserve inferential calibration for a statistics reference.
+
+**Planned activity:** Construct a Student variable from independent components and explain which part of the construction would fail if independence were removed.
+
+### Gaussian Sampling Geometry and Mixture Models
+
+**Sources:** Volume II: II.5, III.1–2, III.5–6.
+
+1. Use covariance matrices and linear transformations of Gaussian vectors, distinguishing singular distributions from full-dimensional densities.
+2. Explain independence of Gaussian orthogonal components and the sample mean/residual decomposition in the appropriate model.
+3. Use conditional distributions to compute a simple mixture and contrast within-component variability with between-component variability.
+4. Treat these as probabilistic building blocks for later inference, not a complete regression, ANOVA or Bayesian programme.
+
+**Planned activity:** Compare two mixtures with the same mean and variance, then examine what the first two moments do and do not identify.
+
+## Course boundaries and coordination
+
+MATH240 owns the probability theory; MATH250 uses it for sample-based quantities. Distributional calculations alone do not provide statistical sufficiency, likelihood theory, optimal estimation, confidence coverage or test calibration.
+
+## Further sources and programme decisions
+
+- Add a mathematical-statistics reference covering likelihood, sufficiency, estimation, confidence regions and testing.
+- Allocate these strands across the four existing units when the full inference progression is established.
+- Add asymptotic statistics and empirical-process sources before claiming their general results.
+
+## Teaching and authoring requirements
+
+- Introduce outcomes, events and modelling assumptions before formulas. Explain every symbol and distinguish the sample space from the state space of a process.
+- Pair each new concept with a worked example and an activity. Every subsection contains at least one activity, starting with cases the learner can enumerate or calculate by hand.
+- Move from exact small examples to simulation and proof. A finite simulation can illustrate a limit theorem but cannot prove it, and a rare event may be absent from a sample without being impossible.
+- End each section with a summary and exercises. Put activity and exercise solutions in the separate end-of-unit files; use the Exercise Book for further practice.
+- Use original explanations, data and exercises. Historical applications can motivate new models, but their assumptions and terminology must be explained afresh.
+- Keep independence, moment conditions, modes of convergence, recurrence, periodicity and nonexplosion explicit wherever they matter.
+- Write the Computer Book gradually using exact enumeration, distribution calculations and reproducible simulations. Record simulation size, numerical error and uncertainty rather than relying on a plot alone.
+- Treat approximately 60 pages per unit as a planning guide; explanations and practice take priority. The activities listed here are design anchors, not a complete exercise collection.
+- This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

@@ -146,26 +146,39 @@ This source spans Maths and AI. MATH360 and MATH461 carry its main theory and al
 
 The AI applications go to [AI110](../ia/100/ai110/syllabus), [AI210](../ia/200/ai210/syllabus), [AI310](../ia/300/ai310/syllabus) and [AI420](../ia/400/ai420/syllabus). They use the mathematical material at different depths; the source does not replace the forthcoming autodiff reference. MATH380 retains its earlier umbral-calculus contribution.
 
-### Probability Theory — William Feller, Volume I (third edition, 1968)
+### Probability Theory — William Feller, Volumes I and II
 
-The supplied volume contributes to six existing courses. The progression runs from elementary probability in MATH140 through proof-based discrete probability in MATH240 to stochastic processes in MATH340. The [source register](sources/feller-1968-probability-volume-1.md) maps the Introduction and all seventeen chapters, with printed/PDF pages and selected section-level handoffs.
+The combined programme uses Volume I (third edition, 1968) for the discrete foundation and Volume II (second edition, 1971) for continuous probability, general limit theorems and advanced process analysis. The source registers map every chapter and record the exact roles and limits of each contribution:
+
+- [Volume I: discrete probability and first stochastic processes](sources/feller-1968-probability-volume-1.md).
+- [Volume II: continuous probability, limit theory and process analysis](sources/feller-1971-probability-volume-2.md). Its scan has a displaced page and varying pagination offsets; use the register's page map.
 
 | Course | Contribution | Status |
 | --- | --- | --- |
-| [MATH130 — Discrete Mathematics](100/math130/syllabus) | Counting, occupancy, inclusion-exclusion and a generating-function bridge. | Partial source strand |
-| [MATH140 — Probability and Statistics](100/math140/syllabus) | Introductory probability models, conditioning, discrete laws and approximation; statistics remains to be sourced. | Initial four-unit outline; statistics still needs sources |
-| [MATH240 — Probability Theory](200/math240/syllabus) | Proof-based discrete probability, expectation, generating functions and limit arguments. | Initial four-unit outline |
-| [MATH340 — Stochastic Processes](300/math340/syllabus) | Random walks, Markov chains, branching, renewal, Poisson and birth-death models. | Initial four-unit outline |
-| [MATH350 — Advanced Statistics](300/math350/syllabus) | A limited first-passage view of sequential sampling from XIV.8. | Partial source strand |
-| [MATH450 — Advanced Probability](400/math450/syllabus) | Sharper fluctuation/strong-law results, renewal and countable-state refinements, and explosion questions. | Partial source strand |
+| [MATH130 — Discrete Mathematics](100/math130/syllabus) | Volume I: counting, occupancy, inclusion-exclusion and generating functions. | Partial source strand retained |
+| [MATH140 — Probability and Statistics](100/math140/syllabus) | Elementary continuous laws, waiting times and empirical distributions alongside the discrete foundation. | Initial four-unit outline combining both Feller volumes; the statistics curriculum still needs a dedicated source. |
+| [MATH240 — Probability Theory](200/math240/syllabus) | Random vectors, expectation, transforms, general iid laws and the finite-variance CLT. | Initial four-unit outline covering discrete and continuous probability, transforms and basic general limit theorems. |
+| [MATH250 — Mathematical Statistics](200/math250/syllabus) | Order statistics, sampling laws, Gaussian sample geometry and mixtures. | Partial probability and sampling-distribution strands; the full four-unit inference programme remains open. |
+| [MATH314 — Fourier and Harmonic Analysis](300/math314/syllabus) | Fourier transforms, positive definiteness, series, summation and L2 theory; Roman retained. | Partial syllabus contributions from Roman and Feller; the complete four-unit programme remains to be assembled. |
+| [MATH330 — Measure Theory](300/math330/syllabus) | Probability-oriented measure and integration foundations, with complete proof coverage still needed. | Partial probability-oriented measure and integration strands; complete proofs and the full four-unit programme require a dedicated source. |
+| [MATH340 — Stochastic Processes](300/math340/syllabus) | General renewal, Markov kernels, continuous-time models and a Gaussian/diffusion bridge. | Initial four-unit outline combining discrete processes, general renewal models and introductory continuous-time and Gaussian examples. |
+| [MATH350 — Advanced Statistics](300/math350/syllabus) | Wald identities, overshoot approximations and a likelihood-ratio martingale bridge. | Partial sequential-sampling strands from both Feller volumes; the full advanced-inference programme remains open. |
+| [MATH430 — Operator Theory](400/math430/syllabus) | Positive contraction semigroups, generators, resolvents and Hille–Yosida; Roman retained. | Partial spectral and semigroup strands from Roman and Feller; the complete four-unit programme remains open. |
+| [MATH450 — Advanced Probability](400/math450/syllabus) | Conditioning and martingales, refined limits, stable laws, renewal and fluctuations. | Initial four-unit Feller-based outline; modern general-space and fuller martingale extensions remain to be sourced. |
+| [MATH540 — Stochastic Analysis](500/math540/syllabus) | Advanced process applications: diffusion boundaries, subordination and spectral stochastic integrals. | Partial Markov-semigroup, diffusion and spectral-process strands; a complete modern stochastic-analysis programme remains to be sourced. |
+
+The current initial four-unit outlines are:
 
 | Course | Unit 1 | Unit 2 | Unit 3 | Unit 4 |
 | --- | --- | --- | --- | --- |
-| MATH140 | Events, Counting and Conditional Probability | Discrete Random Variables and Probability Models | Sums, Variability and Approximation | From Probability Models to Statistical Questions |
-| MATH240 | Probability Spaces, Conditioning and Independence | Random Variables, Expectation and Inequalities | Generating Functions, Sums and Compound Laws | Laws of Large Numbers and Normal Approximation |
-| MATH340 | Random Walks, Fluctuations and First Passage | Markov Chains and Finite-State Linear Algebra | Branching, Random Sums and Renewal | Poisson, Birth-Death and Queueing Models |
+| MATH140 | Events, Counting and Conditional Probability | Random Variables and Probability Models | Sums, Variability and Approximation | From Probability Models to Statistical Questions |
+| MATH240 | Probability Spaces and Random Vectors | Expectation, Conditioning and Inequalities | Generating Functions, Transforms and Sums | Laws of Large Numbers and Central Limit Theorems |
+| MATH340 | Random Walks, Fluctuations and First Passage | Markov Chains, Kernels and Long-Term Behaviour | Branching, Random Sums and Renewal | Continuous-Time and Gaussian Process Models |
+| MATH450 | Conditional Expectation and Martingales | Weak Convergence and Refined Limit Theorems | Infinite Divisibility, Stable Laws and Attraction | Renewal, Random-Walk Fluctuations and First Passage |
 
-MATH140 Unit 4 is a partial bridge to statistics, not a completed inference syllabus. MATH240 is currently centred on discrete probability; MATH340 on discrete states and elementary continuous-time jump models. General continuous probability, measure-based theory, Brownian motion and stochastic integration need complementary sources.
+MATH140 Unit 4 still requires a dedicated statistics source. MATH240 now includes continuous laws and the iid finite-variance CLT; MATH340 adds general renewal, kernels and a Gaussian/diffusion bridge. MATH450 now has an initial four-unit plan with optional technical extensions. The other contributions remain partial strands, and Roman's MATH314/MATH430 foundations are retained.
+
+Feller's measure chapter omits some proofs; MATH330 requires a complete foundational reference. The martingale convergence argument is the L2-bounded case, and the spectral stochastic integral is not a substitute for an Ito-calculus/SDE source. The existing AI courses use these mathematical foundations without duplicating the probability curriculum.
 
 ## Course structure
 

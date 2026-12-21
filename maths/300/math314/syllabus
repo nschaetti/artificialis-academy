@@ -1,14 +1,15 @@
 # MATH314 — Fourier and Harmonic Analysis
 
-**Status:** Partial syllabus contribution; the complete four-unit programme is still to be assembled.
+**Status:** Partial syllabus contributions from Roman and Feller; the complete four-unit programme remains to be assembled.
 
-A Hilbert-space foundation for Fourier analysis: coefficients, orthogonal approximation and norm-convergent expansions. This is a preparatory strand, not the full Fourier and Harmonic Analysis programme.
+Roman provides orthogonal expansions in Hilbert spaces. Feller Volume II adds Fourier transforms of probability measures, positive definiteness, Fourier series and L2 methods, with applications to stationary processes.
 
 ## Prerequisites
 
 - MATH111 — Integral Calculus and MATH230 — Real Analysis.
 - The orthonormal-expansion strand of MATH331, which can be taken as a prerequisite or coordinated companion.
 - MATH330 for later L2 spaces and integration-based Fourier theory.
+- MATH240 for the probabilistic applications and characteristic-function language; this is additional to the existing analysis and Hilbert-space prerequisites.
 
 ## Learning outcomes for the Roman contribution
 
@@ -16,6 +17,13 @@ A Hilbert-space foundation for Fourier analysis: coefficients, orthogonal approx
 - Explain energy identities and truncation errors in Hilbert norm.
 - Distinguish completeness of an orthonormal system from convergence of a particular expansion.
 - Separate abstract Hilbert-space results from analytic claims about trigonometric series.
+
+## Learning outcomes added by Volume II
+
+- Interpret characteristic functions as Fourier transforms of probability measures.
+- Use convolution, inversion and positive-definiteness results with the stated hypotheses.
+- Distinguish ordinary Fourier-series convergence, summability and L2 convergence.
+- Connect covariance sequences and spectral measures without assuming that a spectrum determines every process law.
 
 ## Source basis
 
@@ -27,9 +35,21 @@ Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in
 
 The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
 
-## Source contribution awaiting unit allocation
+## Source basis — FELLER1971V2
 
-The four existing unit directories remain available. The following blocks are not a replacement four-unit course and will be placed once the broader programme has suitable sources.
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume II, second edition (1971). The supplied image scan has 683 PDF pages. See the [Volume II source register](../../sources/feller-1971-probability-volume-2.md) for edition evidence, the full chapter map and source limitations.
+
+| Selected sections | Contribution | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| XV.1–5 | Characteristic functions, uniqueness, inversion, moments and the iid CLT | 498–518 | 513–533 |
+| XIX.1–7 | Positive definiteness, Fourier series, summation and L2 theory | 619–641 | 634–656 |
+| XIX.8 | Stationary-process spectral representations and deterministic-integrand stochastic integrals | 641–647 | 656–662 |
+
+These ranges locate selected material, not compulsory whole-section assignments. Boundary pages can contain adjacent sections. PDF positions are one-based; the scan has no single pagination offset and printed p. 345 is displaced. Use the source register's page map when reading Chapter X.
+
+## Source blocks awaiting unit allocation
+
+The four existing unit slots remain available. These contributions do not yet constitute a complete four-unit syllabus.
 
 ### Orthogonal Expansions and Approximation
 
@@ -49,19 +69,41 @@ The four existing unit directories remain available. The following blocks are no
 1. Translate the Hilbert-space viewpoint into the language of coefficients and modes.
 2. Distinguish norm convergence, pointwise convergence and uniform convergence.
 3. Identify which analytic results are still needed to establish a trigonometric Fourier theory.
-4. Use MATH331 for the underlying Hilbert proofs, then develop Fourier-specific examples from further sources.
+4. Use MATH331 for the underlying Hilbert proofs, then develop the Fourier-specific material in the Feller blocks below.
 
 **Anchor activity:** Classify a list of proposed Fourier claims by the type of convergence they require.
 
+### Fourier Transforms, Convolution and Positive Definiteness
+
+**Sources:** Volume II: selected XV.1–4, XIX.1–3, XIX.6.
+
+1. Develop Fourier transforms of finite probability measures and their relation to convolution, symmetry and moments.
+2. Study uniqueness, inversion and Parseval-type identities, distinguishing a measure from a density.
+3. Introduce positive-definite functions and sequences and the corresponding Bochner-type representation with continuity and normalisation assumptions.
+4. Interpret covariance functions and spectral measures for second-order stationary processes; provide a probabilistic application of the analytic theory.
+
+**Planned activity:** Test candidate covariance functions on finite sets and use a valid spectral measure to construct a positive-definite example.
+
+### Fourier Series, Summation and L2 Approximation
+
+**Sources:** Volume II: XIX.4–7; Roman Chapter 13 retained as the abstract foundation.
+
+1. Translate the earlier Hilbert-space coefficients into trigonometric Fourier coefficients.
+2. Study selected convergence and Abel/Cesaro summability arguments, keeping their hypotheses distinct.
+3. Develop a Poisson summation example under the source's regularity and convergence conditions.
+4. Establish the L2 viewpoint, Parseval identities and norm convergence; pointwise or uniform convergence does not follow merely from L2 convergence.
+
+**Planned activity:** Compare truncation and summation procedures on a periodic example and report separately the pointwise behaviour and L2 error.
+
 ## Course boundaries and coordination
 
-Roman provides abstract Fourier expansions. It does not by itself supply trigonometric completeness proofs, pointwise convergence theorems, Fourier transforms, convolution theory or general harmonic analysis.
+The Roman blocks remain abstract Hilbert-space foundations. Feller now supplies substantial Fourier-specific material, but the selected probabilistic treatment does not close the whole harmonic-analysis programme. MATH240 uses characteristic functions for distributional calculations; MATH450 uses them for limits; MATH540 owns the detailed stochastic spectral representation of XIX.8.
 
 ## Further sources and programme decisions
 
-- Add sources for trigonometric Fourier series and the different convergence theorems.
-- Add Fourier transforms, convolution and applications to differential equations.
-- Place this prerequisite strand within the four existing unit slots when the full programme is assembled.
+- Consolidate the Fourier-series and transform proofs into a general analysis progression, including the precise function spaces and convergence results to be taught.
+- Add sources for the broader harmonic-analysis and PDE applications selected for this course.
+- Allocate the combined Roman and Feller strands to four units only once that scope is fixed.
 
 ## Teaching and authoring requirements
 
@@ -72,7 +114,6 @@ Roman provides abstract Fourier expansions. It does not by itself supply trigono
 - Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
 - Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
 - The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
-
-## Files
+- For probabilistic applications, distinguish laws, path properties and modes of convergence. Numerical experiments illustrate the theory and do not replace its hypotheses.
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).

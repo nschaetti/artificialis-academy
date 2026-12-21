@@ -1,17 +1,18 @@
-# MATH430 · Operator Theory
+# MATH430 — Operator Theory
 
-**Subject:** Maths  
-**Status:** Partial syllabus contribution; the complete four-unit programme is still to be assembled.
+**Status:** Partial spectral and semigroup strands from Roman and Feller; the complete four-unit programme remains open.
 
-A finite-dimensional spectral-theory foundation and reference block for later operator theory. Roman's normal-operator chapter is studied here in full beyond the selected introductory results used in MATH120.
+Roman's finite-dimensional spectral chapter is retained. Feller Volume II adds transition operators, strongly continuous positive contraction semigroups, generators and Laplace resolvents, providing a distinct infinite-dimensional direction.
 
-[Detailed syllabus](syllabus) · [Source register](../../sources/roman-1992-advanced-linear-algebra.md) · [Mathematics catalogue](../../README.md).
+[Detailed syllabus](syllabus) · [Roman source](../../sources/roman-1992-advanced-linear-algebra.md) · [Volume II source](../../sources/feller-1971-probability-volume-2.md) · [Mathematics catalogue](../../README.md).
 
-## Current source contribution
+## Current source blocks
 
 - Normal Operators and Spectral Decomposition
 - Functional Calculus, Positivity and Polar Decomposition
+- Transition Operators, Semigroups and Generators
+- Laplace Resolvents and Generation Theorems
 
 The complete four-unit programme remains to be assembled.
 
-The syllabus includes prerequisites, learning outcomes, activities and the remaining source needs. Typst entry points remain available for future course writing.
+The syllabus records prerequisites, learning outcomes, source locations, activities, course boundaries and remaining references. It defines the programme; the existing Typst entry points are available for course authoring.

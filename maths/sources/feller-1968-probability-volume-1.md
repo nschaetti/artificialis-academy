@@ -42,14 +42,16 @@ The answer section is at printed pp. 483–498 / PDF pp. 499–514; the index be
 
 ## Course roles
 
+The contributions below describe Volume I. Current course status also reflects the subsequent [Volume II integration](feller-1971-probability-volume-2.md); its continuous and analytic material complements this source.
+
 | Course | Role | Status |
 | --- | --- | --- |
 | [MATH130 — Discrete Mathematics](../100/math130/syllabus) | Counting, occupancy, inclusion-exclusion and a generating-function bridge. | Partial combinatorial source contribution; the complete four-unit programme remains open. |
-| [MATH140 — Probability and Statistics](../100/math140/syllabus) | Introductory probability models, conditioning, discrete laws and approximation; statistics remains to be sourced. | Initial four-unit outline. The probability core is sourced; the statistics component needs a dedicated reference. |
-| [MATH240 — Probability Theory](../200/math240/syllabus) | Proof-based discrete probability, expectation, generating functions and limit arguments. | Initial four-unit discrete-probability strand; continuous and general measure-theoretic coverage remains to be added. |
-| [MATH340 — Stochastic Processes](../300/math340/syllabus) | Random walks, Markov chains, branching, renewal, Poisson and birth-death models. | Initial four-unit stochastic-processes strand, centred on discrete states and elementary jump models. |
-| [MATH350 — Advanced Statistics](../300/math350/syllabus) | A limited first-passage view of sequential sampling from XIV.8. | Partial sequential-sampling contribution; the full Advanced Statistics programme remains open. |
-| [MATH450 — Advanced Probability](../400/math450/syllabus) | Sharper fluctuation/strong-law results, renewal and countable-state refinements, and explosion questions. | Partial advanced-probability strands; the full graduate programme remains open. |
+| [MATH140 — Probability and Statistics](../100/math140/syllabus) | Introductory probability models, conditioning, discrete laws and approximation; statistics remains to be sourced. | Initial four-unit outline combining both Feller volumes; the statistics curriculum still needs a dedicated source. |
+| [MATH240 — Probability Theory](../200/math240/syllabus) | Proof-based discrete probability, expectation, generating functions and limit arguments. | Initial four-unit outline covering discrete and continuous probability, transforms and basic general limit theorems. |
+| [MATH340 — Stochastic Processes](../300/math340/syllabus) | Random walks, Markov chains, branching, renewal, Poisson and birth-death models. | Initial four-unit outline combining discrete processes, general renewal models and introductory continuous-time and Gaussian examples. |
+| [MATH350 — Advanced Statistics](../300/math350/syllabus) | A limited first-passage view of sequential sampling from XIV.8. | Partial sequential-sampling strands from both Feller volumes; the full advanced-inference programme remains open. |
+| [MATH450 — Advanced Probability](../400/math450/syllabus) | Sharper fluctuation/strong-law results, renewal and countable-state refinements, and explosion questions. | Initial four-unit Feller-based outline; modern general-space and fuller martingale extensions remain to be sourced. |
 
 MATH140 introduces the models and calculations. MATH240 develops their proof-based structure and limiting arguments. MATH340 uses this language to describe evolving random systems. MATH130 supplies deeper combinatorial techniques, MATH450 receives the more demanding probability arguments, and MATH350 gets only a short sequential-sampling application. These prerequisites also strengthen the existing AI programme without adding another AI course for the same foundations.
 
@@ -97,13 +99,15 @@ Every concept receives an explicit example and activity. Exact enumeration comes
 8. **Continuous time:** Poisson counts alone do not specify a Poisson process. Check independent increments, transition laws, holding times, conservation of probability and nonexplosion. Forward/backward equations require their stated hypotheses.
 9. **Sequential sampling:** XIV.8 is a boundary-crossing application. A valid probability calculation for that model is not a full proof of a modern sequential-testing or optional-stopping guarantee.
 
-## Remaining source needs
+## Follow-up from Volume II and remaining source needs
 
-- MATH140 needs a statistics reference for study design, descriptive statistics, estimation, intervals and hypothesis testing. Its fourth unit is explicitly provisional.
-- MATH240 needs a fuller continuous/multivariate treatment and the general measure-theoretic and central-limit extensions.
-- MATH340 needs dedicated foundations for Brownian motion, general state spaces, martingales and later stochastic integration. The diffusion discussion in XIV.6 is a connection, not a replacement for those foundations.
-- MATH350 needs dedicated sequential-inference sources and a wider advanced-statistics programme.
-- MATH450 needs modern sources for measure-theoretic conditional expectation, martingales, weak convergence and general limit theory.
+The [Volume II allocation](feller-1971-probability-volume-2.md) now supplies continuous/multivariate laws, transforms, general iid limits, measure-based conditioning and introductory martingales, as well as renewal, diffusion and semigroup extensions. The limits stated above describe Volume I itself; they are not claims that those topics remain wholly absent from the combined programme.
+
+- MATH140 still needs a dedicated statistics reference, while its continuous-probability gap is now addressed.
+- MATH240 now has a combined discrete/continuous four-unit outline; MATH330 supplies complete measure-theory proofs and MATH450 the advanced extensions.
+- MATH340 now includes general renewal, kernels and a Gaussian/diffusion bridge. Full Brownian construction, sample-path foundations and stochastic integration still need other sources.
+- MATH350 adds Volume II's Wald identities and approximations, while full sequential-inference validity and optimality still require dedicated references.
+- MATH450 now has an initial four-unit outline. Fuller modern martingale and general-space weak-convergence results remain additional source needs.
 - MATH130 still needs its wider graph, recurrence and discrete-structure references.
 
-No new course code is introduced. Prior Roman and Vishnoi allocations, the AI programme and all authored course material remain in place. This integration populates syllabus and programme documentation.
+No new course code is introduced. Prior Roman and Vishnoi allocations, the AI programme and all authored course material remain in place. These integrations populate syllabus and programme documentation.

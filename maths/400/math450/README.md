@@ -1,15 +1,18 @@
 # MATH450 — Advanced Probability
 
-**Status:** Partial advanced-probability strands; the full graduate programme remains open.
+**Status:** Initial four-unit Feller-based outline; modern general-space and fuller martingale extensions remain to be sourced.
 
-Advanced strands drawn from Feller's fluctuation, strong-law, renewal and countable-state arguments. They are supporting material for a graduate probability programme that still requires a measure-theoretic foundation.
+Volume II makes it possible to organise the earlier advanced strands into four units: conditioning and martingales; convergence and refined limits; infinite divisibility and stable laws; renewal and random-walk fluctuations. Each unit has a selected core and optional deeper excursions.
 
-[Detailed syllabus](syllabus) · [Feller source allocation](../../sources/feller-1968-probability-volume-1.md) · [Mathematics catalogue](../../README.md).
+[Detailed syllabus](syllabus) · [Volume I source](../../sources/feller-1968-probability-volume-1.md) · [Volume II source](../../sources/feller-1971-probability-volume-2.md) · [Mathematics catalogue](../../README.md).
 
-## Current source blocks
+## Initial four-unit plan
 
-- Limit Laws and Pathwise Fluctuations
-- Renewal Limits and Countable-State Chains
-- Explosion and General Jump-Process Questions
+| Unit | Title |
+| --- | --- |
+| 1 | Conditional Expectation and Martingales |
+| 2 | Weak Convergence and Refined Limit Theorems |
+| 3 | Infinite Divisibility, Stable Laws and Attraction |
+| 4 | Renewal, Random-Walk Fluctuations and First Passage |
 
-The syllabus records prerequisites, outcomes, activities, source locations and remaining reference needs. The existing Typst files remain available for course authoring.
+The syllabus records prerequisites, learning outcomes, source locations, activities, course boundaries and remaining references. It defines the programme; the existing Typst entry points are available for course authoring.

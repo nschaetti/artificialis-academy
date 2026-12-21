@@ -1,14 +1,15 @@
 # MATH350 — Advanced Statistics
 
-**Status:** Partial sequential-sampling contribution; the full Advanced Statistics programme remains open.
+**Status:** Partial sequential-sampling strands from both Feller volumes; the full advanced-inference programme remains open.
 
-A small source contribution on sequential sampling viewed as a first-passage problem. Feller supplies a mathematical example, not the full theory of modern sequential inference.
+The existing boundary-crossing example from Volume I is extended by Volume II's stopped-walk identities, Wald approximation and likelihood-ratio martingale example. Dedicated sources are still needed for the statistical validity and optimality of sequential procedures.
 
 ## Prerequisites
 
 - MATH250 — Mathematical Statistics, or equivalent understanding of sampling models and statistical decisions.
 - MATH240 — Probability Theory.
 - The random-walk and hitting-probability strand of MATH340, which can be studied alongside this block.
+- The conditional-expectation and martingale block of MATH450 for the likelihood-ratio extension; it is not required for the original finite first-passage example.
 
 ## Learning outcomes for this contribution
 
@@ -16,6 +17,12 @@ A small source contribution on sequential sampling viewed as a first-passage pro
 - Distinguish the stopping rule, model assumptions and acceptance/rejection events.
 - Account for jumps across a boundary rather than assuming that every boundary is hit exactly.
 - Separate a model-specific crossing calculation from a general statistical guarantee.
+
+## Learning outcomes added by Volume II
+
+- Distinguish an exact stopped-walk identity from an approximation that neglects overshoots.
+- Explain the likelihood-ratio martingale in a specified model with the required absolute-continuity and integrability assumptions.
+- Identify the additional inference and stopping arguments needed for an error guarantee.
 
 ## Source basis — FELLER1968V1
 
@@ -29,9 +36,20 @@ The table locates whole chapters, not a requirement to study each chapter in ful
 
 **Exact contribution:** Section XIV.8, printed pp. 363–366 / PDF pp. 379–382. The rest of Chapter XIV is assigned principally to MATH340.
 
+## Source basis — FELLER1971V2
+
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume II, second edition (1971). The supplied image scan has 683 PDF pages. See the [Volume II source register](../../sources/feller-1971-probability-volume-2.md) for edition evidence, the full chapter map and source limitations.
+
+| Selected sections | Contribution | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| VI.12 | Martingales, likelihood ratios and stopped processes | 209–215 | 225–231 |
+| XVIII.1–2 | Stopped walks, Wald identities and boundary-crossing approximations | 598–604 | 613–619 |
+
+These ranges locate selected material, not compulsory whole-section assignments. Boundary pages can contain adjacent sections. PDF positions are one-based; the scan has no single pagination offset and printed p. 345 is displaced. Use the source register's page map when reading Chapter X.
+
 ## Source blocks awaiting unit allocation
 
-The four existing unit slots remain available. These blocks are contributions to the future course, not a complete four-unit plan.
+The four existing unit slots remain available. These contributions do not yet constitute a complete four-unit syllabus.
 
 ### Sequential Sampling Through First Passage
 
@@ -46,15 +64,27 @@ The four existing unit slots remain available. These blocks are contributions to
 
 **Planned activity:** Specify a toy inspection procedure, compute or enumerate its crossing probabilities and explain which parts of its statistical interpretation still require an inference theorem.
 
+### Wald Identities, Overshoots and Likelihood Ratios
+
+**Sources:** Volume II: VI.12(d), XVIII.1–2; Volume I XIV.8 remains the elementary entry point.
+
+1. Set up the joint law of an exit time and exit location for iid increments in a bounded interval.
+2. Study Wald's identity under the source's exponential-moment and stopping assumptions.
+3. Derive the source's boundary approximation as a deliberate neglect of overshoots; compare it with exact small cases.
+4. Use the likelihood-ratio example to connect probability calculations with sequential observations; prove only the model-specific assertions justified by the assumptions.
+5. Retain the distinction between a stopped martingale and a justified limiting expectation identity.
+
+**Planned activity:** Compare exact or high-precision crossing probabilities with a boundary approximation in two jump models, including one with substantial overshoot.
+
 ## Course boundaries and coordination
 
-The source discusses sequential sampling and a quality-inspection scheme. It is not a complete derivation of the sequential probability ratio test, Wald optimality, confidence sequences or general optional-stopping inference. Those claims must not be inferred from a ruin calculation.
+The two volumes now provide a richer probabilistic foundation for sequential sampling. They do not by this allocation supply a complete SPRT derivation, Wald optimality theory, confidence sequences or a general guarantee for arbitrary optional stopping. MATH450 owns the martingale and transform proofs; this course owns the eventual inferential interpretation and calibration.
 
 ## Further sources and programme decisions
 
-- Add dedicated sources for sequential testing and estimation, including validity under the intended stopping rules.
-- Allocate this block only after the wider Advanced Statistics programme is established; the four unit slots remain unassigned.
-- Retain the distinction between the random-walk probability calculation and the design or calibration of a statistical decision.
+- Add dedicated sequential-inference sources for decision rules, calibration, error control, expected sample size and optimality.
+- Choose the wider Advanced Statistics scope before allocating these contributions to the four units.
+- Keep approximations and model-specific identities explicitly labelled when developing teaching examples.
 
 ## Teaching and authoring requirements
 

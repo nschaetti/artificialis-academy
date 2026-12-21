@@ -28,7 +28,7 @@ A course contains numbered units. Each authored unit is a self-contained PDF wit
 
 The [convex optimisation source allocation](maths/sources/vishnoi-2020-algorithms-for-convex-optimization.md) connects the mathematics programme with selected neural-learning, differentiable-programming and maximum-entropy topics in AI.
 
-The [Feller probability allocation](maths/sources/feller-1968-probability-volume-1.md) develops the probability-to-stochastic-processes sequence and supporting combinatorial, advanced-probability and sequential-sampling strands.
+The Feller probability programme combines [Volume I: discrete foundations](maths/sources/feller-1968-probability-volume-1.md) with [Volume II: continuous probability, limits and process analysis](maths/sources/feller-1971-probability-volume-2.md). It develops the MATH140–MATH240–MATH340–MATH450 sequence and supporting statistics, measure, harmonic-analysis, operator and stochastic-analysis strands.
 
 ## Build the first unit
 

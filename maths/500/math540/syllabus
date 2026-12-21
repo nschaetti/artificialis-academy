@@ -1,0 +1,101 @@
+# MATH540 — Stochastic Analysis
+
+**Status:** Partial Markov-semigroup, diffusion and spectral-process strands; a complete modern stochastic-analysis programme remains to be sourced.
+
+Volume II contributes an analytic view of stochastic processes through semigroups, generators, boundary conditions, random time changes and spectral representations. It prepares advanced study without pretending to supply a complete Ito calculus or SDE theory.
+
+## Prerequisites
+
+- MATH340 and MATH450 for processes, conditioning, convergence and infinitely divisible laws.
+- MATH330 and a full MATH331 foundation for integration and function spaces.
+- The semigroup strand of MATH430 for generator and resolvent proofs; MATH314 for Fourier and spectral methods.
+- MATH312 or an explicit PDE bridge for diffusion equations. MATH440 becomes necessary for later Ito/SDE material, not for the source blocks below.
+
+## Learning outcomes for this contribution
+
+- Connect transition kernels, semigroups, generators and forward/backward equations with explicit regularity conditions.
+- Explain the effect of boundary conditions, killing and nonexplosion on a stochastic model.
+- Interpret convolution semigroups and subordination as distributional/process constructions with stated assumptions.
+- Develop spectral representations of second-order stationary processes and their mean-square integral viewpoint.
+- Distinguish finite-dimensional laws, mean-square statements and properties of individual sample paths.
+
+## Source basis — FELLER1971V2
+
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume II, second edition (1971). The supplied image scan has 683 PDF pages. See the [Volume II source register](../../sources/feller-1971-probability-volume-2.md) for edition evidence, the full chapter map and source limitations.
+
+| Selected sections | Contribution | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| III.7–8 | Stationary Gaussian sequences and Gaussian Markov laws | 87–99 | 103–115 |
+| IX | Infinite divisibility, convolution semigroups and attraction | 290–320 | 305–335 |
+| X.4–7 | Diffusion equations, boundary conditions and subordination | 332–349 | 347–364 |
+| X.8–10 | Transition operators, semigroups and generators | 349–357 | 364–372 |
+| XIII.9–10 | Laplace resolvents and Hille–Yosida theory | 454–463 | 469–478 |
+| XIV | Renewal equations, busy periods, diffusion and jump-process applications | 466–497 | 481–512 |
+| XVII | Canonical infinitely divisible laws, stable attraction and triangular arrays | 554–597 | 569–612 |
+| XIX.8 | Stationary-process spectral representations and deterministic-integrand stochastic integrals | 641–647 | 656–662 |
+
+These ranges locate selected material, not compulsory whole-section assignments. Boundary pages can contain adjacent sections. PDF positions are one-based; the scan has no single pagination offset and printed p. 345 is displaced. Use the source register's page map when reading Chapter X.
+
+## Source blocks awaiting unit allocation
+
+The four existing unit slots remain available. These contributions do not yet constitute a complete four-unit syllabus.
+
+### Markov Semigroups, Diffusions and Boundaries
+
+**Sources:** Volume II: X.1–6, X.8–10, XIII.9–10, selected XIV.5–9.
+
+1. Use transition kernels and operators to connect a Markov model with forward and backward equations.
+2. Analyse Gaussian diffusion kernels, drift and local variance while identifying the assumptions used in formal differential derivations.
+3. Compare absorbing, reflecting and other source boundary examples; the same differential expression can describe different operators and processes.
+4. Study jump rates, conservation, explosion and generator-domain questions, extending the Volume I examples retained in MATH450.
+5. Use Laplace transforms and resolvents for selected first-passage and ergodic-limit calculations.
+
+**Planned activity:** Compare absorbing and reflecting versions of a diffusion on a simple domain and account for their different mass balances and long-time behaviour.
+
+### Independent Increments and Random Time Changes
+
+**Sources:** Volume II: VI.4, IX, X.7, XIII.6–8, XVII.
+
+1. Translate the infinite-divisibility theory of MATH450 into convolution semigroups and transition laws.
+2. Develop compound Poisson and stable examples before abstract generators.
+3. Introduce subordination using an independent increasing random clock and check the convolution/semigroup conditions required.
+4. Distinguish existence of consistent finite-dimensional laws from a chosen path version and its regularity. Complete Levy-process construction and decomposition are additional source needs.
+
+**Planned activity:** Work out a Poisson random-time change at the transform level and compare it with using a fixed time parameter.
+
+### Stationary Processes, Spectral Measures and Stochastic Integrals
+
+**Sources:** Volume II: III.7–8, XIX.3, XIX.6–8.
+
+1. Define second-order stationarity, covariance sequences and their spectral measures; distinguish this from strict stationarity unless further hypotheses apply.
+2. Construct the Hilbert space spanned by a process and its isometry with a spectral L2 space.
+3. Represent a stationary sequence through an associated process with orthogonal increments; uncorrelated increments become independent in the jointly Gaussian case.
+4. Define the source's stochastic integral for deterministic functions by a mean-square limiting procedure.
+5. Explain why this spectral integral is not an exposition of adapted Ito integration, quadratic variation, Ito's formula or general SDE solutions.
+
+**Planned activity:** Compare stationary models with the same covariance information, then build a deterministic-integrand approximation and state exactly the mode of convergence used.
+
+## Course boundaries and coordination
+
+Feller gives substantial process analysis but explicitly restricts parts of the diffusion development to equations and illustrative assumptions. MATH430 owns the semigroup-generation proofs; MATH314 owns the Fourier foundation; MATH450 owns the distributional limit theory. These contributions remain unassigned to the four unit slots until the broader stochastic-analysis progression is established.
+
+## Further sources and programme decisions
+
+- Add a modern source for Brownian construction, sample-path regularity, strong Markov theory and existence/uniqueness at the intended level.
+- Source adapted stochastic integration, Ito's formula, SDEs and any Girsanov/local-time extensions through MATH440 and the future MATH540 programme.
+- Add rigorous Levy-process path and decomposition results if they are to be taught beyond the transition-law viewpoint.
+- Select the final advanced-analysis scope before assigning four complete units.
+
+## Teaching and authoring requirements
+
+- Introduce outcomes, events and modelling assumptions before formulas. Explain every symbol and distinguish the sample space from the state space of a process.
+- Pair each new concept with a worked example and an activity. Every subsection contains at least one activity, starting with cases the learner can enumerate or calculate by hand.
+- Move from exact small examples to simulation and proof. A finite simulation can illustrate a limit theorem but cannot prove it, and a rare event may be absent from a sample without being impossible.
+- End each section with a summary and exercises. Put activity and exercise solutions in the separate end-of-unit files; use the Exercise Book for further practice.
+- Use original explanations, data and exercises. Historical applications can motivate new models, but their assumptions and terminology must be explained afresh.
+- Keep independence, moment conditions, modes of convergence, recurrence, periodicity and nonexplosion explicit wherever they matter.
+- Write the Computer Book gradually using exact enumeration, distribution calculations and reproducible simulations. Record simulation size, numerical error and uncertainty rather than relying on a plot alone.
+- Treat approximately 60 pages per unit as a planning guide; explanations and practice take priority. The activities listed here are design anchors, not a complete exercise collection.
+- This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

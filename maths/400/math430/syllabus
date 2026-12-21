@@ -1,14 +1,16 @@
 # MATH430 — Operator Theory
 
-**Status:** Partial syllabus contribution; the complete four-unit programme is still to be assembled.
+**Status:** Partial spectral and semigroup strands from Roman and Feller; the complete four-unit programme remains open.
 
-A finite-dimensional spectral-theory foundation and reference block for later operator theory. Roman's normal-operator chapter is studied here in full beyond the selected introductory results used in MATH120.
+Roman's finite-dimensional spectral chapter is retained. Feller Volume II adds transition operators, strongly continuous positive contraction semigroups, generators and Laplace resolvents, providing a distinct infinite-dimensional direction.
 
 ## Prerequisites
 
 - MATH120 — Linear Algebra, especially inner products, adjoints and eigenstructure.
 - Canonical forms from MATH320 are useful for comparisons.
 - MATH331 — Functional Analysis for the subsequent infinite-dimensional programme.
+- A full normed/Banach-space foundation from MATH331 is needed for the semigroup strand; its current Hilbert-space source contribution is only part of that preparation.
+- MATH240 and MATH340 are useful for probabilistic interpretations; MATH330 supplies the integration results used.
 
 ## Learning outcomes for the Roman contribution
 
@@ -16,6 +18,13 @@ A finite-dimensional spectral-theory foundation and reference block for later op
 - Use orthogonal spectral projections and resolutions of the identity.
 - Construct functions of a finite-dimensional normal operator.
 - Explain positivity, positive square roots and finite-dimensional polar decomposition.
+
+## Learning outcomes added by Volume II
+
+- Distinguish an operator semigroup from a single matrix exponential.
+- Specify the function space, topology of continuity and generator domain.
+- Connect the Laplace resolvent, resolvent identity and generation conditions.
+- Explain what additional hypotheses are required when moving beyond the source's positive contraction setting.
 
 ## Source basis
 
@@ -27,9 +36,22 @@ Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in
 
 The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
 
-## Source contribution awaiting unit allocation
+## Source basis — FELLER1971V2
 
-The four existing unit directories remain available. The following blocks are not a replacement four-unit course and will be placed once the broader programme has suitable sources.
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume II, second edition (1971). The supplied image scan has 683 PDF pages. See the [Volume II source register](../../sources/feller-1971-probability-volume-2.md) for edition evidence, the full chapter map and source limitations.
+
+| Selected sections | Contribution | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| VII.1–6 | Approximation, moment problems, exchangeability and semigroup motivations | 219–234 | 234–249 |
+| VIII.1–6 | Convergence of measures, selection and basic central limit results | 247–270 | 262–285 |
+| X.8–10 | Transition operators, semigroups and generators | 349–357 | 364–372 |
+| XIII.9–10 | Laplace resolvents and Hille–Yosida theory | 454–463 | 469–478 |
+
+These ranges locate selected material, not compulsory whole-section assignments. Boundary pages can contain adjacent sections. PDF positions are one-based; the scan has no single pagination offset and printed p. 345 is displaced. Use the source register's page map when reading Chapter X.
+
+## Source blocks awaiting unit allocation
+
+The four existing unit slots remain available. These contributions do not yet constitute a complete four-unit syllabus.
 
 ### Normal Operators and Spectral Decomposition
 
@@ -53,15 +75,37 @@ The four existing unit directories remain available. The following blocks are no
 
 **Anchor activity:** Compute a positive square root and a polar decomposition for small matrices, then examine the nonuniqueness associated with a singular case.
 
+### Transition Operators, Semigroups and Generators
+
+**Sources:** Volume II: X.8–10; VII.5 and VIII.3 as preparatory viewpoints.
+
+1. Translate kernels into positive operators on a specified space of functions.
+2. Introduce the semigroup law and strong continuity; separate pointwise, strong and operator-norm convergence.
+3. Define the infinitesimal generator on its domain and compare bounded matrix generators with unbounded differential operators.
+4. Develop the source's Poisson approximation/exponential formula and the abstract backward equation.
+
+**Planned activity:** Compare a finite-state transition matrix semigroup with a translation or heat semigroup, stating what the generator acts on in each case.
+
+### Laplace Resolvents and Generation Theorems
+
+**Sources:** Volume II: XIII.9–10.
+
+1. Construct the resolvent as the Laplace transform of a strongly continuous semigroup.
+2. Establish the resolvent identity and the relation between resolvent range and generator domain.
+3. Study the Hille–Yosida result in the source's positive contraction/function-space setting; retain positivity, contraction, domain-density and resolvent assumptions.
+4. Use an elementary diffusion example to show why boundary conditions belong to the operator domain, rather than only to a formal differential expression.
+
+**Planned activity:** Check a candidate generator and resolvent on a small example, then explain which conclusion becomes unjustified when a domain or boundary condition is omitted.
+
 ## Course boundaries and coordination
 
-All source results in these blocks are finite-dimensional. The infinite-dimensional spectral theorem, spectral measures, unbounded operators and operator-algebra theory require additional sources.
+Only the retained Roman spectral blocks are finite-dimensional. Feller adds infinite-dimensional semigroup theory, but does not make this a complete course in general spectral measures, unbounded spectral theory or operator algebras. MATH540 applies these analytic results to stochastic models; it should not duplicate the operator proofs.
 
 ## Further sources and programme decisions
 
-- Add sources for bounded operators on Banach and Hilbert spaces, spectrum and resolvent.
-- Add compact-operator theory and appropriately scoped infinite-dimensional spectral results.
-- Decide the place of unbounded operators and operator algebras before fixing the four-unit programme.
+- Add a systematic bounded-operator, spectrum, compactness and unbounded-operator reference.
+- Establish the Banach-space preparation and choose the intended generality of generation theorems.
+- Combine the spectral and semigroup strands into four units after the wider operator programme is fixed.
 
 ## Teaching and authoring requirements
 
@@ -72,7 +116,6 @@ All source results in these blocks are finite-dimensional. The infinite-dimensio
 - Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
 - Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
 - The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
-
-## Files
+- For probabilistic applications, distinguish laws, path properties and modes of convergence. Numerical experiments illustrate the theory and do not replace its hypotheses.
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).

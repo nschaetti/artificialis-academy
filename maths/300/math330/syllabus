@@ -1,0 +1,79 @@
+# MATH330 — Measure Theory
+
+**Status:** Partial probability-oriented measure and integration strands; complete proofs and the full four-unit programme require a dedicated source.
+
+Feller Volume II introduces the measure language needed for probability and records the results used later in the book. Chapter IV explicitly omits numerous proofs and technical details, so it serves as a motivating map and application source for a complete measure course.
+
+## Prerequisites
+
+- MATH230 for rigorous limits, continuity and integration; set-theoretic language from MATH101.
+- MATH240 supplies motivating probability examples but does not replace a measure-theory prerequisite with a circular dependency: its elementary models use an introductory bridge, while this course develops the full foundations.
+
+## Learning outcomes for this contribution
+
+- Explain sigma-algebras, measurable functions, measures and almost-everywhere statements.
+- Relate abstract integration to expectations and Lebesgue–Stieltjes distributions.
+- Identify the hypotheses behind extensions, product constructions and interchanges of integrals or limits.
+- Distinguish absolute continuity, atomic and singular measures, and understand the role of Radon–Nikodym in conditioning.
+
+## Source basis — FELLER1971V2
+
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume II, second edition (1971). The supplied image scan has 683 PDF pages. See the [Volume II source register](../../sources/feller-1971-probability-volume-2.md) for edition evidence, the full chapter map and source limitations.
+
+| Selected sections | Contribution | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| IV | Measures, measurable variables, integration, extension and products | 103–126 | 119–142 |
+| V.3 | Absolute continuity and Radon–Nikodym viewpoint | 138–143 | 154–159 |
+| V.10–11 | Conditional laws and conditional expectation with respect to a sigma-algebra | 160–165 | 176–181 |
+
+These ranges locate selected material, not compulsory whole-section assignments. Boundary pages can contain adjacent sections. PDF positions are one-based; the scan has no single pagination offset and printed p. 345 is displaced. Use the source register's page map when reading Chapter X.
+
+## Source blocks awaiting unit allocation
+
+The four existing unit slots remain available. These contributions do not yet constitute a complete four-unit syllabus.
+
+### Measurability, Integration and Probability Spaces
+
+**Sources:** Volume II: IV.1–4, IV.7, selected V.1–3.
+
+1. Move from indicators and simple functions to measurable functions; explain Borel/Baire terminology in the Euclidean spaces used by the source.
+2. Construct integration progressively and separate nonnegative from integrable signed functions.
+3. State and apply the convergence-of-integrals results used in probability; supply complete proof coverage from a dedicated measure reference.
+4. Study null sets, completion, induced distributions and absolutely continuous, discrete and singular examples.
+
+**Planned activity:** Compare a discrete, a density-based and a singular distribution, then explain why a continuous CDF need not be the integral of a density.
+
+### Extension, Products and Change of Measure
+
+**Sources:** Volume II: IV.5–6, V.3 and V.10–11 as an application.
+
+1. Explain why assigning probabilities on intervals or cylinder sets requires an extension theorem.
+2. Develop product measures and the justification of repeated independent experiments; distinguish finite-dimensional consistency from continuous-path regularity.
+3. Use the Radon–Nikodym viewpoint to express an absolutely continuous measure relative to another measure.
+4. Prepare the integral characterisation and almost-sure uniqueness of conditional expectation; MATH450 owns its probabilistic development.
+
+**Planned activity:** Build a joint law first on rectangles, determine its marginals and explain which theorem legitimises extension and iterated integration.
+
+## Course boundaries and coordination
+
+Feller's survey is tailored to probability, rather than a full proof-based measure textbook. Its Euclidean treatment of regular conditional laws must not be promoted to an existence assertion on arbitrary measurable spaces. The book's use of general theorems is an application target for this course, not a substitute for proving them.
+
+## Further sources and programme decisions
+
+- Supply a dedicated measure and integration source for complete construction, extension, convergence, product and Radon–Nikodym proofs.
+- Choose the intended coverage of signed measures, Lebesgue decomposition, Lp spaces and general measure spaces.
+- Keep the four existing unit slots unassigned until those foundations have a coherent progression.
+
+## Teaching and authoring requirements
+
+- Introduce outcomes, events and modelling assumptions before formulas. Explain every symbol and distinguish the sample space from the state space of a process.
+- Pair each new concept with a worked example and an activity. Every subsection contains at least one activity, starting with cases the learner can enumerate or calculate by hand.
+- Move from exact small examples to simulation and proof. A finite simulation can illustrate a limit theorem but cannot prove it, and a rare event may be absent from a sample without being impossible.
+- End each section with a summary and exercises. Put activity and exercise solutions in the separate end-of-unit files; use the Exercise Book for further practice.
+- Use original explanations, data and exercises. Historical applications can motivate new models, but their assumptions and terminology must be explained afresh.
+- Keep independence, moment conditions, modes of convergence, recurrence, periodicity and nonexplosion explicit wherever they matter.
+- Write the Computer Book gradually using exact enumeration, distribution calculations and reproducible simulations. Record simulation size, numerical error and uncertainty rather than relying on a plot alone.
+- Treat approximately 60 pages per unit as a planning guide; explanations and practice take priority. The activities listed here are design anchors, not a complete exercise collection.
+- This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
+
+[Course overview](README.md) · [Mathematics catalogue](../../README.md).

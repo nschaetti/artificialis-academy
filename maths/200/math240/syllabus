@@ -1,24 +1,24 @@
 # MATH240 — Probability Theory
 
-**Status:** Initial four-unit discrete-probability strand; continuous and general measure-theoretic coverage remains to be added.
+**Status:** Initial four-unit outline covering discrete and continuous probability, transforms and basic general limit theorems.
 
-An initial four-unit discrete-probability strand, progressing from conditional structure and expectation to generating functions and limit arguments. General continuous and measure-theoretic probability remain to be integrated from other sources.
+A proof-based progression from probability spaces and random vectors to expectation, transforms and convergence. Volume II extends the earlier discrete outline; the general construction of measures is coordinated with MATH330 and advanced conditioning and martingales with MATH450.
 
 ## Prerequisites
 
-- MATH140 — Probability and Statistics: the probability core; statistical inference is not a prerequisite.
-- MATH110 and MATH111 for limits, integration, sequences and series.
-- Proof skills at the level of MATH003/MATH101; MATH230 is useful for convergence arguments.
-- MATH330 will be needed for a later general measure-theoretic extension, not for the finite and countable examples here.
+- The probability core of MATH140; statistical inference is not required.
+- MATH110 and MATH111 for limits, integration and series; a multivariable-integration bridge from MATH211 for joint densities and transformations.
+- Proof skills from MATH003/MATH101 and convergence reasoning at MATH230 level.
+- MATH120 for covariance matrices. MATH330 is not an entry prerequisite: this course introduces the required measure language and states explicitly which general construction theorems are being used.
 
 ## Learning outcomes for this contribution
 
-- Work precisely with finite and countable probability models.
-- Use joint and conditional distributions and distinguish different independence assumptions.
-- Compute expectations and control fluctuations under explicit moment conditions.
-- Use generating functions for nonnegative integer-valued sums and compound models.
-- Distinguish convergence in probability, almost-sure behaviour and normal approximation in the cases treated.
-- State where a discrete result stops short of general probability theory.
+- Distinguish a probability space, a random variable or vector, and its induced distribution.
+- Work with discrete, absolutely continuous, mixed and simple singular-law examples.
+- Use joint and conditional densities, transformations and covariance matrices with explicit assumptions.
+- Justify expectation calculations and probability inequalities under the required integrability conditions.
+- Use generating, Laplace and characteristic functions for sums and random sums.
+- State and prove selected weak and strong laws and the iid finite-variance central limit theorem; distinguish the modes of convergence involved.
 
 ## Source basis — FELLER1968V1
 
@@ -38,69 +38,90 @@ William Feller, *An Introduction to Probability Theory and Its Applications*, Vo
 
 The table locates whole chapters, not a requirement to study each chapter in full at this level. PDF page positions are one-based and equal the printed body page plus 16 in this scan. The numbered source chapters retain Feller's Roman numerals; the opening Introduction is separate.
 
+## Source basis — FELLER1971V2
+
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume II, second edition (1971). The supplied image scan has 683 PDF pages. See the [Volume II source register](../../sources/feller-1971-probability-volume-2.md) for edition evidence, the full chapter map and source limitations.
+
+| Selected sections | Contribution | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| III.1–2 | Joint densities, transformations and conditional densities | 66–74 | 82–90 |
+| III.5–6 | Covariance matrices and multivariate Gaussian laws | 80–87 | 96–103 |
+| IV | Measures, measurable variables, integration, extension and products | 103–126 | 119–142 |
+| V.1–9 | Distributions, expectation, densities, convolution, inequalities and simple conditioning | 128–160 | 144–176 |
+| VII.7–8 | Weak and strong laws beyond Bernoulli variables | 234–241 | 249–256 |
+| VIII.1–6 | Convergence of measures, selection and basic central limit results | 247–270 | 262–285 |
+| XIII.1–3 | Laplace transforms, continuity and examples | 429–439 | 444–454 |
+| XV.1–5 | Characteristic functions, uniqueness, inversion, moments and the iid CLT | 498–518 | 513–533 |
+
+These ranges locate selected material, not compulsory whole-section assignments. Boundary pages can contain adjacent sections. PDF positions are one-based; the scan has no single pagination offset and printed p. 345 is displaced. Use the source register's page map when reading Chapter X.
+
 ## Initial four-unit progression
 
-### Unit 1 — Probability Spaces, Conditioning and Independence
+### Unit 1 — Probability Spaces and Random Vectors
 
-**Feller chapters:** I, V, VIII.
+**Sources:** Volume I: I, V, VIII. Volume II: I–IV, selected V.1–3.
 
-**Coverage:** Discrete foundations with a careful bridge to infinite trials.
+**Coverage:** Concrete finite, countable and Euclidean models; full extension proofs are assigned to MATH330.
 
-1. Finite and countable sample spaces, events and probability rules.
-2. Conditioning, total probability and Bayes' rule; consistent multi-stage models.
-3. Joint laws, product models, pairwise versus mutual independence.
-4. Infinite Bernoulli trials through finite-dimensional/cylinder descriptions and limiting events; explain that a space of infinite paths is not countable merely because each trial has two outcomes.
+1. Introduce sigma-algebras, probability measures, measurable variables and their laws through finite examples before general notation.
+2. Connect finite-dimensional and cylinder events with infinite trials; an infinite path space need not be countable.
+3. Study cumulative distributions, atoms, densities, mixtures and a singular distribution; having no atoms does not imply having a density.
+4. Develop joint and marginal densities, independence, transformations and Jacobians with an integration bridge.
+5. Introduce covariance matrices, multivariate Gaussian laws and linear transformations, including degenerate laws supported on a subspace.
 
-**Planned activity:** Construct examples separating pairwise from mutual independence and compare finite-trial events with an event depending on an infinite sequence.
+**Planned activity:** Describe one random vector in terms of its sample space, joint law, marginals and a transformed law; compare a nondegenerate Gaussian with a singular linear image.
 
-### Unit 2 — Random Variables, Expectation and Inequalities
+### Unit 2 — Expectation, Conditioning and Inequalities
 
-**Feller chapters:** IX, X.
+**Sources:** Volume I: V, IX, X. Volume II: III.2, V.1–9.
 
-**Coverage:** Discrete expectation and elementary fluctuation bounds.
+**Coverage:** Expectation and conditioning by explicit sums or densities; the general sigma-algebra construction is developed in MATH450.
 
-1. Discrete random variables, joint laws and conditional expectation by summation.
-2. Existence of expectations, absolute summability and the limits of interchanging sums.
-3. Variance, covariance, correlations and sums; uncorrelated variables need not be independent.
-4. Chebyshev's inequality, indicators and selected examples with heavy tails or infinite mean. The maximal inequality and advanced strong-law proofs continue in MATH450.
+1. Move from sums and ordinary integrals to expectation as integration against a distribution; state conditions for exchanging sums, integrals and limits.
+2. Develop moments, variance and covariance, with examples having infinite mean or variance.
+3. Calculate conditional laws and expectations in discrete, density and mixture models; interpret total expectation.
+4. Establish Chebyshev, Cauchy–Schwarz and Jensen inequalities in the settings used, then apply them to sums.
+5. Separate zero covariance, pairwise independence and mutual independence; prepare maximal inequalities without importing their advanced consequences.
 
-**Planned activity:** Compare two models with similar typical outcomes but different expectation behaviour, recording every integrability assumption.
+**Planned activity:** Calculate the same expectation by conditioning and direct integration, then identify precisely what fails in a heavy-tailed example.
 
-### Unit 3 — Generating Functions, Sums and Compound Laws
+### Unit 3 — Generating Functions, Transforms and Sums
 
-**Feller chapters:** VI, XI, XII.
+**Sources:** Volume I: VI, XI, XII. Volume II: V.4, XIII.1–3, XV.1–4.
 
-**Coverage:** Integer-valued distribution methods; branching-process dynamics continue in MATH340.
+**Coverage:** Core transform methods; technical inversion and operator theory have separate destinations.
 
-1. Probability generating functions for nonnegative integer-valued variables; coefficient recovery and moment conditions at the boundary.
-2. Convolution and sums of independent variables; distinguish ordinary algebra from justified analytic manipulations.
-3. Bivariate generating functions and a guided continuity-theorem extension.
-4. Random sums, compound Poisson laws and the generating-function setup that prepares branching processes.
+1. Retain probability generating functions, coefficient recovery, moments at the boundary and selected bivariate examples.
+2. Treat discrete and continuous convolution as the law of a sum of independent variables.
+3. Introduce Laplace transforms for nonnegative variables and characteristic functions for real-valued variables; a characteristic function exists without exponential moments.
+4. Use uniqueness and appropriate continuity or inversion statements with their hypotheses. Explain why convergence of characteristic functions needs continuity at the origin of the limiting function.
+5. Study random sums and compound Poisson laws as preparation for branching and process models in MATH340.
 
-**Planned activity:** Obtain the law of a small random sum both by conditioning and through its generating function, then check the agreement.
+**Planned activity:** Obtain a random-sum distribution by conditioning and by a transform, then compare an exponential-moment example with a Cauchy example.
 
-### Unit 4 — Laws of Large Numbers and Normal Approximation
+### Unit 4 — Laws of Large Numbers and Central Limit Theorems
 
-**Feller chapters:** VI, VII, VIII, X.
+**Sources:** Volume I: VI–X. Volume II: VII.7–8, VIII.1–4 and XV.5; selected XV.7 as an extension.
 
-**Coverage:** Feller's discrete limit results, with full hypothesis tracking.
+**Coverage:** Basic laws for iid real variables and a first rigorous convergence-in-distribution theory.
 
-1. Bernoulli frequencies and a first weak law; compare theoretical probability with empirical frequency.
-2. The de Moivre-Laplace theorem and normal approximation to binomial sums; this is a special central-limit result.
-3. Borel-Cantelli lemmas and a guided strong-law treatment in the cases established by the source.
-4. Convergence in probability versus almost sure convergence; keep sharper fluctuation results, iterated logarithms and generalisations for MATH450.
+1. Distinguish almost sure convergence, convergence in probability and convergence in distribution through examples and implications.
+2. Retain Borel–Cantelli reasoning and the Bernoulli strong law, then establish the iid strong law under finite absolute expectation with a guided truncation argument.
+3. Develop convergence of distribution functions at continuity points and explain why probability mass must not escape to infinity.
+4. Use characteristic functions to prove the iid finite-variance CLT; recover de Moivre–Laplace as a special case.
+5. Offer a short vector extension after covariance matrices. Lindeberg arrays, rates, stable limits, regular variation and sharp fluctuations are assigned to MATH450.
 
-**Planned activity:** Study one sequence of increasingly long samples and several independent repetitions, then explain why the two experiments illustrate different probabilistic questions.
+**Planned activity:** Compare Bernoulli, exponential and Cauchy averages, state the theorem that applies to each, and explain why a plausible finite simulation cannot supply missing moment assumptions.
 
 ## Course boundaries and coordination
 
-This programme does not yet provide general densities, general characteristic-function theory, a general central limit theorem, conditional expectation as a measure-theoretic construction or martingale theory. The normal law appearing in the binomial approximation is not a substitute for those topics.
+This course now includes general real-valued distributions and the iid finite-variance CLT. MATH330 supplies complete measure-construction and integration proofs. MATH450 owns conditioning on arbitrary sigma-algebras, martingale convergence, advanced weak convergence in Euclidean spaces and nonclassical limit laws. Feller's convergence of possibly defective measures must be distinguished from weak convergence of probability measures to a probability measure.
 
 ## Further sources and programme decisions
 
-- Add sources for continuous and multivariate distributions, transformations and the general central limit theorem.
-- Coordinate the later measure-theoretic treatment with MATH330 and the advanced probability programme.
-- Verify every infinite-sum, limiting and differentiation step when expanding the source into lessons.
+- Supply complete measure-theory proofs through MATH330 where Feller gives a survey or invokes a result.
+- Write the multivariable-calculus bridge and preserve a manageable core by marking vector CLTs and bivariate generating functions as extensions.
+- Use another source before extending the course to weak convergence on general metric or function spaces.
 
 ## Teaching and authoring requirements
 

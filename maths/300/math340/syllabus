@@ -1,24 +1,23 @@
 # MATH340 — Stochastic Processes
 
-**Status:** Initial four-unit stochastic-processes strand, centred on discrete states and elementary jump models.
+**Status:** Initial four-unit outline combining discrete processes, general renewal models and introductory continuous-time and Gaussian examples.
 
-An initial four-unit programme on random walks, Markov chains, branching and renewal, and elementary continuous-time jump processes. Feller supplies a substantial foundation at the level of discrete state spaces.
+The earlier random-walk, chain, branching and jump-process programme is retained and extended with Volume II. General renewal waiting laws and Markov kernels become explicit; a short Gaussian and diffusion bridge prepares the later analysis courses.
 
 ## Prerequisites
 
-- MATH240 — Probability Theory, particularly conditioning, expectation and generating functions.
-- MATH120 — Linear Algebra for finite transition matrices.
-- MATH111 and MATH210 for series, exponential waiting times and elementary differential equations.
-- Use the introductory MATH450 source blocks only for optional advanced proofs; they are not entry prerequisites.
+- MATH240, including conditioning, transforms, convergence and continuous distributions.
+- MATH120 for transition matrices and covariance; MATH210 for elementary differential equations.
+- The measure language introduced in MATH240 is enough for the core. MATH330/MATH450 are required only for the optional general construction and martingale proofs.
 
 ## Learning outcomes for this contribution
 
-- Formulate a process by specifying states, time, transitions and initial data.
-- Analyse basic hitting, return and absorption questions.
-- Distinguish recurrence, positive recurrence, periodicity and stationarity.
-- Use generating functions in branching and renewal examples.
-- Build elementary Poisson and birth-death models while checking nonexplosion and stability conditions.
-- Compare simulation with exact small-model calculations and explain what finite experiments cannot establish.
+- Specify states, time, transitions and initial data for a stochastic model.
+- Analyse elementary return, hitting and absorption questions.
+- Separate recurrence, positive recurrence, periodicity, stationarity and convergence to equilibrium.
+- Use branching and renewal models with discrete or continuous waiting times.
+- Build Poisson, compound Poisson and elementary birth-death models while checking nonexplosion and stability.
+- Interpret Gaussian finite-dimensional laws and a diffusion transition kernel without confusing these with a completed path-space construction.
 
 ## Source basis — FELLER1968V1
 
@@ -37,74 +36,90 @@ William Feller, *An Introduction to Probability Theory and Its Applications*, Vo
 
 The table locates whole chapters, not a requirement to study each chapter in full at this level. PDF page positions are one-based and equal the printed body page plus 16 in this scan. The numbered source chapters retain Feller's Roman numerals; the opening Introduction is separate.
 
+## Source basis — FELLER1971V2
+
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume II, second edition (1971). The supplied image scan has 683 PDF pages. See the [Volume II source register](../../sources/feller-1971-probability-volume-2.md) for edition evidence, the full chapter map and source limitations.
+
+| Selected sections | Contribution | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| III.7–8 | Stationary Gaussian sequences and Gaussian Markov laws | 87–99 | 103–115 |
+| VI.4–11 | Independent increments, renewal, walks, queues and Markov kernels | 179–209 | 195–225 |
+| VI.12 | Martingales, likelihood ratios and stopped processes | 209–215 | 225–231 |
+| X.1–3 | Poissonized chains and jump processes | 322–332 | 337–347 |
+| X.4–7 | Diffusion equations, boundary conditions and subordination | 332–349 | 347–364 |
+| XI | Renewal theorems, recurrence times and applications | 358–388 | 373–403 |
+| XII | Ladder variables, fluctuation laws and Wiener–Hopf methods | 389–428 | 404–443 |
+| XIV | Renewal equations, busy periods, diffusion and jump-process applications | 466–497 | 481–512 |
+
+These ranges locate selected material, not compulsory whole-section assignments. Boundary pages can contain adjacent sections. PDF positions are one-based; the scan has no single pagination offset and printed p. 345 is displaced. Use the source register's page map when reading Chapter X.
+
 ## Initial four-unit progression
 
 ### Unit 1 — Random Walks, Fluctuations and First Passage
 
-**Feller chapters:** III, XIV.
+**Sources:** Volume I: III, XIV. Volume II: VI.8–10, selected XII.1–2; VI.12 as an optional bridge.
 
-**Coverage:** Elementary walk theory with selected fluctuation results.
+**Coverage:** Elementary walk and stopping questions; full fluctuation and factorization proofs belong to MATH450.
 
-1. Coin-tossing paths, increments and the reflection principle.
-2. Returns, first passages, maxima and long leads; introduce the source's counterintuitive fluctuation examples gradually.
-3. Ruin and absorption probabilities through boundary-value recurrences; expected hitting durations under their assumptions.
-4. Distinguish a diffusion scaling heuristic from a constructed diffusion process. Detailed fluctuation asymptotics and higher-dimensional recurrence can be developed in the advanced strand.
+1. Construct coin-tossing paths and general iid-increment walks; compare endpoint, maximum and first-passage events.
+2. Use reflection and boundary-value recurrences for returns, ruin and absorption.
+3. Introduce ladder epochs and heights as an organising idea; retain overshoots for non-unit jumps.
+4. Explain long leads and arcsine phenomena through examples before asymptotics; compare recurrence in different dimensions as an extension.
+5. Optional bridge: recognise a fair walk or a bounded stopped walk as a martingale. The full filtration-based theory is in MATH450.
 
-**Planned activity:** Enumerate short paths exactly, then simulate longer walks to compare endpoint, maximum and first-passage statistics.
+**Planned activity:** Enumerate short paths, calculate a ruin probability, and compare unit jumps with a model that can overshoot a boundary.
 
-### Unit 2 — Markov Chains and Finite-State Linear Algebra
+### Unit 2 — Markov Chains, Kernels and Long-Term Behaviour
 
-**Feller chapters:** XV, XVI.
+**Sources:** Volume I: XV–XVI. Volume II: VI.11 and selected VIII.7.
 
-**Coverage:** Core chain theory; advanced countable-state refinements are deferred.
+**Coverage:** Finite and countable chains are the core; kernels introduce the general-state-space viewpoint.
 
-1. Transition laws and the Markov property; matrix powers and multi-step probabilities.
-2. Communication classes, closed classes, absorption, recurrence and transience.
-3. Stationary distributions and positive recurrence; periodicity matters for convergence of the distribution at a fixed time.
-4. Finite-state matrix methods, transient-state calculations and absorption or recurrence times.
-5. Use an explicit periodic example to separate a stationary law from convergence to it; advanced ratio limits and boundary constructions continue in MATH450.
-6. When using the finite-chain algebra in Chapter XVI, retain its special-case restrictions; do not silently assume that every transition matrix is diagonalizable.
+1. Define the Markov property and transition matrices; compose transitions and calculate multi-step probabilities.
+2. Study communicating and closed classes, absorption, recurrence and transience.
+3. Separate invariant distributions, invariant measures and convergence to equilibrium; track irreducibility and periodicity.
+4. Use transient-state and finite-chain algebra without assuming every matrix is diagonalizable.
+5. Replace matrix entries by a transition kernel in one simple real-state example. Deeper ratio limits, reversed-chain boundaries and ergodic proofs continue in MATH450/MATH540.
 
-**Planned activity:** Analyse a small absorbing chain and a periodic chain, checking theoretical probabilities against direct matrix calculations.
+**Planned activity:** Compare an absorbing chain, a periodic chain and a simple transition-density model, checking which limiting conclusions are actually justified.
 
 ### Unit 3 — Branching, Random Sums and Renewal
 
-**Feller chapters:** XI, XII, XIII.
+**Sources:** Volume I: XI–XIII. Volume II: VI.6–9, XI, selected XIV.1–4.
 
-**Coverage:** Discrete branching and arithmetic renewal theory.
+**Coverage:** Branching and renewal models with a selected first renewal theorem, not all technical variants.
 
-1. Review the generating-function tools needed for random sums and compound laws.
-2. Galton-Watson-style generation models, extinction probabilities and total progeny, with offspring assumptions stated.
-3. Recurrent events, renewal sequences and the role of span or periodicity.
-4. Delayed renewals, pattern waiting and the memorylessness of geometric waiting times.
-5. Distinguish generation counts, elapsed time and population size; defer the most technical renewal-limit proofs to MATH450.
+1. Retain offspring generating functions, extinction and total progeny in a generation-based branching process.
+2. Develop renewal epochs, counts and renewal equations for general nonnegative waiting times.
+3. Distinguish arithmetic span from nonarithmetic waiting laws; explain why continuous time does not force a waiting law to have a density.
+4. Study delayed renewal, age and residual life, the inspection paradox and the role of a finite mean.
+5. Connect a simple queue's busy period to branching or renewal. Advanced renewal proofs, heavy-tail cases and whole-line renewal belong to MATH450.
 
-**Planned activity:** Compare two offspring models through extinction calculations and simulations, then model a simple pattern-waiting problem as a renewal example.
+**Planned activity:** Compare deterministic, exponential and variable waiting times with the same mean, explaining why observations made at a random time need not see a typical interval.
 
-### Unit 4 — Poisson, Birth-Death and Queueing Models
+### Unit 4 — Continuous-Time and Gaussian Process Models
 
-**Feller chapters:** XII, XVII.
+**Sources:** Volume I: XII, XVII. Volume II: I.3–4, III.7–8, VI.4, X.1–5 and selected XIV.5–9.
 
-**Coverage:** Elementary continuous-time processes with discrete states.
+**Coverage:** Poisson and jump models form the core; Gaussian and diffusion material is an introductory bridge.
 
-1. Poisson counting processes and independent increments; distinguish a Poisson-distributed count from a whole process.
-2. Exponential holding times, transition rates and the construction of a small jump model.
-3. Pure-birth and birth-death examples; recognise the possibility of explosion rather than assuming unlimited rates are harmless.
-4. Simple queueing/service models, equilibrium conditions and the meaning of a stationary queue length.
-5. Forward and backward equations under the appropriate assumptions; general countable-state and explosion issues are advanced extensions.
+1. Construct Poisson counts from exponential holding times; distinguish one count distribution from independent increments of a process.
+2. Study compound Poisson, pure-birth and birth-death models, with a simple queue and its stability conditions.
+3. Relate rates to forward and backward equations; check conservation of probability and possible accumulation of jump times.
+4. Introduce Gaussian finite-dimensional distributions and covariance through a simple Gaussian Markov model.
+5. Use the Brownian transition kernel and diffusion scaling as a guided comparison with jumps. Construction of continuous paths, detailed boundary analysis and stochastic integration are later work in MATH540/MATH440.
 
-**Planned activity:** Simulate a small birth-death or queueing system in stable and unstable regimes and compare time averages with an available stationary calculation.
+**Planned activity:** Analyse and simulate a small jump model, then compare its transition probabilities with a Gaussian kernel while separating exact laws, time discretisation and path properties.
 
 ## Course boundaries and coordination
 
-The Markov property is not independence of successive states. Stationarity is not automatically convergence, and recurrence is not positive recurrence. This source gives jump/counting processes and a connection to diffusion, but it does not replace a Brownian-motion construction, stochastic integration or stochastic differential equations.
+Volume II supplies renewal, kernel and diffusion material absent from the earlier discrete outline. Its diffusion chapter derives equations under explicit regularity assumptions and does not provide a full modern Brownian-path or SDE construction. Keep Gaussian material introductory so that the four-unit course remains teachable; MATH540 owns semigroup, spectral and detailed diffusion analysis.
 
 ## Further sources and programme decisions
 
-- Add sources for Brownian motion, general state spaces, martingales and modern stochastic-process foundations.
-- Keep the four-unit workload manageable by sending detailed renewal, fluctuation and countable-state proofs to MATH450.
-- Add practical references before selecting simulation libraries; use original small models and full solution explanations.
-- Chapter XVII explicitly does not construct the full continuous-time path-space theory; supply a separate rigorous construction where required.
+- Add a modern reference for Brownian construction, path regularity, filtrations and the strong Markov property before teaching them as established general theorems.
+- Use MATH450 for difficult renewal/fluctuation and martingale proofs, and MATH540 for advanced process analysis.
+- Develop original simulations with exact checks where available; record discretisation effects and nonexplosion assumptions.
 
 ## Teaching and authoring requirements
 

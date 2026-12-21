@@ -1,22 +1,24 @@
 # MATH450 — Advanced Probability
 
-**Status:** Partial advanced-probability strands; the full graduate programme remains open.
+**Status:** Initial four-unit Feller-based outline; modern general-space and fuller martingale extensions remain to be sourced.
 
-Advanced strands drawn from Feller's fluctuation, strong-law, renewal and countable-state arguments. They are supporting material for a graduate probability programme that still requires a measure-theoretic foundation.
+Volume II makes it possible to organise the earlier advanced strands into four units: conditioning and martingales; convergence and refined limits; infinite divisibility and stable laws; renewal and random-walk fluctuations. Each unit has a selected core and optional deeper excursions.
 
 ## Prerequisites
 
-- MATH240 — Probability Theory and MATH230 — Real Analysis.
-- MATH330 — Measure Theory for the eventual general formulation and comparison with this discrete treatment.
-- MATH340 — Stochastic Processes for the renewal and Markov-chain blocks.
-- Convergence of series and careful hypothesis-based proof reading.
+- MATH240 and MATH230, including iid laws, the CLT, transforms and proof-based analysis.
+- MATH330: measure construction, convergence of integrals, product measures and Radon–Nikodym. Feller's measure survey alone does not discharge this prerequisite.
+- MATH340 for Unit 4's renewal and chain applications; MATH314 is helpful for technical Fourier proofs.
+- MATH430 is required only for optional operator/semigroup connections, not for the core probability sequence.
 
 ## Learning outcomes for this contribution
 
-- State the distinct roles of weak laws, strong laws and sharp pathwise fluctuation results.
-- Use maximal-inequality and Borel-Cantelli reasoning with complete assumptions.
-- Distinguish arithmetic renewal results from their nonarithmetic extensions.
-- Recognise the additional difficulties of countable-state chains and unbounded jump rates.
+- Define conditional expectation with respect to a sigma-algebra and explain almost-sure uniqueness.
+- Use martingales, stopped processes and the source's maximal and L2-bounded convergence results with their hypotheses.
+- Work with tightness and convergence of laws in Euclidean spaces; analyse Lindeberg-type limits and a quantitative CLT bound.
+- Connect regular variation, stable attraction, infinite divisibility and convolution semigroups.
+- Use renewal and ladder-variable methods for selected fluctuation and first-passage problems.
+- Distinguish the source's proved results from broader martingale, process-space and large-deviation theories.
 
 ## Source basis — FELLER1968V1
 
@@ -36,55 +38,104 @@ William Feller, *An Introduction to Probability Theory and Its Applications*, Vo
 
 The table locates whole chapters, not a requirement to study each chapter in full at this level. PDF page positions are one-based and equal the printed body page plus 16 in this scan. The numbered source chapters retain Feller's Roman numerals; the opening Introduction is separate.
 
-## Source blocks awaiting unit allocation
+## Source basis — FELLER1971V2
 
-The four existing unit slots remain available. These blocks are contributions to the future course, not a complete four-unit plan.
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume II, second edition (1971). The supplied image scan has 683 PDF pages. See the [Volume II source register](../../sources/feller-1971-probability-volume-2.md) for edition evidence, the full chapter map and source limitations.
 
-### Limit Laws and Pathwise Fluctuations
+| Selected sections | Contribution | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| V.10–11 | Conditional laws and conditional expectation with respect to a sigma-algebra | 160–165 | 176–181 |
+| VI.12 | Martingales, likelihood ratios and stopped processes | 209–215 | 225–231 |
+| VII.1–6 | Approximation, moment problems, exchangeability and semigroup motivations | 219–234 | 234–249 |
+| VII.7–8 | Weak and strong laws beyond Bernoulli variables | 234–241 | 249–256 |
+| VII.9 | Maximal bounds and the L2-bounded martingale convergence theorem | 241–244 | 256–259 |
+| VIII.1–6 | Convergence of measures, selection and basic central limit results | 247–270 | 262–285 |
+| VIII.8–9 | Regular variation | 275–284 | 290–299 |
+| IX | Infinite divisibility, convolution semigroups and attraction | 290–320 | 305–335 |
+| XIII.4–8 | Complete monotonicity, Tauberian results and distributional applications | 439–454 | 454–469 |
+| XV.6–8 | Lindeberg conditions, vectors and Gaussian characterizations | 518–526 | 533–541 |
+| XVI | CLT error bounds, asymptotic expansions and large-deviation estimates | 531–553 | 546–568 |
+| XVII | Canonical infinitely divisible laws, stable attraction and triangular arrays | 554–597 | 569–612 |
+| XI | Renewal theorems, recurrence times and applications | 358–388 | 373–403 |
+| XII | Ladder variables, fluctuation laws and Wiener–Hopf methods | 389–428 | 404–443 |
+| XVIII.1–2 | Stopped walks, Wald identities and boundary-crossing approximations | 598–604 | 613–619 |
+| XVIII.3–6 | Fourier factorization and recurrence criteria for walks | 604–616 | 619–631 |
 
-**Feller chapters:** III, VII, VIII, IX, X, XIV.
+These ranges locate selected material, not compulsory whole-section assignments. Boundary pages can contain adjacent sections. PDF positions are one-based; the scan has no single pagination offset and printed p. 345 is displaced. Use the source register's page map when reading Chapter X.
 
-1. Bernoulli path fluctuations, long leads and arcsine-type phenomena from Chapter III.
-2. Selected large-deviation estimates for binomial probabilities; do not present this as a full general large-deviation principle.
-3. Borel-Cantelli, Kolmogorov's maximal inequality and the strong laws in the source's specified settings.
-4. The iterated-logarithm result for Bernoulli trials and comparisons of fluctuation scales; more general versions need another reference.
-5. Heavy tails, infinite expectations and the assumptions behind sample-average arguments.
-6. Higher-dimensional random-walk recurrence from XIV.7 as an optional comparison with the one-dimensional fluctuation results.
+## Initial four-unit progression
 
-**Planned activity:** Compare several modes and scales of convergence on carefully chosen examples, marking which conclusions are theorem-based and which are finite simulations.
+### Unit 1 — Conditional Expectation and Martingales
 
-### Renewal Limits and Countable-State Chains
+**Sources:** Volume I: VIII–X, selected XV. Volume II: V.10–11, VI.12, VII.9.
 
-**Feller chapters:** XIII, XV.
+**Coverage:** Measure-based conditioning and an initial discrete-time martingale theory.
 
-1. The proof of the basic recurrent-event/renewal limit theorem and its arithmetic assumptions.
-2. Delayed renewals and the role of finite versus infinite mean waiting times.
-3. Invariant measures, ratio-limit results and the distinction from invariant probability distributions.
-4. Reversed chains and boundary ideas as a guided optional study, after the source hypotheses have been established.
-5. Use XV.13 to distinguish time-homogeneous transition laws from more general Markov descriptions; a full general-state-space construction still needs measure-theoretic sources.
+1. Construct conditional expectation by its integral identity and Radon–Nikodym; explain measurability, integrability and almost-sure equivalence.
+2. Develop the tower property and conditioning by information; distinguish conditional expectations from regular conditional probability kernels.
+3. Introduce filtrations, martingales and submartingales through fair walks, conditional expectations, urns, branching and likelihood ratios.
+4. Prove the stopped-process property and a maximal inequality, then establish the source's L2-bounded martingale convergence theorem.
+5. Separate preservation of the martingale property under stopping from an identity for expectation at an unbounded terminal time. State the additional integrability or limiting arguments in each example.
 
-**Planned activity:** Compare a finite-state recurrent example with a countable-state example, then identify which stationary and limiting conclusions change.
+**Planned activity:** Compare a bounded stopping experiment with an unbounded one and locate the precise step where exchanging a limit and expectation needs justification.
 
-### Explosion and General Jump-Process Questions
+**Optional extensions and handoffs:** Use harmonic functions of a Markov chain as a bridge to MATH540. A systematic uniform-integrability theory, general L1 convergence and broader optional-sampling theorems require a complementary source.
 
-**Feller chapters:** XVII.
+### Unit 2 — Weak Convergence and Refined Limit Theorems
 
-1. Divergent pure-birth examples and accumulation of jump times.
-2. The scope of forward and backward equations for countable-state models.
-3. Conservation of probability, nonexplosion and the interpretation of a process after a finite accumulation time.
-4. Treat this as a bridge to general process theory; stochastic integration and diffusion theory require additional sources.
+**Sources:** Volume I: VII–X. Volume II: VII.7–8, VIII, XV.6–8, XVI.
 
-**Planned activity:** Analyse a sequence of birth rates and explain what must be checked before interpreting its simulated path as a nonexplosive process.
+**Coverage:** Euclidean weak convergence, a Lindeberg theorem and one quantitative CLT result are the core.
+
+1. Compare convergence of measures and convergence of probabilities; use tightness and selection to rule out escape of mass.
+2. Revisit truncation, Borel–Cantelli, maximal bounds and strong laws, including failure when the relevant moments are absent.
+3. Develop the Lindeberg condition for independent sums and its relation to a negligible maximal variance; handle a selected vector extension.
+4. Establish a Berry–Esseen estimate under a finite third absolute moment, distinguishing rate of distributional convergence from a local density approximation.
+
+**Planned activity:** Construct two arrays with contrasting contributions from large summands, then compare a CLT prediction, a justified error bound and empirical behaviour.
+
+**Optional extensions and handoffs:** Choose one of asymptotic/Edgeworth expansions, lattice corrections or the source's exponential-moment large-deviation estimates. Retain the Volume I Bernoulli iterated-logarithm example as a special fluctuation comparison; neither a general LDP nor functional weak convergence is claimed.
+
+### Unit 3 — Infinite Divisibility, Stable Laws and Attraction
+
+**Sources:** Volume II: VI.1–4, VIII.8–9, IX, XIII.4–8, XVII.
+
+**Coverage:** Distributional structure and a selected stable-domain-of-attraction sequence; advanced analytic variants are optional.
+
+1. Motivate infinite divisibility with Gaussian, Poisson and compound Poisson laws and connect it with convolution semigroups.
+2. Develop canonical characteristic-function representations, making the drift, Gaussian and jump components and the chosen truncation convention explicit.
+3. Introduce regular variation, heavy tails, stable scaling and domains of attraction; compare them with ordinary finite-variance Gaussian normalisation.
+4. Treat triangular arrays of small independent terms and one main limit theorem from the source.
+
+**Planned activity:** Compare Gaussian, Poisson, compound Poisson and stable examples by their transforms and scaling, and identify why moments alone may not determine the applicable limit.
+
+**Optional extensions and handoffs:** Select from Tauberian arguments, the three-series theorem, moment problems and exchangeability from VII, class L and partial attraction. MATH540 takes the process and semigroup applications; a full Levy-process path construction is not implied by a distributional representation.
+
+### Unit 4 — Renewal, Random-Walk Fluctuations and First Passage
+
+**Sources:** Volume I: III, XIII–XV, XVII. Volume II: XI–XII, selected XIV and XVIII.
+
+**Coverage:** A general renewal theorem and a ladder-variable/first-passage sequence are the core.
+
+1. Extend arithmetic renewal results to nonarithmetic waiting laws and renewal equations, retaining mean and regularity assumptions.
+2. Use ladder epochs and heights, duality and a selected arcsine law to organise path fluctuations.
+3. Develop the basic stopped-walk identity and one Wiener–Hopf factorization application; distinguish strict and weak crossings and account for overshoots.
+4. Interpret the renewal connection to invariant measures, recurrence and long-time behaviour, using countable-state examples from Volume I.
+
+**Planned activity:** Solve a first-passage problem by a recurrence and a transform, identify the renewal structure, and quantify what an overshoot approximation leaves out.
+
+**Optional extensions and handoffs:** Retain Volume I's ratio limits, reversed-chain/boundary ideas and explosion questions as guided comparisons. Full generator, diffusion and jump-boundary analysis belongs to MATH540; sequential-inference calibration belongs to MATH350.
 
 ## Course boundaries and coordination
 
-Volume I does not supply a complete graduate probability course. General measure-theoretic conditional expectation, martingales, general central-limit theory and weak convergence require further sources; the source's discrete special cases must stay labelled.
+The new four-unit plan retains the earlier Volume I strands and supplies their continuous and analytic extensions. It is a selected advanced-probability programme, not a mandate to reproduce every advanced chapter. General martingale convergence is not established merely by the source's L2 theorem; weak convergence on arbitrary function spaces, a full large-deviation principle and Ito calculus remain separate source needs.
 
 ## Further sources and programme decisions
 
-- Add modern sources for the general measure-theoretic, martingale and weak-convergence programme.
-- Place these strands in the four existing unit slots only after the broader graduate scope is established.
-- Use Feller's special cases as motivating examples and proof laboratories, not as unstated general theorems.
+- Choose a modern source for uniform integrability, general martingale convergence, optional sampling and regular conditional probabilities on the desired classes of spaces.
+- Add metric-space and function-space weak convergence if these are to become course outcomes.
+- Select one substantial extension per unit when authoring; do not make every listed technical excursion compulsory.
+- Coordinate rigorous process constructions with MATH540 and stochastic integration/SDEs with MATH440.
 
 ## Teaching and authoring requirements
 

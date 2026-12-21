@@ -1,22 +1,21 @@
 # MATH140 — Probability and Statistics
 
-**Status:** Initial four-unit outline. The probability core is sourced; the statistics component needs a dedicated reference.
+**Status:** Initial four-unit outline combining both Feller volumes; the statistics curriculum still needs a dedicated source.
 
-An initial four-unit outline that uses Feller for the introductory probability core and a bridge to statistical questions. The statistical-inference part remains explicitly provisional until a dedicated statistics source is supplied.
+A first course in probability models, now including continuous variables as well as discrete experiments. Volume II adds densities, waiting times and empirical distributions. Statistical inference remains a provisional part of Unit 4.
 
 ## Prerequisites
 
-- MATH001 — Essential Mathematics and MATH002 — Functions and Geometry.
-- Elementary sets, counting and reasoning from MATH003, or a short readiness bridge.
-- MATH110/MATH111 are useful for later normal-curve calculations, but the first discrete examples do not require calculus.
+- MATH001 and MATH002; elementary sets and counting from MATH003, or a readiness bridge.
+- Basic integration from MATH111, or a coordinated calculus bridge, is needed for the density calculations. The opening finite experiments can be studied before calculus.
 
 ## Learning outcomes for this contribution
 
-- Define a sample space and justify the probability model used.
-- Use basic counting, conditioning and independence in small problems.
-- Describe discrete random variables through distributions, expectations and variability.
-- Choose between exact binomial probabilities and justified approximations.
-- Separate a mathematical probability model, observed data and a statistical claim.
+- Specify outcomes, events and modelling assumptions before calculating a probability.
+- Use counting, conditional probability and independence in elementary sampling models.
+- Distinguish mass, density and cumulative probability; work with basic discrete and continuous laws.
+- Compute expectations and variability, and compare exact calculations with justified approximations.
+- Distinguish an empirical distribution, a theoretical model and an inferential claim.
 
 ## Source basis — FELLER1968V1
 
@@ -35,69 +34,83 @@ William Feller, *An Introduction to Probability Theory and Its Applications*, Vo
 
 The table locates whole chapters, not a requirement to study each chapter in full at this level. PDF page positions are one-based and equal the printed body page plus 16 in this scan. The numbered source chapters retain Feller's Roman numerals; the opening Introduction is separate.
 
+## Source basis — FELLER1971V2
+
+William Feller, *An Introduction to Probability Theory and Its Applications*, Volume II, second edition (1971). The supplied image scan has 683 PDF pages. See the [Volume II source register](../../sources/feller-1971-probability-volume-2.md) for edition evidence, the full chapter map and source limitations.
+
+| Selected sections | Contribution | Printed pages | PDF pages |
+| --- | --- | --- | --- |
+| I.1–3, I.7; II.2, selected | Densities, distribution functions, exponential/uniform laws and gamma sums | 1–47 | 17–63 |
+| I.12 | Empirical distribution functions | 36–39 | 52–55 |
+| II.5 | Randomization and mixtures | 53–55 | 69–71 |
+
+These ranges locate selected material, not compulsory whole-section assignments. Boundary pages can contain adjacent sections. PDF positions are one-based; the scan has no single pagination offset and printed p. 345 is displaced. Use the source register's page map when reading Chapter X.
+
 ## Initial four-unit progression
 
 ### Unit 1 — Events, Counting and Conditional Probability
 
-**Feller chapters:** Introduction, I, II, IV, V.
+**Sources:** Volume I: Introduction, I, II, IV, V.
 
-**Coverage:** Feller-based introductory core.
+**Coverage:** Introductory probability core.
 
-1. Model outcomes and events explicitly; distinguish an assumption of equiprobability from a consequence of the model.
-2. Counting with and without replacement; use elementary inclusion-exclusion and refer extensive combinatorial techniques to MATH130.
-3. Conditional probability, tree representations, total probability and Bayes' rule in finite examples.
-4. Independence versus disjointness; compare independent sampling with sampling without replacement.
+1. Specify finite outcomes and events; explain when equiprobability is a modelling assumption.
+2. Count samples with and without replacement; introduce elementary inclusion-exclusion and hand the extended techniques to MATH130.
+3. Use conditional probability, trees, total probability and Bayes' rule.
+4. Separate disjointness, independence and dependence induced by sampling without replacement.
 
-**Planned activity:** Describe one sampling experiment in two ways, check that the probabilities agree and explain each independence assumption.
+**Planned activity:** Model the same small sampling experiment in two ways, calculate its probabilities and explain every independence assumption.
 
-### Unit 2 — Discrete Random Variables and Probability Models
+### Unit 2 — Random Variables and Probability Models
 
-**Feller chapters:** VI, IX.
+**Sources:** Volume I: VI, IX. Volume II: I.1–3, I.7 and selected II.2, II.5.
 
-**Coverage:** Feller-based introductory core.
+**Coverage:** Discrete foundations followed by a calculus-supported introduction to densities.
 
-1. Random variables as functions on outcomes; probability mass functions and cumulative probabilities.
-2. Bernoulli and binomial models; hypergeometric sampling as a comparison with Unit 1.
-3. Geometric and negative-binomial waiting counts, Poisson counts and elementary multinomial models.
-4. Expectation and variance from explicit sums; use indicators to simplify an elementary calculation.
+1. Introduce random variables as functions on outcomes, probability mass functions and cumulative distribution functions.
+2. Use Bernoulli, binomial, hypergeometric, geometric, negative-binomial and Poisson examples; keep multinomial models as an extension.
+3. Move from sums to areas under a density. A density value is not the probability of a point.
+4. Study uniform and exponential models, their expectations and variances, and exponential memorylessness. Introduce the normal law as a continuous model.
+5. Use a sum of exponential waiting times to motivate a gamma law; introduce a simple mixture as a guided extension, not an extra catalogue to memorise.
 
-**Planned activity:** Build and check a small distribution table, then compare an exact calculation with repeated simulated experiments.
+**Planned activity:** Compare a geometric waiting count with an exponential waiting time, checking units, tail probabilities and memorylessness.
 
 ### Unit 3 — Sums, Variability and Approximation
 
-**Feller chapters:** VI, VII, IX.
+**Sources:** Volume I: VI, VII, IX. Volume II: I.2–3 and selected II.
 
-**Coverage:** Feller-based introductory core; advanced proofs continue in MATH240.
+**Coverage:** Elementary calculations and interpretation; general limit-theorem proofs belong to MATH240.
 
-1. Sums of random variables, covariance and the variance of a sum; identify when independence is used.
-2. Chebyshev's inequality and an elementary interpretation of the law of large numbers.
-3. Poisson approximation for rare counts and normal approximation to the binomial law.
-4. Standardisation, continuity correction and the limitations of an approximation in the tails; distinguish the law of large numbers from a distributional approximation.
+1. Calculate expectations and variances of sums; introduce covariance and identify where independence is used.
+2. Obtain the sum of two simple continuous variables by a geometric convolution example.
+3. Use Chebyshev's inequality to explain concentration of averages and the role of sample size.
+4. Compare Poisson approximation for rare counts and normal approximation to binomial sums, including standardisation, continuity correction and tail limitations.
+5. Distinguish a law of large numbers from a central-limit approximation.
 
-**Planned activity:** Compare exact binomial probabilities with Poisson and normal approximations across several regimes, including a case where each approximation is poor.
+**Planned activity:** Compare an exact binomial calculation and two approximations, then contrast the distribution of a sum with the distribution of its average.
 
 ### Unit 4 — From Probability Models to Statistical Questions
 
-**Feller chapters:** VI.
+**Sources:** Volume I: VI.7. Volume II: I.12.
 
-**Coverage:** Partial: Feller VI.7 motivates checking a count model against observations. The inference curriculum needs a dedicated source.
+**Coverage:** A sourced probability-to-data bridge; descriptive statistics and formal inference still require another source.
 
-1. Use original small datasets or synthetic counts to distinguish observations from the probability model.
-2. Planned with further sources: descriptive summaries, populations, samples and study design.
-3. Planned with further sources: estimation, uncertainty intervals and elementary hypothesis testing.
-4. Interpret agreement and discrepancy between data and a model without treating a visual fit as a formal goodness-of-fit test.
+1. Separate a population model from an observed sample; build an empirical cumulative distribution function from a small dataset.
+2. Compare an empirical distribution with a proposed continuous or count model without treating a visual fit as a test.
+3. Planned with a statistics reference: descriptive summaries, sampling design, estimation, uncertainty intervals and elementary testing.
+4. Use the book's empirical-distribution discussion for motivation; defer uniform convergence proofs and empirical-process theory to later courses.
 
-**Planned activity:** Compare a synthetic count dataset with a proposed Poisson model, list the modelling assumptions and distinguish descriptive evidence from an inferential conclusion.
+**Planned activity:** Build an empirical CDF by hand and compare repeated synthetic samples from a known model, identifying which statements are descriptive and which would need an inference theorem.
 
 ## Course boundaries and coordination
 
-MATH130 owns the extended combinatorial techniques. MATH240 supplies proof-based probability and deeper limit arguments; MATH340 supplies processes. Unit 4 is a source-limited bridge, not a claim that Feller Volume I provides a complete statistics course.
+MATH130 owns extended combinatorial techniques. MATH240 develops multivariate laws, transforms and general limit arguments. MATH250 develops sampling distributions and inference. Volume II supplies the missing elementary continuous-probability material, but neither Feller volume is used as a complete statistics textbook.
 
 ## Further sources and programme decisions
 
-- Select a statistics reference for descriptive statistics, sampling design, estimation, intervals and testing; rebalance Unit 4 and the full four-unit outline with it.
-- Add a general elementary treatment of continuous distributions beyond the normal approximation.
-- Develop original accessible examples before adopting Feller's more intricate problems.
+- Choose a statistics reference and rebalance Unit 4 to provide a coherent introduction to estimation, intervals and testing.
+- Write a short integration bridge before the continuous-variable material when learners have not yet completed MATH111.
+- Keep intricate geometric-probability examples and technical empirical-distribution proofs out of the compulsory introductory sequence.
 
 ## Teaching and authoring requirements
 
