@@ -44,3 +44,46 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[
+      At inputs near 3 we expect outputs near $10-2(3)=4$. The error is
+      $ abs(10-2x-4)=2 abs(x-3). $
+      Choose $0<abs(x-3)<0.05$. For instance, 2.96 and 3.04 give 4.08 and 3.92. Both errors are 0.08, below 0.1.
+    ]
+
+    #solution([2.2])[
+      The new value is 9. The nearby outputs still equal $x+2$ for $x != 2$, so the limit remains 4. Placing the dot at $(2,4)$ makes the value and the limit agree.
+    ]
+
+    #solution([2.3])[
+      At either input $2 plus.minus d$, the output is $4+d^2$. Both columns therefore read 4.01, 4.0001 and 4.000001. Both approach 4 from above. The graph is an upward-opening parabola with vertex $(2,4)$. The side of approach for the input does not determine the side of approach for the output.
+    ]
+
+    #solution([2.4])[
+      The square root of 0.99999 rounds to 1.0000. Direct subtraction gives a zero numerator and a quotient of zero. The rewritten expression gives $1/(1+1)=0.5$. In exact arithmetic the square root is slightly less than 1, so the denominator is positive and slightly less than 2. The true quotient is slightly above 0.5.
+    ]
+
+    #colbreak()
+    #solution([2.5])[
+      Fill the point $(2,2)$ and leave $(2,4)$ open. The left-hand limit is still 2 and the right-hand limit is still 4. Only a parcel with mass exactly 2 kg changes price, from four francs to two.
+    ]
+
+    #solution([2.6])[
+      The condition $5-x>=0$ gives $x<=5$. Only a left-hand approach is possible.
+      $ lim_(x -> 5^-) sqrt(5-x)=0. $
+      We need $5-x<0.02^2=0.0004$. Thus $4.9996<x<5$ works. The lower endpoint gives exactly 0.02 and is excluded.
+    ]
+
+    #solution([2.7])[
+      Put $n=500$ in the two families. Both $2/2001$ and $2/2003$ are below 0.001. They give 1 and $-1$ respectively. Sampling at $1/n$ gives $sin(n pi)=0$ every time. Joining only those points would suggest a horizontal line along the axis.
+    ]
+
+    #solution([2.8])[
+      At $-0.1$ and $-0.01$ the reciprocals are $-10$ and $-100$. At 0.1 and 0.01 they are 10 and 100. The squared reciprocals are 100 at either sign of 0.1 and 10 000 at either sign of 0.01. As $x$ approaches zero from the left, $1/x$ decreases without bound. Only $1/x^2$ grows towards positive infinity on both sides.
+    ]
+  ]
+]

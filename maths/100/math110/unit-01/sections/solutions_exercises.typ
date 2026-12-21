@@ -43,3 +43,52 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[
+      At times sufficiently close to five minutes, on either side, the temperature is as close to 18 °C as desired. The reading at the single instant $t=5$ does not contradict the limit. For example, the sensor could have recorded an isolated error.
+    ]
+
+    #solution([2.2])[
+      For $x != 3$, factor $x^2-9$ as $(x-3)(x+3)$ and cancel to obtain $x+3$. Draw the line $y=x+3$ with a hole at $(3,6)$ and a filled point at $(3,-2)$. Both sides approach 6, so the two-sided limit is 6.
+    ]
+
+    #solution([2.3])[
+      At $-1-d$ and $-1+d$ the outputs both equal $1+d^2$. The pairs of inputs are $(-1.1,-0.9)$, $(-1.01,-0.99)$ and $(-1.001,-0.999)$. The corresponding outputs are 1.01, 1.0001 and 1.000001. The limit is 1. Since $d^2<10^(-6)$ requires $d<0.001$, even the last row misses the strict target.
+    ]
+
+    #solution([2.4])[
+      Multiplication by the conjugate gives
+      $ ((4+x)-4)/(x(sqrt(4+x)+2))
+        = 1/(sqrt(4+x)+2). $
+      The denominator approaches 4, giving a limit of $1/4$. If the square root rounds to exactly 2, the original numerator becomes zero before division.
+    ]
+
+    #colbreak()
+    #solution([2.5])[
+      The left rule approaches 3 and the right rule approaches $c-1$. Equating these gives $c=4$. The limit is then 3. To make the value agree, replace 8 at the single input 1 by 3.
+    ]
+
+    #solution([2.6])[
+      Squaring gives $x^2+y^2=9$ with $y>=0$. Draw the upper half of the circle of radius 3 centred at the origin. The domain is $[-3,3]$. The curve approaches the horizontal axis at each end.
+      $ lim_(x -> -3^+) sqrt(9-x^2) &= 0, \
+        lim_(x -> 3^-) sqrt(9-x^2) &= 0. $
+      Outside the interval the radicand is negative.
+    ]
+
+    #solution([2.7])[
+      The given inputs produce $cos(2n pi)=1$. Instead choose $x=1/(2n+1)$. Then $cos((2n+1)pi)=-1$. Both families approach zero from the right. Their outputs remain two units apart, so no single right-hand limit exists.
+    ]
+
+    #solution([2.8])[
+      The ratio $abs(x)/x$ is $-1$ on the left and 1 on the right, a jump. The second function tends to $-infinity$ on both sides. Neither has a finite limit.
+
+      Finally, $abs(sin(pi/x))<=1$, so
+      $ abs(x sin(pi/x))<=abs(x). $
+      For any desired positive error, make $abs(x)$ smaller than that error. The limit is zero. The oscillations continue, but their amplitude shrinks to zero.
+    ]
+  ]
+]
