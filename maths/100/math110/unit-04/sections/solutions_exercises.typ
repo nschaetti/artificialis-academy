@@ -50,3 +50,47 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[
+      The tangent is $y=7-3(x-4)$. The step is $-0.04$, so the predicted change is $(-3)(-0.04)=0.12$. The estimated value is 7.12.
+    ]
+    #solution([2.2])[
+      Combining the fractions gives
+      $ (1/(2+h)-1/2)/h - B = -1/(2(2+h))-B. $
+      The limit is $-1/4-B$, so the required slope is $-1/4$.
+    ]
+    #solution([2.3])[
+      At 27 the value is 3 and the slope is $1/(3 dot 3^2)=1/27$. Thus $3-0.27/27=2.99$. Its cube is 26.730899, larger than 26.73, so the estimate is high.
+    ]
+    #solution([2.4])[
+      At $pi/4$ the value and slope are both $sqrt(2)/2$. Since $h=-pi/180$, the prediction is
+      $ sqrt(2)/2 (1-pi/180) approx 0.6948. $
+      The four decimal places describe the tangent estimate. They do not guarantee four correct places for the sine.
+    ]
+    #solution([2.5])[
+      With fixed distance $d$, time is $d/v$. Its relative sensitivity to speed is $-1$, giving a predicted increase of 2%. The exact fractional increase is
+      $ 1/0.98-1=1/49, $
+      or about 2.0408%. The prediction is low by about 0.0408 percentage points.
+    ]
+    #colbreak()
+    #solution([2.6])[
+      The value, slope and second derivative at 1 are 0, 1 and $-1$. Thus $P_2(h)=h-h^2/2$. At 0.08 the models give 0.08 and 0.0768. Subtracting these from the reference gives signed errors of about $-0.00303896$ and $0.00016104$.
+    ]
+    #solution([2.7])[
+      The derivatives at 4 are $1/4$ and $-1/32$. Hence $P_2(h)=2+h/4-h^2/64$. At 0.16 the predictions are 2.04 and 2.0396. Their squares are 4.1616 and 4.15996816. The root lies between them. Even their midpoint 2.0398 squares to 4.16078404, above 4.16, so the lower prediction is closer.
+    ]
+    #solution([2.8])[
+      Expanding $(2+h)^3$ gives the models 8, $8+12h$ and $8+12h+6h^2$. At $-0.1$ these give 8, 6.8 and 6.86. Subtract each from $1.9^3=6.859$ to get $-1.141$, 0.059 and $-0.001$.
+    ]
+    #solution([2.9])[
+      All derivatives at zero have value 1, giving $1+h+h^2/2$. The quotient equals $1/2+E_2(h)/h^2$. The second term tends to zero, leaving $1/2$.
+    ]
+    #solution([2.10])[
+      The errors are $h^2(-2+5h)$ and $5h^3$. For $h>0$ compare $abs(-2+5h)$ with $5h$. Subtracting their squares gives $4-20h$. This vanishes at $h=1/5$. Below this positive threshold the quadratic wins. Above it the linear model wins.
+    ]
+  ]
+]

@@ -55,3 +55,47 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[
+      The tangent is $V(T)=2.4-0.08(T-20)$. At 20 the second term vanishes. At 20.5 the predicted change is $-0.08 dot 0.5=-0.04$ V, giving 2.36 V.
+    ]
+    #solution([2.2])[
+      Expanding gives $1+3h+3h^2+h^3$. Subtract $1+B h$ and divide by $h$ to get $3-B+3h+h^2$. Its limit is $3-B$, which vanishes only for $B=3$.
+    ]
+    #solution([2.3])[
+      The slope is $1/(2 sqrt(16))=1/8$. The step is $-0.16$, so the tangent gives $4-0.16/8=3.98$. Its square is 15.8404, slightly above 15.84. Equivalently, $4(1+u/2)=4(1-0.005)=3.98$.
+    ]
+    #solution([2.4])[
+      For $A=pi r^2$ the relative sensitivity is 2. The predicted magnitude is $2(0.2/50)=0.008$ or 0.8%. At the upper endpoint the actual fractional increase is
+      $ (50.2/50)^2-1=0.008016. $
+      This is 0.8016%, so 0.8% fails as an upper bound. The extra area comes from the positive square term.
+    ]
+    #solution([2.5])[
+      The slope $-sin(60 degree)=-sqrt(3)/2$ and the step $-pi/180$ are both negative. Their product is positive. Adding it to $1/2$ gives about 0.515115. The complementary-angle identity gives $cos(59 degree)=sin(31 degree)$.
+    ]
+    #colbreak()
+    #solution([2.6])[
+      The estimates are $1-0.04=0.96$ and $-0.04$. The exponential lies above its tangent on both sides of zero. The logarithm lies below its tangent on both sides of 1. The first estimate remains low and the second high.
+    ]
+    #solution([2.7])[
+      With $h=t-3$, the model is $5+2h-3h^2$. At $h=-0.1$ it gives $5-0.2-0.03=4.77$ m. At $h=0.1$ it gives $5+0.2-0.03=5.17$ m. The quadratic correction lowers both estimates by 0.03 m.
+    ]
+    #solution([2.8])[
+      The derivatives are $-(1+h)^(-2)$ and $2(1+h)^(-3)$. Hence $P_2(h)=1-h+h^2$. Only the linear coefficient changes sign. Since $(1+h)P_2(h)=1+h^3$, the signed error is $-h^3/(1+h)$.
+    ]
+    #solution([2.9])[
+      The true factor is $5/7$. Subtract 1, 0.6 and 0.76 in turn. The signed errors are
+      $ -2/7, quad 4/35, quad -8/175. $
+      The constant and quadratic models are above the curve. The magnitudes decrease from left to right in this list, as they did for the positive step.
+    ]
+    #solution([2.10])[
+      We need $4h<abs(1-4h)$. Both sides are nonnegative, so squaring preserves the comparison. This gives
+      $ 16h^2 < 1-8h+16h^2, $
+      or $0<h<1/8$ for positive steps. At $1/8$ the errors have opposite signs and equal magnitudes.
+    ]
+  ]
+]
