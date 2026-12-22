@@ -246,3 +246,50 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[
+      The polynomial changes sign from $-2$ to 7 and has positive derivative $3x^2+2$ everywhere. The root exists and is unique. The midpoint signs at 1.5, 1.25 and 1.375 are $+,-,+$. The bracket $[1.25,1.375]$ gives midpoint 1.3125 and error at most 0.0625.
+    ]
+
+    #solution([6.2])[
+      The function $1/x$ is undefined at zero. There is no continuity across the bracket and no root. In contrast $x^2$ is continuous, vanishes at zero and has positive values on both sides.
+    ]
+
+    #solution([6.3])[
+      The rule is $N(x)=(x+3/x)/2$. From 2 we obtain $7/4$ then $97/56$. The last residual is $(9409-9408)/3136=1/3136$. Both the positive root and the estimate lie in $[1,2]$, where $2x>=2$. Thus the error is at most $1/6272$.
+    ]
+
+    #solution([6.4])[
+      Use $N(x)=x+(cos x-x)/(1+sin x)$. From zero the first update is 1 and the second is $p approx 0.750363868$. The residual is approximately $-0.0189231$. Since $abs(f')>=1$ on $[0,1]$, the error is below 0.019.
+    ]
+
+    #solution([6.5])[
+      For $x!=1$ the correction is $(x-1)/3$. Hence $N(x)-1=2(x-1)/3$. Each non-zero error retains two thirds of its magnitude. This is linear convergence, slower near the root than the quadratic behaviour of Example 6.5.
+    ]
+
+    #colbreak()
+    #solution([6.6])[
+      At 1 the derivative $3x^2-3$ vanishes but $f(1)=-2$, so there is no update. Otherwise, where defined, $N(x)=2x^3/(3x^2-3)$. For $x^2=3/5$ this equals $-x$. Each step swaps the two signs, and neither point is a root.
+    ]
+
+    #solution([6.7])[
+      Solve $4r=r+3$ to obtain 1. Since $g(x)-1=(x-1)/4$, the signed error from zero is $-4^(-n)$. Now $4^8=65536$ and $4^9=262144$, so nine updates first bring the magnitude below $10^(-5)$.
+    ]
+
+    #solution([6.8])[
+      The output lies in $[cos 1,1]$ and $abs(g')<=sin 1<1$. From zero, draw vertically to $(0,1)$, horizontally to $(1,1)$ and vertically to $(1,cos 1)$. Repeat the horizontal and vertical moves to obtain the next height. The first three outputs are approximately 1, 0.54030 and 0.85755.
+    ]
+
+    #solution([6.9])[
+      Since $f(p)=-0.00003836$ and $f'(x)=2x>=2$ on the bracket, the error is at most 0.00001918. Scaling by 1000 multiplies both the residual magnitude and the lower slope bound by 1000. Their ratio is unchanged.
+    ]
+
+    #solution([6.10])[
+      At $x=0.5$, $f(x)=0.124$ and $f'(x)=0.75$. The proposal is $0.5-0.124/0.75=251/750$, inside $[0.25,0.75]$. It is greater than 0.1, so its residual is positive. Retain $[0,251/750]$.
+    ]
+  ]
+]

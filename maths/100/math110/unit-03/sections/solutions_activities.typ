@@ -281,3 +281,58 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[
+      Let $f(x)=cos x-x$. It is continuous with $f(0)=1$ and $f(1)<0$. Its derivative $-sin x-1$ is negative on $[0,1]$, giving exactly one root there. Every solution must lie in $[-1,1]$ since $abs(cos x)<=1$. On $[-1,0)$ cosine is positive and $x$ negative.
+    ]
+
+    #solution([6.2])[
+      At 0.65625 and 0.671875 the residuals are both negative. Replace the left endpoint twice to get $[0.671875,0.6875]$. The midpoint 0.6796875 has error at most 0.0078125. The last tested point became the left endpoint of the new interval.
+    ]
+
+    #solution([6.3])[
+      At $3/4$ the slope is $43/16$ and the height is $11/64$. The line is $y=11/64+(43/16)(x-3/4)$. Its zero is $3/4-11/172=59/86 approx 0.68604651$.
+    ]
+
+    #solution([6.4])[
+      Direct substitution gives $f(p)=0.000000470168151552$. Since $f'>=1$, the error is below $4.71 times 10^(-7)$. The reported decimal differs from the internal iterate, so the residual of the latter no longer measures the reported value.
+    ]
+
+    #solution([6.5])[
+      For $x!=2$, $N(x)=x-(x-2)/2=(x+2)/2$. From 6 we get 4, 3 and 2.5. The error halves at every step because $N(x)-2=(x-2)/2$.
+    ]
+
+    #solution([6.6])[
+      The update is $x(1-ln x)$. At 3 it is negative since $3>e$. Starting at $1.5$ works since $ln(1.5)<1$, so the first update is positive.
+    ]
+
+    #colbreak()
+    #solution([6.7])[
+      The ratio $f(x)/f'(x)=3(root(3,x))^3=3x$ gives $N(x)=-2x$. The sequence $1,-2,4,-8,16,dots$ alternates but doubles its distance from zero each time.
+    ]
+
+    #solution([6.8])[
+      The outputs are 2, 1, 2 and 1. For non-zero $x$, Newton gives $x-(x^2-2)/(2x)=(x+2/x)/2$. Averaging changes the iteration while retaining the two fixed points.
+    ]
+
+    #solution([6.9])[
+      Solve $r=1-r/2$ to get $r=2/3$. The outputs are $1,1/2,3/4,5/8$. Plot each output vertically to the line $y=1-x/2$, then horizontally to $y=x$. Since $g(x)-r=-(x-r)/2$, the error reverses sign and halves in magnitude.
+    ]
+
+    #solution([6.10])[
+      We have $abs(p'(r))=3r^2>3(0.68)^2=1.3872$. By continuity the slope magnitude stays above 1 near the root. The Mean Value Theorem makes the next non-zero error larger in magnitude. The negative slope reverses its sign.
+    ]
+
+    #solution([6.11])[
+      Require $3/2^(n+1)<=10^(-4)$. After 13 updates the bound is $3/16384 approx 0.0001831$. After 14 it is $3/32768 approx 0.0000916$. Thus 14 halvings suffice and 13 do not guarantee the target.
+    ]
+
+    #solution([6.12])[
+      The first step gives $5 times 10^(-8)$. The distance to the fixed point 5 is still 4.99999995. The proposed test would stop immediately with a large error.
+    ]
+  ]
+]
