@@ -98,3 +98,50 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[
+      Factoring gives $x(x^2-1)/(x^2-1)=x$ for all real $x$ except $-1$ and 1. The domain is symmetric and the function odd. Both intercepts are at the origin. Remove $(-1,-1)$ and $(1,1)$ from $Y=x$.
+    ]
+
+    #solution([3.2])[
+      The maxima 2 occur at $k pi$ and the minima 0 at $pi/2+k pi$ for integers $k$. The latter are the zeros. The least positive spacing of maxima is $pi$, a period by the cosine identity. On $[0,pi]$ the derivative $-2sin(2x)$ gives a fall from 2 to 0 then a rise to 2.
+    ]
+
+    #solution([3.3])[
+      Division gives $x+1+2/(x-1)$. At 1 the left limit is $-infinity$ and the right limit $+infinity$. The line $Y=x+1$ is approached from below on the left and above on the right.
+    ]
+
+    #solution([3.4])[
+      Put $A=3sqrt(3)/2$. The middle branch always gives one solution. For $abs(k)<A$ there are no others. At $abs(k)=A$ one outer branch touches the level, giving two solutions in total. For $abs(k)>A$ one outer branch crosses the level twice, giving three in total.
+    ]
+
+    #solution([3.5])[
+      Factor $x^2(x-3)$. The graph touches the axis at 0 and crosses at 3. Since $f'=3x(x-2)$, it rises to $(0,0)$, falls to $(2,-4)$ and rises again. The first point is a local maximum and the second a local minimum. Since $f''=6(x-1)$, the bend changes from down to up at $(1,-2)$. The tails follow the sign of $x^3$.
+    ]
+
+    #colbreak()
+    #solution([3.6])[
+      The graph is even, with positive values approaching zero at both ends. The derivative $-2x/(1+x^2)^2$ gives a rise to $(0,1)$ then a fall. The range is $(0,1]$. Since $f''=(6x^2-2)/(1+x^2)^3$, the graph bends down between the inflections $(plus.minus 1/sqrt(3),3/4)$ and up outside.
+    ]
+
+    #solution([3.7])[
+      For $x>0$ the limits are $-infinity$ at $0^+$ and 0 at infinity. The graph crosses at 1. The derivative $(1-ln x)/x^2$ changes from positive to negative at $e$, giving maximum $1/e$. The second derivative $(2ln x-3)/x^3$ changes from negative to positive at $e^(3/2)$, giving height $3/(2e^(3/2))$ there.
+    ]
+
+    #solution([3.8])[
+      Comparing with $x^3/3-4x$ and using the initial value gives $g(x)=x^3/3-4x+1$. The signs $+,-,+$ of $g'$ give a local maximum $(-2,19/3)$ and local minimum $(2,-13/3)$. Neither is absolute on $RR$. The sign of $g''=2x$ changes at the inflection $(0,1)$.
+    ]
+
+    #solution([3.9])[
+      This is the upper semicircle of radius 2. The slope $-x/sqrt(4-x^2)$ vanishes at the top $(0,2)$ and becomes unbounded at the ends. The tangents there are $X=plus.minus 2$. Both endpoints give the minimum zero and neither has a finite derivative.
+    ]
+
+    #solution([3.10])[
+      The outputs are $-100$ and 100. The line crosses midway at $0.01$. This input is excluded. Also the numerator 1 never vanishes, so there is no zero anywhere in the domain.
+    ]
+  ]
+]

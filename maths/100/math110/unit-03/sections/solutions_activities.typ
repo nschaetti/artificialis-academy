@@ -113,3 +113,58 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[
+      For $x!=1$, cancellation gives $x(x-1)/(x-1)=x$. Both intercepts are at $(0,0)$. The line must have a hole at $(1,1)$ since the original denominator vanishes there.
+    ]
+
+    #solution([3.2])[
+      Cosine is even and adding $pi$ to $x$ adds $2pi$ to its argument. Every period must carry the zero at 0 to another zero. The zeros are $k pi$ for integers $k$, so the least positive period is $pi$. Reflect $[0,pi/2]$ across zero and repeat the resulting piece every $pi$.
+    ]
+
+    #solution([3.3])[
+      The reciprocal square tends to $+infinity$ from both sides, giving a vertical asymptote. The quotient equals $x+1$ off 1 and tends to 2 from both sides, giving a hole at $(1,2)$. The square root tends to zero from the right only. Plot the included endpoint $(1,0)$.
+    ]
+
+    #solution([3.4])[
+      The horizontal asymptote is $Y=2$ since $g(x)-2=(x-2)/(x^2+1) -> 0$ at both ends. The difference changes sign at 2. The left tail approaches from below and the right tail from above.
+    ]
+
+    #solution([3.5])[
+      Strict decrease holds on $(-1,0]$ and $[0,1)$ separately. For $-1<u<0<v<1$, $f(u)>f(0)>f(v)$, joining the two intervals. At 1 the graph breaks. The left limit is negative infinity and the right limit positive infinity.
+    ]
+
+    #solution([3.6])[
+      Write $A=3sqrt(3)/2$. From left to right the ranges are $(-infinity,-A]$, $RR$ and $[A,infinity)$. Since $3>A$, there is one intersection on the middle branch and two on the right, one on each side of its minimum. Continuity and strict monotonicity on each stretch give exactly three.
+    ]
+
+    #colbreak()
+    #solution([3.7])[
+      Substitution gives $f''(plus.minus sqrt(3))=plus.minus 12sqrt(3)/8$. The negative sign on the left confirms a local maximum and the positive sign on the right a local minimum. At zero the test is inconclusive since $f''(0)=0$.
+    ]
+
+    #solution([3.8])[
+      The formula $1-(x^2+1)/(x^2-1)^2$ gives limits $-infinity$ at $1^+$ and 1 at positive infinity. Since $f''>0$ there, $f'$ rises strictly, crossing zero at $sqrt(3)$. The limiting slope agrees with the line $Y=x$.
+    ]
+
+    #solution([3.9])[
+      Reflection in the horizontal axis gives the line $Y=-x$ and a right-hand local maximum at $(sqrt(3),-3sqrt(3)/2)$. The origin remains a stationary inflection. The central branch now rises.
+    ]
+
+    #solution([3.10])[
+      The new function is $(x^2-1)^2$. Its zeros are $plus.minus 1$, both stationary minima. Its vertical intercept is $(0,1)$. The inflections keep their inputs $plus.minus 1/sqrt(3)$ and rise to height $1-5/9=4/9$.
+    ]
+
+    #solution([3.11])[
+      Since $S(x)=T(2x)/2$, both coordinates are halved. The maximum is $(1/2,1/(2e))$ and the inflection is $(1,e^(-2))$. Indeed $S'=(1-2x)e^(-2x)$ changes from positive to negative at $1/2$ and $S''=4(x-1)e^(-2x)$ changes from negative to positive at 1.
+    ]
+
+    #solution([3.12])[
+      For $x!=1$ the formula is $x+1$. Draw the line with an open circle at $(1,2)$. A fine grid can still miss the exact input 1. Even if sampled, a single missing pixel may be hidden by the width of the line.
+    ]
+  ]
+]
