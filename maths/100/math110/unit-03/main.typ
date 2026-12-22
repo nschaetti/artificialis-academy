@@ -56,6 +56,7 @@
 
 #license-page()
 
+#show outline.entry: it => { v(-7.1pt); it }
 #contents-page(
   palette: palette,
   first-page: 3,
@@ -75,6 +76,7 @@
 #include "sections/section02/main.typ"
 #include "sections/section03/main.typ"
 #include "sections/section04/main.typ"
+#include "sections/section05/main.typ"
 
 #include "sections/solutions_activities.typ"
 #include "sections/solutions_exercises.typ"

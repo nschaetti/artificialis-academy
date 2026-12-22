@@ -223,3 +223,61 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[
+      The new coordinate is $2-s(t)$. At $0,1,3,4$ seconds it gives $2,-2,2,-2$ metres. The displacement is $-2-2=-4$ m. The three stages still contribute 4 m each, so the distance is 12 m.
+    ]
+
+    #solution([5.2])[
+      The positions are 4 m at both ends. Average velocity is zero. The trip from 4 to 0 and back gives 8 m in 3 s, so the average speed is $8/3$ m/s. The two signed displacements cancel.
+    ]
+
+    #solution([5.3])[
+      The velocity $3(t-2)^2$ vanishes only at 2 and stays positive on both sides. There is no reversal. From $-8$ m to 8 m the distance is 16 m.
+    ]
+
+    #solution([5.4])[
+      The signs of $v$ and $a$ agree on $(1,2)$ and $(3,4)$. At 1 the acceleration is $-6$ m/s². Speed equals $v$ immediately before 1 and $-v$ just after it. Its one-sided slopes are $-6$ and 6 m/s², so there is no derivative there.
+    ]
+
+    #solution([5.5])[
+      Solving $12pi=2pi r dot(r)$ gives $dot(r)=6/r$ in the stated units. The two rates are 2 and 1 cm/s. A longer circumference needs less radial advance to add the same area.
+    ]
+
+    #solution([5.6])[
+      The height is $sqrt(25-16)=3$ m. With $dot(x)=-0.6$ m/s, $dot(y)=-(4/3)(-0.6)=0.8$ m/s. The slider rises. Indeed $4(-0.6)+3(0.8)=0$.
+    ]
+
+    #colbreak()
+    #solution([5.7])[
+      At 1 m the radius is 0.5 m. The area is $pi/4$ m², one quarter of the area at 2 m. The same inflow produces four times the rate, $0.48/pi approx 0.153$ m/min.
+    ]
+
+    #solution([5.8])[
+      The surface radius is 1.5 m. The net rate is $2.25pi dot 0.01$ m³/min, or $22.5pi$ litres/min. Add the outflow to find the inflow $60+22.5pi approx 130.7$ litres/min. The level responds to net flow.
+    ]
+
+    #solution([5.9])[
+      We have $R=sqrt(g^2+16)$ and $dot(R)=g dot(g)/R$. At 3 s, $g=3$ and $R=5$, giving $-9/5$ m/s. At 4 s, $g=0$ and $R=4$, giving zero. The positive lateral gap keeps the denominator away from zero.
+    ]
+
+    #solution([5.10])[
+      In metres and seconds,
+      $ D^2&=(300-12t)^2+(400+5t)^2 \
+         &=250000-3200t+169t^2. $
+      Its derivative changes from negative to positive at $t=1600/169 approx 9.47$ s. Both vehicles keep moving. Only their separation has zero rate at this instant.
+    ]
+
+    #solution([5.11])[
+      With time in hours, $N=30000e^(0.04t)$ and $V=50e^(0.06t)$. Division gives $C=600e^(-0.02t)$. Solving $e^(-0.02t)=1/2$ gives $t=(ln 2)/0.02 approx 34.66$ h.
+    ]
+
+    #solution([5.12])[
+      Use $-2 dot 0.01/h$ with depths in metres. The estimates are $-4%$ at 0.5 m and $-1%$ at 2 m. The same absolute bias matters more in shallow water.
+    ]
+  ]
+]

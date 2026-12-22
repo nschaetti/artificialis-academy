@@ -194,3 +194,55 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[
+      The velocity $2t-6$ changes from negative to positive at 3 s. The positions at 0, 3 and 5 s are 5, $-4$ and 0 m. The displacement is $-5$ m, while distance is $9+4=13$ m. Division by 5 s gives average velocity $-1$ m/s and average speed 2.6 m/s.
+    ]
+
+    #solution([5.2])[
+      The velocity is negative on $(2,5)$. Acceleration $2t-7$ changes sign at $7/2$. The two signs agree on $(2,7/2)$ and $(5,6)$, where speed increases.
+    ]
+
+    #solution([5.3])[
+      The velocity is $-6sin(2t)$ and acceleration is $-12cos(2t)$. At $pi/4$ seconds these give $-6$ m/s and 0 m/s². The first positive solution of $sin(2t)=0$ is $t=pi/2$ seconds.
+    ]
+
+    #solution([5.4])[
+      From $V=4pi r^3/3$ and $A=4pi r^2$,
+      $ dot(V)&=4pi r^2 dot(r)=-20pi, \
+         dot(A)&=8pi r dot(r)=-8pi. $
+      We used $dot(r)=-0.2$ cm/s. Volume decreases in cm³/s and area in cm²/s.
+    ]
+
+    #solution([5.5])[
+      Let $x$ be the distance from the wall and $y$ the height. Then $x^2+y^2=100$ and $x dot(x)+y dot(y)=0$. At $x=6$ we have $y=8$. Thus $dot(y)=-6(0.5)/8=-0.375$ m/s. The top descends at 0.375 m/s.
+    ]
+
+    #colbreak()
+    #solution([5.6])[
+      Similar triangles give $r=h/3$, so $V=pi h^3/27$. At $h=3$ m and $dot(h)=-0.02$ m/min,
+      $ dot(V)=(pi h^2)/9 dot(h)=-0.02pi $
+      in m³/min. The signed net flow is $-20pi$ litres/min.
+    ]
+
+    #solution([5.7])[
+      Take positive angles towards the moving trolley. At distance $x$ along the rail, $tan theta=x/20$. Differentiation gives $sec^2 theta dot(theta)=dot(x)/20$. Since $sec^2 theta=1+(15/20)^2=25/16$, the rate is $(4/20)(16/25)=0.128$ rad/s.
+    ]
+
+    #solution([5.8])[
+      For $t>=0$, $D=sqrt((6t)^2+(8t)^2)=10t$. Thus the rate is 10 km/h at half an hour. At departure the formula obtained by dividing by $D$ fails. The direct expression gives a right-hand rate of 10 km/h. Only future times are in the model.
+    ]
+
+    #solution([5.9])[
+      The derivative is $M'=-0.1M$, giving $-2$ g/h at 20 g. The equation $e^(-0.1t)=1/4$ gives $t=10 ln 4 approx 13.86$ h.
+    ]
+
+    #solution([5.10])[
+      For fixed $d>0$ and $t>0$, $v'=-d/t^2$, so $(dif v)/v=-(dif t)/t$. The estimate is $-2%$. The measured speed divided by the true speed is $1/1.02=50/51$. Subtracting one gives a relative error of $-1/51$, about $-1.96%$.
+    ]
+  ]
+]
