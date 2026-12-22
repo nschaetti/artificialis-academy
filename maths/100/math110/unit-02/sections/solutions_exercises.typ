@@ -53,3 +53,60 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[
+      Draw horizontal segments at heights $4/2=2$ on $(-2,0)$, 0 on $(0,1)$ and $-4/2=-2$ on $(1,3)$. Leave the points at 0 and 1 open since adjacent slopes disagree. The inward slopes at the endpoints are 2 and $-2$.
+    ]
+
+    #solution([2.2])[
+      For $h != 0$, subtracting $f(x)+c$ from $f(x+h)+c$ cancels both constants. The resulting quotient is identical to that of $f$. Thus both limits agree wherever the derivative exists.
+    ]
+
+    #solution([2.3])[
+      Expansion gives
+      $ p(x+h)-p(x)=4x h+2h^2-3h. $
+      Divide by $h$ to get $4x+2h-3$. The limit is $4x-3$. The slope vanishes at $x=3/4$. Substitution into the original function gives the point $(3/4,23/8)$.
+    ]
+
+    #solution([2.4])[
+      Set $u=x+h$. After cancelling $u-x=h$ the quotient is
+      $ u^4+u^3 x+u^2 x^2+u x^3+x^4. $
+      Each term tends to $x^4$. Thus $f'(x)=5x^4$ and $f'(-1)=5$.
+    ]
+
+    #solution([2.5])[
+      Fix $x != 3$. Require $h != 0$ and $h != 3-x$. Combining the fractions gives a quotient of
+      $ (-h)/(h(x+h-3)(x-3)). $
+      The limit is $-1/(x-3)^2$ on $RR without \{3\}$.
+    ]
+
+    #colbreak()
+    #solution([2.6])[
+      For $x> -1/2$, rationalising gives
+      $ (2h)/(h(sqrt(2x+2h+1)+sqrt(2x+1))). $
+      The limit is $1/sqrt(2x+1)$. The original domain includes $-1/2$, where the right quotient is $sqrt(2h)/h=sqrt(2)/sqrt(h)$. It grows without bound. The derivative domain is $(-1/2,+infinity)$.
+    ]
+
+    #solution([2.7])[
+      The quotient is $(8t h+4h^2-8h)/h$. Its limit gives
+      $ s'(t)=(dif s)/(dif t)=dot(s)(t)=8t-8. $
+      At two seconds the velocity is 8 m/s.
+    ]
+
+    #solution([2.8])[
+      Since $abs(f(x))<=abs(x)$, the limit is $0=f(0)$. The quotient is $cos(1/h)$. For positive integers $n$, choose $h=1/(2n pi)$ and $h=1/((2n+1)pi)$. The slopes are respectively 1 and $-1$ for arbitrarily small increments. No derivative exists at zero.
+    ]
+
+    #solution([2.9])[
+      The left branch is $2-x$ and the right branch is $x-2$. At 0 the inward slope is $-1$ and at 5 it is 1. At 2 the left derivative is $-1$ and the right derivative is 1, so there is a corner.
+    ]
+
+    #solution([2.10])[
+      The value at $-1$ is 2, requiring $-a+b=2$. The left quotient is $(-2h+h^2)/h=-2+h$. With continuity imposed, the right quotient is $a h/h=a$. Thus $a=-2$ and $b=0$.
+    ]
+  ]
+]
