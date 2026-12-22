@@ -204,3 +204,69 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[
+      The set is $(-4.2,-4) union (-4,-3.8)$. The lower inequality excludes $-4$, where the distance from the centre is zero.
+    ]
+
+    #solution([5.2])[
+      The error $6abs(x-1)$ is below 0.3 when $abs(x-1)<0.05$. Any larger radius admits $x=1.05$, where the error equals 0.3. Thus 0.05 is the largest valid radius.
+    ]
+
+    #solution([5.3])[
+      The proposed radius depends on the test input. Instead, given $epsilon>0$, take $delta=min(1,epsilon/3)$. If $0<abs(x-1)<delta$, then $0<x<2$ and $abs(x+1)<3$. Thus $abs(x^2-1)<3delta<=epsilon$.
+    ]
+
+    #solution([5.4])[
+      Given $epsilon>0$, take $delta=1$ for the constant function. The error is zero throughout. For the affine function take $delta=epsilon/5$. If $0<abs(x+1)<delta$, then $abs(3-5x-8)=5abs(x+1)<epsilon$.
+    ]
+
+    #solution([5.5])[
+      Given $epsilon>0$, take $delta=epsilon$. If $0<abs(x-3)<delta$, then $x != 3$, so we can cancel $x-3$ in $(x-3)(x+3)/(x-3)$. The error is $abs(x+3-6)=abs(x-3)<epsilon$.
+    ]
+
+    #solution([5.6])[
+      By the triangle inequality,
+      $ abs(x+a)<=abs(x-a)+2abs(a). $
+      Given $epsilon>0$, choose
+      $ delta=min(1,epsilon/(1+2abs(a))). $
+      If $0<abs(x-a)<delta$, then $abs(x+a)<1+2abs(a)$. Hence $abs(x^2-a^2)<delta(1+2abs(a))<=epsilon$.
+    ]
+
+    #colbreak()
+    #solution([5.7])[
+      Given $epsilon>0$, let $delta=min(1,2epsilon)$. If $0<abs(x-2)<delta$, then $x>1$, so
+      $ abs(1/x-1/2)=abs(x-2)/(2abs(x))
+        <delta/2<=epsilon. $
+    ]
+
+    #solution([5.8])[
+      Fix $epsilon_0=1$. For every $delta>0$ choose $x=-delta/2$. Then $0<abs(x)<delta$ but $abs(x)/x=-1$, at distance 2 from 1. This violates the required inequality.
+    ]
+
+    #solution([5.9])[
+      Given $epsilon>0$, use $epsilon/8$ for $f$ and $epsilon/2$ for $g$. Let $delta$ be the smaller radius. For $0<abs(x-a)<delta$,
+      $ abs(4f(x)+g(x)-7)
+        &<=4abs(f(x)-2)+abs(g(x)+1) \
+        &<4epsilon/8+epsilon/2=epsilon. $
+    ]
+
+    #solution([5.10])[
+      Given $epsilon>0$, choose
+      $ delta=min(2,epsilon/3,sqrt(epsilon/2)). $
+      For $0<abs(x)<delta$ we have $3abs(x)<epsilon$ and $2x^2<epsilon$, so $1-epsilon<q(x)<1+epsilon$. For 0.02 the minimum is $1/150$.
+    ]
+
+    #solution([5.11])[
+      Given $epsilon>0$, take $delta=epsilon^2$. If $0<4-x<delta$, the error $sqrt(4-x)$ is below $epsilon$. For the second limit, given a threshold $M>0$, take $delta=1/M$. Then $0<x-4<delta$ implies $1/(x-4)>M$.
+    ]
+
+    #solution([5.12])[
+      Given $epsilon>0$, take $N=1/epsilon$. For $x>N$, the error is $1/x<epsilon$. Given $M>0$, choose $N=(M+1)/2$. For $x< -N$ we have $2x+1< -2N+1=-M$.
+    ]
+  ]
+]

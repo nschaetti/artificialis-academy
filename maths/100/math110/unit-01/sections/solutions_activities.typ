@@ -201,3 +201,62 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[
+      We need $abs(x-2)<0.009/3=0.003$. The interval is $(1.997,2.003)$. The left endpoint fails the strict test. Both 2 and 2.002 work, but only 2.002 remains when we remove the centre.
+    ]
+
+    #solution([5.2])[
+      The error is $3abs(x-2)$. Both 0.02 and 0.04 work because $3(0.04)=0.12$ and the input inequality is strict. For 0.05 take $x=2.045$. Its input distance is 0.045, yet the error is 0.135.
+    ]
+
+    #solution([5.3])[
+      Choose $delta=1$. On the punctured interval the reading is always 7, so the error is zero for every positive tolerance. The value at 2 plays no role.
+    ]
+
+    #solution([5.4])[
+      Given $epsilon>0$, choose $delta=epsilon$. If $0<abs(x-2)<delta$, then $abs(k(x)-4)=abs(x-2)<epsilon$. Including 2 would introduce an error of 96 there, violating even $epsilon=1$.
+    ]
+
+    #solution([5.5])[
+      Both entries of the minimum are positive. Hence $0<x<=delta/2<delta$. Also $x<=1/2$, so $abs(x^2-1)=1-x^2>=3/4$. This exceeds the fixed tolerance $1/2$ for every radius.
+    ]
+
+    #solution([5.6])[
+      Given $epsilon>0$, take $delta=epsilon/2$. For $0<abs(x-3)<delta$ the error is $abs(6-2x)=2abs(x-3)<epsilon$. In general take $epsilon/abs(m)$ for slope $m != 0$. At zero slope this would divide by zero. Any positive radius works then.
+    ]
+
+    #colbreak()
+    #solution([5.7])[
+      Given $epsilon>0$, let $delta=min(1,epsilon/7)$. If $0<abs(x+3)<delta$, then $-4<x< -2$, so $abs(x-3)<7$. Thus
+      $ abs(x^2-9)=abs(x+3)abs(x-3)
+        <7delta<=epsilon. $
+    ]
+
+    #solution([5.8])[
+      With $epsilon=d/2$, the strict estimates imply $d<d/2+d/2=d$, a contradiction. With $epsilon=d$ they give only $d<2d$, true for every positive $d$.
+    ]
+
+    #solution([5.9])[
+      Apply the constant multiple law to $-g$ and add $f$ to obtain $L-K$. For the second claim choose tolerances $epsilon/6$ for $f$ and $epsilon/4$ for $g$. Within the smaller radius, the error is at most
+      $ 3abs(f(x)-L)+2abs(g(x)-K)
+        <epsilon/2+epsilon/2=epsilon. $
+    ]
+
+    #solution([5.10])[
+      Choose $delta=min(0.1,sqrt(epsilon)/2)$. If $0<abs(x-1)<delta$, the given estimate applies and gives an error at most $4(x-1)^2<4delta^2<=epsilon$. Outside radius 0.1 we have no such estimate.
+    ]
+
+    #solution([5.11])[
+      Given $epsilon>0$, take $delta=epsilon^2$. For $0<5-x<delta$, we get $sqrt(5-x)<epsilon$. On the right of 5 the radicand is negative, so no real inputs are available there.
+    ]
+
+    #solution([5.12])[
+      Given $epsilon>0$, choose $N=1/epsilon$. If $x< -N$, then $abs(1/x)=1/abs(x)<epsilon$. Given $M>0$, choose $delta=1/M$. If $0< -x<delta$, then $1/(-x)>M$, hence $1/x< -M$.
+    ]
+  ]
+]
