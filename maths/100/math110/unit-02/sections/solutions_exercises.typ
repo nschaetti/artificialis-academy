@@ -164,3 +164,64 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[
+      Taking the reciprocal last gives
+      $ f(g(x))=1/(x^2-4), quad x!=plus.minus 2. $
+      The slope is $-2x/(x^2-4)^2$ on this domain. In the other order $g(f(x))=1/x^2-4$ for $x!=0$. Its slope is $-2/x^3$ there. The excluded inputs arise at the reciprocal step in each calculation.
+    ]
+
+    #solution([4.2])[
+      For $t>0$, $A'(t)=2 pi r(t) dot 2t$. At two seconds the radius is 6 cm and its rate is 4 cm/s. This gives $48 pi$ square centimetres per second. Expanding $A=pi(4+4t^2+t^4)$ gives $A'=pi(8t+4t^3)$, in agreement.
+    ]
+
+    #solution([4.3])[
+      The successive inputs to $g$, $f$ and $p$ are 1, 4 and 3. Thus the slope is
+      $ p'(3)f'(4)g'(1)=(-1) dot 5 dot (-2)=10. $
+      The two negative rates reverse the direction of change twice.
+    ]
+
+    #solution([4.4])[
+      The student found the rate with respect to $u=x^2+3$. Multiplication by $2x$ gives $10x(x^2+3)^4$ for all real $x$. At zero this gives 0, as expected for a differentiable even function. The proposed expression gives $5 dot 3^4=405$.
+    ]
+
+    #solution([4.5])[
+      The radicand requires $-3/2<=x<=3/2$. In the interior the derivative is
+      $ (-8x)/(2sqrt(9-4x^2))=(-4x)/sqrt(9-4x^2). $
+      At the left endpoint the right quotient is $sqrt(12h-4h^2)/h$ for $h>0$. It tends to $+infinity$. At the right endpoint the left quotient $sqrt(-12h-4h^2)/h$ for $h<0$ tends to $-infinity$. Neither slope is finite.
+    ]
+
+    #colbreak()
+    #solution([4.6])[
+      Take $u=3+(1-x)^2$. Then $u'=-2(1-x)$ and the outer rate is $-3u^(-4)$. Their product is
+      $ 6(1-x)/(3+(1-x)^2)^4. $
+      The denominator is positive everywhere. The only zero is at $x=1$, where the horizontal tangent is $y=1/27$.
+    ]
+
+    #solution([4.7])[
+      For $x>-3/2$ the square root has slope $2/(2sqrt(2x+3))$. The product rule gives
+      $ 2x sqrt(2x+3)+(x^2+1)/sqrt(2x+3). $
+      At $a=-3/2$ the function is zero. For $h>0$ the quotient is $((a+h)^2+1)sqrt(2)/sqrt(h)$. The first factor tends to $13/4$, so the quotient tends to $+infinity$.
+    ]
+
+    #solution([4.8])[
+      Set $u=x^2+4$. The denominator $u^3$ has derivative $6x u^2$. The quotient rule gives
+      $ (2u^3-(2x+1)6x u^2)/u^6
+        &=(2u-6x(2x+1))/u^4 \
+        &=(8-10x^2-6x)/(x^2+4)^4. $
+      Cancellation is valid for all real $x$ since $u>=4$.
+    ]
+
+    #solution([4.9])[
+      At zero the inner rate is $3x^2=0$ and the outer rate is $2u+2=2$. The total rate is zero. To recover the outer rate by division would require dividing zero by zero. All three derivative formulas exist for all real inputs.
+    ]
+
+    #solution([4.10])[
+      Both inner functions reach zero, where the outer absolute value has one-sided slopes $-1$ and 1. Since $x^2>=0$, $F(x)=x^2$ and $F'(x)=2x$ everywhere, including zero. For $G$ the quotient $abs(h)/h$ has different one-sided limits. Its derivative exists only away from zero, with value $-1$ on the left and 1 on the right.
+    ]
+  ]
+]

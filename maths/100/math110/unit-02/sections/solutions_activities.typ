@@ -164,3 +164,65 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[
+      Expanding gives $A=4+4t^2+t^4$. Hence $A'(t)=8t+4t^3$. At one second the area is increasing at $12$ square centimetres per second.
+    ]
+
+    #solution([4.2])[
+      Set $u=sqrt(x+1)$, $v=3-u$ and $y=1/v$. At 3 these give 2, 1 and 1. The square root requires $x>=-1$. Taking the reciprocal excludes $v=0$, which occurs at $x=8$.
+    ]
+
+    #solution([4.3])[
+      The side changes from 3 to 3.0201 cm. Thus $Delta u=0.0201$ cm and the average speed of the side is $2.01$ cm/s. The area gain per centimetre is $6.0201$ cm. Their product is $12.100401$ square centimetres per second, closer to 12 than the earlier estimate.
+    ]
+
+    #solution([4.4])[
+      At two seconds $r=3$ cm. The radius changes at $-1$ cm/s and the area changes by $2 pi r=6 pi$ square centimetres per centimetre of radius. The area rate is $-6 pi$ square centimetres per second. The patch is shrinking.
+    ]
+
+    #solution([4.5])[
+      For every $h$, $k=4-4=0$. The composition is constant at 16, so its slope is zero. The rule gives $f'(4)g'(x)=8 dot 0=0$. The error term is defined at zero, so the proof never divides by $k$.
+    ]
+
+    #solution([4.6])[
+      Put $u=1+x^2$. Multiplying $-1/u^2$ by $2x$ gives $-2x/(1+x^2)^2$. The reciprocal rule gives the same numerator by negating the derivative of the denominator. This holds for all real $x$ since $u>=1$.
+    ]
+
+    #colbreak()
+    #solution([4.7])[
+      Reversing the order gives $g'(f(2))f'(2)=7g'(f(2))$. We need the value of $f(2)$ and the slope of $g$ at that value. Knowing the slope of $f$ at 2 does not determine its value there.
+    ]
+
+    #solution([4.8])[
+      At $x=0$ we have $u=0$. The inner rate is $2x=0$, the outer rate is 5 and the total rate is $10x=0$. Division would give $0/0$. Every finite outer slope would give the same zero total rate here.
+    ]
+
+    #solution([4.9])[
+      Both expressions have inner function $5-2x$ with slope $-2$. Multiplying by $6(5-2x)^5$ gives $-12(5-2x)^5$ for all real $x$. For the second power we get $4/(5-2x)^3$, defined for $x!=5/2$.
+    ]
+
+    #solution([4.10])[
+      Write $u=2x-1$, $v=1+u^4$ and $y=v^3$. The derivative is
+      $ 3v^2 dot 4u^3 dot 2=24v^2 u^3. $
+      At $x=1/2$, $u=0$ and $v=1$. The middle rate $4u^3$ vanishes, while the other rates are 3 and 2.
+    ]
+
+    #solution([4.11])[
+      The two product terms give
+      $ Q'&=(1+x^2)^(-2)-4x^2 (1+x^2)^(-3) \
+          &=(1+x^2-4x^2)/(1+x^2)^3. $
+      This is the result of Example 4.12 for every real input.
+    ]
+
+    #solution([4.12])[
+      The last operation is cubing. Apply the chain rule first. The quotient inside has slope $((x+1)-(x-1))/(x+1)^2=2/(x+1)^2$. Hence
+      $ R'(x)=6(x-1)^2/(x+1)^4, quad x!=-1. $
+      This gives zero at 1 as predicted. Example 4.12 starts with the quotient rule and uses the chain rule inside it.
+    ]
+  ]
+]
