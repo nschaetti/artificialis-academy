@@ -1,0 +1,25 @@
+#let increments=align(center,box(width:124mm,height:58mm,{
+  let blue=rgb("#195B91")
+  let rust=rgb("#A43B18")
+  let green=rgb("#15634F")
+  let grey=rgb("#647286")
+  let p(x,y)=(5mm + 40mm*(x - 1.5),52mm - 6mm*(y - 2))
+  let seg(a,b,c,w:0.8pt)=place(line(start:a,end:b,stroke:w+c))
+  let q(i)=p(i/40,calc.pow(i/40,2))
+  for i in range(60,127){seg(q(i),q(i+1),blue,w:1.5pt)}
+  seg(p(1.5,2),p(3.2,8.8),rust,w:1.1pt)
+  seg(p(2,4),p(3,4),grey)
+  seg(p(3,4),p(3,8),rust,w:1.3pt)
+  seg(p(3,8),p(3,9),green,w:1.6pt)
+  for (x,y,c) in ((2,4,blue),(3,8,rust),(3,9,blue)){
+    let (a,b)=p(x,y)
+    place(dx:a - 1mm,dy:b - 1mm,circle(radius:1mm,fill:c))
+  }
+  place(dx:9mm,dy:32mm,[$(2,4)$])
+  place(dx:36mm,dy:42mm,[$dif x=1$])
+  place(dx:78mm,dy:6mm,text(fill:blue)[Curve $(3,9)$])
+  place(dx:78mm,dy:14mm,text(fill:rust)[Tangent $(3,8)$])
+  place(dx:78mm,dy:25mm,text(fill:rust)[$dif y=4$])
+  place(dx:78mm,dy:33mm,text(fill:green)[Error $=1$])
+  place(dx:78mm,dy:43mm,text(fill:blue)[$Delta y=5$])
+}))

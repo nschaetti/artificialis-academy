@@ -356,3 +356,58 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[
+      From $g'=4x^3-8x$ and $g''=12x^2-8$ we obtain $g'(0)=0$ and $g''(0)=-8$. Squaring the first derivative gives zero at zero. The 2 counts successive differentiations.
+    ]
+
+    #solution([7.2])[
+      The derivatives are $-3sin(3x)$, $-9cos(3x)$, $27sin(3x)$ and $81cos(3x)$. Each step contributes a factor of 3. As $10=2 dot 4+2$, we get $-3^10 cos(3x)$ and hence $-59049$ at zero.
+    ]
+
+    #solution([7.3])[
+      The derivatives are $3t^2-12t+9$, $6t-12$ and 6. At two seconds these give $-3$ m/s, 0 m/s² and 6 m/s³. The trolley moves left. Acceleration is zero only at that instant, so velocity is changing on either side.
+    ]
+
+    #solution([7.4])[
+      Both first and second derivatives vanish at zero. The cubic crosses $Y=0$ and its second derivative $6x$ changes sign. The fourth power stays above the line on both sides and $12x^2$ stays positive away from zero.
+    ]
+
+    #solution([7.5])[
+      The pieces are $-x^3$ on the left and $x^3$ on the right. At zero $abs(h)^3/h -> 0$. Thus $f'(x)=3x abs(x)$ everywhere. At zero $3h abs(h)/h -> 0$, so $f''(x)=6abs(x)$ everywhere. This is continuous, giving $C^2$, but its slopes $-6$ and 6 disagree at zero.
+    ]
+
+    #solution([7.6])[
+      At zero $h^2 sin(1/h) -> 0$. Elsewhere $f'=3x^2 sin(1/x)-x cos(1/x)$ tends to zero, giving $C^1$. The next quotient at zero is $3h sin(1/h)-cos(1/h)$. It equals $-1$ and 1 on the two sequences, so $f''(0)$ does not exist.
+    ]
+
+    #colbreak()
+    #solution([7.7])[
+      The differential is $4(-0.1)=-0.4$ cm². The exact change is $1.9^2-4=-0.39$ cm². The positive difference of $0.01$ cm² means the tangent overestimates the loss.
+    ]
+
+    #solution([7.8])[
+      The slope at 1 is $-1$, giving $dif y=-h$. The predictions are $-1/10$ and $1/10$. The exact changes are $10/11-1=-1/11$ and $10/9-1=1/9$. Their sum is $2/99$.
+    ]
+
+    #solution([7.9])[
+      The slope is $-1/4$, so $L(x)=1/2-(x-2)/4$. At $2.04$ the prediction is $49/100$. The exact value is $25/51$, giving a positive error of $25/51-49/100=1/5100$.
+    ]
+
+    #solution([7.10])[
+      For $V=s^3$, the estimate is $3 dot 5^2 dot 0.02=1.5$ cm³. Volume increases with positive side length. The gain is $5.02^3-125=1.506008$ cm³ and the loss is $125-4.98^3=1.494008$ cm³. The maximum exceeds the estimate by $0.006008$ cm³.
+    ]
+
+    #solution([7.11])[
+      We have $Q'=6$, whereas $0.03Q=6+0.18t$. At one hour the required rate is 6.18, so the equation fails. The line is the linearisation of $200e^(0.03t)$ at zero.
+    ]
+
+    #solution([7.12])[
+      The velocities are $-6sin(2t)$ and $6cos(2t)$. Differentiating again gives $-12cos(2t)$ and $-12sin(2t)$, each equal to $-4s$. Only cosine gives position 3 m and velocity zero at the start. The coefficient has units of inverse seconds squared.
+    ]
+  ]
+]

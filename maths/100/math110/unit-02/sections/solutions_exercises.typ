@@ -345,3 +345,59 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[
+      Each differentiation of $p(x)e^x$ replaces $p$ by $p'+p$. Hence
+      $ f'&=(x^2+2x)e^x, \
+        f''&=(x^2+4x+2)e^x, \
+        f'''&=(x^2+6x+6)e^x. $
+      At zero the third derivative is 6.
+    ]
+
+    #solution([7.2])[
+      Each step supplies $-3$, giving $(-3)^n e^(-3x)$. For sine, $17=4 dot 4+1$. The cycle leaves cosine and the inner derivative supplies 17 factors of 2. At zero the value is $2^17=131072$.
+    ]
+
+    #solution([7.3])[
+      Velocity is $3t^2-6t$ and acceleration is $6t-6$. At $t=1.5$ these are $-2.25$ m/s and $3$ m/s². Velocity is negative nearby, so speed is $-s'$. Its rate is $-3$ m/s², a decrease.
+    ]
+
+    #solution([7.4])[
+      At zero the difference quotient is zero for $h<0$ and $h$ for $h>0$. Both tend to zero. The derivative is zero for $x<=0$ and $2x$ for $x>0$, continuous at zero. Thus $f in C^1 (RR)$. The next one-sided quotients are 0 and 2, so the function fails to be twice differentiable there.
+    ]
+
+    #solution([7.5])[
+      Since $f'(2)=12$, $dif y=12h$. Expansion gives
+      $ Delta y=(2+h)^3-8=12h+6h^2+h^3. $
+      The error is $6h^2+h^3$. Division by $h!=0$ gives $6h+h^2 -> 0$.
+    ]
+
+    #colbreak()
+    #solution([7.6])[
+      At 1 the value is zero and the slope is 1. Thus $L(x)=x-1$ gives $0.03$ and $-0.03$. The exact sum is $ln(1.03 dot 0.97)=ln(0.9991)<0$. Opposite steps do not make the inputs reciprocals.
+    ]
+
+    #solution([7.7])[
+      The absolute value of the quotient at zero is $abs(h)^(3/2)/abs(h)=sqrt(abs(h)) -> 0$. The tangent is $Y=0$. The error divided by $h^2$ is $1/sqrt(abs(h))$, unbounded as $h -> 0$. A first-order approximation need not have a quadratic error bound.
+    ]
+
+    #solution([7.8])[
+      For $V'=4pi r^2$ the estimated absolute uncertainty is $4pi dot 36 dot 0.03=4.32pi$ cm³. Divide by $288pi$ cm³ to get $0.015$, or 1.5%. This is three times the relative radius uncertainty.
+    ]
+
+    #solution([7.9])[
+      The derivative is $-0.2 dot 62e^(-0.2t)$. Since $T-18=62e^(-0.2t)$, the law holds for every $t$. At zero $18+62=80$. The exponential tends to zero as $t -> infinity$, so the limiting value is 18.
+    ]
+
+    #solution([7.10])[
+      Differentiating twice gives
+      $ y'&=-3A sin(3t)+3B cos(3t), \
+        y''&=-9A cos(3t)-9B sin(3t). $
+      Thus $y''=-9y$ for every $t$. At zero $y(0)=A$ and $y'(0)=3B$. The conditions give $A=2$, $B=-2$, so the required function is $2cos(3t)-2sin(3t)$.
+    ]
+  ]
+]
