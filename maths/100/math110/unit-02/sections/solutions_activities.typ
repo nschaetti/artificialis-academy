@@ -297,3 +297,62 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[
+      The heights are 4 and $-4$ cm. Moving right towards the vertical diameter increases the distance from the horizontal diameter. The upper slope is positive and the lower slope negative.
+    ]
+
+    #solution([6.2])[
+      For $x>=-4$ the branches are $y=plus.minus sqrt(x+4)$. At $(5,-3)$ take the negative sign. Just to the right of $-4$ both signs occur arbitrarily near the vertex. In the other direction $x=y^2-4$ works for every real $y$.
+    ]
+
+    #solution([6.3])[
+      From $8x+18y y'=0$ we get $y'=-4x/(9y)$ for $y!=0$. At $(0,2)$ the slope is zero, giving a horizontal tangent. When $y=0$ we have $x=plus.minus 3$, where division fails.
+    ]
+
+    #solution([6.4])[
+      At $(2,1)$ the formula gives $-(4+1)/(2+2)=-5/4$. Interchanging $x$ and $y$ preserves the equation and swaps rise and run. The slope is the reciprocal of $-4/5$.
+    ]
+
+    #solution([6.5])[
+      Differentiating gives $e^y y'+y+x y'=1$. The term $y$ comes from differentiating $x$, and $x y'$ from differentiating $y$. Hence $y'=(1-y)/(e^y+x)$ when the denominator is non-zero. At the origin the slope is 1.
+    ]
+
+    #solution([6.6])[
+      The lines are $4X+5Y=14$ and $5X+4Y=14$. Subtract to obtain $X=Y$, then solve $9X=14$. The intersection $(14/9,14/9)$ lies on the mirror line because reflection swaps the two tangents.
+    ]
+
+    #colbreak()
+    #solution([6.7])[
+      We obtain $2x+2y y'=0$ and $2(y-x)(y'-1)=0$. Both reduce to $0=0$. The first relation describes only the origin, so there is no curve to follow. The second is the straight line $y=x$ with slope 1.
+    ]
+
+    #solution([6.8])[
+      We need $h'/20=-0.6/30$, so $h'=-0.4$ cm/s. After ten seconds the area would be $36 dot 16=576$ cm². In fact $(30+0.6t)(20-0.4t)=600-0.24t^2$. The rate vanishes only at the starting instant.
+    ]
+
+    #solution([6.9])[
+      Differentiating the logarithm gives
+      $ y'/y=5/(x+2)-2/(x+1)-1/(2x). $
+      Multiply by the original expression for $y$ to get $y'$ for $x>0$. At 1 the rate is $5/3-1-1/2=1/6$. Since $y(1)=243/4$, the slope is $81/8$.
+    ]
+
+    #solution([6.10])[
+      For $x!=2$, $y'/y=2/(x-2)+1$, giving $y'=x(x-2)e^x$. At 2 the quotient is $h^2 e^(2+h)/h=h e^(2+h) -> 0$. The tangent is horizontal, whereas the simple zero gave slope $e^2$.
+    ]
+
+    #solution([6.11])[
+      For $x<3$ the derivative is $-pi(3-x)^(pi-1)$. At 3 take $h<0$. The quotient is $(-h)^pi/h=-(-h)^(pi-1) -> 0$ since $pi>1$.
+    ]
+
+    #solution([6.12])[
+      The base is always positive. With $y=(1+x^2)^(sin x)$ we get
+      $ y'=y (cos x ln(1+x^2)+(2x sin x)/(1+x^2)). $
+      At zero both terms vanish. At $pi/2$ the exponent has zero rate and value 1. The base contributes its own slope $pi$.
+    ]
+  ]
+]

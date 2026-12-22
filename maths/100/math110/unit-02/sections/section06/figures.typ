@@ -1,0 +1,22 @@
+#let blue=rgb("#195B91")
+#let rust=rgb("#A43B18")
+#let grey=rgb("#677989")
+#let branches=align(center,box(width:124mm,height:58mm,{
+  let p(x,y)=(31mm + 5mm*x,29mm - 5mm*y)
+  let seg(a,b,col)=place(line(start:a,end:b,stroke:0.8pt+col))
+  seg(p(-5.8,0),p(5.8,0),grey)
+  seg(p(0,-5.6),p(0,5.6),grey)
+  place(dx:6mm,dy:4mm,circle(radius:25mm,stroke:1.4pt+blue))
+  place(line(start:p(3,-5.5),end:p(3,5.5),stroke:(paint:grey,dash:"dashed")))
+  for s in (1,-1){
+    seg(p(1,5.5*s),p(5,2.5*s),rust)
+    place(dx:45mm,dy:28mm - s*20mm,circle(radius:1mm,fill:rust))
+  }
+  place(dx:65mm,dy:5mm,text(fill:blue,weight:"bold")[Upper branch])
+  place(dx:65mm,dy:12mm,[$y=sqrt(25-x^2)$])
+  place(dx:65mm,dy:19mm,text(fill:rust)[Slope at $(3,4)$ is $-3/4$.])
+  place(dx:65mm,dy:32mm,text(fill:blue,weight:"bold")[Lower branch])
+  place(dx:65mm,dy:39mm,[$y=-sqrt(25-x^2)$])
+  place(dx:65mm,dy:46mm,text(fill:rust)[Slope at $(3,-4)$ is $3/4$.])
+  place(dx:47mm,dy:30mm,text(size:9pt)[$x=3$])
+}))

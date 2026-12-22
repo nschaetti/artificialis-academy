@@ -286,3 +286,62 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[
+      The branches $y=plus.minus sqrt(20-x^2)/2$ have slopes $minus.plus x/(2sqrt(20-x^2))$ for $abs(x)<sqrt(20)$. At 2 the heights are $2$ and $-2$, with slopes $-1/4$ and $1/4$. Implicitly $2x+8y y'=0$ gives $-x/(4y)$, confirming both values.
+    ]
+
+    #solution([6.2])[
+      The two sides both equal $27/4$. Dividing the derivative equation by 3 gives
+      $ x^2+y^2 y'=y+x y'. $
+      Thus $y'=(y-x^2)/(y^2-x)$ if $y^2!=x$. At the given point the slope is $(-3/4)/(3/4)=-1$, so the tangent is $X+Y=3$. At zero the equation gives $0=0$ and does not select a slope.
+    ]
+
+    #solution([6.3])[
+      Require $y>0$. From $y+x y'+y'/y=0$ we get $y'=-y/(x+1/y)$ when $x+1/y!=0$. At $(2,1)$ the slope is $-1/3$.
+    ]
+
+    #solution([6.4])[
+      The slope from Exercise 6.1 vanishes at $x=0$, giving the lines $Y=plus.minus sqrt(5)$. For $x!=0$, reversing variables gives $dif x/dif y=-4y/x$. This vanishes at $y=0$, giving vertical lines $X=plus.minus sqrt(20)$.
+    ]
+
+    #solution([6.5])[
+      Near zero use $y=plus.minus x sqrt(1+x)$. These two functions cover the curve even though they swap their vertical order at zero. Their slopes at zero are the limits of $plus.minus h sqrt(1+h)/h$, namely 1 and $-1$. The tangents are $Y=X$ and $Y=-X$.
+    ]
+
+    #colbreak()
+    #solution([6.6])[
+      Away from 1 and $-2$,
+      $ y'/y=3/(x-1)+2/(x+2). $
+      Multiplication and factoring give $y'=(x-1)^2(x+2)(5x+4)$. The product rule gives
+      $ 3(x-1)^2(x+2)^2+2(x-1)^3(x+2) $
+      everywhere. Both terms vanish at each excluded point, so the factored result holds on $RR$.
+    ]
+
+    #solution([6.7])[
+      For every real $x$, $ln y=2x-1/2 ln(1+x^2)$. The relative rate is $2-x/(1+x^2)$, giving $3/2$ at 1. Multiply by $e^2/sqrt(2)$ to obtain the slope $3e^2/(2sqrt(2))$.
+    ]
+
+    #solution([6.8])[
+      Require $x> -1/2$. The exponent stays fixed and the inner rate is 2. Thus
+      $ y'=-2sqrt(3)(2x+1)^(-sqrt(3)-1). $
+      The power is positive, so the slope is strictly negative throughout this interval.
+    ]
+
+    #solution([6.9])[
+      Write $ln y=(ln x)/x$. The quotient rule gives $y'/y=(1-ln x)/x^2$ for $x>0$. Thus
+      $ y'=x^(1/x)(1-ln x)/x^2. $
+      Only $1-ln x$ can vanish. The horizontal tangent occurs at $x=e$.
+    ]
+
+    #solution([6.10])[
+      Since $2+sin x>=1$, the formula holds on $RR$.
+      $ y'=y (ln(2+sin x)+(x cos x)/(2+sin x)). $
+      At zero this gives $ln 2$. At $pi$ it gives $2^pi(ln 2-pi/2)$. The exponent changes from 0 to $pi$, and the rate of the base changes from 1 to $-1$.
+    ]
+  ]
+]
