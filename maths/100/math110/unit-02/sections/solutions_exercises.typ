@@ -225,3 +225,64 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[
+      For all real $t$, $H'=6cos(2t-pi/6)$. At zero this is $3sqrt(3)$ m/s. The first positive zero occurs at $2t-pi/6=pi/2$, so $t=pi/3$ seconds.
+    ]
+
+    #solution([5.2])[
+      Subtraction gives $sec x tan x-sec^2 x=(sin x-1)/cos^2 x$. Wherever $cos x!=0$, the numerator is strictly negative since $sin x=1$ would force $cos x=0$.
+    ]
+
+    #solution([5.3])[
+      Set $u=2h ln 3$. The first expression is $2ln 3 dot (e^u-1)/u$, tending to $2ln 3$. The second is
+      $ 3/2 dot (e^(3h)-1)/(3h) dot (2h)/(sin(2h)) -> 3/2. $
+      Each variable factor tends to one.
+    ]
+
+    #solution([5.4])[
+      Solve $e^(-0.3t)=1/4$ to obtain $t=(ln 4)/0.3 approx 4.62$ s. The rate is $-0.3 S(t)$ for $t>0$ and from the right at zero. At 30 V it is $-9$ V/s.
+    ]
+
+    #solution([5.5])[
+      Both summands increase strictly. Their sum is continuous with limits $-infinity$ and $+infinity$ at the two ends. Its slope $e^x+1$ never vanishes, so the inverse is differentiable everywhere. Since $f(0)=1$ and $f(1)=e+1$, the slopes are $1/2$ and $1/(e+1)$ respectively.
+    ]
+
+    #solution([5.6])[
+      Subtract $ln abs(x+1)$ from $ln abs(x-1)$. This gives
+      $ 1/(x-1)-1/(x+1)=2/(x^2-1) $
+      for $x!=plus.minus 1$. Without absolute values the ratio must be positive, requiring $abs(x)>1$.
+    ]
+
+    #colbreak()
+    #solution([5.7])[
+      Require $cos x>0$, so $-pi/2+2k pi<x<pi/2+2k pi$ for integers $k$. The derivative there is $-tan x/(ln 3)$, giving $-sqrt(3)/(ln 3)$ at $pi/3$.
+    ]
+
+    #solution([5.8])[
+      On the first interval up to $pi/2$ the returned angle is $x$. Beyond that point it is $pi-x$ up to $3pi/2$. The slopes are 1 and $-1$. They disagree at $pi/2$, so there is no derivative at the peak.
+    ]
+
+    #solution([5.9])[
+      Divide numerator and denominator by $e^x$ to obtain
+      $ e^x/(1+e^(2x))=1/(e^(-x)+e^x)=1/(2cosh x). $
+      This holds on $RR$. Replacing $x$ by $-x$ just interchanges the two terms.
+    ]
+
+    #solution([5.10])[
+      The slope $sinh(x/4)$ exists everywhere. Put $z=e^(x/4)>0$. Then $z-1/z=2$, so $z=1+sqrt(2)$ after discarding the negative root. Hence $x=4ln(1+sqrt(2))$ metres.
+    ]
+
+    #solution([5.11])[
+      Since $cosh x>0$, the slope is $tanh x$ everywhere. Write it as $(e^(2x)-1)/(e^(2x)+1)$. At $-infinity$ this tends to $-1$. Dividing through by $e^(2x)$ gives limit 1 at $+infinity$.
+    ]
+
+    #solution([5.12])[
+      The first requires $abs(x)>=1$. Its slope is $2x/sqrt(x^4-1)$ for $abs(x)>1$. At either end the secant quotient factors into the secant slope of $op("arcosh")$ from input 1 and the square function's secant slope. The former tends to $+infinity$, the latter to $-2$ at $-1$ or 2 at 1. Neither endpoint has finite slope. The second has slope $2x/sqrt(1+x^4)$ on all of $RR$.
+    ]
+  ]
+]

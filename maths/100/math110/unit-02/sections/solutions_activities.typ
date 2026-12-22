@@ -226,3 +226,74 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[
+      Both heights are $1/2$ m. The cosines give $sqrt(3)/2$ and $-sqrt(3)/2$ m/s. The marker passes that height once rising and once falling.
+    ]
+
+    #solution([5.2])[
+      The angle is $pi t/2$ radians. Hence $X=cos(pi t/2)$ and $X'=-(pi/2)sin(pi t/2)$. At one second the velocity is $-pi/2$ m/s.
+    ]
+
+    #solution([5.3])[
+      For cotangent the quotient gives $(-sin^2 x-cos^2 x)/sin^2 x=-csc^2 x$. For cosecant we get $-cos x/sin^2 x=-csc x cot x$. Thus $(cot(3x))'=-3csc^2 (3x)$ for $x!=k pi/3$, $k in ZZ$.
+    ]
+
+    #solution([5.4])[
+      Write $q(-h)=(1-2^(-h))/h=q(h)/2^h$. The denominator tends to 1. Halving samples only a sequence of steps, leaving intermediate steps unchecked.
+    ]
+
+    #solution([5.5])[
+      At zero the chord gives $1<=(h 2^(-k)+k 2^h)/(h+k)$. Rearrange to get $(1-2^(-k))/k<=q(h)$. Hence $q(-k)<=c<=q(k)$. At $k=0.01$, rounding outwards gives $0.69074<c<0.69556$.
+    ]
+
+    #solution([5.6])[
+      With $N=300 dot 2^(t/4)$ the rate at 8 is $1200(ln 2)/4 approx 208$ cells/h. The average is $(2400-1200)/4=300$ cells/h. The growing population raises the rate.
+    ]
+
+    #solution([5.7])[
+      The inverse is $-sqrt(x)$. Reflection takes $(-2,4)$ to $(4,-2)$. The original slope is $-4$, giving $-1/4$ on the lower branch.
+    ]
+
+    #solution([5.8])[
+      The difference is $(v-u)(v^2+v u+u^2+1)>0$ since $v^2+v u+u^2=(v+u/2)^2+3u^2/4$. As $f(2)=10$, the inverse slope is $1/(3 dot 2^2+1)=1/13$.
+    ]
+
+    #colbreak()
+    #solution([5.9])[
+      The sensitivity is $1/200$ s per unit. Both increments take $1/2 ln(1.1)$ seconds because both multiply the level by 1.1.
+    ]
+
+    #solution([5.10])[
+      The rate $2x/((1+x^2)ln(1/2))$ is positive for $x<0$. There the decreasing inner function feeds a decreasing logarithm. The rate is zero at 0 and negative for $x>0$.
+    ]
+
+    #solution([5.11])[
+      The first gives $2x/x^2=2/x$ for $x!=0$. The second gives $2/x$ only for $x>0$. Since $x^2=abs(x)^2$, $2ln abs(x)$ agrees with the first wherever it exists.
+    ]
+
+    #solution([5.12])[
+      The input must satisfy $abs(2x)<=1$. On $(-1/2,1/2)$ the slope is $-2/sqrt(1-4x^2)$. Moving right on the upper semicircle decreases the angle. Endpoint slopes are unbounded.
+    ]
+
+    #solution([5.13])[
+      Differentiate $arctan(s/d)$ to get $v d/(d^2+s^2)$. Half of $v/d$ requires $s^2=d^2$, so $s=plus.minus d$.
+    ]
+
+    #solution([5.14])[
+      The numerator is $cosh^2 t-sinh^2 t=1$. Divide by $cosh^2 t$ to obtain $1-tanh^2 t$. At zero the value is 0 and the slope is 1.
+    ]
+
+    #solution([5.15])[
+      Both heights are $2(cosh(1.5)-1) approx 2.705$ m by evenness. The slopes are $-sinh(1.5)$ and $sinh(1.5)$ by oddness, about $-2.129$ and $2.129$. Height decreases to the left of the centre as $x$ increases.
+    ]
+
+    #solution([5.16])[
+      Rearranging gives $e^(2y)=(1+x)/(1-x)$, positive exactly for $abs(x)<1$. Thus $y=(ln(1+x)-ln(1-x))/2$. Its slope is $(1/(1+x)+1/(1-x))/2=1/(1-x^2)$.
+    ]
+  ]
+]
