@@ -293,3 +293,58 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[
+      For $x>0$, $(-3x)/x=-3$ and $x/x^2=1/x -> +infinity$. For the third example take $(x cos(1/x))/x$. The numerator tends to zero by the bound $x$, but the ratio takes opposite values at $1/(2pi n)$ and $1/((2n+1)pi)$ as $n$ increases.
+    ]
+
+    #solution([7.2])[
+      Both functions are continuous and differentiable for positive inputs, with $g'(t)=1/t>0$. The theorem gives
+      $ (e^2-1)/(ln e-ln 1)=(2c)/(1/c)=2c^2. $
+      Thus $c=sqrt((e^2-1)/2)$. Since $e^2>3$, we have $1<(e^2-1)/2<e^2$, proving $1<c<e$.
+    ]
+
+    #solution([7.3])[
+      The logarithm requires $x> -1/2$ and the quotient excludes zero. Both parts tend to zero. The derivative $2/(1+2x)$ is positive there. The new quotient $3e^(3x)(1+2x)/2$ tends to $3/2$.
+    ]
+
+    #solution([7.4])[
+      Both parts vanish and $3x^2!=0$ off zero. The derivative ratio is $(1-cos x)/(3x^2)$. By Activity 7.11 this tends to $(1/3)(1/2)=1/6$.
+    ]
+
+    #solution([7.5])[
+      Multiply by the conjugate and divide by positive $x$ to obtain
+      $ x/(sqrt(4x^2+x)+2x)=1/(sqrt(4+1/x)+2). $
+      The limit is $1/4$, giving the asymptote $Y=2x+1/4$ at positive infinity.
+    ]
+
+    #colbreak()
+    #solution([7.6])[
+      Write $(ln x)/x^(-2)$. Both magnitudes diverge, and the derivative ratio $(1/x)/(-2x^(-3))=-x^2/2$ tends to zero. Since the base is positive, $x^(x^2)=e^(x^2 ln x) -> 1$.
+    ]
+
+    #solution([7.7])[
+      For $x<1/2$ the base is positive. Off zero the logarithm is $3ln(1-2x)/x$. This has form $0/0$ and the derivative ratio $-6/(1-2x)$ tends to $-6$. Exponentiating gives $e^(-6)$.
+    ]
+
+    #solution([7.8])[
+      From slowest to fastest the order is
+      $ (ln x)^4, quad sqrt(x), quad x^2, quad e^(x/2). $
+      The first ratio is the fourth power of $(ln x)/x^(1/8)$, tending to zero. The next ratio is $x^(-3/2)$. For the last ratio two differentiations leave $8/e^(x/2) -> 0$.
+    ]
+
+    #solution([7.9])[
+      Divide through by $x$ to get $(2+(cos x)/x)/(1+1/x) -> 2$ since $abs(cos x)<=1$. The derivative ratio $2-sin x$ oscillates between 1 and 3. Its failure to converge gives no conclusion about the original ratio.
+    ]
+
+    #solution([7.10])[
+      The numerator and denominator vanish at zero. Use the rule twice near zero, where $1+x>0$. The first ratio still has form $0/0$.
+      $ (1/(2sqrt(1+x))-1/2)/(2x) $
+      has the same limit as $-1/(8(1+x)^(3/2))$, namely $-1/8$. The first non-zero term is $-x^2/8$.
+    ]
+  ]
+]

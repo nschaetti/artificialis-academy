@@ -336,3 +336,60 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[
+      Every ratio has form $infinity/infinity$. Simplifying gives $1/x$, $5+1/x$ and $x$, with limits 0, 5 and positive infinity. The ratio $(x(2+sin x))/x$ oscillates between 1 and 3 although the numerator is at least $x$ for positive $x$.
+    ]
+
+    #solution([7.2])[
+      The chord slope is $(8-1)/(4-1)=7/3$. Solve $3t/2=7/3$ to obtain $t=14/9$. Separate applications give $3t^2=7$ for $f$ and $2t=3$ for $g$. The times $sqrt(7/3)$ and $3/2$ differ.
+    ]
+
+    #solution([7.3])[
+      Here $Delta f=2$ and $Delta g=0$. The product identity becomes $0=2 dot 2c$, giving $c=0$. Both $Delta g$ and $g'(0)$ vanish, so neither quotient is defined.
+    ]
+
+    #solution([7.4])[
+      Both functions tend to zero. The denominator derivative $5cos(5x)$ is positive when $abs(x)<pi/10$. Thus the derivative ratio $2e^(2x)/(5cos(5x))$ gives limit $2/5$.
+    ]
+
+    #solution([7.5])[
+      The numerator tends to $-infinity$ and the denominator to $+infinity$. The derivative ratio is $(1/x)/(-1/x^2)=-x$, tending to zero. The original quotient is negative for $0<x<1$, so it approaches from below.
+    ]
+
+    #solution([7.6])[
+      Direct substitution gives 1. For $x!=0$ the derivative ratio $2x/(4x)$ equals $1/2$. The original numerator and denominator both approach 1, so neither indeterminate quotient form occurs.
+    ]
+
+    #colbreak()
+    #solution([7.7])[
+      Put the exponential in the denominator as $e^(2x)$. The ratio $x/e^(2x)$ has two unbounded terms and the denominator derivative is positive. The new quotient $1/(2e^(2x))$ tends to zero.
+    ]
+
+    #solution([7.8])[
+      The first power has form $0^0$. Its logarithm $x ln x$ tends to zero by Example 7.7. The second has form $infinity^0$. Its logarithm $(ln x)/x$ tends to zero since the derivative ratio is $1/x$. Both powers therefore tend to $e^0=1$.
+    ]
+
+    #solution([7.9])[
+      Cube $(ln x)/x^(1/3) -> 0$ to obtain $(ln x)^3/x -> 0$. Dividing the proposed sum by $4x$ now gives $1+(ln x)^3/(4x) -> 1$. The equivalent is $4x$.
+    ]
+
+    #solution([7.10])[
+      The derivative $x e^(-3x)(2-3x)$ changes from positive to negative at $2/3$. The maximum is $4/(9e^2)$. Applying the rule twice to $x^2/e^(3x)$ leaves $2/(9e^(3x)) -> 0$. The decay eventually outweighs the quadratic factor.
+    ]
+
+    #solution([7.11])[
+      Rewrite the ratio as $1/2 ((sin(x/2))/(x/2))^2$, which tends to $1/2$. Alternatively the first derivative ratio is $(sin x)/(2x)$, giving $1/2$ by the standard sine limit.
+    ]
+
+    #solution([7.12])[
+      For $x> -1$ near zero the form is $0/0$. The derivative ratio simplifies to
+      $ (1/(1+x)-1)/(2x)=-1/(2(1+x)) -> -1/2. $
+      Since $x^2>0$ off zero, the graph lies below its tangent nearby. This agrees with the negative second derivative $-1/(1+x)^2$.
+    ]
+  ]
+]
