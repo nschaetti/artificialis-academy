@@ -51,3 +51,50 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[
+      The derivative $3(x-2)^2$ is positive on either side of 2. This gives strict increase on $(-infinity,2]$ and $[2,infinity)$. For $u<2<v$ we have $f(u)<1<f(v)$, which settles the remaining pairs.
+    ]
+
+    #solution([2.2])[
+      The derivative $3(x-1)(x-3)$ has signs $+,-,+$ on the intervals cut by 1 and 3. The graph rises on $(-infinity,1]$, falls on $[1,3]$ and rises on $[3,infinity)$. There is a strict local maximum at $(1,4)$ and a strict local minimum at $(3,0)$.
+    ]
+
+    #solution([2.3])[
+      To the left of 2 the formula is $2-x/2$, with slope $-1/2$. To the right it is $3x/2-2$, with slope $3/2$. At 2 the pieces meet with different slopes. This sole critical number gives a strict minimum at $(2,1)$.
+    ]
+
+    #solution([2.4])[
+      The polynomial is continuous and $f'=4x(x-1)(x+1)$. Include the endpoint 1 only once. At $-2,-1,0,1$ the values are $8,-1,0,-1$. Thus 8 is the absolute maximum at $-2$ and $-1$ is the absolute minimum at both $-1$ and 1.
+    ]
+
+    #solution([2.5])[
+      The derivative $1/(1+x)^2$ is positive. The graph rises continuously from zero and $1-1/(1+x)$ approaches 1 from below. The range is $[0,1)$. Only the lower bound is attained, at zero.
+    ]
+
+    #colbreak()
+    #solution([2.6])[
+      Since $f''=6x-12$, the graph is concave down on $(-infinity,2)$ and concave up on $(2,infinity)$. The inflection is $(2,2)$. Its slope is $3(2-1)(2-3)=-3$, so the tangent is oblique.
+    ]
+
+    #solution([2.7])[
+      For positive $x$, $f''(x)=-1/(4x^(3/2))<0$. The square root lies below its tangent at 4, whose slope is $1/4$. Hence $sqrt(4.2)<=2+0.2/4=2.05$.
+    ]
+
+    #solution([2.8])[
+      Solve $5(x^4-1)=0$ to get $x=plus.minus 1$. The second derivative $20x^3$ is negative at $-1$ and positive at 1. The local maximum is $(-1,4)$ and the local minimum is $(1,-4)$. The sole change of concavity is at $(0,0)$.
+    ]
+
+    #solution([2.9])[
+      Both second derivatives vanish at zero. For the sixth power, $6x^5$ changes from negative to positive and $30x^4$ stays positive off zero. The origin is a strict minimum without an inflection. For the seventh power, $7x^6$ stays positive off zero while $42x^5$ changes sign. The origin is a stationary inflection without an extremum.
+    ]
+
+    #solution([2.10])[
+      We have $f'=(1-x)e^(-x)$ and $f''=(x-2)e^(-x)$. The graph rises to an absolute maximum of $1/e$ at 1 and then falls. Since $f(0)=0$ and $f(x)>0$ for positive inputs, zero is the minimum at 0. The inflection is $(2,2e^(-2))$. For $x>2$ the graph falls and is concave up.
+    ]
+  ]
+]

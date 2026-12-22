@@ -58,3 +58,58 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[
+      For $abs(x)>1$, $3(x^2-1)>0$. The Mean Value Theorem proves strict increase on each interval separately. Across the gap $-1<1$ but $f(-1)=2>f(1)=-2$. Strict increase fails on the union.
+    ]
+
+    #solution([2.2])[
+      At $-1$ the quotient is $h^2$ from the left and zero from the right. At 1 it is zero from the left and $h^2$ from the right. Both limits are zero. The derivative vanishes on $[-1,1]$ and is positive elsewhere. Non-decrease permits equal outputs.
+    ]
+
+    #solution([2.3])[
+      The derivative $3(x+2)(x-2)$ has signs $+,-,+$ across $-2$ and 2. The function increases strictly on $(-infinity,-2]$ and $[2,infinity)$ and decreases strictly on $[-2,2]$. There is a local maximum at $(-2,17)$ and a local minimum at $(2,-15)$.
+    ]
+
+    #solution([2.4])[
+      Outside $[-1,1]$ use $x^2-1$ with slope $2x$. Inside use $1-x^2$ with slope $-2x$. Across $-1,0,1$ the successive signs are $-,+,-,+$. The corners $(-1,0)$ and $(1,0)$ are minima. The stationary point $(0,1)$ is a local maximum.
+    ]
+
+    #solution([2.5])[
+      Reflection through the origin exchanges maxima and minima. At $-3,-1,1,2$ the values are $-18,2,-2,2$. The minimum is $-18$ at $-3$. Both $-1$ and 2 give the maximum 2.
+    ]
+
+    #solution([2.6])[
+      The function decreases strictly for positive inputs. On $(0,2]$ the range is $[1/5,1)$, with minimum $1/5$ at 2 and no maximum. On $(0,2)$ the range is $(1/5,1)$ and neither bound is attained.
+    ]
+
+    #colbreak()
+    #solution([2.7])[
+      Both stretches rise since $3(x^2-1)>0$. On $(-2,-1)$ the slope decreases because $6x<0$. On $(1,2)$ the slope increases because $6x>0$.
+    ]
+
+    #solution([2.8])[
+      The second derivative $e^x$ is positive, so the graph lies above the tangent at zero, whose equation is $Y=1+x$. Thus $e^(-0.2)>=0.8$. For a negative step the intermediate slope is smaller than 1, but multiplication by the negative step reverses the inequality.
+    ]
+
+    #solution([2.9])[
+      From $p'=4x^2(x-3)$ we get $p''=12x(x-2)$. Its signs across 0 and 2 are $+,-,+$. Both $(0,0)$ and $(2,-16)$ are inflections. Only the first is stationary since $p'(2)=-16$.
+    ]
+
+    #solution([2.10])[
+      The second derivative $2/x^3$ is negative on the left and positive on the right. There is no point at zero on this graph. In Example 2.10 the two pieces join continuously, so the change of bend occurs at a graph point.
+    ]
+
+    #solution([2.11])[
+      The derivative $1-4/x^2$ vanishes at $plus.minus 2$. Since $f''=8/x^3$, we have a local maximum at $(-2,-4)$ and a local minimum at $(2,4)$. Neither is absolute. The function is unbounded above and below as $x$ approaches zero from opposite sides.
+    ]
+
+    #solution([2.12])[
+      At 3 the second derivative $12x(x-2)$ is 36, confirming a strict minimum. At zero it vanishes. The negative first derivative on both sides shows continued descent. The bend changes from up to down, so the origin is a stationary inflection.
+    ]
+  ]
+]
