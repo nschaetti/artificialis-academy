@@ -144,3 +144,60 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[
+      The slowest operating flow gives the longest wait, $1/0.002=500$ minutes. The idealised model allowed positive flows arbitrarily close to zero. The real pump has a positive lower bound while running.
+    ]
+
+    #solution([4.2])[
+      We need $x^2<1/100$, so choose $0<abs(x)<0.1$. For any $M>0$ the condition $0<abs(x)<1/sqrt(M)$ gives $1/x^2>M$ on both sides.
+    ]
+
+    #solution([4.3])[
+      Away from 1 and 3 the new rule is $(x+1)/(x-3)^2$. The hole is at $(1,1/2)$. Near 3 the numerator stays positive and the denominator approaches zero through positive values. Both sides tend to $+infinity$. The extra factor removes the sign change at the vertical asymptote $x=3$.
+    ]
+
+    #solution([4.4])[
+      Since $450/n -> 0$, the limit is 6 francs. We need $450/n<0.03$, or $n>15 000$. The first acceptable size is 15 001 items. At every finite positive size the setup cost per item is positive, so the average exceeds 6.
+    ]
+
+    #solution([4.5])[
+      Divide by $abs(x)$ to obtain
+      $ (2x/abs(x)+1/abs(x))/sqrt(1+4/x^2). $
+      The denominator approaches 1. The numerator approaches 2 on the right and $-2$ on the left. Using $x$ for $sqrt(x^2)$ would give the wrong sign for the left asymptote $y=-2$.
+    ]
+
+    #solution([4.6])[
+      Choose $N=10$. Cubing preserves order, so $x< -10$ implies $x^3< -1000$. In general take $N=root(3,M)$.
+    ]
+
+    #colbreak()
+    #solution([4.7])[
+      The first quotient tends to 0 at both ends because the denominator degree is higher. The second tends to $-3/2$ at both ends by the ratio of leading coefficients. The horizontal asymptotes are respectively $y=0$ and $y=-3/2$.
+
+      The last quotient behaves like $-2x^3$. It tends to $-infinity$ on the right and $+infinity$ on the left, so it has no horizontal asymptote.
+    ]
+
+    #solution([4.8])[
+      The numerator is $(x+1)^2+4$. Division gives $x+1+4/(x+1)$, so the asymptote is $y=x+1$. The gap is $4/abs(x+1)$. It is below 0.1 when $abs(x+1)>40$, giving $x< -41$ or $x>39$.
+    ]
+
+    #solution([4.9])[
+      For positive inputs the ratio is $5/x$. This is below 0.01 when $x>500$. The difference $x^5-5x^4=x^4(x-5)$ grows without bound even as the ratio tends to zero.
+    ]
+
+    #solution([4.10])[
+      The binomial expansion gives $2^n>=n(n-1)/2$. Divide $n$ by this lower bound to get
+      $ 0<=n/2^n<=2/(n-1). $
+      The bound tends to zero and holds for every integer $n>=2$. A finite table alone gives no guarantee beyond its last row.
+    ]
+
+    #solution([4.11])[
+      The order is $log_10 x$, $x^(1/3)$, $x^4$, $1.01^x$. The first ratio tends to zero by the logarithm comparison. The second is $1/x^(11/3)$. The third tends to zero because the exponential base exceeds 1.
+    ]
+  ]
+]

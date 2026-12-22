@@ -150,3 +150,57 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[
+      Since $t>0$, the first inequality gives $0<t<12/600=0.02$. The second gives $t>12/0.02=600$. The corresponding limits are
+      $ lim_(t -> 0^+) 12/t=+infinity, quad lim_(t -> +infinity) 12/t=0. $
+    ]
+
+    #solution([4.2])[
+      At $x=n pi$ the function is zero. At $x=(2n+1)pi/2$ it equals $x^2$, which grows without bound. Both families contain arbitrarily large positive inputs. The zeros prevent the output from staying above even 1, so the claim fails.
+    ]
+
+    #solution([4.3])[
+      For $x != 2,-1$ the expression equals $(x+2)/(x+1)^2$. Both limits at 2 are $4/9$, giving a hole at $(2,4/9)$. Near $-1$ the numerator tends to 1 and the denominator tends to zero from above. Both limits are $+infinity$, so $x=-1$ is a vertical asymptote.
+    ]
+
+    #solution([4.4])[
+      The numerator approaches 2. The denominator is negative on the left and positive on the right. The limits are $-infinity$ and $+infinity$ respectively. If $0<abs(x-1)<0.02$, then $3-x>1.98$, so the magnitude exceeds $1.98/0.02=99$, which exceeds 50.
+    ]
+
+    #solution([4.5])[
+      Divide by $abs(x)$ to get
+      $ (3x/abs(x)-2/abs(x))/sqrt(4+1/x^2). $
+      The denominator tends to 2. Draw $y=3/2$ on the right and $y=-3/2$ on the left, since $x/abs(x)$ changes sign.
+    ]
+
+    #colbreak()
+    #solution([4.6])[
+      The leading ratios are $4/x$, $-5/2$ and $-2x^3$. The first two give limits 0 and $-5/2$ respectively at either end. The third gives $-infinity$ at positive infinity and $+infinity$ at negative infinity.
+    ]
+
+    #solution([4.7])[
+      Polynomial division gives
+      $ (2x^2-3x+7)/(x-2)=2x+1+9/(x-2). $
+      The non-zero remainder gives the vertical asymptote $x=2$. The last term tends to zero at both ends, so $y=2x+1$ is the oblique asymptote. The graph lies below it for $x<2$ and above it for $x>2$.
+    ]
+
+    #solution([4.8])[
+      The average cost in francs is $7.50+1200/n$, approaching 7.50. The strict condition $1200/n<0.10$ gives $n>12 000$. At least 12 001 items are needed.
+    ]
+
+    #solution([4.9])[
+      Subtracting the second from the first gives $100x -> +infinity$. Dividing gives $1+100/x -> 1$. Neither grows more slowly under our definition. Both ratios tend to 1, even though the absolute gap increases.
+    ]
+
+    #solution([4.10])[
+      With $t=ln x$, we have $x=e^t$ and $t -> +infinity$. The quotient becomes
+      $ t^3/sqrt(e^t)=t^3/(sqrt(e))^t. $
+      The base $sqrt(e)$ exceeds 1, so the exponential grows faster than the cubic. The limit is zero.
+    ]
+  ]
+]
