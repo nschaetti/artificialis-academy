@@ -227,3 +227,45 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[
+      Use $2+x(-3+x(4-x))$. At $-0.5$ the inner value is 4.5, then $-3-2.25=-5.25$, then $2+2.625=4.625$. Direct substitution gives $2+1.5+1+0.125=4.625$.
+    ]
+    #solution([6.2])[
+      The odd powers change sign. The terms after 1 are $-0.2$, $0.02$, $-1/750$ and $1/15000$. The successive totals are 0.8, 0.82, about 0.818667 and about 0.818733. Their last gap is $1/15000$.
+    ]
+    #solution([6.3])[
+      At order two the bound is $2(0.1)^3/6 approx 0.000333$. At order three it is $2(0.1)^4/24 approx 8.33 times 10^(-6)$. Three suffices. The fourth power of the radius makes this bound 16 times smaller than on the original interval.
+    ]
+    #solution([6.4])[
+      The first sum 1000.3 rounds to 1000, giving zero after subtraction. The second calculation gives $0+0.3=0.3$. Cancelling the large terms first keeps the small increment.
+    ]
+    #solution([6.5])[
+      Since $h=2u$, the quotient is
+      $ (2sin^2 u)/(4u^2)=1/2 (sin u/u)^2. $
+      This approaches $1/2$. If the stored cosine equals 1, the direct numerator vanishes and the computed quotient is zero for a nonzero representable denominator.
+    ]
+    #colbreak()
+    #solution([6.6])[
+      Expanding $(1 plus.minus h)^3$ and dividing the differences by $h$ gives $D_+=3+3h+h^2$ and $D_-=3-3h+h^2$. At 0.1 these give 3.31 and 2.71. The quadratic correction is positive in both.
+    ]
+    #solution([6.7])[
+      Since sine is odd, $D_0=sin h/h$. The signed error is
+      $ 1-sin h/h=h^2/6+O(h^4). $
+      A tenfold reduction in the step should reduce the truncation error by a factor close to 100 for small steps.
+    ]
+    #solution([6.8])[
+      The bounds are $0.01/2=0.005$ °C/s and $0.01/0.2=0.05$ °C/s. If the two offsets are identical, their difference is zero and they contribute no slope error.
+    ]
+    #solution([6.9])[
+      Setting $A-B/h^2=0$ gives $h=sqrt(B/A)$. The derivative changes from negative to positive. With the given numbers $h=0.0002$. Both $A h$ and $B/h$ equal 0.0004, giving a total bound of 0.0008.
+    ]
+    #solution([6.10])[
+      The central error falls from about $1.67 times 10^(-5)$ to $1.67 times 10^(-7)$, then later rises from about $1.21 times 10^(-11)$ to $2.68 times 10^(-11)$. At $k=16$ our run gave `expm1(h) == h`, so division gave 1. Computing the increment directly avoids subtracting two stored ones.
+    ]
+  ]
+]

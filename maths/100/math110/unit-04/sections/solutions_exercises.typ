@@ -228,3 +228,47 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[
+      Start with 3 and use coefficients $0,-2,5,-1$. Multiplying by $-2$ and adding the next coefficient gives $-6,10,-15,29$. The standard loop uses four multiplications and four additions. The addition of zero can be omitted.
+    ]
+    #solution([6.2])[
+      Multiply the current term by $0.5/k$ at step $k$. Including the initial term, the sum is
+      $ 1+1/2+1/8+1/48+1/384=633/384=211/128. $
+    ]
+    #solution([6.3])[
+      The third derivative at zero vanishes, so the quadratic is also the order-three polynomial. The fourth derivative is cosine. Hence the uniform bound is $0.2^4/24=1/15000<0.0001$.
+    ]
+    #solution([6.4])[
+      The sum rounds to 1.000, giving zero directly. The alternative adds 0.0006000 and 0.00000009, giving 0.0006001 after rounding. The exact answer is 0.00060009. The absolute errors are 0.00060009 and $10^(-8)$ respectively.
+    ]
+    #solution([6.5])[
+      Multiply by the conjugate divided by itself. The numerator simplifies exactly to 1, giving
+      $ 1/(sqrt(x+1)+sqrt(x)). $
+      The denominator adds two positive values, avoiding the loss of digits from subtracting close roots.
+    ]
+    #colbreak()
+    #solution([6.6])[
+      Subtract the fractions before dividing by the step. This gives
+      $ D_+ = -1/(1+h), quad D_- = -1/(1-h), $
+      $ D_0 = -1/(1-h^2). $
+      The true slope is $-1$. The absolute errors are $h/(1+h)$, $h/(1-h)$ and $h^2/(1-h^2)$. Their leading powers are $h,h,h^2$ respectively.
+    ]
+    #solution([6.7])[
+      The forward slope is $0.66/0.2=3.3$ m/s. The backward slope is $0.54/0.2=2.7$ m/s. The central slope is $1.20/0.4=3$ m/s. Reading errors alone contribute at most $0.004/0.4=0.01$ m/s.
+    ]
+    #solution([6.8])[
+      Solve $8h-10^(-6)/h^2=0$ to obtain $h=0.005$. The derivative changes from negative to positive. The minimum bound is $0.0001+0.0002=0.0003$.
+    ]
+    #solution([6.9])[
+      Subtract the first two equations to get $0.03=C(0.04-0.01)$. Hence $C=1$ and $L=2.01-0.01=2$. The third prediction is $2+0.05^2=2.0025$, as observed.
+    ]
+    #solution([6.10])[
+      Both numerators vanish, giving slopes of zero and absolute errors of 1. A smaller step may leave both values rounded to 1 again. Increase the step or use an expression that computes the small increment directly.
+    ]
+  ]
+]
