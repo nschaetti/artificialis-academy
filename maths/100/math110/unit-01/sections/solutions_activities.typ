@@ -309,3 +309,54 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[
+      In $(0,6)$ the depth passes from below 2 to above 2. In $(6,9)$ it passes from above 2 to below 2. The Intermediate Value Theorem guarantees a distinct time in each interval. A peak of 4 m between readings is possible, although none is guaranteed.
+    ]
+
+    #solution([7.2])[
+      The function is undefined at zero and so is not continuous throughout $[-1,1]$. For any allowed input, $1/x=0$ would give $1=0$ after multiplication by $x$. No root exists.
+    ]
+
+    #solution([7.3])[
+      The polynomial $f(x)=x^3+x-1$ is continuous and takes values $-1$ and 1 at 0 and 1. There is a root between them. For $0<=u<v<=1$,
+      $ f(v)-f(u)=(v-u)(v^2+u v+u^2+1)>0. $
+      Strict increase gives uniqueness.
+    ]
+
+    #solution([7.4])[
+      At 1.40625 the output is negative, so keep $[1.40625,1.4375]$. At 1.421875 it is positive, so keep $[1.40625,1.421875]$. The midpoint of this last interval is 1.4140625.
+    ]
+
+    #solution([7.5])[
+      We require $3/2^(n+1)<=0.001$, or $2^(n+1)>=3000$. Since $2048<3000<4096$, take $n=11$. With ten halvings the bound is $3/2048$, above the target.
+    ]
+
+    #colbreak()
+    #solution([7.6])[
+      The root is 100, so the input error at zero is 100. The small multiplier makes the output error tiny even far from the root. An input error estimate needs additional information, such as a valid narrow bracket.
+    ]
+
+    #solution([7.7])[
+      The minimum is 2 at $x=1$. The endpoint farthest from 1 is $-2$, so the maximum is $2+9=11$ there. On $[2,3]$ the distance from 1 increases from 1 to 2. The minimum is 3 at 2 and the maximum is 6 at 3.
+    ]
+
+    #solution([7.8])[
+      A constant function attains both extrema at every input. A non-constant example is $sin(2pi x)$. It reaches 1 at $1/4$ and $-1$ at $3/4$. The theorem provides sufficient conditions. Some functions still attain both extrema when an endpoint is excluded.
+    ]
+
+    #solution([7.9])[
+      Solving $H(t)=h$ for $t>=0$ gives $t=sqrt(2(h-1))$. The earliest time is $sqrt(1.96)=1.4$ minutes. The latest is $sqrt(2.04) approx 1.428286$ minutes. The width is
+      $ 60(sqrt(2.04)-1.4) approx 1.70 $
+      seconds. This spread comes from the range of possible switch levels.
+    ]
+
+    #solution([7.10])[
+      The quotient is $-abs(h)/h$, equal to 1 on the left and $-1$ on the right. The trolley approaches the turning point at 1 m/s and leaves at $-1$ m/s. There is no common limiting velocity, although the position is continuous.
+    ]
+  ]
+]

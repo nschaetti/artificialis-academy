@@ -319,3 +319,55 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[
+      The Intermediate Value Theorem gives at least one time strictly between 08:00 and 10:00 and another strictly between 10:00 and noon. A piecewise linear record joining the three readings peaks at 19 °C. Hence 20 °C is not guaranteed.
+    ]
+
+    #solution([7.2])[
+      The polynomial is continuous and its endpoint values are $-6$ and 6. The sign change guarantees at least one root. The factorisation gives three distinct roots, 1, 2 and 3.
+    ]
+
+    #solution([7.3])[
+      Write $f(x)=x^3+2x-5$. The endpoint values are $-2$ and 7, so continuity gives a root in $(1,2)$. For $1<=u<v<=2$,
+      $ f(v)-f(u)=(v-u)(v^2+u v+u^2+2)>0. $
+      Thus there is exactly one root.
+    ]
+
+    #solution([7.4])[
+      At the midpoints 1.5, 1.25, 1.375 and 1.3125 the signs are respectively positive, negative, positive and positive. The successive right endpoints are 1.5, 1.5, 1.375 and 1.3125. The left endpoint becomes 1.25 at step 2. The final interval $[1.25,1.3125]$ has midpoint 1.28125 and half-length 0.03125. This bounds the absolute error in the root estimate.
+    ]
+
+    #solution([7.5])[
+      We need $2^(n+1)>=50 000$. Since $2^15=32 768$ and $2^16=65 536$, the smallest sufficient number of halvings is 15.
+    ]
+
+    #colbreak()
+    #solution([7.6])[
+      At 2.5 the output is positive. Keep $[1,2.5]$. At 1.75 the output is negative. Keep $[1.75,2.5]$. Both intervals contain the pole at 2, where continuity fails. The numerator is always 1, so the function has no root.
+    ]
+
+    #solution([7.7])[
+      The squared distance from $-1$ is least at $-1$ and greatest at $-4$. Thus the maximum is 9 at $-1$ and the minimum is 0 at $-4$. On $(-4,1]$ the maximum remains 9. The values approach 0 as $x -> -4^+$ but stay positive, so there is no minimum.
+    ]
+
+    #solution([7.8])[
+      The function grows without bound on the right of zero, so it is discontinuous at zero and the theorem does not apply. The minimum is 0 at zero. There is no maximum since $g(1/n)=n$ for every positive integer $n$.
+    ]
+
+    #solution([7.9])[
+      Since $0<13.5<30$, continuity guarantees a time when $z(t)=13.5$. The display then shows the greatest integer at most 4.5, namely 4. It never shows a non-integer.
+    ]
+
+    #solution([7.10])[
+      For $h != 0$ close to zero, the displacement is
+      $ (a+h)^2+2(a+h)-(a^2+2a)
+        =2a h+h^2+2h. $
+      Dividing by $h$ gives $2a+h+2$. Its limit is $2a+2$ metres per second. At $a=3$ the instantaneous velocity is 8 m/s.
+    ]
+  ]
+]
