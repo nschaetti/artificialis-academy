@@ -111,3 +111,56 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[
+      The midpoint velocity is $(2t+3)/2$, giving 3.5 m/s at two seconds. Equal velocities require $2t=3$, so $t=1.5$ s. The positions are 2.25 m and 8.5 m, still 6.25 m apart.
+    ]
+
+    #solution([3.2])[
+      We obtain $R'(x)=-2+10x-4x^3$. Since $R(-1)=9$ and $R'(-1)=-8$, the tangent is $y-9=-8(x+1)$. Increasing the constant by 27 moves the tangent upwards by 27 without changing its slope.
+    ]
+
+    #solution([3.3])[
+      The strips now have areas $3(0.1)=0.3$ and $5(0.05)=0.25$ square centimetres. The corner contributes $0.1(0.05)=0.005$. The total increase is 0.555 square centimetres. Each strip halves and the corner falls to one quarter.
+    ]
+
+    #solution([3.4])[
+      Write $0=0.3(4)+6v'$. Hence $v'=-0.2$ cm/s. The height must decrease. This only fixes the rate at one instant. For example, maintaining these side rates for one second gives area $6.3(3.8)=23.94$ square centimetres, below 24.
+    ]
+
+    #solution([3.5])[
+      Each term differentiates just one factor. At least one copy of $x-1$ remains in every term. Thus $G'(1)=0$. Since $G(1)=0$, the tangent is $y=0$.
+    ]
+
+    #colbreak()
+    #solution([3.6])[
+      For $x != 0$ the derivative is $-4x^3/x^8=-4x^(-5)$. For the other function the derivative is $-4x^3/(x^4+1)^2$. This formula is valid for all real inputs since $x^4+1>=1$.
+    ]
+
+    #solution([3.7])[
+      The derivative is
+      $ (3(x+2)-(3x-1))/(x+2)^2
+        =7/(x+2)^2. $
+      It is positive for every $x != -2$. Differentiating $3-7/(x+2)$ gives the same result by the reciprocal rule.
+    ]
+
+    #solution([3.8])[
+      The simplified rule is $x^2-4$, with derivative $2x$ for $x != 0$. Setting the value at zero to $-4$ gives a polynomial extension whose derivative at zero is 0.
+    ]
+
+    #solution([3.9])[
+      The expression is $x^2-2x^(-1)+x^(-3)$, so its derivative is $2x+2x^(-2)-3x^(-4)$. The quotient rule gives
+      $ ((5x^4-4x)x^3-3x^2(x^5-2x^2+1))/x^6
+        \ = (2x^7+2x^3-3x^2)/x^6, $
+      which gives the same result for $x != 0$.
+    ]
+
+    #solution([3.10])[
+      For $x>0$ the derivatives are $5/3 x^(2/3)$, $-1/2 x^(-3/2)$ and $5/2 x^(3/2)$ respectively. Only the first extends to negative inputs, with the same rule, and has two-sided derivative 0 at zero. The second is undefined at zero. The third has right derivative 0 there.
+    ]
+  ]
+]
