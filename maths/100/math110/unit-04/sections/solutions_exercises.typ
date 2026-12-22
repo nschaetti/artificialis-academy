@@ -186,3 +186,45 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[
+      For $abs(h)<1$ we have $2-h>1$. Choose $delta=1$ and $C=1$. Dividing by $h^3$ gives $1/(2-h) -> 1/2$, so the little-o claim fails.
+    ]
+    #solution([5.2])[
+      The ratios to $h^2$ are $h^2$, 3 and $1/sqrt(abs(h))$. The first tends to zero, so both statements hold. The second is bounded and nonzero, so only big O holds. The last is unbounded, so neither holds.
+    ]
+    #solution([5.3])[
+      Choose $r(h)=abs(h)^(3/2)$. The ratio to $h$ has magnitude $sqrt(abs(h)) -> 0$. The ratio to $h^2$ grows as $1/sqrt(abs(h))$, with no fixed upper bound.
+    ]
+    #solution([5.4])[
+      The expansion tends to 2. Continuity is necessary for differentiability, so set $f(3)=2$. The difference quotient then becomes $5+o(1)$, giving $f'(3)=5$.
+    ]
+    #solution([5.5])[
+      Addition gives $2+3h^2+O(h^3)$. In the product the linear terms cancel. The quadratic coefficient is $4-4-1=-1$, so $A B=1-h^2+O(h^3)$.
+    ]
+    #colbreak()
+    #solution([5.6])[
+      Multiply $1+2h$ by $1+h+h^2+O(h^3)$ to obtain $1+3h+3h^2+O(h^3)$. Multiplying the polynomial by $1-h$ gives $1+2h-3h^3$. Thus the exact remainder is $3h^3/(1-h)$, of order $O(h^3)$.
+    ]
+    #solution([5.7])[
+      The numerator is $h^3/3+O(h^4)$, so the limit is $1/3$. For a direct check, the original form is $0/0$. Differentiating gives
+      $ (1/(1+h)-1+h)/(3h^2)=1/(3(1+h)) $
+      for small nonzero steps. This tends to $1/3$.
+    ]
+    #solution([5.8])[
+      Subtract $h-h^3/2+O(h^5)$ from $h-h^3/6+O(h^5)$. The result is $h^3/3+O(h^5)$. After division the quotient is $1/3+O(h^2)$, with limit $1/3$.
+    ]
+    #solution([5.9])[
+      The leading terms are $h^2/2$ and $h^3/6$. The quotient is $(3/h)(1+O(h^2))$. The second factor tends to 1, so the left limit is $-infinity$ and the right limit is $+infinity$.
+    ]
+    #solution([5.10])[
+      The expression equals
+      $ (1-a)h+(1/2-b)h^2+h^3/6+O(h^4). $
+      Both displayed coefficients through degree two must vanish. Thus $a=1$ and $b=1/2$. Dividing the remaining terms by $h^3$ gives $1/6+O(h)$, with limit $1/6$.
+    ]
+  ]
+]

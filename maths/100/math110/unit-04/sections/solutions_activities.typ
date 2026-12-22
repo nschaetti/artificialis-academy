@@ -189,3 +189,41 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[
+      At 0.1 the magnitudes are 0.1 and 0.01, so the cubic term is larger. The ratio is $100abs(h)$. It falls below 1 for $0<abs(h)<0.01$ and tends to zero. The coefficient delays the point at which the lower power dominates.
+    ]
+    #solution([5.2])[
+      Factor out $h^2$. The remaining magnitude satisfies $abs(3-5h)<=3+5abs(h)$. For $delta=1$ choose $C=8$. For $delta=0.1$ choose $C=3.5$.
+    ]
+    #solution([5.3])[
+      Dividing by $h^2$ gives $1+4h^2$, bounded by 5 for $abs(h)<1$. The ratio to $h$ tends to zero. Both bounds hold, with $O(h^2)$ stronger. The ratio of magnitudes for the cubic test is $1/abs(h)+4abs(h)$, unbounded near zero.
+    ]
+    #solution([5.4])[
+      Divide the difference by $h^2$ to get $5-A-2h$. Its limit is zero only for $A=5$. For any fixed real $A$ this expression stays bounded near zero, so the big-O version admits every $A$.
+    ]
+    #solution([5.5])[
+      The difference quotient is $-3+h sin(1/h)$. The second term has magnitude at most $abs(h)$, so $f'(2)=-3$. The remainder divided by $h^2$ is $sin(1/h)$. Along the steps in Example 5.3 this equals 1, ruling out $o(h^2)$.
+    ]
+    #colbreak()
+    #solution([5.6])[
+      After division by $h^2$, the first remainder is $O(h)$ and the second is $o(1)$. Both tend to zero, so the limit is zero. Take the first remainder to be zero and the second to be $abs(h)^(5/2)$. The difference divided in magnitude by $abs(h)^3$ is $1/sqrt(abs(h))$, unbounded.
+    ]
+    #solution([5.7])[
+      The linear coefficient is $2 dot 2-1=3$. The quadratic coefficient is $-2-2+3=-1$. Thus $A B=2+3h-h^2+O(h^3)$. Each remainder multiplies a bounded polynomial or another remainder, so no such product contributes through degree two.
+    ]
+    #solution([5.8])[
+      Divide both expansions by $h$. The numerator becomes $1-h/2+O(h^2)$ and the denominator $1+h/2+O(h^2)$. The latter tends to 1. In the given identity $u^2=O(h^2)$ and $1+u$ stays away from zero. The reciprocal is $1-h/2+O(h^2)$, giving the quotient $1-h+O(h^2)$.
+    ]
+    #solution([5.9])[
+      The numerator equals $h^4/24+O(h^6)$ since the fifth derivative of cosine vanishes at zero. Dividing gives $1/24+O(h^2)$, so the limit is $1/24$.
+    ]
+    #solution([5.10])[
+      The first derivative ratio is $(e^h-1)/sin h$, still of form $0/0$. The next is $e^h/cos h$, tending to 1. Both denominator derivatives are nonzero for small nonzero steps. Subtract 1 from the original expansion and divide by $h$ to obtain $1/3+O(h)$, with limit $1/3$.
+    ]
+  ]
+]

@@ -57,10 +57,10 @@
 #license-page()
 
 #[
-  // Tighten the contents spacing for this unit only.
+  // Separate the main sections in the two-page contents.
   #show outline.entry: entry => {
     entry
-    v(-4pt)
+    if entry.level == 1 { v(12pt) }
   }
   #contents-page(
     palette: palette,
@@ -82,6 +82,7 @@
 #include "sections/section02/main.typ"
 #include "sections/section03/main.typ"
 #include "sections/section04/main.typ"
+#include "sections/section05/main.typ"
 
 #include "sections/solutions_activities.typ"
 #include "sections/solutions_exercises.typ"
