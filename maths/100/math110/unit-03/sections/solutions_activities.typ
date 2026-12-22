@@ -168,3 +168,58 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[
+      A depth of 20 m leaves 20 m along the wall, giving 400 m². These three trials show that 450 m² is attainable. They leave infinitely many other feasible depths unchecked.
+    ]
+
+    #solution([4.2])[
+      The interior candidates give $P(-1)=2$ and $P(1)=-2$. The endpoints give $P(-2)=-2$ and $P(2)=2$. Thus $-1$ and 2 both maximise the score, with common value 2.
+    ]
+
+    #solution([4.3])[
+      Write $x=(60-y)/2$ for $0<y<60$. Then $A(y)=30y-y^2/2$ and $A'(y)=30-y$. The sign changes from positive to negative at $y=30$. This gives depth 15 m and area 450 m².
+    ]
+
+    #solution([4.4])[
+      From $60-2x<=36$ obtain $x>=12$, so $12<=x<30$. The unrestricted optimum $x=15$ is feasible. Its length is 30 m, leaving 6 m free. The inequality is inactive.
+    ]
+
+    #solution([4.5])[
+      The derivative $2-1200/x^2$ is positive for $x>=30$. The shortest frame uses the smallest feasible width, 30 cm, and height $600/30=20$ cm. The perimeter is 100 cm, an increase of $100-40sqrt(6) approx 2.02$ cm.
+    ]
+
+    #solution([4.6])[
+      The smaller cut gives $3.5 dot 25 dot 13=1137.5$ cm³. The larger gives $4.5 dot 23 dot 11=1138.5$ cm³. The losses are 14.5 and 13.5 cm³ respectively. Choose the 4.5 cm cut.
+    ]
+
+    #colbreak()
+    #solution([4.7])[
+      Keep $h=250/r^2$ and remove one disk. Now $S=pi r^2+500pi/r$ and $S'=2pi(r^3-250)/r^2$. The sign changes from negative to positive at $r=root(3,250)$ cm. Here $h=r$ and the minimum area is $3pi dot 250^(2/3)$ cm².
+    ]
+
+    #solution([4.8])[
+      Launching at $B$ takes $6/15+4/9=38/45$ hours. Launching at $A$ takes $sqrt(52)/9 approx 0.801$ hours. The straight route from $A$ is shortest, but it is entirely on water. Cycling part of the route saves enough time to justify the extra distance.
+    ]
+
+    #solution([4.9])[
+      The derivative is $5(-1+x/sqrt(x^2+16))<0$ for $0<=x<=6$. Hence the minimum occurs at $x=6$. Equal prices favour the shortest route, the straight segment $A C$, costing $5sqrt(52)$ units.
+    ]
+
+    #solution([4.10])[
+      Profit increases up to 50 since $60-q>0$ on the feasible interval. At 50 kits profit is $3000-1250-300=1450$ francs. Another 150 francs of fixed cost reduces it to 1300 francs at the same output. Every feasible profit falls by the same amount.
+    ]
+
+    #solution([4.11])[
+      The depths 12, 15 and 19 give lengths 36, 30 and 22 respectively. The areas are 432, 450 and 418 m². The maximum uses 15 m by 30 m and the minimum 19 m by 22 m.
+    ]
+
+    #solution([4.12])[
+      Both unrestricted lengths exceed 24 m. In each case area falls with depth on the feasible interval. At 60 m the dimensions are 18 m by 24 m. At 61 m they are 18.5 m by 24 m. Area rises from 432 to 444 m². The fixed wall forces all the extra fence into the two sides.
+    ]
+  ]
+]

@@ -145,3 +145,52 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[
+      Extra fencing can increase depth, so use all 80 m. The length is $80-2x<=32$ and positive, giving $24<=x<40$. Since $A'=80-4x<0$ there, choose depth 24 m and length 32 m. The maximum is 768 m².
+    ]
+
+    #solution([4.2])[
+      Let $x$ be the short side and $y$ the other. Then $3x+2y=90$ and $0<x<=18$ since $x<=y$. The area $45x-1.5x^2$ has derivative $45-3x$, changing from positive to negative at 15. The other side is 22.5 m and the area is 337.5 m².
+    ]
+
+    #solution([4.3])[
+      Width $x$ gives height $800/x$ and perimeter $2x+1600/x$. Its derivative $2-1600/x^2$ is negative throughout $0<x<=25$. Choose 25 cm by 32 cm. The minimum perimeter is 114 cm.
+    ]
+
+    #solution([4.4])[
+      For $0<x<12$, $V=x(24-2x)^2$. The derivative $(24-2x)(24-6x)$ changes from positive to negative at 4. The maximum is $4 dot 16^2=1024$ cm³. Volume tends to zero at both ends because the height or the base vanishes.
+    ]
+
+    #solution([4.5])[
+      Measure cost in units of the side price per cm². With $h=128/r^2$,
+      $ C=4pi r^2+256pi/r. $
+      The derivative $8pi(r^3-32)/r^2$ changes from negative to positive at $r=root(3,32)$ cm. The optimal height is $128/r^2=4r$.
+    ]
+
+    #colbreak()
+    #solution([4.6])[
+      For $0<=x<=6$ the time is $(6-x)/12+sqrt(x^2+16)/6$. The derivative vanishes when $2x=sqrt(x^2+16)$, giving $x=4/sqrt(3)$. The slope increases strictly since the second derivative is $16/(6(x^2+16)^(3/2))>0$. Launch $4/sqrt(3)$ km before $B$. Total time is $1/2+1/sqrt(3)$ hours.
+    ]
+
+    #solution([4.7])[
+      Profit is $75q-q^2-200$. Its slope changes from positive to negative at 37.5. Only 37 and 38 need comparison. Each gives $37 dot 38-200=1206$ francs. Both are optimal.
+    ]
+
+    #solution([4.8])[
+      Since $C'=1-16/x^2$, cost decreases to $C(4)=8$ and increases afterwards. On $x>5$ there is no minimum. The lower bound $5+16/5=8.2$ is approached but never reached.
+    ]
+
+    #solution([4.9])[
+      Require $450-2(x-15)^2>=441$. Thus $abs(x-15)<=3/sqrt(2)$. The allowed depths run from about 12.879 m to 17.121 m, including the exact endpoints $15 plus.minus 3/sqrt(2)$.
+    ]
+
+    #solution([4.10])[
+      With length $y$ the area is $30y-y^2/2$, increasing to 30 m and decreasing afterwards. For $0<W<30$ take $y=W$, giving $M(W)=30W-W^2/2$. For $W>=30$ use $y=30$, giving $M(W)=450$. The values agree at the join. The left rate $30-W$ tends to zero and the right rate is zero, so $M'(30)=0$.
+    ]
+  ]
+]

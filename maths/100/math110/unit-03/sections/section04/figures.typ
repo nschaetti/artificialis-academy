@@ -1,0 +1,53 @@
+#let blue=rgb("#195B91")
+#let rust=rgb("#A33D17")
+#let green=rgb("#126651")
+#let grey=rgb("#63798B")
+#let seg(a,b,c,w:1pt)=place(line(start:a,end:b,stroke:w+c))
+#let label(x,y,t,c:grey)=place(dx:x,dy:y,text(size:10pt,fill:c,t))
+#let yard=align(center,box(width:115mm,height:48mm,{
+  place(dx:20mm,dy:9mm,rect(width:75mm,height:31mm,fill:rgb("#E5F2EC")))
+  seg((20mm,9mm),(20mm,40mm),blue,w:1.6pt)
+  seg((95mm,9mm),(95mm,40mm),blue,w:1.6pt)
+  seg((20mm,40mm),(95mm,40mm),blue,w:1.6pt)
+  seg((5mm,9mm),(110mm,9mm),grey,w:3pt)
+  label(45mm,1mm,[Existing wall])
+  label(14mm,22mm,[$x$],c:blue)
+  label(98mm,22mm,[$x$],c:blue)
+  label(56mm,42mm,[$y$],c:blue)
+  label(46mm,22mm,[Area $= x y$],c:green)
+}))
+#let sheet=align(center,box(width:130mm,height:55mm,{
+  place(dx:5mm,dy:6mm,rect(width:72mm,height:45mm,fill:rgb("#E3EFF9"),stroke:0.6pt+blue))
+  for x in (5mm,68mm) {
+    for y in (6mm,42mm) {
+      place(dx:x,dy:y,rect(width:9mm,height:9mm,fill:rgb("#FBE4DB"),stroke:0.6pt+rust))
+      label(x+3.5mm,y+2mm,[$x$],c:rust)
+    }
+  }
+  place(dx:14mm,dy:15mm,rect(width:54mm,height:27mm,fill:rgb("#E5F2EC"),stroke:(dash:"dashed",paint:green)))
+  label(35mm,1mm,[32 cm])
+  label(79mm,26mm,[20 cm])
+  label(26mm,26mm,[$(32-2x) times (20-2x)$],c:green)
+  label(96mm,12mm,[Remove corners],c:rust)
+  label(96mm,24mm,[Fold sides up],c:blue)
+  label(96mm,36mm,[Retain base],c:green)
+}))
+#let route=align(center,box(width:123mm,height:60mm,{
+  place(dx:5mm,dy:14mm,rect(width:113mm,height:45mm,fill:rgb("#E3EFF9")))
+  seg((5mm,14mm),(118mm,14mm),grey)
+  seg((30mm,14mm),(60mm,14mm),green,w:2pt)
+  seg((60mm,14mm),(90mm,54mm),blue,w:1.6pt)
+  place(line(start:(90mm,14mm),end:(90mm,54mm),stroke:(dash:"dashed",paint:grey)))
+  for (x,y) in ((30mm,14mm),(60mm,14mm),(90mm,14mm),(90mm,54mm)){
+    place(dx:x - 0.9mm,dy:y - 0.9mm,circle(radius:0.9mm,fill:grey))
+  }
+  label(28mm,7mm,[$A$])
+  label(58mm,7mm,[$P$])
+  label(88mm,7mm,[$B$])
+  label(93mm,52mm,[$C$])
+  label(40mm,6mm,[$6-x$],c:green)
+  label(74mm,6mm,[$x$])
+  label(93mm,32mm,[4])
+  label(42mm,34mm,[$sqrt(x^2+16)$],c:blue)
+  label(12mm,49mm,[Water · distances in km],c:blue)
+}))
