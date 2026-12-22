@@ -99,3 +99,50 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[
+      The third derivative at zero is 1, so $6C=1$. Add $x^3/6$. At 0.3 the quadratic gives 1.345 and the cubic gives $1.345+0.0045=1.3495$. The shortfalls are approximately 0.004859 and 0.000359.
+    ]
+    #solution([3.2])[
+      Divide each derivative by its factorial to get $8/2=4$, $0/6=0$ and $-12/24=-1/2$. After four or fewer derivatives a fifth power still contains a factor of $x+1$, zero at $-1$.
+    ]
+    #solution([3.3])[
+      With $h=x-2$ the polynomial is
+      $ 4+3h-h^2+2h^3. $
+      At $h=-0.1$ this gives $4-0.3-0.01-0.002=3.688$. Adding $h^4$ preserves the four data because this term and its first three derivatives vanish at zero.
+    ]
+    #solution([3.4])[
+      The difference is $ln(4.04/4)=ln(1.01)$. Using $u=0.01$ gives $u-u^2/2+u^3/3 approx 0.00995033$. At 4 the derivatives are $1/4,-1/16,1/32$. Thus with $h=x-4$ the polynomial is
+      $ ln 4+h/4-h^2/32+h^3/192. $
+      Subtract $ln 4$ and set $h=0.04$. Since $h/4=0.01$, the two predictions agree.
+    ]
+    #solution([3.5])[
+      The polynomial $1+x+x^2/2+x^3/6+x^4/24$ gives about 0.818733 at $-0.2$. The new sine term is $0.5^5/120=1/3840$, giving $23/48+1/3840 approx 0.479427$, closer to 0.47943.
+    ]
+    #colbreak()
+    #solution([3.6])[
+      The logarithm polynomial is
+      $ x-x^2/2+x^3/3-x^4/4. $
+      Its derivative is $1-x+x^2-x^3$. The term $x^4$ in the reciprocal model would require $x^5/5$ in the logarithm. Differentiation lowers the order by one.
+    ]
+    #solution([3.7])[
+      The successive factors are $-1/2,-3/2,-5/2$. Dividing their running products by the factorials gives
+      $ 1-x/2+3x^2/8-5x^3/16. $
+      At 0.04 this is $1-0.02+0.0006-0.00002=0.98058$. In the product the linear terms cancel. The quadratic coefficient is $(3-2-1)/8=0$ and the cubic coefficient is $(-5+3+1+1)/16=0$, leaving 1 through order three.
+    ]
+    #solution([3.8])[
+      Use three nonzero terms, $u-u^2/2+u^3/3$. Substituting $u=x^2$ gives
+      $ x^2-x^4/2+x^6/3. $
+      At 0.1 this gives about 0.00995033. The next power of $u$ would have degree eight in $x$.
+    ]
+    #solution([3.9])[
+      Multiply $1+x+x^2/2+x^3/6$ by $x-x^3/6$. Keeping terms through degree three gives
+      $ x+x^2+(1/2-1/6)x^3=x+x^2+x^3/3. $
+      Subtract $x-x^3/6$ to obtain $x^2+x^3/2$. Directly, only $x dot x$ and $(x^2/2) dot x$ contribute through degree three after removing the exponential's constant.
+    ]
+  ]
+]

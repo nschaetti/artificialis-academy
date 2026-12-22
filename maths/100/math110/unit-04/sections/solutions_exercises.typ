@@ -94,3 +94,49 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[
+      Set $h=x+2$. Division by the factorials gives $3-h+3h^2-h^4$. At $-1.8$ the step is 0.2, giving $3-0.2+0.12-0.0016=2.9184$.
+    ]
+    #solution([3.2])[
+      Multiply the coefficient of $(x-1)^k$ by $k!$. The values are $2,0,-6,0,0,600$. In particular $5 dot 5!=600$.
+    ]
+    #solution([3.3])[
+      The difference has zero coefficients on powers zero through three of $x-2$. It must be $C(x-2)^4$ for some real $C$. Matching fourth derivatives gives $24C=0$, so the polynomials are identical.
+    ]
+    #solution([3.4])[
+      Each derivative at 1 equals $e$. With $h=x-1$ the polynomial is
+      $ e(1+h+h^2/2+h^3/6). $
+      Put $h=-0.1$ to get $e(1-0.1+0.005-0.001/6) approx 0.90483333 e$.
+    ]
+    #solution([3.5])[
+      Write $h=x-pi/2$. Since $cos(pi/2+h)=-sin h$, the polynomial is $-h+h^3/6$. The fourth coefficient vanishes, so the degree is three. At $h=0.1$ the prediction is about $-0.0998333$.
+    ]
+    #colbreak()
+    #solution([3.6])[
+      Write $1/(2+h)=(1/2)/(1+h/2)$. The cubic is
+      $ P=1/2-h/4+h^2/8-h^3/16. $
+      Multiplication gives $(2+h)P=1-h^4/16$, so the signed error is $h^4/(16(2+h))$ for $h != -2$.
+    ]
+    #solution([3.7])[
+      The factors $1/3,-2/3,-5/3$ give
+      $ 1+x/3-x^2/9+5x^3/81. $
+      Since $8.24=8(1+0.03)$, double the value at 0.03 to obtain approximately 2.01980333.
+    ]
+    #solution([3.8])[
+      Substituting $u=x^2$ into $1-u^2/2$ gives $1-x^4/2$. The cubic coefficient of the cosine is zero, so there is no $x^6$ term. The next nonzero term has degree eight.
+    ]
+    #solution([3.9])[
+      Add the fourth-order logarithm polynomial to its product with $x$, discarding degree five. This gives
+      $ x+x^2/2-x^3/6+x^4/12. $
+      Its derivative $1+x-x^2/2+x^3/3$ agrees through degree three with $1+ln(1+x)$, the derivative of the original function.
+    ]
+    #solution([3.10])[
+      Each factor supplies $x^2/2$ times the other's constant. Together with $x dot x$ this gives $2x^2$. Squaring $1+x+x^2/2$ through degree two yields $1+2x+2x^2$. Substitution of $2x$ into $1+x+x^2/2$ gives the same result.
+    ]
+  ]
+]
