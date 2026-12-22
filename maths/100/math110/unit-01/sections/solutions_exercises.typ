@@ -270,3 +270,52 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[
+      On the left $f(x)=3-x$ and on the right $f(x)=x-3$. Both tend to $0=f(3)$. Given $epsilon>0$, choose $delta=epsilon$. Then $abs(x-3)<delta$ implies $abs(f(x)-f(3))=abs(x-3)<epsilon$.
+    ]
+
+    #solution([6.2])[
+      The left limit is $1+2=3$. The right limit and actual value are $5-1=4$. There is a jump at 1. The meter is right-continuous there and fails the left-hand test.
+    ]
+
+    #solution([6.3])[
+      The first tends to $+infinity$ on both sides. The second oscillates between $-1$ and 1 arbitrarily close to zero. For instance, take reciprocals of $pi/2+2n pi$ and $3pi/2+2n pi$. For the third, $abs(x cos(1/x))<=abs(x)$ gives a limit of zero. Only the third admits an extension, with value zero.
+    ]
+
+    #solution([6.4])[
+      We require $x>=-2$ and $x != plus.minus 1$. The intervals are $[-2,-1)$, $(-1,1)$ and $(1,+infinity)$. At $-2$ the numerator approaches zero from the right while the denominator approaches 3. The right limit equals the value 0.
+    ]
+
+    #solution([6.5])[
+      The argument must be positive, so $-2<x<2$. The composition is continuous there. At either end from within the interval, $4-x^2 -> 0^+$ and its logarithm tends to $-infinity$.
+    ]
+
+    #colbreak()
+    #solution([6.6])[
+      At 0 the left limit is 1, so $b=1$. At 2 the right limit is 4, so $2a+b=4$. Hence $a=3/2$. The middle rule gives the required values at both boundaries, and every piece is continuous inside its interval.
+    ]
+
+    #solution([6.7])[
+      For $x>=-1$ with $x != 0$, multiplying by the conjugate gives
+      $ (sqrt(1+x)-1)/x=1/(sqrt(1+x)+1). $
+      The right side is continuous throughout $[-1,+infinity)$ and gives $1/2$ at zero. It defines the required extension.
+    ]
+
+    #solution([6.8])[
+      Use $sin(4x)=2sin(2x)cos(2x)$. Wherever the quotient is defined it equals $2cos(2x)$, with limit 2 at zero. Set the value there to 2. All other points $x=k pi/2$ for non-zero integers $k$ are still missing. The cosine formula would extend the function at all of them.
+    ]
+
+    #solution([6.9])[
+      Take $f(x)=x$. Every value lies between 0 and 1. For any $x$ in the interval, $(x+1)/2$ gives a larger value still below 1. For the unbounded example take $g(x)=1/x$. At $x=1/n$ for integers $n>=2$, the outputs are $n$. Both rules are continuous on $(0,1)$.
+    ]
+
+    #solution([6.10])[
+      The endpoint outputs are $-1$ and 2. The only positive zero is $sqrt(2)$, which is irrational by Example 6.9. The rational domain omits that input. The full real interval contains it.
+    ]
+  ]
+]

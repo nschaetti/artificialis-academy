@@ -260,3 +260,52 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[
+      The exceptional value is $4(2)-1=7$, so the affine rule holds everywhere. Given $epsilon>0$, take $delta=epsilon/4$. For $abs(x-2)<delta$, the error is $4abs(x-2)<epsilon$. This proves continuity at 2.
+    ]
+
+    #solution([6.2])[
+      The polynomial is continuous on $[0,3)$, including from the right at 0. At the other end, $lim_(t -> 3^-) t^2=9$, whereas $s(3)=10$. Left-continuity fails at 3, so the recording is not continuous on $[0,3]$.
+    ]
+
+    #solution([6.3])[
+      The four rules match D, C, A and B respectively. The sine oscillates, the squared reciprocal grows on both sides, the line has been given a displaced point, and the sign function jumps from $-1$ to 1.
+    ]
+
+    #solution([6.4])[
+      Since $abs(x^2 sin(pi/x))<=x^2$, the second limit is zero and agrees with its value. For the first function choose $x=2/(4n+1)$. Then $pi/x=2n pi+pi/2$, giving output 1 for inputs arbitrarily close to zero. Continuity at zero fails.
+    ]
+
+    #solution([6.5])[
+      We need $4-x^2>=0$ and $x != -1$. The domain is $[-2,-1) union (-1,2]$. The quotient is continuous on each interval. At $-2$ use the right-hand limit and at 2 the left-hand limit. Both equal zero because the numerator tends to zero and the denominators tend to $-1$ and 3.
+    ]
+
+    #colbreak()
+    #solution([6.6])[
+      The right limit is $4(1)-1=3$. The left limit is $1+k$, so $k=2$. Set $m=3$ to match both limits. The other inputs lie inside polynomial pieces.
+    ]
+
+    #solution([6.7])[
+      Factor the numerator as $(x-2)(x-3)$. The original domain excludes 2. The extension $P(x)=x-3$ on $RR$ gives $P(2)=-1$. Replacing an existing value of 8 would change the function on its old domain. An extension must preserve every existing value.
+    ]
+
+    #solution([6.8])[
+      The first limit is $1/2$ by the half-angle calculation in Section 3. The second has left and right limits $-1$ and 1. For the third, write
+      $ (sin x)/abs(x)=(sin x)/x dot x/abs(x). $
+      The first factor tends to 1 while the second changes sign. Only the first formula can be extended continuously at zero.
+    ]
+
+    #solution([6.9])[
+      The squares are 1.99996164 and 2.00024449. Hence $1.4142<sqrt(2)<1.4143$. At 1.4142 the error is $-0.00003836$. Its magnitude is below 0.00005, so rounding to four decimal places gives zero.
+    ]
+
+    #solution([6.10])[
+      On $(0,1)$ the function is bounded but has neither extremum. On $[0,1]$ its smallest value is 0 and its largest is 1. On $[0,+infinity)$ it has minimum 0 and no maximum. It is unbounded above.
+    ]
+  ]
+]
