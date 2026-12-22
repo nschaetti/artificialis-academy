@@ -60,7 +60,8 @@
   // Separate the main sections in the two-page contents.
   #show outline.entry: entry => {
     entry
-    if entry.level == 1 { v(12pt) }
+    if entry.level == 1 and entry.element.numbering != none { v(16pt) }
+    if entry.level == 1 and entry.element.numbering == none { v(-6pt) }
   }
   #contents-page(
     palette: palette,
@@ -84,6 +85,7 @@
 #include "sections/section04/main.typ"
 #include "sections/section05/main.typ"
 #include "sections/section06/main.typ"
+#include "sections/section07/main.typ"
 
 #include "sections/solutions_activities.typ"
 #include "sections/solutions_exercises.typ"

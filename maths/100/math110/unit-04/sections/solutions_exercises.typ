@@ -272,3 +272,46 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[
+      The length is 1500 mm. The bound is $1500(0.08)^3/6=0.128$ mm, so the 0.15 mm tolerance is guaranteed.
+    ]
+    #solution([7.2])[
+      The tangent is $125-15.625(T-8)$, giving 123.75 Hz. The signed error is
+      $ 1000/8.08-123.75=5/404 " Hz". $
+      It is positive because the graph is concave up and lies above its tangent.
+    ]
+    #solution([7.3])[
+      The inequality $-1<1-k<1$ gives $0<k<2$. The multiplier is negative for $k>1$, in particular for $1<k<2$ within that range. At 2 its magnitude is 1, so the strict contraction test is inconclusive.
+    ]
+    #solution([7.4])[
+      The slope vanishes and $J''(0)=10>0$, so zero is a strict local minimum. At 0.2 the model gives 20.2 and the exact cost is $20.2-0.032=20.168$. Since $J(2)=20+20-32=8$, zero is not a global minimum.
+    ]
+    #solution([7.5])[
+      The quadratic is $2x^2-4x$ and its minimum is at 1. The true cost drops from 0 to $1+2-4=-1$. But $J'(1)=4+4-4=4$, so this point is not stationary.
+    ]
+    #colbreak()
+    #solution([7.6])[
+      The cubic bound is $50(0.1)^4/24=1/4800$. Adding 0.0005 gives about 0.0007083, below 0.001. This assumes no additional error sources.
+    ]
+    #solution([7.7])[
+      Multiplying each geometric polynomial by $1-h$ leaves $1-h^(n+1)$. The maximum absolute error occurs at $h=0.03$ since the numerator magnitude is maximal and the denominator minimal there. The errors in hertz are
+      $ 100(0.03)^3/0.97 approx 0.002784, $
+      $ 100(0.03)^4/0.97 approx 0.00008351. $
+      Only the cubic meets the requirement over the whole interval.
+    ]
+    #solution([7.8])[
+      The slope magnitude $1000/T^2$ is greatest at 9. The Mean Value Theorem bounds the frequency discrepancy by $(1000/81)0.001=1/81$ Hz, about 0.01235 Hz.
+    ]
+    #solution([7.9])[
+      Differentiating gives $6-2t$. Add 5 for the initial position, giving $5+6t-t^2$. The velocity changes from positive to negative at 3 s, giving the maximum position $5+18-9=14$ m.
+    ]
+    #solution([7.10])[
+      The increasing rate takes values 20, 21.5, 23, 24.5 and 26. Multiply the sums of the first four and last four rates by 0.5 s to obtain 44.5 and 47.5 cycles. The derivative of $20t+1.5t^2$ is the stated rate. Its increase is $40+6=46$ cycles, between the bounds.
+    ]
+  ]
+]

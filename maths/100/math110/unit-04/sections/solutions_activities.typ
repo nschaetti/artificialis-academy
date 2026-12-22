@@ -269,3 +269,45 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[
+      Solve $1200 abs(theta)^3/6<=0.1$. The radius is $root(3,0.0005) approx 0.07937$ radian. Doubling the length divides the radius by $root(3,2)$. Halving it would be unnecessarily restrictive.
+    ]
+    #solution([7.2])[
+      At 20 ms the value is 50 Hz and the slope is $-1000/400=-2.5$ Hz per millisecond. The estimate is $50-2.5(-0.2)=50.5$ Hz. Doubling the reference period divides the slope magnitude by four.
+    ]
+    #solution([7.3])[
+      The linear multiplier is zero. The exact update is
+      $ h-h/(1-h)=-h^2/(1-h). $
+      At 0.02 this is $-1/2450 approx -0.000408$. A quadratic deviation survives, so the new state is close to zero but does not reach it.
+    ]
+    #solution([7.4])[
+      The quadratic increase is $9u^2$. Solving $9u^2<=0.09$ gives radius 0.1. At $u=0.1$ the increase is $0.09+0.002=0.092$, too large. At $-0.1$ it is 0.088, within tolerance.
+    ]
+    #solution([7.5])[
+      At 1 the slope is $e-3$ and the positive curvature $e$ gives a minimum of the parabola. The step is $(3-e)/e approx 0.10364$. The new setting is $3/e approx 1.10364$ and the cost is about $-0.29580$, below $J(1) approx -0.28172$.
+    ]
+    #colbreak()
+    #solution([7.6])[
+      The bound is $80(0.2)^(n+1)/(n+1)!$ mV. At order three it is about 0.00533 mV. At order four it is about 0.000213 mV. The bounds decrease since the ratio of successive bounds is $0.2/(n+2)<1$. Order four is the first certified.
+    ]
+    #solution([7.7])[
+      Add the implementation allowance to the earlier bound. The total is below $0.000817+0.005+0.002=0.007817$ Hz. This certifies 0.01 Hz but leaves the 0.007 Hz test inconclusive.
+    ]
+    #solution([7.8])[
+      For nonzero $u$, the area difference divided by $u$ is $pi(2r+u)$. Its limit gives $A'(r)=2pi r>0$. The constant second derivative $2pi$ is positive, so the graph increases and is concave up. At 3 the model is
+      $ 9pi+6pi u+pi u^2=pi(3+u)^2. $
+      The remainder is identically zero.
+    ]
+    #solution([7.9])[
+      The second reading is $35+100t+t^2$, which gives 451 cycles at 4 s. The difference is always $35-12=23$ cycles. Both increases are 416 cycles because the initial constants cancel.
+    ]
+    #solution([7.10])[
+      The left rates are 100 through 107 and the right rates are 101 through 108. Multiplying their sums by 0.5 s gives 414 and 418 cycles. The gap falls from 8 to 4 cycles. Summing rates without multiplying by time would still give units of cycles per second.
+    ]
+  ]
+]
