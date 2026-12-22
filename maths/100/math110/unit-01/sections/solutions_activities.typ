@@ -87,3 +87,60 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[
+      The limits are $4-3=1$ cm, $4/3$ with no units, and $4^2+3^2=25$ square centimetres. Only division by the height needs its limit to be non-zero.
+    ]
+
+    #solution([3.2])[
+      The real cube root approaches $-2$. Eventually $u(x)<0$, so the real square root is undefined there. The quotient $v(x)/u(x)$ tends to zero because the denominator approaches $-8$. The quotient law does not apply to $u(x)/v(x)$. If that quotient is defined arbitrarily close to the point, its magnitude grows without bound there.
+    ]
+
+    #solution([3.3])[
+      The first denominator approaches 2, so substitution gives $2/2=1$. The second gives $0/0$. Cancelling $x-1$ leaves $x+1$ and gives limit 2. In the third, the numerator approaches 2 while the denominator approaches zero. No finite limit is possible.
+    ]
+
+    #solution([3.4])[
+      Since $x^2+x-6=(x+3)(x-2)$, the quotient equals $x-2$ for $x != -3$. Its limit is $-3-2=-5$. Fill the hole at $(-3,-5)$.
+    ]
+
+    #solution([3.5])[
+      For $h != 0,-a$, combining the reciprocals gives
+      $ (1/(a+h)-1/a)/h = (-h)/(a(a+h)h)
+        = -1/(a(a+h)). $
+      This approaches $-1/a^2$, strictly negative for every real $a != 0$.
+    ]
+
+    #colbreak()
+    #solution([3.6])[
+      Rationalise the denominator. Multiply by the conjugate $sqrt(9+x)+3$ above and below. The new denominator is $(9+x)-9=x$. Cancelling $x$ for $x != 0$ leaves $sqrt(9+x)+3$, with limit 6.
+    ]
+
+    #solution([3.7])[
+      Take $0<abs(x)<0.02$. Since the absolute value of sine is at most 1, the product has magnitude at most $abs(x)<0.02$. Cosine has the same bound, so the same distance works.
+    ]
+
+    #solution([3.8])[
+      The distance from 5 is at most $3 abs(t-2)$. Hence
+      $ 5-3abs(t-2) <= R(t) <= 5+3abs(t-2). $
+      Both bounds tend to 5. Require $0<abs(t-2)<0.06/3=0.02$ to guarantee the requested accuracy.
+    ]
+
+    #solution([3.9])[
+      The areas, in increasing order, are
+      $ 1/4 < pi/12 < 1/(2 sqrt(3)). $
+      Indeed $sin(pi/6)=1/2$ and $tan(pi/6)=1/sqrt(3)$. For negative $x$, apply the positive-angle inequality to $-x$. Then $abs(sin x)=sin(-x)< -x=abs(x)$. At zero both sides vanish.
+    ]
+
+    #solution([3.10])[
+      Write the first ratio as
+      $ 5/2 (sin(5x))/(5x) (2x)/(sin(2x)). $
+      Both variable factors approach 1, giving $5/2$. For the second, multiply and divide by 9 to obtain
+      $ 9 (1-cos(3x))/(3x)^2 -> 9/2. $
+    ]
+  ]
+]

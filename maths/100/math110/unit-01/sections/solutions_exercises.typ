@@ -92,3 +92,61 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[
+      The first limit is $2^2-2(-3)=10$. The radicand in the second tends to 9 and is eventually positive. Division gives $sqrt(9)/(-3)=-1$. In the last quotient the denominator approaches zero, so the quotient law cannot be used.
+    ]
+
+    #solution([3.2])[
+      The numerator is a polynomial and approaches $-8+12-1=3$. The radicand tends to 7 and is positive near $-2$. The limiting denominator is non-zero, giving $3/sqrt(7)$.
+    ]
+
+    #solution([3.3])[
+      Group the first two and last two terms.
+      $ x^2(x-1)-(x-1) &= (x-1)(x^2-1) \
+        &= (x-1)^2(x+1). $
+      Cancelling once leaves $(x^2-1)/(x-1)$, still of form $0/0$. Cancelling twice for $x != 1$ leaves $x+1$, with limit 2.
+    ]
+
+    #solution([3.4])[
+      The numerator is $(3-x)/(3x)$. Since $3-x=-(x-3)$, the quotient equals $-1/(3x)$ on the given domain. Its limit $-1/9$ is the slope of the tangent to $y=1/x$ at $(3,1/3)$.
+    ]
+
+    #solution([3.5])[
+      Multiply by the sum of the two roots above and below. The new numerator is $(1+2x)-(1-x)=3x$. Cancel $x$ off zero to obtain
+      $ 3/(sqrt(1+2x)+sqrt(1-x)) -> 3/2. $
+    ]
+
+    #colbreak()
+    #solution([3.6])[
+      Both bounds approach 2. For $0<abs(x)<0.01$ the lower bound differs from 2 by less than 0.0001 and the upper bound by less than 0.03. Hence the error is below 0.03.
+    ]
+
+    #solution([3.7])[
+      We have $abs((x-2)b(x))<=7abs(x-2)$. The right side approaches zero, so the product tends to zero. Boundedness suffices. For instance, $b(x)=sin(1/(x-2))$ has no limit at 2 and the argument still works.
+    ]
+
+    #solution([3.8])[
+      For sufficiently small non-zero inputs, the quotient equals
+      $ 4/3 (tan(4x))/(4x) (3x)/(sin(3x)). $
+      The tangent ratio and the reciprocal sine ratio both tend to 1. The limit is $4/3$.
+    ]
+
+    #solution([3.9])[
+      Since $1-cos(2x)=2sin^2 x$, the ratio equals $2(sin x/x)^2$ and tends to 2.
+
+      Alternatively, multiply above and below by $1+cos(2x)$. The numerator becomes $sin^2(2x)$. This gives
+      $ 4/(1+cos(2x)) ((sin(2x))/(2x))^2 -> 4/2=2. $
+    ]
+
+    #solution([3.10])[
+      Bisect the central angle. The two right triangles each have hypotenuse $r$ and opposite side $r sin(theta/2)$. The chord is twice this length. Dividing by the arc length gives
+      $ (2r sin(theta/2))/(r theta)
+        = (sin(theta/2))/(theta/2) -> 1. $
+    ]
+  ]
+]
