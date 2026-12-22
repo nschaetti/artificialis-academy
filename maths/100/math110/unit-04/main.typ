@@ -56,11 +56,18 @@
 
 #license-page()
 
-#contents-page(
-  palette: palette,
-  first-page: 3,
-  depth: 2,
-)
+#[
+  // Tighten the contents spacing for this unit only.
+  #show outline.entry: entry => {
+    entry
+    v(-4pt)
+  }
+  #contents-page(
+    palette: palette,
+    first-page: 3,
+    depth: 2,
+  )
+]
 
 
 // =========================================================
@@ -74,6 +81,7 @@
 #include "sections/section01/main.typ"
 #include "sections/section02/main.typ"
 #include "sections/section03/main.typ"
+#include "sections/section04/main.typ"
 
 #include "sections/solutions_activities.typ"
 #include "sections/solutions_exercises.typ"

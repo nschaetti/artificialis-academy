@@ -146,3 +146,46 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[
+      Expanding gives $1+4h+6h^2+4h^3+h^4$. Keep the first three terms for $T_(2,1)$. The remainder $4h^3+h^4$ gives $-0.0039$ and $0.0041$ respectively. The fourth power contributes positively on both sides, so the magnitudes differ.
+    ]
+    #solution([4.2])[
+      The tangent is zero. Thus $-27=(6xi)/2 dot 9$, giving $xi=-1$, inside $(-3,0)$. The second derivative is negative there, making the remainder negative.
+    ]
+    #solution([4.3])[
+      Here $K=27/9=3$. Thus $H(t)=t^3-3t^2$ and $H'(t)=3t(t-2)$, giving $c=2$. From $6xi-6=0$ obtain $xi=1$. A nonzero linear correction would make $H'(0)$ nonzero and remove the endpoint equality needed in the second application.
+    ]
+    #solution([4.4])[
+      The model is zero, so $K=1$ and $H(t)=t^4-t^3$. We have $H(0)=H'(0)=H''(0)=0$. As $H'''(t)=24t-6$, the final point is $xi=1/4$.
+    ]
+    #solution([4.5])[
+      The fifth derivative at zero vanishes. The sixth derivative is $-cos t$, bounded in magnitude by 1. Hence the uniform bound is
+      $ (1/2)^6/(6!)=1/46080<0.00003. $
+    ]
+    #colbreak()
+    #solution([4.6])[
+      The bounds decrease with order. At order three the bound is $2/(4^4 dot 24)=1/3072$, above the tolerance. At order four it is $2/(4^5 dot 120)=1/61440$, below it. Thus four suffices. Halving the radius divides the fifth power by $2^5=32$.
+    ]
+    #solution([4.7])[
+      On the full interval take $M=2/0.8^3$. The error bound is
+      $ (2 dot 0.2^3)/(6 dot 0.8^3)=1/192>0.005. $
+      This is inconclusive. On the right half use $M=2$. The bound becomes $0.2^3/3=1/375<0.005$, so the test succeeds.
+    ]
+    #solution([4.8])[
+      The bound is $125(0.02)^2=0.05$. The tangent gives
+      $ 1/0.22+0.02/0.22^2=600/121. $
+      The signed error is $5-600/121=5/121 approx 0.04132$, within the bound.
+    ]
+    #solution([4.9])[
+      At zero the difference quotient is $abs(h)$, tending to zero. Elsewhere $g'(x)=2abs(x)$. The quotient $2abs(h)/h$ has one-sided limits $-2$ and 2, so the second derivative fails to exist at zero. The tangent is zero and the error magnitude is $h^2$.
+    ]
+    #solution([4.10])[
+      Every coefficient vanishes, so $T_(n,0)=0$ and $R_n(1/2)=e^(-4)$ for every order. In any open interval containing zero choose a nonzero $x$. There $R_n(x)=e^(-1/x^2)>0$ independently of $n$, precluding convergence to the function.
+    ]
+  ]
+]

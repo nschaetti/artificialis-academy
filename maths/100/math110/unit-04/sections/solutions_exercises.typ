@@ -140,3 +140,49 @@
     ]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[
+      Put $h=x-2$. Expanding gives $8+12h+6h^2+h^3$, hence $R_2=h^3$. Solving $abs(h)^3<=0.008$ gives the largest radius $0.2$.
+    ]
+    #solution([4.2])[
+      The change is $3-2=1$. By the Mean Value Theorem $1=5/(2 sqrt(xi))$, so $xi=25/4$, strictly between 4 and 9.
+    ]
+    #solution([4.3])[
+      The tangent is zero and $f''(t)=12t^2$. Hence $16=12xi^2 dot 4/2$, giving $xi^2=2/3$. Only $sqrt(2/3)$ lies in $(0,2)$.
+    ]
+    #solution([4.4])[
+      Set $u=t-1$. The tangent is $1+3u$, leaving $3u^2+u^3$. Since $u=2$ at the target, $K=20/4=5$. Thus
+      $ H(t)=u^3-2u^2. $
+      The interior zero of $H'=u(3u-4)$ is at $u=4/3$, so $c=7/3$. Solving $H''=6u-4=0$ gives $xi=1+2/3=5/3$.
+    ]
+    #solution([4.5])[
+      The fifth derivative has magnitude at most 1. Solve $r^5/120<=10^(-5)$ to obtain
+      $ r <= root(5,0.0012) approx 0.26052. $
+      Use the exact root for the largest radius.
+    ]
+    #colbreak()
+    #solution([4.6])[
+      The bound $2(0.2)^(n+1)/(n+1)!$ decreases since its successive ratio is $0.2/(n+2)$. At orders four and five it is about $5.33 times 10^(-6)$ and $1.78 times 10^(-7)$ respectively. The first certified order is five.
+    ]
+    #solution([4.7])[
+      The prediction is $2-0.2/4=1.95$. Since $f''(t)=-1/(4t^(3/2))$ is negative, the prediction is high. Its greatest derivative magnitude on the interval occurs at 3.8. Put
+      $ B=0.2^2/(8 dot 3.8^(3/2)). $
+      The root lies in $[1.95-B,1.95]$.
+    ]
+    #solution([4.8])[
+      The second derivative has maximum magnitude $1/(1-r)^2$. Thus require
+      $ r^2/(2(1-r)^2)<=1/200. $
+      Taking positive square roots gives $r/(1-r)<=1/10$, or $0<r<=1/11$.
+    ]
+    #solution([4.9])[
+      The interval contains zero, where the function is undefined. The theorem does not apply. The tangent at $-1$ gives $-1-(1+1)=-3$ at 1. The signed error is $1-(-3)=4$.
+    ]
+    #solution([4.10])[
+      All derivatives of the added function vanish at zero, so the polynomials coincide. At 1 the cosine remainder has magnitude at most $1/(n+1)!$, tending to zero. The remainder for $g$ adds $f(1)=e^(-1)$ to it, so its limit is $e^(-1)$.
+    ]
+  ]
+]
