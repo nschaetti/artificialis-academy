@@ -25,3 +25,27 @@
     #solution([1.9])[Both pumps start at 0 and finish at 16 L/min. The first graph forms a triangle of area $4 dot 16/2=32$ L. The second supplies $64/3$ L. Even before calculation, $4t-t^2=t(4-t)>0$ for $0<t<4$, so the first pump delivers more throughout the interior of the interval.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[The corners in order are $(1,0),(3,0),(3,1),(1,3)$. The parallel vertical sides have lengths 3 and 1, separated by 2. The area is $2(3+1)/2=4$. At $x=2$ the height is 2, giving the same area $2 dot 2=4$.]
+
+    #solution([2.2])[The widths are $0.5,0.5,2,1$. Their sum is 4 and the mesh is 2. The length 2 needs at least three pieces since $2(0.75)<2$. The length 1 needs at least two. Insert $2/3,4/3$ and $2.5$. The new mesh is $2/3$ and three insertions are necessary.]
+
+    #solution([2.3])[The widths are 1 and 2. The left sum is $0+2(1)=2$ and the right sum is $1+2(9)=19$. The midpoints are 0.5 and 2, giving $0.25+2(4)=8.25$. The mean endpoint estimate is 10.5, larger by 2.25.]
+
+    #solution([2.4])[The proposed result is $1.5(1+9)=15$. It gives the narrower strip too much width and the taller strip too little. Changing to equal widths also moves the first right edge to 1.5. The uniform right sum would be $1.5(2.25+9)=16.875$.]
+
+    #solution([2.5])[The sum is $1(2.5)+2(3.5)+1(6)=15.5$. The trapezium has area $4(2+6)/2=16$. Midpoint heights would be $2.5,4,5.5$. The first strip is exact, the second loses $2(0.5)=1$ and the third gains 0.5. The net shortfall is 0.5.]
+
+    #solution([2.6])[Since $f(x)=1-(x-1)^2$, the graph is a downward parabola with vertex $(1,1)$. Both endpoint sums are zero. The midpoint sum is $2(1)=2$. On $[0.5,1.5]$ the height is at least 0.75, so the area is positive. The endpoint heights miss the peak.]
+
+    #solution([2.7])[Each width is $3/n$. The sum of the height increases telescopes to $7-2=5$. Thus the gap is $15/n$. The requirement $15/n<=0.02$ gives $n>=750$. Equality is allowed.]
+
+    #solution([2.8])[The width is $1/n$. The right sum is $3+2/n^3 sum_(i=1)^n i^2$, or $3+1/3(1+1/n)(2+1/n)$. Its limit is $3+2/3=11/3$. The function increases and the endpoint gap is $(5-3)/n=2/n$, which tends to zero. The area is trapped between the two sums.]
+
+    #solution([2.9])[The right sum is $2+16/n^4 sum_(i=1)^n i^3$. The cube formula gives $2+4(1+1/n)^2$, tending to 6. The increasing profile has endpoint gap $16/n$, tending to zero. The equation $x^3=x^2$ gives 0 and 1, with only 1 in the interior. The cubic window is lower before 1 but higher afterwards. It needs $6-14/3=4/3$ extra square metres.]
+  ]
+]

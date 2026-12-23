@@ -29,3 +29,29 @@
     #solution([1.11])[We require $64/n<0.1$, so $n>640$. The smallest integer is 641. The midpoint is at most half the gap from any enclosed value. Its error is at most $32/641$ L, less than 0.05 L.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[The bottom rectangle has area $2 dot 1=2$ square metres. The trapezia contribute $(1+2)/2=1.5$ and $(2+5)/2=3.5$, giving 5 square metres. Over the second strip the line is $y=3x-1$. The excess height is $(x-1)(2-x)>=0$ on $[1,2]$. Over the first strip the excess is $x(1-x)>=0$.]
+
+    #solution([2.2])[Cutting at 0.25 leaves the last width at 1, so the mesh is still 1. Bisect $[1,2]$ at 1.5 instead. All four widths are then 0.5. No smaller mesh is possible since four widths must add to 2.]
+
+    #solution([2.3])[The heights are 5, 4.75, 4 and 1. The left sum is $2.5+2.375+4=8.875$ and the right sum is $2.375+2+1=5.375$. The left sum is larger. The two left sums add to $8.875+3.125=12$. The combined height is always $f(x)+g(x)=6$, giving a rectangle of width 2.]
+
+    #solution([2.4])[The mean is $(3.125+6.625)/2=4.875$, which exceeds the midpoint sum by 0.3125. On the left of 1.5, the rectangle rises above the graph. On the right, the graph rises above the rectangle.]
+
+    #solution([2.5])[The second sample must lie in $[0.5,1]$. Replace 1.1 by 0.75. The corrected area estimate is $0.5(1.04)+0.5(1.5625)+1(2.44)=3.74125$ square metres.]
+
+    #solution([2.6])[The added cut at 1.5 produces two widths of 0.5. The first eight widths are still 0.125. The mesh is 0.5. Two further cuts are needed, one at 1.25 and the other at 1.75. Each half-metre strip needs its own cut.]
+
+    #solution([2.7])[The bound is $4 dot 1=4$ square metres, compared with an actual gap of 3.5. For equal widths the gap is exactly $4(2/n)=8/n$. Solving $8/n<0.05$ gives $n>160$. The least choice is 161.]
+
+    #solution([2.8])[The widths are $2-1.2=0.8$ m and $3.7-2=1.7$ m. The areas are 0.48 and 1.02 square metres, giving 1.50 in total. The whole shelf has area $0.6(3.7-1.2)=1.5$ square metres.]
+
+    #solution([2.9])[The right estimate is $6+4/4=7$. At $0.25,0.75,1.25,1.75$ the heights are $1.5,2.5,3.5,4.5$. The midpoint estimate is $0.5(12)=6$. Straight edges give equal triangles of excess and deficit on each midpoint strip. Right rectangles have only excess here.]
+
+    #solution([2.10])[The straight cut wastes $6-14/3=4/3$ square metres. The uneven midpoint sum is $4.5625=73/16$. The missing area is $14/3-73/16=(224-219)/48=5/48$ square metres.]
+  ]
+]
