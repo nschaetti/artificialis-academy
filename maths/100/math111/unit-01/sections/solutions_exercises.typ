@@ -156,3 +156,30 @@
     #solution([6.10])[The square root is $abs(x)$, equal to $-x$ on the negative side and $x$ on the positive side. The two triangles each have area $1/2$, giving 1. For $u=x^2$ one must use $x=-sqrt(u)$ on the left and $x=sqrt(u)$ on the right when expressing $x$ in terms of $u$.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[Use $F(x)=x^3/3-4x$. Its values at $-2,2,3$ are $16/3,-16/3,-3$. The curve is below the axis from $-2$ to 2 and above from 2 to 3. The signed contributions are $-32/3$ and $7/3$. Their sum is $-25/3$. The area is $39/3=13$, greater than $25/3$.]
+
+    #solution([7.2])[Solve $x(2-x)=0$ to find 0 and 2. The line is above the parabola up to 2, giving $[x^2-x^3/3]_0^2=4/3$. The parabola is higher thereafter, giving $[x^3/3-x^2]_2^3=4/3$. Total area is $8/3$.]
+
+    #solution([7.3])[The durations in hours are $1/2,1/4,3/4$. The energy in kWh is $1/2+3/4+6/4=11/4$. Divide by $3/2$ hours to get $11/6$ kW. The unweighted mean of 2 kW gives the brief 3 kW setting too much influence.]
+
+    #solution([7.4])[The integral is $[ln x]_1^e=1$. The average is $1/(e-1)$. Solving $1/c=1/(e-1)$ gives $c=e-1$, which lies in $[1,e]$. The reciprocal is strictly decreasing there, so the solution is unique.]
+
+    #solution([7.5])[The average is $12/4=3$. Continuity gives the required point by the Mean Value Theorem for integrals. The function $g(x)=x-1$ has endpoint heights 1 and 5, hence average 3, attained only at 4. The constant function 3 attains it everywhere.]
+
+    #colbreak()
+    #solution([7.6])[Let the value 5 last for $d$ units and the value 1 for $4-d$. Then $5d+(4-d)=8$, giving $d=1$. Use 5 on $[0,1)$ and 1 on $[1,4]$. The integral exists, yet the average 2 is never attained because continuity fails at 1.]
+
+    #solution([7.7])[The displacement $D(t)=t^3/3-4t$ gives $D(2)=-16/3$ and $D(3)=-3$. The final position is 2 m. At 2 s the velocity changes sign. The distance is $16/3+7/3=23/3$ m. Divide by 3 s to obtain average velocity $-1$ m/s and average speed $23/9$ m/s. Solving $t^2-4=-1$ gives $t=sqrt(3)$ s in the interval.]
+
+    #solution([7.8])[The net rate is $t-2$. Its integral from zero to $t$ is $t^2/2-2t$, least at minute 2. The minimum volume is 18 L and the final volume 20 L. The fall and rise total 4 L. The inlet passes $[t+t^2/2]_0^4=12$ L and the outlet 12 L, giving 24 L combined.]
+
+    #solution([7.9])[Write $F(x)=4+integral_1^x (2t)/(1+t^2) dif t$. Substitute $u=1+t^2$ to get $4+ln(1+x^2)-ln 2$. Thus $F(0)=4-ln 2$. The chain rule gives the stated derivative and the logarithms cancel at 1.]
+
+    #solution([7.10])[The integral vanishes at zero, so $P(0)=50$. Part 1 of the Fundamental Theorem yields $P'(t)=0.2P(t)$. The proposed function has initial value 50 and derivative $10e^(0.2t)=0.2P(t)$. Its average is $1/5 [250e^(0.2t)]_0^5=50(e-1)$, about 85.9 individuals.]
+  ]
+]

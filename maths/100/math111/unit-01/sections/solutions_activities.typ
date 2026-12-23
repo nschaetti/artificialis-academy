@@ -170,3 +170,30 @@
     #solution([6.11])[The differentials are $4x^3 dif x$ and $2x dif x$. The second gives $1/2 integral 1/(1+v^2) dif v=1/2 arctan(x^2)+C$. Its derivative is $1/2 dot (2x)/(1+x^4)$, as required.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[The signed sum counts the middle piece as $-4/3$ instead of $+4/3$. Changing its sign increases the result by $8/3$. On $[-1,1]$ the integrand stays non-positive. There is no cancellation, so the magnitude of the integral gives the area.]
+
+    #solution([7.2])[At $1/2$ the line has height $-2.5$ and the parabola $-2.75$. At $3/2$ the line has height $-1.5$ and the parabola $-0.75$. Their vertical separation is still $abs(x-x^2)$, so the area remains 1. Adding $sin x$ to both curves also cancels in their difference.]
+
+    #solution([7.3])[The endpoint average is $(0+16)/2=8$ L/min. This would deliver 32 L, an excess of $32-64/3=32/3$ L. For an affine rate the graph forms a trapezium whose area equals the width times the mean of the two end heights. Here the chord lies above the curve.]
+
+    #solution([7.4])[The weighted average is $(6 dot 18+2 dot 22)/8=19$ degrees Celsius. Splitting the first six hours into three periods replaces $6 dot 18$ by $3 dot 2 dot 18$, leaving both the total and duration unchanged.]
+
+    #solution([7.5])[We have $c^2=4/3$, hence $c=2/sqrt(3)$ on the positive interval. This is approximately 1.155 m from the left edge. The midpoint is 1 m, where the height is only 2 m.]
+
+    #colbreak()
+    #solution([7.6])[The integral is $0 dot 1+1 dot 1=1$. Dividing by 2 gives $1/2$. The switch never takes this value. The bounds still hold, but the jump at 1 prevents us from applying the Intermediate Value Theorem across the interval.]
+
+    #solution([7.7])[Average velocity is $(4/3)/4=1/3$ m/s. Average speed is $4/4=1$ m/s. Factor the displacement as $D(t)=t(t-3)^2/3$. It vanishes at 0 and 3 s, so the return occurs at 3 s. Adding 10 m to every position changes none of these results.]
+
+    #solution([7.8])[Each meter advances by $5 dot 3=15$ L. The net rate is zero at every instant, so its absolute value also integrates to zero. The contents stay constant while the two meters record a combined 30 L.]
+
+    #solution([7.9])[Use $T(t)=15+[u^3-2u]_1^t=t^3-2t+16$. This gives 16 degrees Celsius at zero and 20 at two hours. The derivative is $3t^2-2$ and $T(1)=1-2+16=15$.]
+
+    #solution([7.10])[The linear model starts at 12 L with derivative $-6$ L/min. At minute 1 it predicts 6 L, so the equation requires slope $-3$, while the line still has slope $-6$. At minute 2 the line gives zero and the exponential gives $12/e$, approximately 4.41 L.]
+  ]
+]
