@@ -1,0 +1,78 @@
+#import "../../../../template/unit.typ": *
+#import "../../../../template/cover.typ": unit-cover
+#import "../../../../template/front-page.typ": unit-front-page
+#import "../../../../template/license.typ": license-page
+#import "../../../../template/contents.typ": contents-page
+
+// Import the MATH111 colour palette (Level 100 — blue)
+#import "../theme.typ": palette
+
+
+// =========================================================
+// UNIT METADATA
+// =========================================================
+
+#let unit-info = (
+  course: "MATH111",
+  course-title: "Integral Calculus",
+  title: "Integration Techniques",
+  unit-number: 2,
+)
+
+
+// =========================================================
+// DOCUMENT TEMPLATE
+// =========================================================
+
+#show: unit.with(
+  ..unit-info,
+  palette: palette,
+)
+
+
+// =========================================================
+// COVER
+// =========================================================
+
+// No artwork yet: the cover keeps the plain palette panel.
+// When an illustration is ready, save it as figures/cover.svg
+// and uncomment the artwork line below.
+#unit-cover(
+  ..unit-info,
+  ..palette.cover,
+  // artwork: read("figures/cover.svg", encoding: none),
+)
+
+// =========================================================
+// INNER TITLE PAGE
+// =========================================================
+
+#unit-front-page(
+  course: unit-info.course,
+  course-title: unit-info.course-title,
+  unit-label: "Unit " + str(unit-info.unit-number),
+  title: unit-info.title,
+)
+
+#license-page()
+
+#show outline.entry: it => { v(-0.6pt); it }
+#contents-page(
+  palette: palette,
+  first-page: 3,
+  depth: 2,
+)
+
+
+// =========================================================
+// CONTENT
+// =========================================================
+
+// Unit introduction (unnumbered)
+#include "sections/introduction.typ"
+
+// Numbered sections
+#include "sections/section01/main.typ"
+
+#include "sections/solutions_activities.typ"
+#include "sections/solutions_exercises.typ"
