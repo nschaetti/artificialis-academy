@@ -75,3 +75,30 @@
     #solution([3.10])[At an interior point $c$ with $f(c)=4$, continuity gives a small interval $[c-h,c+h]$ inside $[0,1]$ on which $f(x)>2$. Its integral is at least $4h>0$. Non-negativity elsewhere prevents cancellation. The same one-sided reasoning excludes a positive endpoint value. Without continuity a function equal to 4 at one point and zero elsewhere has integral zero.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[One primitive is $3x^3-4x^2+6x$. Its derivative is $9x^2-8x+6$. Add $C$ for the family. At 1 we obtain $3-4+6+C=4$, giving $C=-1$.]
+
+    #solution([4.2])[The Mean Value Theorem applied to $F-G$ shows that $F-G$ is constant on the interval. At $-1$ its value is $8-3=5$. Therefore $F(4)=10+5=15$.]
+
+    #solution([4.3])[For $x>0$ write $ln x+C_1$. Since $ln 1=0$, we have $C_1=5$. For $x<0$ the function is $ln(-x)+C_2$ with arbitrary $C_2$. The second condition fixes $C_2=2$ without affecting the positive side.]
+
+    #solution([4.4])[The first family is $t^3+C$. The second is $3t^2 x+C$ with $t$ fixed. The constant may depend on $t$. For the definite integral, subtract the rectangle of width 2 and height 1 from the window. The remaining area under $t^2$ is $14/3-2=8/3$. Multiplication by 3 gives 8.]
+
+    #solution([4.5])[Rewrite the second term as $-6x^(-4)$. The result is $8/5 x^(5/2)+2x^(-3)+2ln x+C$. The derivative coefficients are $(8/5)(5/2)=4$, $2(-3)=-6$ and 2 respectively.]
+
+    #colbreak()
+    #solution([4.6])[The proposed derivative is $(ln 5)5^x-sin x$. Divide the exponential by $ln 5$ and reverse the sign of the cosine. The family is $5^x/(ln 5)-cos x+C$.]
+
+    #solution([4.7])[The primitive is $2 arctan x+arcsin x+C$. Both inverse functions vanish at zero, so $C=-1$. The square root in the denominator must be positive, giving $-1<x<1$.]
+
+    #solution([4.8])[Write $V(t)=4t+t^2+C$. The condition $35=12+9+C$ gives $C=14$. The initial and final volumes are 14 L and 59 L. The rate graph forms a trapezium of width 5 with heights 4 and 14. Its area is $5(4+14)/2=45$ L, matching the increase.]
+
+    #solution([4.9])[Write $s(t)=6t-t^2+C$. At 1 s, $9=6-1+C$, hence $C=4$. The cart turns at $t=3$. Its positions at 0, 3 and 5 seconds are 4, 13 and 9 metres. Displacement is $9-4=5$ m. Distance is $(13-4)+(13-9)=13$ m.]
+
+    #solution([4.10])[On the real line every candidate is $x^2+C$ and must take equal values at $-1$ and 1. No solution exists there. With zero removed use $x^2-1$ on the negative side and $x^2+1$ on the positive side. Each branch has derivative $2x$ and satisfies its own condition.]
+  ]
+]

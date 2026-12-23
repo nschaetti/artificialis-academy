@@ -83,3 +83,32 @@
     #solution([3.11])[The cubic term is odd. The even part gives twice the window area, $2(14/3)=28/3$. On $[-1,2]$ the cubic term cancels on $[-1,1]$ but remains strictly negative on $[1,2]$, so its contribution is negative.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[Both velocities are $3-t$. At five seconds the first position is 2.5 m and the second is 14.5 m. Subtracting the respective starting positions of 0 m and 12 m gives the same displacement of 2.5 m. The velocity record loses the absolute starting position.]
+
+    #solution([4.2])[Differentiating gives $12x^3-6x^2$. The constant 7 contributes zero. Add $7x$ to supply the missing 7 in the derivative. Both $3x^4-2x^3+7x$ and $3x^4-2x^3+7x+7$ work.]
+
+    #solution([4.3])[Substitution gives $4+C=2$, so $C=-2$. At 2 this graph also has height 2. Every member gives equal values at opposite inputs because the two squares agree. The two proposed heights are incompatible.]
+
+    #solution([4.4])[The difference has derivative zero everywhere, hence is constant by the Mean Value Theorem. Its value at zero is zero, so it vanishes everywhere. For the weaker condition take $F(x)=0$ and $G(x)=x^2$. Both values and derivatives agree at zero, yet $G(1)!=F(1)$.]
+
+    #solution([4.5])[On the negative side $4+C_1=7$, so $C_1=3$. On the positive side $4+C_2=1$, so $C_2=-3$. Thus use $x^2+3$ for $x<0$ and $x^2-3$ for $x>0$. The left limit is 3 and the right limit is $-3$. No value at zero can make them agree.]
+
+    #solution([4.6])[The family is $4x+C$. The rectangle over $[1,5]$ has area $4(5-1)=16$. With respect to $t$ the height $4x$ is fixed, giving $4x t+C$. Differentiate with respect to $t$ while holding $x$ fixed. If the parameter varies, the constant may itself depend on $x$.]
+
+    #colbreak()
+    #solution([4.7])[The family is $x^6+4sqrt(x)+3/x+C$. Differentiation gives $6x^5+4/(2sqrt(x))-3/x^2$. Both terms with a denominator involving $x$ are undefined at zero.]
+
+    #solution([4.8])[Use $2ln abs(x)+3^x/(ln 3)+C$. On the negative side the derivative of the logarithmic term is $2(-1)/(-x)=2/x$. The exponential derivative cancels the denominator $ln 3$. The formula also works for positive inputs with an independent constant.]
+
+    #solution([4.9])[The family is $sin x-2 arcsin x+C$ on $(-1,1)$. Since $2 arccos x=pi-2 arcsin x$, the alternative formula adds $pi$ to the displayed primitive. The arbitrary constant absorbs this difference.]
+
+    #solution([4.10])[At zero the tank holds $22/3$ litres. The change is $86/3-22/3=64/3$ litres, agreeing with the rectangle limit. Choosing $C=10$ would mean 10 litres at the start and $10+8/3$ litres at two minutes.]
+
+    #solution([4.11])[Adding 4 to $3t-t^2/2$ gives 8.5 m at 3 s and 6.5 m at 5 s. The difference in positions is always $12-4=8$ m. In the alternative recording $11=3(2)-2^2/2+C$, so the starting position is 7 m.]
+  ]
+]
