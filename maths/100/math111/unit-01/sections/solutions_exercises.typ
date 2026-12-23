@@ -102,3 +102,30 @@
     #solution([4.10])[On the real line every candidate is $x^2+C$ and must take equal values at $-1$ and 1. No solution exists there. With zero removed use $x^2-1$ on the negative side and $x^2+1$ on the positive side. Each branch has derivative $2x$ and satisfies its own condition.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[The first triangle contributes $9/2$ and the next removes $9/2$ by time 6. At 7 the negative triangle has area 8. Thus the values are $0,9/2,0,-7/2$. The maximum occurs at 3, where the integrand changes from positive to negative. Part 2 gives $A(x)=3x-x^2/2$.]
+
+    #solution([5.2])[Equal limits give $B(2)=0$. By Part 1, $B'(2)=sqrt(5)$. The tangent is $y=sqrt(5)(x-2)$ and the estimate is $0.01sqrt(5)$, approximately 0.02236.]
+
+    #solution([5.3])[Put $d=abs(h)$. Every sampled height lies between $(2-d)^2$ and $(2+d)^2$ because all inputs are positive. These also bound the quotient, which is the average height. Its distance from 4 is at most $4d+d^2$, which tends to zero.]
+
+    #solution([5.4])[The first line segment goes from $(-1,0)$ to $(0,-1)$ with formula $-x-1$. The second goes from $(0,-1)$ to $(1,1)$ with formula $-1+2x$. The segments meet, so the function is continuous. The one-sided slopes $-1$ and 2 differ, so the derivative at zero does not exist.]
+
+    #solution([5.5])[(a) The upper limit moves at rate 2, giving $2e^(-(2x+1)^2)$. (b) The moving lower limit gives $-2x cos(x^2)$. (c) Subtract the lower contribution to obtain $1+x^2-(1+sin^2 x)cos x$.]
+
+    #colbreak()
+    #solution([5.6])[(a) The primitive $x^3-x^2+x$ gives $1-(-14)=15$. The integrand $3(x-1/3)^2+2/3$ is positive. (b) The primitive $ln x$ gives $ln 4$. The reciprocal is positive here. (c) The primitive $-cos x$ gives $1-(-1)=2$. Sine is positive in the interior.]
+
+    #solution([5.7])[A non-negative integrand cannot give a negative integral with increasing limits. The function is undefined and unbounded near zero. There is no primitive continuous across the whole interval to which the evaluation formula can be applied.]
+
+    #solution([5.8])[Use $F(t)=t^3+2t$. The delivery from minute 1 to minute 3 is $F(3)-F(1)=33-3=30$ L. The tank therefore holds 50 L. The delivery since minute zero is 33 L, including 3 L already present in the reading at minute 1.]
+
+    #solution([5.9])[Use $F(t)=t^3/3-4t$. The velocity changes sign at 2 s. We have $F(0)=0$, $F(2)=-16/3$ and $F(3)=-3$. Displacement is $-3$ m. Distance is $16/3+7/3=23/3$ m. The turning position is $7-16/3=5/3$ m.]
+
+    #solution([5.10])[Part 1 gives $f(x)=3x^2-3$. Its integral from 1 to $x$ is $x^3-3x-(1-3)$, as required. The alternative expression has the same derivative but takes the value 3 at 1. An accumulation starting at 1 must vanish there.]
+  ]
+]

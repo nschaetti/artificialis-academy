@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="234" viewBox="0 0 354 234"><g font-family="Libertinus Serif" font-size="16" fill="#183651">
+<text x="42" y="19">Accumulated change (L)</text><text x="334" y="214">x</text>
+<path d="M42 192.0H320" stroke="#d0dfea"/><text x="31" y="197.0" text-anchor="end">-3</text>
+<path d="M42 160.4H320" stroke="#d0dfea"/><text x="31" y="165.4" text-anchor="end">-2</text>
+<path d="M42 128.8H320" stroke="#d0dfea"/><text x="31" y="133.8" text-anchor="end">-1</text>
+<path d="M42 97.2H320" stroke="#d0dfea"/><text x="31" y="102.2" text-anchor="end">0</text>
+<path d="M42 65.6H320" stroke="#d0dfea"/><text x="31" y="70.6" text-anchor="end">1</text>
+<path d="M42 34.0H320" stroke="#d0dfea"/><text x="31" y="39.0" text-anchor="end">2</text>
+<text x="42.0" y="214" text-anchor="middle">0</text><path d="M42.0 34V192" stroke="#d0dfea" stroke-dasharray="4 4"/>
+<text x="97.6" y="214" text-anchor="middle">1</text><path d="M97.6 34V192" stroke="#d0dfea" stroke-dasharray="4 4"/>
+<text x="153.2" y="214" text-anchor="middle">2</text><path d="M153.2 34V192" stroke="#d0dfea" stroke-dasharray="4 4"/>
+<text x="208.8" y="214" text-anchor="middle">3</text><path d="M208.8 34V192" stroke="#d0dfea" stroke-dasharray="4 4"/>
+<text x="264.4" y="214" text-anchor="middle">4</text><path d="M264.4 34V192" stroke="#d0dfea" stroke-dasharray="4 4"/>
+<text x="320.0" y="214" text-anchor="middle">5</text><path d="M320.0 34V192" stroke="#d0dfea" stroke-dasharray="4 4"/>
+<path d="M42 30V192M42 97.2H320" stroke="#183651" fill="none"/>
+<polyline points="42.00,97.20 45.48,93.31 48.95,89.55 52.42,85.91 55.90,82.39 59.38,78.99 62.85,75.72 66.33,72.57 69.80,69.55 73.28,66.65 76.75,63.87 80.22,61.22 83.70,58.69 87.17,56.28 90.65,54.00 94.12,51.84 97.60,49.80 101.08,47.89 104.55,46.10 108.03,44.43 111.50,42.89 114.97,41.47 118.45,40.17 121.92,39.00 125.40,37.95 128.88,37.02 132.35,36.22 135.82,35.54 139.30,34.99 142.78,34.56 146.25,34.25 149.72,34.06 153.20,34.00 156.68,34.06 160.15,34.25 163.62,34.56 167.10,34.99 170.57,35.54 174.05,36.22 177.53,37.02 181.00,37.95 184.47,39.00 187.95,40.17 191.43,41.47 194.90,42.89 198.38,44.43 201.85,46.10 205.32,47.89 208.80,49.80 212.28,51.84 215.75,54.00 219.22,56.28 222.70,58.69 226.18,61.22 229.65,63.87 233.12,66.65 236.60,69.55 240.07,72.57 243.55,75.72 247.03,78.99 250.50,82.39 253.97,85.91 257.45,89.55 260.93,93.31 264.40,97.20 267.88,101.21 271.35,105.35 274.82,109.61 278.30,113.99 281.77,118.49 285.25,123.12 288.73,127.87 292.20,132.75 295.68,137.75 299.15,142.87 302.62,148.12 306.10,153.49 309.57,158.98 313.05,164.60 316.52,170.34 320.00,176.20" stroke="#215d96" fill="none" stroke-width="3"/>
+<circle cx="42.0" cy="97.2" r="4" fill="#a94218"/>
+<circle cx="153.2" cy="34.0" r="4" fill="#a94218"/>
+<circle cx="264.4" cy="97.2" r="4" fill="#a94218"/>
+<circle cx="320.0" cy="176.2" r="4" fill="#a94218"/></g></svg>

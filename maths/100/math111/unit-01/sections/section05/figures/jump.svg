@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="234" viewBox="0 0 354 234"><g font-family="Libertinus Serif" font-size="16" fill="#183651">
+<text x="42" y="19">Flow (L/min)</text><text x="334" y="214">t</text>
+<path d="M42 192.0H320" stroke="#d0dfea"/><text x="31" y="197.0" text-anchor="end">0</text>
+<path d="M42 139.33333333333334H320" stroke="#d0dfea"/><text x="31" y="144.33333333333334" text-anchor="end">1</text>
+<path d="M42 86.66666666666667H320" stroke="#d0dfea"/><text x="31" y="91.66666666666667" text-anchor="end">2</text>
+<path d="M42 34.0H320" stroke="#d0dfea"/><text x="31" y="39.0" text-anchor="end">3</text>
+<text x="42.0" y="214" text-anchor="middle">0</text><path d="M42.0 34V192" stroke="#d0dfea" stroke-dasharray="4 4"/>
+<text x="181.0" y="214" text-anchor="middle">1</text><path d="M181.0 34V192" stroke="#d0dfea" stroke-dasharray="4 4"/>
+<text x="320.0" y="214" text-anchor="middle">2</text><path d="M320.0 34V192" stroke="#d0dfea" stroke-dasharray="4 4"/>
+<path d="M42 30V192M42 192.0H320" stroke="#183651" fill="none"/>
+<path d="M42 139.33333333333334H181M181 86.66666666666667H320" stroke="#215d96" stroke-width="3"/><circle cx="181" cy="139.33333333333334" r="5" fill="white" stroke="#215d96" stroke-width="2"/><circle cx="181" cy="86.66666666666667" r="5" fill="#215d96"/></g></svg>

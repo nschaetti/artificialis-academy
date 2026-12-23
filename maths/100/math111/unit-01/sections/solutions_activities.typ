@@ -112,3 +112,32 @@
     #solution([4.11])[Adding 4 to $3t-t^2/2$ gives 8.5 m at 3 s and 6.5 m at 5 s. The difference in positions is always $12-4=8$ m. In the alternative recording $11=3(2)-2^2/2+C$, so the starting position is 7 m.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[The second meter reads $B(x)=integral_1^x t^2 dif t=A(x)-A(1)$ for $x>=1$. Hence $B(1)=0$. Its reading is always lower by $A(1)$, the first minute’s delivery. Both record the same increase from minute 2 to minute 4.]
+
+    #solution([5.2])[The first trapezium has width 1 and heights 2 and 1, so $A(1)=1.5$ L. At minute 3 we have $A(3)=2-0.5=1.5$ L. The tank fills at minute 1 and empties at minute 3. At minute 5 it holds $8-2.5=5.5$ L.]
+
+    #solution([5.3])[For the step back to 0.8 the change is $-0.2(1.2+1)/2=-0.22$ L, giving slope 1.1 L/min. For the step back to 0.98 it is $-0.02(1.02+1)/2=-0.0202$ L, giving 1.01 L/min. These approach 1 from above.]
+
+    #solution([5.4])[For the left step the heights range from $1+0.9^2=1.81$ to 2. For the right step they range from 2 to $1+1.1^2=2.21$. The error is at most 0.19 on the left and 0.21 on the right.]
+
+    #solution([5.5])[Changing a bounded function at one point does not affect its integral on any subinterval. Thus $A(x)=x$, including at 1. We have $A'(1)=1$, whereas the exceptional displayed value is 10.]
+
+    #solution([5.6])[The height at the endpoint is $sqrt(1+x^6)$. The endpoint $x^3$ moves at rate $3x^2$, so $J'(x)=3x^2 sqrt(1+x^6)$. Equal limits give $J(1)=0$ while $J'(1)=3sqrt(2)$.]
+
+    #colbreak()
+    #solution([5.7])[The upper limit contributes $2x(1+x^4)$ and the lower limit contributes $-(1+x^2)$. Hence $K(1)=0$ and $K'(1)=4-2=2$. At 1 the interval has zero width but its width is increasing at rate 1 and the height there is 2.]
+
+    #solution([5.8])[The delivery is $(4^3-3^3)/3=37/3$ L, between 9 and 16 L. Using only $4^3/3$ includes the first three minutes as well. This overstates the delivery by $3^3/3=9$ L.]
+
+    #solution([5.9])[The primitive $x^2-5x$ gives $-6-(-4)=-2$. The negative triangle has base 1.5 and height 3. The positive one has base 0.5 and height 1. Their contributions are $-2.25$ and 0.25. Reversing the limits gives 2.]
+
+    #solution([5.10])[The integrand lies between 2 and 3, giving bounds $pi$ and $3pi/2$. The primitive $2x+sin x$ gives $pi+1$, which lies between the bounds because $1<pi/2$.]
+
+    #solution([5.11])[The power changes sign at 2 h. The accumulated change in kWh is $6t-3t^2/2$. It rises to 6 at 2 h and returns to zero at 4 h. The greatest increase is 6 kWh, the net change is zero and the total transfer is 12 kWh.]
+  ]
+]
