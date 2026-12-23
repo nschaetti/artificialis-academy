@@ -4,6 +4,29 @@
 
 An English-language library of self-study courses in mathematics, science, computer science and artificial intelligence. Courses are written in Typst and published as PDFs.
 
+## Courses with all four units written
+
+Open a course to browse its files or select a unit to read its Typst source. MATH001–003 are on `main`. The MATH110 links open its course branch.
+
+| Course | Unit 1 | Unit 2 | Unit 3 | Unit 4 |
+| --- | --- | --- | --- | --- |
+| [MATH001 — Essential Mathematics](maths/000/math001/) | [Numbers and Arithmetic](maths/000/math001/unit-01/main.typ) | [Fractions, Ratios and Powers](maths/000/math001/unit-02/main.typ) | [Elementary Algebra](maths/000/math001/unit-03/main.typ) | [Equations and Inequalities](maths/000/math001/unit-04/main.typ) |
+| [MATH002 — Functions and Geometry](maths/000/math002/) | [Functions and Graphs](maths/000/math002/unit-01/main.typ) | [Euclidean Geometry](maths/000/math002/unit-02/main.typ) | [Trigonometry](maths/000/math002/unit-03/main.typ) | [Exponential and Logarithmic Functions](maths/000/math002/unit-04/main.typ) |
+| [MATH003 — Mathematical Thinking](maths/000/math003/) | [Sets and Logic](maths/000/math003/unit-01/main.typ) | [Mathematical Reasoning](maths/000/math003/unit-02/main.typ) | [Counting and Probability](maths/000/math003/unit-03/main.typ) | [Introduction to Proofs](maths/000/math003/unit-04/main.typ) |
+| [MATH110 — Differential Calculus](https://github.com/nschaetti/artificialis-academy/tree/math110-unit01-section01/maths/100/math110/) | [Limits and Continuity](https://github.com/nschaetti/artificialis-academy/blob/math110-unit01-section01/maths/100/math110/unit-01/main.typ) | [Derivatives](https://github.com/nschaetti/artificialis-academy/blob/math110-unit01-section01/maths/100/math110/unit-02/main.typ) | [Applications of Differentiation](https://github.com/nschaetti/artificialis-academy/blob/math110-unit01-section01/maths/100/math110/unit-03/main.typ) | [Taylor Expansions and Approximation](https://github.com/nschaetti/artificialis-academy/blob/math110-unit01-section01/maths/100/math110/unit-04/main.typ) |
+
+MATH003 also includes [Exercise Book 1](maths/000/math003/exercise-book.typ) and [First Steps with Lean 4](maths/000/math003/computer-book/main.typ).
+
+## Courses in progress
+
+| Course | Available material |
+| --- | --- |
+| [MATH111 — Integral Calculus](https://github.com/nschaetti/artificialis-academy/tree/math111-unit01-section01/maths/100/math111/) | [Unit 1 — Integration](https://github.com/nschaetti/artificialis-academy/blob/math111-unit01-section01/maths/100/math111/unit-01/main.typ), sections 1–5 of 7, through [The Fundamental Theorem of Calculus](https://github.com/nschaetti/artificialis-academy/blob/math111-unit01-section01/maths/100/math111/unit-01/sections/section05/main.typ) |
+| [MATH210 — Differential Equations](https://github.com/nschaetti/artificialis-academy/tree/math210-unit-01/maths/200/math210/) | [Unit 1 — First- and second-order differential equations](https://github.com/nschaetti/artificialis-academy/blob/math210-unit-01/maths/200/math210/unit-01/main.typ), all seven sections |
+| [MATH310 — Differential Geometry](https://github.com/nschaetti/artificialis-academy/tree/math310-computer-book/maths/300/math310/) | [Unit 1 — Maps, Coordinates and Curved Spaces](https://github.com/nschaetti/artificialis-academy/blob/math310-computer-book/maths/300/math310/unit-01/main.typ), [Exercise Book](https://github.com/nschaetti/artificialis-academy/blob/math310-computer-book/maths/300/math310/unit-01/workbook.typ) and [Geomstats Computer Book](https://github.com/nschaetti/artificialis-academy/blob/math310-computer-book/maths/300/math310/computer-book/main.typ) |
+
+To compile a unit, check out the branch shown in its link and run Typst from the repository root.
+
 ## Course catalogue
 
 | Subject | Levels | Catalogue |
@@ -30,11 +53,9 @@ The [convex optimisation source allocation](maths/sources/vishnoi-2020-algorithm
 
 The Feller probability programme combines [Volume I: discrete foundations](maths/sources/feller-1968-probability-volume-1.md) with [Volume II: continuous probability, limits and process analysis](maths/sources/feller-1971-probability-volume-2.md). It develops the MATH140–MATH240–MATH340–MATH450 sequence and supporting statistics, measure, harmonic-analysis, operator and stochastic-analysis strands.
 
-## Build the first unit
+## Build MATH210 Unit 1
 
-MATH210 — Differential Equations:
-
-From the repository root, with Typst 0.14 or later:
+Use the `math210-unit-01` branch for all seven sections. From the repository root, with Typst 0.14 or later:
 
 ```sh
 typst compile --root . maths/200/math210/unit-01/main.typ MATH210-Unit-01.pdf
@@ -42,9 +63,9 @@ typst compile --root . maths/200/math210/unit-01/main.typ MATH210-Unit-01.pdf
 
 The shared layout lives in [template/unit.typ](template/unit.typ). The figures are included as vector SVGs.
 
-## Differential Geometry
+## Build MATH310 Unit 1
 
-[MATH310 Unit 1](maths/300/math310/) includes a course text and a separate exercise book. Build both from the repository root:
+On the `math310-computer-book` branch, [MATH310 Unit 1](https://github.com/nschaetti/artificialis-academy/tree/math310-computer-book/maths/300/math310/unit-01/) includes a course text and a separate exercise book. Build both from the repository root:
 
 ```sh
 typst compile --root . maths/300/math310/unit-01/main.typ MATH310-Unit-01.pdf
