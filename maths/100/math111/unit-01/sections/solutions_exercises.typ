@@ -129,3 +129,30 @@
     #solution([5.10])[Part 1 gives $f(x)=3x^2-3$. Its integral from 1 to $x$ is $x^3-3x-(1-3)$, as required. The alternative expression has the same derivative but takes the value 3 at 1. An accumulation starting at 1 must vanish there.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[The chain rule gives $6(2+x^3)^5 dot 3x^2$. This is 18 times the desired integrand. Divide the original function by 18 to obtain $(2+x^3)^6/18+C$.]
+
+    #solution([6.2])[Set $u=x^2-x$. The factor $4x-2$ is twice $2x-1$, giving $2e^(x^2-x)+C$. The proposed quotient simplifies to this primitive with $C=0$ away from $1/2$. At $1/2$ it is undefined. The simplified function supplies the missing value $2e^(-1/4)$ and is differentiable there.]
+
+    #solution([6.3])[The numerator is the derivative of the denominator. Hence the answer is $ln abs(x^2+x-2)+C$. The factorisation $(x+2)(x-1)$ gives the intervals $(-infinity,-2)$, $(-2,1)$ and $(1,infinity)$. Three independent constants are possible.]
+
+    #solution([6.4])[Since $dif u=1/(2sqrt(x)) dif x$, the integral becomes $2 integral 1/(1+u^2) dif u$. The answer is $2 arctan(sqrt(x))+C$. Its derivative is $2/(1+x) dot 1/(2sqrt(x))$, which simplifies to the given integrand.]
+
+    #solution([6.5])[The limits are 1 and 2. The integral becomes $1/2 integral_1^2 (1-1/u) dif u=(1-ln 2)/2$. This is approximately 0.1534. The original integrand lies between 0 and $x^3$, so its integral must lie between 0 and $1/4$.]
+
+    #colbreak()
+    #solution([6.6])[Choose $u=cos x$. The derivative contributes a minus sign and the endpoints give 1 then 0. Reversing the limits gives $-integral_1^0 u^4 dif u=integral_0^1 u^4 dif u=1/5$.]
+
+    #solution([6.7])[The substitution $u=1+x^2$ gives $x dif x=1/2 dif u$. The first integral equals half of 12, hence 6. Reversing the original limits gives $-6$.]
+
+    #solution([6.8])[With $u=x^2$ the new limits are 4 and 1, giving $e-e^4$. Splitting gives $(1-e^4)+(e-1)$. On the negative side the factor $2x$ is negative and the coordinate travels from 4 down to 0. Only the part from 0 to 1 is retraced.]
+
+    #solution([6.9])[Put $u=1+t^2$ so $6t dif t=3 dif u$. The delivery is $3 integral_1^5 1/u dif u=3ln 5$ litres, about 4.83 L. The final volume is $10+3ln 5$ litres, about 14.83 L.]
+
+    #solution([6.10])[The square root is $abs(x)$, equal to $-x$ on the negative side and $x$ on the positive side. The two triangles each have area $1/2$, giving 1. For $u=x^2$ one must use $x=-sqrt(u)$ on the left and $x=sqrt(u)$ on the right when expressing $x$ in terms of $u$.]
+  ]
+]

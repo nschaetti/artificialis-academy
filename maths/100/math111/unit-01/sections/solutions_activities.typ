@@ -141,3 +141,32 @@
     #solution([5.11])[The power changes sign at 2 h. The accumulated change in kWh is $6t-3t^2/2$. It rises to 6 at 2 h and returns to zero at 4 h. The greatest increase is 6 kWh, the net change is zero and the total transfer is 12 kWh.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[Set $u=2+x^4$. A primitive is $sin(2+x^4)$. Its derivative is $cos(2+x^4) dot 4x^3$. Without the factor $4x^3$, the derivative of this candidate would fail to match the question.]
+
+    #solution([6.2])[The areas are $1(2+6)/2=4$ and $2(1+3)/2=4$. Replacing the first height by $1+2x$ halves every height in the original diagram. Its area becomes 2, so the area on the right must be multiplied by $1/2$.]
+
+    #solution([6.3])[The integrand is $3x^2/(1+x^6)$. Since the derivative of $arctan u$ is $1/(1+u^2)$, take $F(x)=arctan(x^3)$. Its derivative at zero is $3 dot 0^2/(1+0^6)=0$, as required.]
+
+    #solution([6.4])[Division by $2x$ fails at zero. Even for positive $x$, the factor $1/(2x)$ varies with $u$. The product rule gives the derivative $e^(x^2)-e^(x^2)/(2x^2)$, with an extra term from differentiating that factor.]
+
+    #solution([6.5])[Set $u=x^3-8$, so $dif u=3x^2 dif x$. The answer is $ln abs(x^3-8)+C$ on each of $(-infinity,2)$ and $(2,infinity)$. The constants may differ. On the first interval the argument of the unmodified logarithm would be negative.]
+
+    #solution([6.6])[We obtain $1/2 integral (1-1/u) dif u$, giving $1/2(1+x^2)-1/2 ln(1+x^2)+C$. The extra $1/2$ is absorbed into the constant. Differentiating gives $x-x/(1+x^2)=x^3/(1+x^2)$.]
+
+    #colbreak()
+    #solution([6.7])[The new limits are 2 and 5, so the answer is $(125-8)/3=39$. In the original variable evaluate $(1+x^2)^3/3$ at 2 and 1. The same difference results. Using 1 and 2 as limits in $u$ would correspond to $x=0$ and $x=1$.]
+
+    #solution([6.8])[The limits are 1 and 0 and $dif u=-sin x dif x$. The result is $-integral_1^0 e^u dif u=e-1$. The comparison gives bounds 1 and $e$, consistent with the value of about 1.718.]
+
+    #solution([6.9])[On the negative half, $2abs(x)=-2x$. The result is $-integral_1^0 (1+u) dif u+integral_0^1 (1+u) dif u=3$. Using one integral with equal bounds would lose the extra minus sign needed on the first half.]
+
+    #solution([6.10])[The transformed integrands are $1/(2+u)$ and $1/(1+u^2)$. The primitives are $ln(2+sin x)$ and $arctan(sin x)$, each plus a constant. Differentiation gives the stated denominators and a factor $cos x$ from the inner derivative in both cases.]
+
+    #solution([6.11])[The differentials are $4x^3 dif x$ and $2x dif x$. The second gives $1/2 integral 1/(1+v^2) dif v=1/2 arctan(x^2)+C$. Its derivative is $1/2 dot (2x)/(1+x^4)$, as required.]
+  ]
+]
