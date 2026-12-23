@@ -28,3 +28,30 @@
     #solution([1.10])[The right sum is $1/8 sum_(k=1)^8 e^(-(k/8)^2) approx 0.706358$. Add $(1-e^(-1))/8$ for the left sum, approximately 0.785373. Thus $0.7063<G(1)<0.7854$. The lower bound certifies more than 0.70 L. The interval straddles 0.75 L, so these bounds alone do not decide the second question.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[Take $u=2x-1$ and $dif v=e^(3x) dif x$. Then $v=e^(3x)/3$ and $dif u=2 dif x$. The result is $(2x-1)e^(3x)/3-2e^(3x)/9+C$. The first integration supplies one factor $1/3$ and the second supplies another. The extra derivative terms cancel.]
+
+    #solution([2.2])[Take $u=x$ and $v=sin(2x)/2$. The remaining integral of $sin(2x)/2$ has primitive $-cos(2x)/4$. Subtracting gives $x sin(2x)/2+cos(2x)/4+C$. The proposed minus sign makes the two half-sine terms add, giving the unwanted extra $sin(2x)$.]
+
+    #solution([2.3])[Choose $u=ln(1+x)$ and $v=x$. Subtract the integral of $x/(1+x)=1-1/(1+x)$ from $x ln(1+x)$. This gives $(x+1)ln(1+x)-x+C$. Its derivative is $ln(1+x)+1-1$.]
+
+    #solution([2.4])[Take $u=ln x$ and $v=x^2/2$. The boundary term is $e^2/2$ and the remaining integral is $integral_1^e x/2 dif x=(e^2-1)/4$. The difference is $(e^2+1)/4 approx 2.10$. Since $0<=ln x<=1$, the bounds are 0 and $(e^2-1)/2 approx 3.19$.]
+
+    #solution([2.5])[With $u=t$ and $v=Q(t)$ the result is $T Q(T)-integral_0^T Q(t) dif t$. At $T=3$ the product is 27 and the integral is 9, giving 18 litre-minutes. Divide by 9 litres to obtain a mean delivery time of 2 minutes. The increasing rate puts more weight on the later times.]
+
+    #colbreak()
+    #solution([2.6])[Take $u=x^2$ and $v=sin x$. Subtract twice the integral of $x sin x$ from $x^2 sin x$. Example 2.3 gives $x^2 sin x+2x cos x-2sin x+C$. Differentiation cancels the terms $2x sin x$ and $-2x sin x$, as well as the cosine terms.]
+
+    #solution([2.7])[With $u=(ln x)^2$ and $v=x$ we obtain $[x(ln x)^2]_1^e-2[x ln x-x]_1^e=e-2$. This is approximately 0.718, between 0 and the interval length $e-1$.]
+
+    #solution([2.8])[Take $u=arctan x$ and $v=x^3/3$. The boundary term is $pi/12$. Subtract one third of $[x^2/2-1/2 ln(1+x^2)]_0^1$. This gives $pi/12-1/6+1/6 ln 2$.]
+
+    #solution([2.9])[Take $u=e^x$ both times. For $I$ the boundary term is $[-e^x cos x]_0^pi=e^pi+1$, giving $I=e^pi+1+J$. For $J$ the boundary term is zero and $J=-I$. Hence $I=(e^pi+1)/2$ and $J=-(e^pi+1)/2$. The sine is positive in the interior, as is $I$.]
+
+    #solution([2.10])[For $n>=1$ take $u=x^n$ and $v=e^x$. Then $[x^n e^x]_0^1=e$, leaving $E_n=e-n E_(n-1)$. From $E_0=e-1$ we get $E_1=1$, $E_2=e-2$ and $E_3=6-2e$. For $0<x<1$, $x>x^2>x^3$. Multiplication by $e^x>0$ and integration give $E_1>E_2>E_3>0$.]
+  ]
+]
