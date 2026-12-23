@@ -55,3 +55,31 @@
     #solution([2.10])[The straight cut wastes $6-14/3=4/3$ square metres. The uneven midpoint sum is $4.5625=73/16$. The missing area is $14/3-73/16=(224-219)/48=5/48$ square metres.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[Choose $delta=0.004/4=0.001$ m. A mesh strictly below 1 mm gives the required error. At equality the estimate $abs(S-A)<=4 norm(P)$ alone gives only $abs(S-A)<=0.004$. A sharper argument would be needed to deduce a strict inequality from that case.]
+
+    #solution([3.2])[The renamed integral is $integral_1^4 (p+2u) dif u$. With $p=1$ the end heights are 3 and 9. The area is $3(3+9)/2=18$. Integrating with respect to $p$ instead gives end heights $1+2t$ and $4+2t$, hence $3(5+4t)/2=7.5+6t$.]
+
+    #solution([3.3])[At 3 s the position is $12+4.5=16.5$ m. At 5 s it is $16.5-2=14.5$ m. By 6 s the negative triangle has base 3 and height 3. The trolley returns to 12 m after travelling $4.5+4.5=9$ m.]
+
+    #solution([3.4])[Write $E+W=26$ and $E-W=-6$. Adding gives $2E=20$, so the cyclist rides 10 km east and 16 km west. A displacement of 30 km would require at least 30 km of travel, since $abs(E-W)<=E+W$.]
+
+    #solution([3.5])[Two adjacent strips can both sample 1. Each has excess height 9 and width at most $norm(P)$. Hence the sum is between 2 and $2+18 norm(P)$. Both bounds approach 2, giving the integral 2.]
+
+    #solution([3.6])[(a) The square root is continuous on the closed interval, including zero. (b) The function is unbounded since the values at $1/n$ are $n$. Assigning a value at zero cannot fix this. (c) Only ten values differ from zero. Their combined contribution is at most $20 norm(P)$, so the integral exists and equals zero.]
+
+    #solution([3.7])[The integral is $2(7)-3(-3)+5(6-2)=43$. The weight $x$ varies. For example, put height 7 on $[2,3]$ and zero elsewhere, then move the strip to $[5,6]$. Both areas are 7. The weighted integrals are $7(2.5)$ and $7(5.5)$ by the trapezium rule.]
+
+    #solution([3.8])[The integral from 2 to 5 is $1-6=-5$. Reversing it gives 5. The constant contributes $2(2-5)=-6$, so the final answer is $5-6=-1$.]
+
+    #solution([3.9])[The whole interval gives bounds 2 and $2 sqrt(3)$. The two unit intervals give $1+sqrt(2)$ and $sqrt(2)+sqrt(3)$. The second lower rectangle now has height $sqrt(2)$ instead of 1.]
+
+    #solution([3.10])[The magnitude is at most $3(0.01)+2(0.04)=0.11$ m. Zero is possible. For example, the instrument might read exactly throughout. Errors of opposite signs can also cancel.]
+
+    #solution([3.11])[The cubic term is odd. The even part gives twice the window area, $2(14/3)=28/3$. On $[-1,2]$ the cubic term cancels on $[-1,1]$ but remains strictly negative on $[1,2]$, so its contribution is negative.]
+  ]
+]

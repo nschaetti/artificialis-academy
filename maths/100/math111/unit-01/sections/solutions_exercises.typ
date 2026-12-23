@@ -49,3 +49,29 @@
     #solution([2.9])[The right sum is $2+16/n^4 sum_(i=1)^n i^3$. The cube formula gives $2+4(1+1/n)^2$, tending to 6. The increasing profile has endpoint gap $16/n$, tending to zero. The equation $x^3=x^2$ gives 0 and 1, with only 1 in the interior. The cubic window is lower before 1 but higher afterwards. It needs $6-14/3=4/3$ extra square metres.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[The width is $3/n$. The right endpoints $1+3i/n$ start one width beyond 1 and end at 4. The limit is $integral_1^4 (2+x^2) dif x$. The integrand is continuous and the mesh tends to zero.]
+
+    #solution([3.2])[The function increases by $6-0=6$. The gap between the endpoint sums is at most $6 norm(P)$. Since both the integral and every sampled sum lie between them, $norm(P)<0.01$ suffices.]
+
+    #solution([3.3])[Join $(0,-4)$ and $(5,6)$ by a straight line. It crosses the axis at 2 s. The first triangle contributes $-2 dot 4/2=-4$ m and the second contributes $3 dot 6/2=9$ m. Displacement is 5 m and distance is 13 m. The final position is $-3+5=2$ m.]
+
+    #solution([3.4])[The first rectangle contributes 2, the second $-3$. The signed integral is $-1$ and the geometric area is $2+3=5$. The exceptional height affects at most two strips. Compared with setting the value there to zero, its effect on either sum is at most $200 norm(P)$, which tends to zero.]
+
+    #solution([3.5])[Each right endpoint $i/n$ is rational. Every height is 1 and the widths total 1. But irrational samples can be chosen in every strip, giving zero for every mesh. The two sequences of sums disagree, so no Riemann integral exists.]
+
+    #solution([3.6])[First integrate in increasing order. The integral of $f$ is $8-2=6$. Linearity gives $2(6)-3(5)+7=4$. The requested limits are reversed, so the answer is $-4$.]
+
+    #solution([3.7])[The lower graph forms a triangle of base 2 and height 2, of area 2. The upper graph forms a trapezium with heights 2 and 4, of area 6. The integral lies in $[2,6]$. The constant bounds would give the wider interval $[0,8]$.]
+
+    #solution([3.8])[Write $P-N=-7$ and $P+N=13$. Adding gives $2P=6$, so $P=3$ and $N=10$. An integral of 6 for the magnitude would violate the triangle inequality since $7>6$.]
+
+    #solution([3.9])[The odd term integrates to zero. The constant contributes 12 and the two triangles under $abs(x)$ contribute 9, leaving 3. The expression is 2 at zero and $-244$ at $-3$. By continuity it has both signs over intervals of positive length. Taking the absolute value first therefore gives a result strictly greater than 3.]
+
+    #solution([3.10])[At an interior point $c$ with $f(c)=4$, continuity gives a small interval $[c-h,c+h]$ inside $[0,1]$ on which $f(x)>2$. Its integral is at least $4h>0$. Non-negativity elsewhere prevents cancellation. The same one-sided reasoning excludes a positive endpoint value. Without continuity a function equal to 4 at one point and zero elsewhere has integral zero.]
+  ]
+]
