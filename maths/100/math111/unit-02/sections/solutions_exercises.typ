@@ -179,3 +179,34 @@
     #solution([6.12])[For four strips the combined bound is $0.0005+76/(180 dot 4^4) approx 0.00215$ litres, too large to certify the result. For eight it is $0.0005+76/(180 dot 8^4) approx 0.000603$ litres, which suffices.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[The primitive is $2sqrt(x)+C$. At zero take $lim_(t->0^+)(4-2sqrt(t))=4$. At infinity $2sqrt(R)-4$ grows without bound.]
+
+    #solution([7.2])[Put $u=x^2$ and integrate $1/2(1-1/(1+u))$ from 0 to 1. This gives $(1-ln 2)/2$. Alternatively divide first to get $x-x/(1+x^2)$ with primitive $x^2/2-1/2 ln(1+x^2)$.]
+
+    #solution([7.3])[Set $u=1+x^2$. By parts the result is $1/2[u ln u-u]_1^2=ln 2-1/2$. It lies between 0 and $(ln 2)/2$ since $0<=ln(1+x^2)<=ln 2$.]
+
+    #solution([7.4])[With $u=cos x$ reverse the limits to cancel the minus sign. Split $1/(9-u^2)$ as $1/6(1/(3-u)+1/(3+u))$. Evaluation from 0 to 1 gives $(ln 2)/6$.]
+
+    #solution([7.5])[The proposed formula needs $x>1$. Use $ln abs(ln x)$ on both $(0,1)$ and $(1,infinity)$, with independent constants. Differentiation gives $1/(x ln x)$. The value is $ln 1-ln 2=-ln 2$.]
+
+    #solution([7.6])[Equal cutoffs about zero give principal value zero. With cutoffs $h,k>0$ the sides are $ln h-ln 2$ and $ln 2-ln k$. Neither has a finite limit, so ordinary convergence fails.]
+
+    #colbreak()
+    #solution([7.7])[Integration by parts up to $R$ gives $1/4-(R/2+1/4)e^(-2R)$. The exponential dominates the linear factor, for example $e^(2R)>=2R^2$ for $R>0$. The limit is $1/4$.]
+
+    #solution([7.8])[Use $1/3(1/(x+2)-1/(x+5))$ with a common cutoff. The upper logarithmic ratio tends to zero after taking the logarithm. The answer is $1/3 ln(5/2)$, below $integral_0^infinity 1/(x+2)^2 dif x=1/2$.]
+
+    #solution([7.9])[Reflection about $1/2$ changes the numerator to $1-x$ and preserves the denominator. Adding the two forms gives $2I=J$, hence $I=J/2$.]
+
+    #solution([7.10])[The estimate is $(1+4e^(1/4)+2e^(1/2)+4e^(3/4)+e)/12 approx 1.71831884$. The exact answer is $e-1$. The absolute error is about $0.00003701$, below $e/(180 dot 4^4) approx 0.00005899$.]
+
+    #solution([7.11])[Straight segments form a triangle of area 4 litres. The parabola $4t(2-t)$ also fits all readings. Its integral from 0 to 2 is $16/3$ litres. The readings alone cannot select a model.]
+
+    #solution([7.12])[The new lead has derivative $(1-4t)e^(-t^2)$, so it peaks at $1/4$ minute, then decreases strictly. At one minute the first volume is at most 1 litre and the second is $2(1-e^(-1))>1$. Continuity gives one positive tie and strict decrease excludes another.]
+  ]
+]

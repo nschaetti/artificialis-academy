@@ -185,3 +185,34 @@
     #solution([6.12])[All sampled values at 0, 0.25, 0.5, 0.75 and 1 vanish. Both estimates and the error indicator are zero. The area is $0.05 dot 4/2=0.1$. Split at the known edges and peak to integrate each linear part exactly.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[With $h=1/2$, $S_2=(1+4(0.8)+0.5)/6=47/60$. It falls short by $pi/4-47/60 approx 0.002065$. Other curves through the readings can have different areas.]
+
+    #solution([7.2])[Set $u=e^x$ to obtain $integral_1^2 u^2/(1+u) dif u$. Division gives $u-1+1/(1+u)$. Evaluating $[u^2/2-u+ln(1+u)]_1^2$ gives $1/2+ln(3/2)>0$.]
+
+    #solution([7.3])[The new upper bound is 2. The result is $1/2[-(u+1)e^(-u)]_0^2=(1-3e^(-2))/2$. Using $sqrt(2)$ as the new limit would stop at $x=2^(1/4)$.]
+
+    #solution([7.4])[The new denominator is larger on the open interval. The new integral is $integral_0^1 1/(4+u^2) dif u=1/2 arctan(1/2) approx 0.232$, smaller than $(ln 3)/4 approx 0.275$.]
+
+    #solution([7.5])[Both approach $-infinity$, since the absolute ratios are $h/(2-h)$ and $h/(2+h)$. The left integral tends to $-infinity$ and the right to $infinity$. The integral diverges.]
+
+    #solution([7.6])[Here $cos x dif x=dif u$ is present. A primitive is $(sin^2 x)/2$ on the entire interval. Its endpoint values agree. The positive and negative halves cancel, giving zero.]
+
+    #colbreak()
+    #solution([7.7])[The derivative of $-e^(-x^2)$ is $2x e^(-x^2)$. The definite integral is $1-e^(-1)$. Any primitive differing by a constant gives the same answer.]
+
+    #solution([7.8])[The bound is about $6.44 dot 10^(-6)$. The permitted interval crosses 0.746825, so this particular bound cannot certify the rounding. The estimate still agrees with the reference value to five places.]
+
+    #solution([7.9])[The primitive gives $pi/8-(ln 2)/4$. Reflection maps the first half to the second half, so it no longer produces a second expression for the same integral. The integrand is smaller on the first half.]
+
+    #solution([7.10])[The coefficient becomes $1/(a-1)$ and the answer is $(ln a)/(a-1)$. This tends to 1 by the derivative of $ln$ at 1. Direct integration of $1/(x+1)^2$ also gives 1.]
+
+    #solution([7.11])[At one minute $D(1) approx 0.746824-0.632121=0.114703$ litres using rounded inputs. The second rate is twice the first, but the first vessel still contains more water.]
+
+    #solution([7.12])[The bracket is 80.52 to 80.58 seconds. Its midpoint is 80.55 seconds with error at most 0.03 second. Halving the count multiplies the bound by 16, giving about 0.0000775 litre, too large to guarantee that sign.]
+  ]
+]
