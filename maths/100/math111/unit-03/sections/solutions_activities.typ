@@ -34,3 +34,34 @@
     #solution([1.13])[The logarithm lies between $(2n)/(n+2)$ and 2, so the first limit is $e^2$. With exponent $3n$ the logarithm is tripled, giving $e^6$.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[We need $2^(-n)<0.01$, or $2^n>100$. Since $2^6=64$ and $2^7=128$, the first step is 7. The remaining fraction is $1/128$.]
+
+    #solution([2.2])[Subtract $(n-1)/n$ from $n/(n+1)$. The numerator after taking a common denominator is $n^2-(n-1)(n+1)=1$. Thus $a_n=1/(n(n+1))$, giving $1/2$ and $1/20$.]
+
+    #solution([2.3])[At $k=2$ the first term is $3/16$. The ratio is $1/4$, giving $(3/16)/(1-1/4)=1/4$. Indices 2 through 6 give five terms.]
+
+    #solution([2.4])[The equation $S=1-S$ suggests $1/2$. Yet $S_(2m)=0$ and $S_(2m+1)=1$. Both values occur arbitrarily late, so the partial sums have no limit.]
+
+    #solution([2.5])[The first term is $27/100$ and the ratio is $1/100$. The sum is $27/99=3/11$. After three blocks the error is $(3/11)10^(-6)$ because the next contribution begins at the seventh decimal place.]
+
+    #solution([2.6])[We need $n+1>1000$, so the first valid index is 1000. The ribbon needs just 10 terms since $2^9<1000<2^10$. Both sums are 1 but the rates of approach differ greatly.]
+
+    #colbreak()
+    #solution([2.7])[Inside the parentheses the first fractions are $1/2$ and $1/3$. Their half-sum is $5/12$. Equivalently $3/4-1/3=5/12$. The two final fractions still tend to zero.]
+
+    #solution([2.8])[The differences are $1/3+1/4=7/12$ and $1/5+1/6+1/7+1/8=533/840$. The replacements give $2(1/4)=1/2$ and $4(1/8)=1/2$.]
+
+    #solution([2.9])[Both $H_(2m)$ and $H_m$ would approach $L$, forcing the difference to approach zero. Every such difference is at least $1/2$, which rules this out.]
+
+    #solution([2.10])[Both terms tend to zero. Grouping proves that the harmonic partial sums are unbounded. For $1/2^n$ the finite geometric formula gives totals $1-2^(-n)$ tending to 1.]
+
+    #solution([2.11])[Both separated series diverge. At a common finite cutoff the difference is $H_n-(H_(n+1)-1)=1-1/(n+1)$. Taking the limit only after subtraction gives 1.]
+
+    #solution([2.12])[The sum is $H_(1000+n)-H_1000$. The first quantity grows without bound while the second is fixed. The remaining series diverges.]
+  ]
+]

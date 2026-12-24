@@ -34,3 +34,34 @@ The heights are $1/2,4/3,3/4,6/5,5/6,8/7$. Even terms lie above 1. Since $abs(b_
     #solution([1.12])[The blank length starts at 1 and is multiplied by $2/3$ each time. Step $n$ adds $1/3(2/3)^(n-1)$ metre. The total is $1-(2/3)^n$ metres. The ratio lies between 0 and 1, so the limits are 0 and 1 respectively.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([2.1])[We have $S_0=0$, $S_1=1/2$ and $S_2=4/5$. Thus $a_1=1/2$ and $a_2=3/10$. Subtracting $S_(n-1)$ from $S_n$ gives $6/((n+2)(n+3))$. Dividing both parts of $S_n$ by $n$ gives the limit 2.]
+
+    #solution([2.2])[The totals are $6,4,14/3,40/9$. The ratio is $-1/3$, so the sum is $6/(1+1/3)=9/2$.]
+
+    #solution([2.3])[The first term is $40/27$. Dividing by $1-2/3$ gives $40/9$. The full sum from zero is 15. Subtracting $5+10/3+20/9=95/9$ again gives $40/9$.]
+
+    #solution([2.4])[The initial drop contributes 2 metres. Each rebound height is travelled twice. The first height is 1.5 metres and the ratio is $3/4$. The distance is $2+2(1.5)/(1-3/4)=14$ metres.]
+
+    #solution([2.5])[With $n$ terms the error is $(3/2)3^(-n)$. We need $3^n>15000$. Since $3^8=6561$ and $3^9=19683$, take nine terms. The last index is 8.]
+
+    #solution([2.6])[The number is $1/10+6/100+6/1000+...$. The geometric tail has sum $(6/100)/(1-1/10)=1/15$. Adding $1/10$ gives $1/6$.]
+
+    #colbreak()
+    #solution([2.7])[Write the term as $1/(k+1)-1/(k+2)$. Summing gives $1/2-1/(n+2)$. The sum is $1/2$ and the remainder is $1/(n+2)$.]
+
+    #solution([2.8])[Use $1/3(1/k-1/(k+3))$. For $n>=3$ the surviving positive terms inside the parentheses are $1,1/2,1/3$. Subtract the reciprocals of $n+1,n+2,n+3$. These vanish in the limit, giving $(1+1/2+1/3)/3=11/18$.]
+
+    #solution([2.9])[The partial sums are $sqrt(n+1)-1$, which grow without bound. Each term is $1/(sqrt(k+1)+sqrt(k))$ and tends to zero. The divergence test alone is inconclusive.]
+
+    #solution([2.10])[Since $1024=2^10$, we get $H_1024>=1+10/2=6$. There are three doublings to $8192=2^13$, so $H_8192-H_1024>=3/2$.]
+
+    #solution([2.11])[The first terms tend to $1/2$ and the second alternate between 1 and $-1$. Both series diverge immediately by the test. The third terms tend to zero, but their totals $H_(n+1)-1$ are unbounded.]
+
+    #solution([2.12])[Both components converge. Linearity gives $4 dot 1-3 dot 1=1$. The original first term is $4/2-3/2=1/2$. Replacing it by zero leaves $1/2$.]
+  ]
+]
