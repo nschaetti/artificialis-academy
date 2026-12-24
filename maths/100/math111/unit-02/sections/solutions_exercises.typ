@@ -148,3 +148,34 @@
     #solution([5.12])[Example 5.9 bounds the first tail by $e^(-9)/3$ litres and proves convergence. For the second, $[-e^(-t^2)]_0^R=1-e^(-R^2)$ tends to 1 litre. Exactly $e^(-9)$ litres remain at 3 minutes.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[The left sum is $2(1+3+4)=16$ metres. The right sum is $2(3+4+6)=26$ metres. Non-decreasing speed throughout the six seconds makes these lower and upper bounds.]
+
+    #solution([6.2])[The heights are 0, $1/4$ and 0. Both sums give $1/8$ because the endpoints agree. The integral is $1/2-1/3=1/6$.]
+
+    #solution([6.3])[The second derivative $2/x^3$ is positive. The midpoint sum is $2/3+2/5=16/15$. The trapezoidal sum is $1/2+1/2+1/6=7/6$. They enclose $ln 3 approx 1.09861$.]
+
+    #solution([6.4])[The interval widths are 1, 0.5 and 1.5 hours. Their mean powers are 3, 3.5 and 2 kilowatts. The total is $3+1.75+3=7.75$ kilowatt-hours.]
+
+    #solution([6.5])[After halving the width, the old nodes carry half their previous weights. Each new midpoint receives $h/2$, where $h$ was the old width. Only the $n$ new midpoints need to be evaluated if $T_n$ is stored.]
+
+    #solution([6.6])[The heights are $0,1/16,1,81/16,16$. The result is $77/12$. Subtract $32/5$ to get $1/60$. With $D=2$, $K_4=24$ and $h=1/2$, the bound is also $1/60$.]
+
+    #colbreak()
+    #solution([6.7])[The weights sum to 14, giving $14h/3$ instead of $5h$. Five subintervals cannot be grouped into pairs.]
+
+    #solution([6.8])[Here $K_4=1$ and $D=pi$. Solve $pi^5/(180n^4)<=10^(-4)$. The fourth root of $pi^5/0.018$ is about 11.42, giving $n=12$.]
+
+    #solution([6.9])[The positive weights, including $h/3$, sum to one minute. Multiplying by 0.0005 litres per minute bounds the change by 0.0005 litres. The interpolation error remains separate.]
+
+    #solution([6.10])[Use `rules(lambda x: 1/(1+x*x), 0, 1, n)[2]`. The estimates are 0.785392157, 0.785398126 and 0.785398163. The ratios exceed 16 here. A fourth-order bound allows a faster decrease if leading contributions cancel.]
+
+    #solution([6.11])[The indicator is $abs(1.237-1.24)/15=0.0002$. It exceeds the tolerance, so refine again.]
+
+    #solution([6.12])[For four strips the combined bound is $0.0005+76/(180 dot 4^4) approx 0.00215$ litres, too large to certify the result. For eight it is $0.0005+76/(180 dot 8^4) approx 0.000603$ litres, which suffices.]
+  ]
+]

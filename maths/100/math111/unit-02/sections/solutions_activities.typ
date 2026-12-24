@@ -154,3 +154,34 @@
     #solution([5.12])[Both start at 6 and approach zero. With $u=1+t/4$ the second volume is $24ln(1+T/4)$ litres. It grows without bound and reaches 30 litres at $T=4(e^(5/4)-1)$ minutes.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[The estimate is $0.25(0.939+0.779+0.570+0.368)=0.664$ litres. A brief pulse between sample times could leave every reading unchanged.]
+
+    #solution([6.2])[We need $(1-e^(-1))/n<=0.01$, so $n>=64$. For an increasing function the left endpoints give the lower estimate and the right endpoints the upper one.]
+
+    #solution([6.3])[The two readings give $M_2=0.5(0.939+0.570)=0.7545$ litres. For $M_4$ the times are 0.125, 0.375, 0.625 and 0.875 minutes.]
+
+    #solution([6.4])[The widths are 1 and 2. The areas are $1(2+6)/2=4$ and $2(6+4)/2=10$ litres, giving 14 litres. The longer interval must carry more weight.]
+
+    #solution([6.5])[We get $r'=-2t e^(-t^2)$ and $r''=(4t^2-2)e^(-t^2)$. The sign changes at $1/sqrt(2)$. The contributions can oppose each other, so the global curvature argument does not apply.]
+
+    #solution([6.6])[The estimate is $(0+4+8)/3=4$, equal to $[x^4/4]_0^2$. The cubic term $u^3$ integrates to zero on $[-1,1]$ and its opposite endpoint values also cancel in the rule. Lower powers are exact.]
+
+    #colbreak()
+    #solution([6.7])[Eight samples give seven intervals. Apply Simpson’s rule to the first six intervals and one trapezoid to the last. The combined method no longer inherits the pure Simpson bound.]
+
+    #solution([6.8])[The average height is $m^2+h^2/4$. The trapezoid has area $h m^2+h^3/4$ and the integral is $h m^2+h^3/12$. The excess is $h^3/6$ per strip, giving $1/(6n^2)$ overall.]
+
+    #solution([6.9])[For midpoint $n>=sqrt(10^6/12) approx 288.68$, so take 289. Simpson requires $n>=(76 dot 10^6/180)^(1/4) approx 25.49$. Choose 26, the next even integer.]
+
+    #solution([6.10])[The integral is $[3x^2/2+x]_0^2=8$. All three return 8 because a straight line is integrated exactly. An odd count triggers the explicit error before any evaluations.]
+
+    #solution([6.11])[The results are 0.746826121, 0.746824257 and 0.746824141 litres. The value 0.2 belongs to the fourth power. For the pump we can compare successive values but cannot call their difference the exact error.]
+
+    #solution([6.12])[All sampled values at 0, 0.25, 0.5, 0.75 and 1 vanish. Both estimates and the error indicator are zero. The area is $0.05 dot 4/2=0.1$. Split at the known edges and peak to integrate each linear part exactly.]
+  ]
+]
