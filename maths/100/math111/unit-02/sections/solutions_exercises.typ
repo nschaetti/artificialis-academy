@@ -86,3 +86,34 @@
     #solution([3.12])[The primitive $1/2 ln abs(x-1)-1/2 ln abs(x+1)$ differentiates to $1/(x^2-1)$ away from $-1$ and 1. On $[0,2]$ the singularity at 1 makes the integrand unbounded. The endpoint values belong to different branches, so the Fundamental Theorem cannot be applied across 1.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[Choose $u=sin x$ to integrate $u^5$ directly. The result is $(sin^6 x)/6+C$. Choosing cosine would require expanding $(1-u^2)^2$.]
+
+    #solution([4.2])[The product is $(sin^2(2x))/4=(1-cos(4x))/8$. The sine in the primitive vanishes at both ends. The constant contributes $pi/16$.]
+
+    #solution([4.3])[The product is $(cos(4x)+cos(10x))/2$. Its primitive is $(sin(4x))/8+(sin(10x))/20+C$. At $pi/4$ the sine values are 0 and 1, giving $1/20$ after subtracting the lower value.]
+
+    #solution([4.4])[The mixed product integrates to zero by Activity 4.4. The squares contribute $pi/2$ each before scaling. Thus $A pi/2=2pi$ and $B pi/2=-pi/2$, giving $A=4$ and $B=-1$.]
+
+    #solution([4.5])[In the first term use $u=tan x$. In the second replace $tan^2 x$ by $sec^2 x-1$. Subtraction gives $(tan^3 x)/3-tan x+x+C$.]
+
+    #solution([4.6])[With tangent we obtain $integral_0^1 u(1+u^2) dif u=1/2+1/4=3/4$. With secant, reserve $sec x tan x dif x$ to obtain $integral_1^sqrt(2) u^3 dif u=(4-1)/4=3/4$.]
+
+    #colbreak()
+    #solution([4.7])[Put $x=2sin theta$. The angle runs from 0 to $pi/6$, where cosine stays positive. The radical cancels the corresponding factor in the differential, leaving $4integral_0^(pi/6) sin^2 theta dif theta=[2theta-sin(2theta)]_0^(pi/6)=pi/3-sqrt(3)/2$.]
+
+    #solution([4.8])[Set $x=2tan theta$. Cancelling the secants gives $1/4 integral_0^(pi/4) cos theta dif theta=sqrt(2)/8$. This is below $2 dot 1/8=1/4$.]
+
+    #solution([4.9])[Take $x=3sec theta$ with an acute angle. Cancellation gives $theta/3+C=(arccos(3/x))/3+C$. The derivative is $1/(x^2 sqrt(1-9/x^2))=1/(x sqrt(x^2-9))$.]
+
+    #solution([4.10])[The upper limit is $b=ln(1+sqrt(2))$. Integrate $cosh^2 u=(1+cosh(2u))/2$ from 0 to $b$. Since $sinh(2b)=2sqrt(2)$, the result is $(b+sqrt(2))/2 approx 1.148$, between 1 and $sqrt(2)$.]
+
+    #solution([4.11])[The denominator becomes $(8+2t^2)/(1+t^2)$. Including the differential gives $integral_0^1 1/(4+t^2) dif t=1/2 arctan(1/2)$.]
+
+    #solution([4.12])[The substitution fails at $pi$. Reflect as in Example 4.13. The second quarter has denominator $5-3cos x$ after reflection, giving $integral_0^1 1/(1+4t^2) dif t=1/2 arctan 2$. Double the sum of the quarters. The two acute angles have reciprocal tangents, so their sum is $pi/2$.]
+  ]
+]

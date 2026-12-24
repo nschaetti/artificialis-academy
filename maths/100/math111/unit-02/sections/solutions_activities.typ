@@ -90,3 +90,36 @@
     #solution([3.12])[The new numerator is $u$. Its coefficients over $u+1$ and $u+4$ are $-1/3$ and $4/3$. Integration gives $-1/3 ln 2+4/3 ln(5/4)$. This is smaller than the previous integral because the new integrand is the old one multiplied by $x^2<1$ in the interior.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[Save $cos x dif x$ and set $u=sin x$. The remaining factors give $u^2(1-u^2)$. The primitive is $(sin^3 x)/3-(sin^5 x)/5+C$. Its derivative is $sin^2 x(1-sin^2 x)cos x$.]
+
+    #solution([4.2])[Squaring $(1+cos(2x))/2$ leaves another square. Replace it by $(1+cos(4x))/2$ to obtain $(3+4cos(2x)+cos(4x))/8$. Both cosines integrate to zero. The constant gives $(3pi)/16=S_4$.]
+
+    #solution([4.3])[The difference frequency is $-3$. Since sine is odd, we get $(sin(7x)-sin(3x))/2$. A primitive is $-(cos(7x))/14+(cos(3x))/6+C$. At $pi/2$ the original sum gives $-1$ and the new difference gives 0.]
+
+    #solution([4.4])[The cosine frequencies are $m-n$ and $m+n$. For any nonzero integer $k$, $(sin(k pi))/k=0$. When $m=n$, the first cosine is 1 throughout. Its half contributes $pi/2$.]
+
+    #solution([4.5])[The remaining product is $(u^2-1)u^2$. Integrating gives $(sec^5 x)/5-(sec^3 x)/3+C$. Differentiation gives $(sec^4 x-sec^2 x)sec x tan x$, as required.]
+
+    #solution([4.6])[For $0<x<=pi/4$, $sec x>1$ so its cube is larger. Write $L=ln(sqrt(2)+1)$. The lower endpoint contributes zero in both primitives. The results are $L$ and $(sqrt(2)+L)/2$ respectively.]
+
+    #solution([4.7])[The upper angle is $pi/2$. The integral becomes $4integral_0^(pi/2) cos^2 theta dif theta=pi$. The quarter disk has area $pi dot 2^2/4=pi$.]
+
+    #colbreak()
+    #solution([4.8])[The differential supplies $3sec^2 theta$ and the denominator gives $27sec^3 theta$. Integration yields $(sin theta)/9+C=x/(9sqrt(9+x^2))+C$. The derivative simplifies to $(9+x^2-x^2)/(9(9+x^2)^(3/2))$.]
+
+    #solution([4.9])[We have $dif x=-2sec theta tan theta dif theta$. The denominator is $-4sec theta tan theta$. Thus the primitive is $theta/2+C=1/2 arccos(2/abs(x))+C$. Each interval admits its own constant.]
+
+    #solution([4.10])[At the upper limit $sinh u=1$ and $cosh u=sqrt(2)$, hence $e^u=1+sqrt(2)$. The lower limit gives $u=0$. The result $ln(1+sqrt(2)) approx 0.881$ is below $3 dot 1/3=1$.]
+
+    #solution([4.11])[For $u>0$ the factors cancel to give $u+C=ln((x+sqrt(x^2-4))/2)+C$. With $r=sqrt(x^2-4)$ the derivative is $(1+x/r)/(x+r)=1/r$. For $u<0$, $r=-2sinh u$, giving $-u+C$, the same function of $x$.]
+
+    #solution([4.12])[Subtracting a positive cosine makes the denominator smaller. We obtain $integral_0^1 2/(1+3t^2) dif t=2/sqrt(3) arctan sqrt(3)=(2pi)/(3sqrt(3))$, twice the earlier value.]
+
+    #solution([4.13])[Reflection gives Example 4.12. Directly, integrate $1/((t+1/2)^2+3/4)$ from 0 to 1. The primitive is $2/sqrt(3) arctan((2t+1)/sqrt(3))$. The angles differ by $pi/3-pi/6=pi/6$, giving $pi/(3sqrt(3))$.]
+  ]
+]
