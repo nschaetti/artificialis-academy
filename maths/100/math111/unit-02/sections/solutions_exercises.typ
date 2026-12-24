@@ -117,3 +117,34 @@
     #solution([4.12])[The substitution fails at $pi$. Reflect as in Example 4.13. The second quarter has denominator $5-3cos x$ after reflection, giving $integral_0^1 1/(1+4t^2) dif t=1/2 arctan 2$. Double the sum of the quarters. The two acute angles have reciprocal tangents, so their sum is $pi/2$.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[The truncated area is $3/2-3/R$ and tends to $3/2$. The error is $3/R$, so $R>=3000$.]
+
+    #solution([5.2])[From $L$ to 0 the integral is $(1-e^(2L))/2$. As $L->-infinity$, the exponential vanishes and the answer is $1/2$.]
+
+    #solution([5.3])[The truncated integral is $sin R$. The two sequences give 0 and 1 respectively, so there is no limit. Divergence here occurs through oscillation.]
+
+    #solution([5.4])[Symmetric integration gives zero for every cutoff, hence principal value zero. But $integral_0^R x dif x=R^2/2$ diverges, so the ordinary integral fails.]
+
+    #solution([5.5])[Stop at $b<3$. The primitive $-2sqrt(3-x)$ gives $2sqrt(3)-2sqrt(3-b)$, tending to $2sqrt(3)$ as $b->3^-$.]
+
+    #solution([5.6])[On the left use $u=1-x$ to obtain $integral_0^1 u^(-1/2) dif u=2$. On the right use $u=x-1$ to get $integral_0^2 u^(-1/2) dif u=2sqrt(2)$. The total is $2+2sqrt(2)$.]
+
+    #colbreak()
+    #solution([5.7])[Near zero compare with $x^(-p)$. The ratio tends to 1, requiring $p<1$. At infinity compare with $x^(-p-1)$. The ratio $x/(1+x)$ tends to 1, requiring $p>0$. Thus $0<p<1$. At 0 and 1 respectively the tail and the origin give logarithmic divergence.]
+
+    #solution([5.8])[From $t$ to 1 use $[x ln x-x]_t^1=-1-t ln t+t$. The limit is $-1$. The negative sign agrees with $ln x<0$ on $(0,1)$.]
+
+    #solution([5.9])[Since $1<=2+sin x<=3$, compare with $1/x^2$ and $3/x^2$. Their integrals are 1 and 3, so the integral exists and lies between these numbers.]
+
+    #solution([5.10])[Divide by $1/x$. The ratio $sqrt(1+1/x^2)/(1+4/x^2)$ tends to 1. The comparison integral diverges, so the given integral diverges.]
+
+    #solution([5.11])[Example 5.3 gives total area $C pi$, so $C=1/pi$. The probability is $(arctan 1-arctan(-1))/pi=1/2$.]
+
+    #solution([5.12])[Example 5.9 bounds the first tail by $e^(-9)/3$ litres and proves convergence. For the second, $[-e^(-t^2)]_0^R=1-e^(-R^2)$ tends to 1 litre. Exactly $e^(-9)$ litres remain at 3 minutes.]
+  ]
+]

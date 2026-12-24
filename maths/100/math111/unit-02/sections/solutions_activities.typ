@@ -123,3 +123,34 @@
     #solution([4.13])[Reflection gives Example 4.12. Directly, integrate $1/((t+1/2)^2+3/4)$ from 0 to 1. The primitive is $2/sqrt(3) arctan((2t+1)/sqrt(3))$. The angles differ by $pi/3-pi/6=pi/6$, giving $pi/(3sqrt(3))$.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[The totals are $ln 2,2ln 2,3ln 2$ and $1/2,3/4,7/8$. In general $ln R$ increases without bound, while $1-1/R$ approaches 1.]
+
+    #solution([5.2])[Solve $ln R=10$ to obtain $R=e^10 approx 22026.5$. At 100 the area is only $ln 100 approx 4.61$. Very slow growth can look like a plateau.]
+
+    #solution([5.3])[The left area is $pi/4+pi/2=(3pi)/4$ and the right area is $pi/2-pi/4=pi/4$. The integral over $[0,1]$ was transferred from the right to the left.]
+
+    #solution([5.4])[Divide numerator and denominator by $R^2$. The limit is $1/2 ln(k^2)=ln k$, so take $k=1/3$.]
+
+    #solution([5.5])[The area is $2-2sqrt(1-b)$ and tends to 2 as $b->1^-$, so $2sqrt(1-b)<=0.02$ requires $b>=0.9999$.]
+
+    #solution([5.6])[The left contribution is $ln h -> -infinity$ and the right is $-ln k -> infinity$. Endpoint subtraction gives zero by ignoring the singularity. Equal cutoffs hide the divergence.]
+
+    #colbreak()
+    #solution([5.7])[Near zero $3(1-t^(1/3))$ tends to 3. At infinity $3(R^(1/3)-1)$ is unbounded. No exponent satisfies both $p<1$ and $p>1$.]
+
+    #solution([5.8])[The remaining area is $1/(ln R)$, so $R>=e^100$. For exponential decay $e^(-R)<=0.01$ requires only $R>=ln 100 approx 4.605$.]
+
+    #solution([5.9])[Taking reciprocals gives $1/(x+1)>=1/(2x)$. The smaller integral diverges. An upper bound with infinite area gives no information, since even $1/x^2<=1/x$ on this interval.]
+
+    #solution([5.10])[Near zero the ratio is $1/sqrt(1+x^2)->1$. At infinity divide by $x^(-3/2)$ to obtain $1/sqrt(1+1/x^2)->1$. Both tests give convergence.]
+
+    #solution([5.11])[Solve $4/m^2=1/2$ with $m>=2$ to obtain $m=2sqrt(2)$. Every positive multiple of $1/x$ has infinite area on this interval. Zero would give total area zero.]
+
+    #solution([5.12])[Both start at 6 and approach zero. With $u=1+t/4$ the second volume is $24ln(1+T/4)$ litres. It grows without bound and reaches 30 litres at $T=4(e^(5/4)-1)$ minutes.]
+  ]
+]
