@@ -55,3 +55,34 @@
     #solution([2.10])[For $n>=1$ take $u=x^n$ and $v=e^x$. Then $[x^n e^x]_0^1=e$, leaving $E_n=e-n E_(n-1)$. From $E_0=e-1$ we get $E_1=1$, $E_2=e-2$ and $E_3=6-2e$. For $0<x<1$, $x>x^2>x^3$. Multiplication by $e^x>0$ and integration give $E_1>E_2>E_3>0$.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[The quotient is $x+2$ and the remainder is $-x-1$. Integrate $x+2-x/(1+x^2)-1/(1+x^2)$ to obtain $x^2/2+2x-1/2 ln(1+x^2)-arctan x+C$. All real inputs are allowed.]
+
+    #solution([3.2])[Factor to obtain $(x-2)(x+2)/((x-2)(x+1))$. The simplified form is $1+1/(x+1)$, with a hole at 2 and a vertical asymptote at $-1$. Use $x+ln abs(x+1)+C$ separately on the three intervals separated by $-1$ and 2.]
+
+    #solution([3.3])[Write $4x+7=A(x+2)+B(x-1)$. Matching coefficients gives $A+B=4$, $2A-B=7$. Substitution at 1 and $-2$ gives $3A=11$ and $-3B=-1$, the same solution. The primitive is $11/3 ln abs(x-1)+1/3 ln abs(x+2)+C$ on each interval avoiding 1 and $-2$.]
+
+    #solution([3.4])[The fraction equals $1/2(1/(x+1)-1/(x+3))$. Evaluation gives $1/2 ln(3/2)$, approximately 0.203. The function decreases from $1/3$ to $1/8$ over a unit interval. These heights bound the answer.]
+
+    #solution([3.5])[Clearing denominators gives $1=A(x+2)+B(2x+1)$. At $-1/2$ and $-2$ we obtain $A=2/3$, $B=-1/3$. Divide the first coefficient by 2 when integrating. The result is $1/3 ln abs(2x+1)-1/3 ln abs(x+2)+C$ on each interval avoiding both roots.]
+
+    #solution([3.6])[Expand $x^2+1=(x-1)^2+2(x-1)+2$. Dividing gives reciprocal powers with coefficients 1, 2 and 2. The family is $ln abs(x-1)-2/(x-1)-1/(x-1)^2+C$ on each side of 1.]
+
+    #colbreak()
+    #solution([3.7])[Clearing denominators gives $1=A(x+1)^2+B x(x+1)+D x$. At 0 and $-1$ obtain $A=1$, $D=-1$. The quadratic coefficient gives $B=-1$. Evaluate $[ln x-ln(x+1)+1/(x+1)]_1^2=ln(4/3)-1/6$.]
+
+    #solution([3.8])[Set $Q=(x+1)^2+4$. Since $4x+1=2Q'-3$, the primitive is $2ln Q-3/2 arctan((x+1)/2)+C$ on the real line. The first derivative contributes $(4x+4)/Q$ and the second contributes $-3/Q$.]
+
+    #solution([3.9])[Write $2x^2+x+3=A(x^2+1)+(B x+D)x$. Then $A=3$, $B=-1$, $D=1$. Omitting $B$ would force the quadratic and constant coefficients to agree. Integrate $3/x+(1-x)/(1+x^2)$ to get $3ln abs(x)-1/2 ln(1+x^2)+arctan x+C$ for $x<0$ or $x>0$ separately.]
+
+    #solution([3.10])[The lower value is zero. At 1 the primitive gives $pi/8+1/4$. This is smaller than $pi/4$, the integral of $1/(1+x^2)$, as expected since squaring the denominator reduces the height for $x>0$.]
+
+    #solution([3.11])[Put $u=x^2$. The limits remain 0 and 1. The denominator becomes $(u+1)(u+2)$, so integrate $1/(u+1)-1/(u+2)$. The result is $ln 2-ln 3+ln 2=ln(4/3)$.]
+
+    #solution([3.12])[The primitive $1/2 ln abs(x-1)-1/2 ln abs(x+1)$ differentiates to $1/(x^2-1)$ away from $-1$ and 1. On $[0,2]$ the singularity at 1 makes the integrand unbounded. The endpoint values belong to different branches, so the Fundamental Theorem cannot be applied across 1.]
+  ]
+]
