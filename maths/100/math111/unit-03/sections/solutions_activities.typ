@@ -65,3 +65,34 @@
     #solution([2.12])[The sum is $H_(1000+n)-H_1000$. The first quantity grows without bound while the second is fixed. The remaining series diverges.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[The proposed bound grows with the index. For example the series with every term equal to 1 has $S_n=n$ and diverges. Even the harmonic series satisfies $H_n<=n$.]
+
+    #solution([3.2])[Since $2^k-1>=2^(k-1)$ for $k>=1$, the proposed upper bound works. From $k=2$ it sums to $(1/2)/(1-1/2)=1$. The first term is 1, so the series from $k=1$ is bounded by 2.]
+
+    #solution([3.3])[The upper bound diverges, so it gives no finite ceiling. Instead $0<1/(k^2+k)<=1/k^2$ proves convergence. In fact the sum is 1 by telescoping.]
+
+    #solution([3.4])[Choose $b_k=1/k$. The ratio becomes $(5+3/k^2)/(2+1/k^2+1/k^3)->5/2$. This time the comparison series is harmonic, so the given series diverges.]
+
+    #solution([3.5])[A lower bound by a convergent series is insufficient. Take $a_k=1/k^2$ and $b_k=1/k^3$. Both sums converge since $0<b_k<=a_k$, yet $a_k/b_k=k$.]
+
+    #solution([3.6])[The function is continuous, positive and decreasing. The integral is $e^(-1)$, about 0.368. The series sums to $e^(-1)/(1-e^(-1))=1/(e-1)$, about 0.582. Both converge but their values differ.]
+
+    #colbreak()
+    #solution([3.7])[The midpoint is $S_10+1/2(1/11+1/10) approx 1.64522$. Its error before rounding is at most $1/220 approx 0.00455$. The partial sum alone misses at least $1/11$, twenty times this maximum error.]
+
+    #solution([3.8])[The bound is $1/(2n^2)$. We need $n^2>=50$, so 8 terms suffice. An upper bound exceeding the target for 7 terms does not by itself prove the actual error exceeds it.]
+
+    #solution([3.9])[For $s>0$, division by $k^(1/2-s)$ gives $1/(1+k^(-s))->1$. Hence $s-1/2>1$ is necessary and sufficient, giving $s>3/2$. For $s<=0$ the denominator is at most 2 and the terms cannot tend to zero.]
+
+    #solution([3.10])[The ratio is $(n+1)/5$, which tends to infinity. The first terms decrease, but after the ratio reaches 1 the terms begin to grow and the series diverges.]
+
+    #solution([3.11])[For $4n+5$ the root tends to $4/3>1$, giving divergence. For $3n+4$ the root tends to 1. But the base is greater than 1 for every $n$, so the terms exceed 1 and the series diverges.]
+
+    #solution([3.12])[The ratio test compares consecutive terms of one sequence. Limit comparison compares two sequences at the same index. In the new problem divide by $1/n$ to obtain $n^3/(n^3+1)->1$. The harmonic comparison gives divergence.]
+  ]
+]

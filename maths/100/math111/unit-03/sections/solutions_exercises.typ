@@ -65,3 +65,34 @@ The heights are $1/2,4/3,3/4,6/5,5/6,8/7$. Even terms lie above 1. Since $abs(b_
     #solution([2.12])[Both components converge. Linearity gives $4 dot 1-3 dot 1=1$. The original first term is $4/2-3/2=1/2$. Replacing it by zero leaves $1/2$.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([3.1])[The partial sums are non-decreasing and bounded above by 4. They converge to a value at most 4. For example $a_n=2^(-n)$ satisfies the bound and has sum 1.]
+
+    #solution([3.2])[Since $0<=sin^2 n<=1$, the terms lie between 0 and $1/n^2$. The latter series converges with sum at most 2 by Example 3.1. Thus the given sum is at most 2.]
+
+    #solution([3.3])[For $n>=2$, $sqrt(n^2+4)<=sqrt(2)n$. Each term is at least $1/(sqrt(2)n)$. This positive multiple of the harmonic series diverges.]
+
+    #solution([3.4])[Divide by $1/n^(3/2)$. The ratio is $(1+2/n)/sqrt(1+1/n^5)->1$. The comparison series converges because $3/2>1$.]
+
+    #solution([3.5])[Split the term into $1/n^(3-s)+1/n^3$. The second series converges. The first converges for $3-s>1$, giving $s<2$. At 2 it becomes harmonic and for larger $s$ it is at least as large.]
+
+    #solution([3.6])[On $[2,infinity)$ the denominator is continuous, positive and increasing, so its reciprocal satisfies the test. Substitution $u=ln x$ gives $integral_(ln 2)^infinity 1/u dif u$, which diverges. A second logarithmic factor gives convergence as in Section 3.5.]
+
+    #colbreak()
+    #solution([3.7])[The lower bound is $1/(2 dot 11^2)=1/242$ and the upper bound is $1/(2 dot 10^2)=1/200$. Since $1/242>0.004$, ten terms cannot meet the target.]
+
+    #solution([3.8])[The interval width is $1/n-1/(n+1)=1/(n(n+1))$. Half this width is at most 0.0001 if $n(n+1)>=5000$. Since $70 dot 71=4970$ and $71 dot 72=5112$, take 71 terms.]
+
+    #solution([3.9])[The ratio is $(1+1/n)^2/3->1/3$, giving convergence. At $n=5$ the ratio is $12/25<1/2$ and it decreases thereafter. Thus $a_(n+1)<=a_n/2$ for $n>=5$.]
+
+    #solution([3.10])[Cancelling factorials gives $a_(n+1)/a_n=(n/(n+1))^n=1/(1+1/n)^n$. The limit is $1/e<1$, so the series converges.]
+
+    #solution([3.11])[The root tends to $c$. There is convergence for $0<c<1$ and divergence for $c>1$. At $c=1$ the terms approach $1/e$, so the divergence test settles the boundary.]
+
+    #solution([3.12])[The ratio is undefined at every odd index. Comparison with $2^(-n)$ proves convergence. Only $n=2k$ contributes, giving $sum_(k=1)^infinity (1/4)^k=(1/4)/(1-1/4)=1/3$.]
+  ]
+]
