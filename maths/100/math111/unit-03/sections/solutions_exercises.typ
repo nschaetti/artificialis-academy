@@ -96,3 +96,34 @@ The heights are $1/2,4/3,3/4,6/5,5/6,8/7$. Even terms lie above 1. Since $abs(b_
     #solution([3.12])[The ratio is undefined at every odd index. Comparison with $2^(-n)$ proves convergence. Only $n=2k$ contributes, giving $sum_(k=1)^infinity (1/4)^k=(1/4)/(1-1/4)=1/3$.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[The terms are $-1/2,1/4,-1/6,1/8$. The totals are $-1/2,-1/4,-5/12,-7/24$. Each term is $-1/2$ times the corresponding alternating harmonic term, so the sum is $-(ln 2)/2$.]
+
+    #solution([4.2])[The magnitudes approach $1/2$. Hence the signed terms cannot approach zero. The divergence test is decisive.]
+
+    #solution([4.3])[The magnitudes decrease to zero. Thus $S_4<=S<=S_5$. Adding the fractions gives $1-1/3+1/5-1/7=76/105$ and $S_5=76/105+1/9=263/315$.]
+
+    #solution([4.4])[Solve $1/sqrt(n+1)<=0.01$. We need $n+1>=10000$, so $n=9999$. This odd partial sum is an upper bound because the next term is negative.]
+
+    #solution([4.5])[The six terms sum to 0.4046875. The seventh term is positive with size $1/(7 dot 2^7)=1/896$. Thus the value lies between 0.4046875 and $0.4046875+1/896<0.405804$.]
+
+    #solution([4.6])[In the first series $1/(n^2+4)<=1/n^2$, giving absolute convergence. The second magnitudes decrease to zero but give a tail of the divergent p-series with $p=1/2$. The second series converges conditionally.]
+
+    #colbreak()
+    #solution([4.7])[The magnitude divided by $n^(1-p)$ is $(n/(n+1))^p -> 1$. For $p<=1$ the terms fail to tend to zero. For $p>1$ they tend to zero and the derivative of $x/(x+1)^p$ has the sign of $1+(1-p)x$, eventually negative. Alternation gives convergence. It is absolute for $p>2$ and conditional for $1<p<=2$.]
+
+    #solution([4.8])[Every pair sums to zero, so $S_(2k)=0$ and $S_(2k-1)=1/k$. Both tend to zero. The absolute sum through $2k$ is $2H_k$, which diverges. Convergence is conditional.]
+
+    #solution([4.9])[The swap leaves every partial sum from the second onwards unchanged, so the sum is $ln 2$. Deleting the first term subtracts 1, giving $ln 2-1$.]
+
+    #solution([4.10])[The indices are $1,2,4,3,6,8$. The total is $1-1/2-1/4+1/3-1/6-1/8=7/24$. This equals half of $S_4=7/12$.]
+
+    #solution([4.11])[The magnitudes are at most $2^(-n)$, so there is absolute convergence. The triangle inequality bounds the error by $sum_(n=9)^infinity 2^(-n)=1/256$.]
+
+    #solution([4.12])[For $abs(x)<1$ compare $abs(x)^n/n$ with $abs(x)^n$ to obtain absolute convergence. At 1 the series is alternating harmonic and conditionally convergent. At $-1$ every term is $-1/n$, giving divergence to $-infinity$.]
+  ]
+]

@@ -96,3 +96,36 @@
     #solution([3.12])[The ratio test compares consecutive terms of one sequence. Limit comparison compares two sequences at the same index. In the new problem divide by $1/n$ to obtain $n^3/(n^3+1)->1$. The harmonic comparison gives divergence.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([4.1])[Adding $1/5$ gives $S_5=47/60$. Subtracting $1/6$ gives $S_6=37/60$. Thus $35/60<37/60<47/60<50/60$. The new interval has width $10/60=1/6$.]
+
+    #solution([4.2])[The terms are $-1,1/3,-1/5,1/7$. Set $k=n+1$ to get $sum_(k=1)^infinity (-1)^k/(2k-1)$. Both the exponent and the denominator must change.]
+
+    #solution([4.3])[The positive square roots increase without bound, so their reciprocals decrease to zero. The difference between these totals is $b_100=1/10$.]
+
+    #solution([4.4])[Each pair contributes $1/(2k)$, so $S_(2m)=H_m/2$ grows without bound. Both lists of terms tend to zero, but for $k>1$ the magnitude rises from $1/(2k)$ to $1/(k+1)$ infinitely often.]
+
+    #solution([4.5])[The midpoint is approximately 0.69109. Its maximum error before rounding is half the interval width, $1/(2 dot 11)=1/22$. Using one endpoint alone gives the bound $1/11$.]
+
+    #solution([4.6])[For nine terms the bound is $1/(10 dot 2^10) approx 0.00009766$. For eight it is $1/(9 dot 2^9) approx 0.000217$. Nine suffice. The additional factor $2^(-(n+1))$ shrinks geometrically.]
+
+    #solution([4.7])[The distance series is the reciprocal-square series. Example 3.1 bounds its sum by 2. The series of signed steps is absolutely convergent, hence the limiting position exists.]
+
+    #colbreak()
+    #solution([4.8])[Both sequences of magnitudes decrease to zero for $n>=2$. Substitution $u=ln x$ in the two integrals gives $1/u$ and $1/u^2$ as integrands on $[ln 2,infinity)$. The first absolute series diverges and the second converges. The signed series are respectively conditionally and absolutely convergent.]
+
+    #solution([4.9])[The order begins $-1/2,1,-1/8,1/4,-1/32,1/16$. The absolute series has ratio $1/2$ and sum 2. Hence the rearrangement preserves the original sum $2/3$.]
+
+    #solution([4.10])[The first extra term is $1/(2m+1)$. After the second extra term the net addition is $1/(4m+2)$. Both tend to zero. Thus all three index classes have the same limit. Checking only block endpoints could hide oscillation within blocks.]
+
+    #solution([4.11])[Adding $1/7$ gives $389/420<1$. Adding $1/9$ then gives $1307/1260>1$. Every crossing uses at least one term of the required sign, always in order. Infinitely many crossings exhaust both lists.]
+
+    #solution([4.12])[For $b_n=n^2/3^n$, $b_(n+1)/b_n=(1+1/n)^2/3->1/3$. The absolute series converges. A signed ratio tends to $-1/3$, while the test in Section 3 compares non-negative magnitudes.]
+
+    #solution([4.13])[We have $0<n/(n^3+9)<=1/n^2$, giving absolute convergence. The ratio $((n+1)/n)(n^3+9)/((n+1)^3+9)$ still tends to 1.]
+  ]
+]
