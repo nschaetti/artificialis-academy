@@ -127,3 +127,34 @@ The heights are $1/2,4/3,3/4,6/5,5/6,8/7$. Even terms lie above 1. Since $abs(b_
     #solution([4.12])[For $abs(x)<1$ compare $abs(x)^n/n$ with $abs(x)^n$ to obtain absolute convergence. At 1 the series is alternating harmonic and conditionally convergent. At $-1$ every term is $-1/n$, giving divergence to $-infinity$.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[The centre is $-2$. Put $z=x+2$. Then $P_3=1+z/2+z^2/3+z^3/4$. At $-1$ this gives $25/12$. The infinite series there is harmonic and diverges.]
+
+    #solution([5.2])[The distances give $3<=R<=5$. At 6 the distance is 2, so convergence is absolute. At 7 the distance is 3 and the outcome is undecided. At 10 the distance is 6, giving divergence.]
+
+    #solution([5.3])[The ratio limit is $abs(x-1)/2$ away from 1, giving $R=2$. At $-1$ the signs cancel, giving the divergent harmonic series. At 3 the alternating harmonic series starts negative and converges conditionally. The interval is $(-1,3]$.]
+
+    #solution([5.4])[The root tends to $3abs(x)$, so $R=1/3$. At each endpoint the magnitude $(n/(n+1))^n$ tends to $1/e$. Neither endpoint works. The interval is $(-1/3,1/3)$.]
+
+    #solution([5.5])[Write $z=x-1$. Then $1/(3+z)=1/3-z/9+z^2/27-z^3/81+...$ with ratio $-z/3$. Thus $abs(z)<3$, or $-2<x<4$. At either endpoint the term magnitudes stay at $1/3$.]
+
+    #solution([5.6])[Multiply $sum_(n=0)^infinity 3^n x^(2n)$ by $x^2$. The equation $2n+2=10$ gives $n=4$, so the coefficient is 81. The condition $3x^2<1$ gives $R=1/sqrt(3)$.]
+
+    #colbreak()
+    #solution([5.7])[The error is $(1/3)^(N+1)/(1-1/3)=1/(2 dot 3^N)$. We need $3^N>500$. Since $3^5=243$ and $3^6=729$, take $N=6$, which uses seven terms. The estimate is $1093/729$.]
+
+    #solution([5.8])[The coefficient of $x^n$ is $sum_(k=0)^n (-1)^k$, equal to 1 for even $n$ and 0 for odd $n$. The series $1+x^2+x^4+...$ agrees with $1/(1-x^2)$ for $abs(x)<1$.]
+
+    #solution([5.9])[Activity 5.10 gives $sum n(n-1)/2^n=4$. Example 5.10 gives $sum n/2^n=2$. Both converge, so their sum is 6.]
+
+    #solution([5.10])[For $abs(x)<1$, integration gives $ln(1+x)=sum_(n=1)^infinity (-1)^(n-1) x^n/n$. At 1 the sum is $ln 2$ by Section 4. At $-1$ it is the negative harmonic series. The interval is $(-1,1]$.]
+
+    #solution([5.11])[After $m$ terms the bound is $1/((2m+1)2^(2m+1))$. At $m=5$ the denominator is 22528. At $m=6$ it is 106496. Thus six terms suffice and five fail the stated bound.]
+
+    #solution([5.12])[At the centre only the constant term survives, so $f(a)=c_0$. After one differentiation the constant is $c_1$, and after two it is $2c_2$. Differentiating again gives $f'''(a)=3 dot 2 dot 1 c_3=6c_3$.]
+  ]
+]

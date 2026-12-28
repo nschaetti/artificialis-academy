@@ -129,3 +129,34 @@
     #solution([4.13])[We have $0<n/(n^3+9)<=1/n^2$, giving absolute convergence. The ratio $((n+1)/n)(n^3+9)/((n+1)^3+9)$ still tends to 1.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([5.1])[The centre is 0. The coefficients are $0,1,-1/2,1/3,-1/4$. For $n>=1$, $c_n=(-1)^(n-1)/n$. The constant term needs a separate definition because the formula divides by $n$.]
+
+    #solution([5.2])[The signed error is $(-1/2)^7/(3/2)=-1/192$. The polynomial lies above the curve. For $P_7$ the exponent is 8 and the signed error becomes positive.]
+
+    #solution([5.3])[Divergence at distance 4 gives $3<=R<=4$. If $R=4$, the series could converge at 6 and diverge at $-2$. Opposite endpoints need independent tests.]
+
+    #solution([5.4])[The new ratio contains $(n/(n+1))^2$, still tending to 1. The radius is 3. At both ends the magnitudes are $1/n^2$, so convergence is absolute throughout $[-1,5]$.]
+
+    #solution([5.5])[The ratios are $abs(x)/(n+1)->0$ and $(n+1)abs(x)->infinity$ for $x!=0$. Both sums equal 1 at zero. The first radius is infinite and the second is zero.]
+
+    #solution([5.6])[Write $4-x=-(1+(x-5))$. Thus $f(x)=-sum_(n=0)^infinity (-1)^n(x-5)^n$ for $abs(x-5)<1$, or $4<x<6$. The constant is $f(5)=-1$.]
+
+    #colbreak()
+    #solution([5.7])[Take $u=-x^3/2$ and multiply by $1/2$. The terms are $1/2-x^3/4+x^6/8-x^9/16$. We need $abs(x)<root(3,2)$. At the positive endpoint the terms alternate between $1/2$ and $-1/2$. At the negative endpoint all terms are $1/2$. Neither series converges.]
+
+    #solution([5.8])[Every coefficient after the constant cancels. The resulting polynomial 1 is defined on all of $RR$. The original two geometric sums can be subtracted only for $abs(x)<1$. In particular we have not assigned a sum to $1+1+...$.]
+
+    #solution([5.9])[The coefficient is $1+2+...+2^n=2^(n+1)-1$. At degree 3 this is $1+2+4+8=15$. Both series converge absolutely for $abs(x)<1/2$. At either endpoint the product series terms fail to tend to zero.]
+
+    #solution([5.10])[The second derivative is $2/(1-x)^3=sum_(n=2)^infinity n(n-1)x^(n-2)$. Multiplication by $x^2$ gives $(2x^2)/(1-x)^3$. Substitution of $1/2$ gives 4.]
+
+    #solution([5.11])[At both endpoints the absolute series is $sum 1/n^2$. Differentiation gives $sum_(n=1)^infinity x^(n-1)/n$. At 1 this diverges. At $-1$ it is alternating harmonic, so only the positive endpoint is lost.]
+
+    #solution([5.12])[The approximation is $1/2-1/24+1/160=223/480 approx 0.464583$. The next term is negative, so this is an overestimate. Its error is at most $1/(7 dot 2^7)=1/896$.]
+  ]
+]
