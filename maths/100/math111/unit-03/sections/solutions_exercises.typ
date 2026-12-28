@@ -189,3 +189,34 @@ The heights are $1/2,4/3,3/4,6/5,5/6,8/7$. Even terms lie above 1. Since $abs(b_
     #solution([6.12])[Write $u=h+h^2/2$. The expansion is $1/2(1-u+u^2-u^3+...)$. Collecting powers through degree 3 gives $1/2-h/2+h^2/4+0h^3$. For $abs(h)<1/2$ the expanded terms are absolutely summable since $abs(h)+abs(h)^2/2<5/8$. This justifies collecting equal powers.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[We have $E_6=1957/720 approx 2.718056$. The tail is at most $8/(7 dot 7!)<0.000227$. This proves the stated inequalities. The stated interval alone crosses 2.7185, but the sharper upper estimate of 2.718283 just obtained certifies 2.718.]
+
+    #solution([7.2])[Solve $4/(2m+1)<0.001$, giving $m>1999.5$. The first admissible count is 2000. The next term is positive, so the estimate is low.]
+
+    #solution([7.3])[The error is at most $4/11(2^(-11)+3^(-11))<0.000180$. Ten terms in total already beat the direct bound after 2000 terms, which is $4/4001 approx 0.00099975$.]
+
+    #solution([7.4])[Integrating $1-t^2+t^4/2$ gives $1/2-1/24+1/320 approx 0.46145833$. The first omitted contribution is $-1/(42 dot 2^7)$. The approximation is high by at most $1/5376$.]
+
+    #solution([7.5])[The expansion begins $1/2-t^2/24+t^4/720$, so $f(0)=1/2$. The first two terms give $1/2-1/72=35/72$. The next integrated term bounds the error by $1/3600$. The estimate is low.]
+
+    #solution([7.6])[The cubic terms cancel. The numerator is $x^5/120+O(x^7)$, so dividing gives $1/120+O(x^2)$. The limit is $1/120$. The cubic alone omits the first surviving term.]
+
+    #colbreak()
+    #solution([7.7])[Even powers cancel in the numerator, leaving $2(x+x^3/6+x^5/120+O(x^7))$. Dividing by $2x$ gives $1+x^2/6+x^4/120+O(x^6)$ and the limit 1.]
+
+    #solution([7.8])[At 0.6 the quadratic gives 1.78. The next term is 0.036 and subsequent ratios are at most 0.15. Hence $e^(0.6)<=1.78+0.036/0.85<2$. At 0.8 the quadratic alone gives 2.12 and the remaining terms are positive. Continuity gives a root and strict increase gives uniqueness.]
+
+    #solution([7.9])[The rule $V_(n+1)=0.9V_n+2$ has fixed point 20. Subtract 20 to obtain $V_n-20=(5-20)(0.9)^n$. Thus $V_n=20-15(0.9)^n$ litres and the limit is 20 litres.]
+
+    #solution([7.10])[The geometric sum is $(3h)/(1-e^(-2h))$. The denominator is $2h+O(h^2)$, so the limit is $3/2$. Direct integration gives $[-3e^(-2t)/2]_0^infinity=3/2$, interpreting the upper endpoint as a limit.]
+
+    #solution([7.11])[Solve $e^(-lambda)=1/3$, giving $lambda=ln 3$ and $B(t)=3^(-t)$. The third minute contributes $B(2)-B(3)=1/9-1/27=2/27$ metre.]
+
+    #solution([7.12])[The coefficients are $0,4/(3pi),4/(5pi)$. Including the fundamental gives $4/pi(1-1/3+1/5)=52/(15pi) approx 1.1035$, about 0.1035 above the target 1.]
+  ]
+]

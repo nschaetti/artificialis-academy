@@ -195,3 +195,34 @@
     #solution([6.14])[Factor out 4 to obtain $1/4 sum_(k=0)^infinity (-1)^k((x-1)/2)^(2k)$. It converges for $-1<x<3$. At either endpoint the terms have magnitude $1/4$. The complex zeros $1 plus.minus 2i$ are both at distance 2 from 1.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([7.1])[We have $E_7 approx 2.718253968$ and the upper correction is $9/(8 dot 8!) approx 0.000027902$. The interval crosses several rounding boundaries. It cannot certify five places. Indices 0 through 7 give eight terms.]
+
+    #solution([7.2])[Both next terms are negative, so both estimates are high. Allowing for displayed rounding gives $3.14159118<pi<3.14159935$. The interval crosses 3.141595. It does not certify the fifth decimal place.]
+
+    #solution([7.3])[The next term is positive, so the eight-term estimate is low. It gives approximately 0.746822807. Using outward rounding at both ends gives $0.74682280<V<0.74682427$ litres.]
+
+    #solution([7.4])[The first two alternating sums for the integrand bound it because the term magnitudes decrease for $0<=t<=1$. Integrating gives $17/18<=I<=1$. The four-term estimate lies within these bounds.]
+
+    #solution([7.5])[The numerator is $x^2/2+O(x^3)$ and the denominator is $x^2/2+O(x^4)$. Division by $x^2$ gives limit 1. A linear approximation cancels completely and conceals the quadratic term.]
+
+    #solution([7.6])[The quotient reduces to $tan(x/2)$ because $sin x=2sin(x/2)cos(x/2)$. It behaves like $x/2$. The series give the same result by dividing $x^2/2+O(x^4)$ by $x+O(x^3)$.]
+
+    #colbreak()
+    #solution([7.7])[The positive root is $sqrt(3)-1 approx 0.73205$, below 0.739. The missing fourth-order term near this point is about 0.012. Solving the quadratic exactly does not remove the error from replacing cosine.]
+
+    #solution([7.8])[With $W_0=0$, the rule is $W_(n+1)=0.8(W_n+3)=0.8W_n+2.4$. Thus $W_n=12(1-0.8^n)$ and the readings tend to 12 litres. The readings are now taken just before the next refill.]
+
+    #solution([7.9])[The right sum is $R(h)=h e^(-h)/(1-e^(-h))$. Subtraction gives $L(h)-R(h)=h$. The mean at $h=1/4$ is about 1.00520 litres.]
+
+    #solution([7.10])[The constant-rate machine colours 0.25 metre by half a minute. The exponential model colours $1-1/sqrt(2) approx 0.29289$ metre. Both reach 0.5 metre at one minute and agree at every integer time.]
+
+    #solution([7.11])[The fifth harmonic gives $2/pi$ times $pi/2$, which is 1. The second harmonic is absent, so all three products integrate to zero.]
+
+    #solution([7.12])[At $pi/2$ the sines alternate between 1 and $-1$. The sum is $4/pi$ times the alternating odd reciprocal sum $pi/4$, hence 1. At 0 every sine is zero, giving 0 for every finite sum.]
+  ]
+]
