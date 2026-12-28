@@ -158,3 +158,34 @@ The heights are $1/2,4/3,3/4,6/5,5/6,8/7$. Even terms lie above 1. Since $abs(b_
     #solution([5.12])[At the centre only the constant term survives, so $f(a)=c_0$. After one differentiation the constant is $c_1$, and after two it is $2c_2$. Differentiating again gives $f'''(a)=3 dot 2 dot 1 c_3=6c_3$.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[Write $h=x+1$. The coefficients are $2,0,-3,2$. Thus $P_3=2-3h^2+2h^3$. With $h=0.2$ the estimate is $2-0.12+0.016=1.896$.]
+
+    #solution([6.2])[Taylor’s theorem gives $12(0.2)^5/(5!)=0.000032$ as an upper bound, assuming the stated smoothness hypotheses of the theorem.]
+
+    #solution([6.3])[All derivatives of $g$ vanish at zero. The two series are identical and sum to $e^x$. Only the first function is analytic at zero, since $g$ is positive at every nonzero input.]
+
+    #solution([6.4])[The powers are $2+2k$. For $k=3$ the coefficient is $(-3)^3/(3!)=-9/2$. The derivative is $8! dot (-9/2)=-181440$. The series converges everywhere.]
+
+    #solution([6.5])[Substituting $2x$ gives $2x-(4x^3)/3+(4x^5)/15$. This is also $P_6$. Apply the sine remainder at argument 0.2 to get $(0.2)^7/(7!)<2.54 dot 10^(-9)$.]
+
+    #solution([6.6])[Substitution gives $-sum_(n=1)^infinity (3x)^n/n$. The interval is $[-1/3,1/3)$. At $-1/3$ the sum is $ln 2$. At $1/3$ the negative harmonic series diverges.]
+
+    #colbreak()
+    #solution([6.7])[The polynomial is $x/2-x^3/24+x^5/160$. We require $abs(x/2)<=1$. The sums at $-2$ and 2 are $-pi/4$ and $pi/4$, respectively.]
+
+    #solution([6.8])[With $h=x-1$, write $e^(2x)=e^2 e^(2h)=e^2 sum_(n=0)^infinity (2h)^n/(n!)$ for every real $x$. The linear coefficient is $2e^2$, equal to the derivative at 1.]
+
+    #solution([6.9])[Centre 1 lies too far away for convergence. At centre 4 the variable is 0.1. The quadratic gives $ln 4+0.1-0.005=ln 4+0.095$. The error is at most $(0.1)^3/3=1/3000$.]
+
+    #solution([6.10])[For exponent $-1/2$ the coefficients are $1,-1/2,3/8,-5/16$. Substituting $-2x$ gives $1+x+(3x^2)/2+(5x^3)/2$. The radius is $1/2$.]
+
+    #solution([6.11])[The coefficient is $(-1)^7(7+1)=-8$. The radius is 1. At either endpoint the magnitudes $k+1$ do not tend to zero, so both series diverge.]
+
+    #solution([6.12])[Write $u=h+h^2/2$. The expansion is $1/2(1-u+u^2-u^3+...)$. Collecting powers through degree 3 gives $1/2-h/2+h^2/4+0h^3$. For $abs(h)<1/2$ the expanded terms are absolutely summable since $abs(h)+abs(h)^2/2<5/8$. This justifies collecting equal powers.]
+  ]
+]

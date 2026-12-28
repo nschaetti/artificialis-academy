@@ -160,3 +160,38 @@
     #solution([5.12])[The approximation is $1/2-1/24+1/160=223/480 approx 0.464583$. The next term is negative, so this is an overestimate. Its error is at most $1/(7 dot 2^7)=1/896$.]
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+    #solution([6.1])[The new coefficient is $-48/24=-2$, so $P_4(2.1)=2.94-2(0.1)^4=2.9398$. The difference measures the added term. Higher derivatives are still unknown.]
+
+    #solution([6.2])[For $3^k$ the bound is $(3d)^k/(k!)$, still tending to zero. For $k!$ the bound becomes $2^k$. This estimate is inconclusive. A large upper bound alone cannot prove divergence.]
+
+    #solution([6.3])[Every coefficient vanishes. Thus $P_8$ and the full series are identically zero. At $1/2$ the remainder is $e^(-4) approx 0.018316$ for every order. It does not tend to zero.]
+
+    #solution([6.4])[The powers are $2n$ with coefficient $(-1)^n/(n!)$. At $n=3$ the coefficient is $-1/6$, so the sixth derivative is $-720/6=-120$. No term has degree 7, hence the seventh derivative at 0 vanishes.]
+
+    #solution([6.5])[We have $P_4=1-x^2/2+x^4/24=P_5$. The error is at most $(1/2)^6/(6!)=1/46080$. The next nonzero term is negative and the magnitudes decrease at $1/2$, so the polynomial overestimates the cosine.]
+
+    #solution([6.6])[Substitution gives $-sum_(n=1)^infinity x^n/n$ on $[-1,1)$. At $-1$ the value is $ln 2$. At $-2$ the term magnitudes are $2^n/n$, which fail to approach zero, although the function value is $ln 3$.]
+
+    #solution([6.7])[The expansion begins $x^2-x^6/3+x^10/5$. The condition $x^2<=1$ gives radius 1. Both $1$ and $-1$ are squared to 1, so both endpoints give $pi/4$.]
+
+    #colbreak()
+    #solution([6.8])[Write $h=x-pi/2$. Then $cos(pi/2+h)=-sin h$, so $P_5=-h+h^3/6-h^5/120$. The linear coefficient is $-1$, agreeing with $-sin(pi/2)$.]
+
+    #solution([6.9])[At centres 1 and 2 the variables are 0.2 and $-0.4$. The fourth magnitudes are 0.0004 and 0.0064 respectively. Centre 1 gives the smaller term. At centre 2 the contributions are all negative, so the alternating bound does not apply there.]
+
+    #solution([6.10])[For 3 the coefficients are $1,3,3,1,0$. The multiplier at $k=3$ vanishes and all later coefficients stay zero. For $-2$ they are $1,-2,3,-4,5$. No multiplier vanishes.]
+
+    #solution([6.11])[The magnitudes are $k+1$ at either endpoint, so both series diverge. At 1 the original function still has the finite value $1/4$. The value at a boundary cannot be inferred from the formula inside the interval.]
+
+    #solution([6.12])[The absolute tail equals $1-(1/2+1/8+1/16)=5/16$. At 1 the alternating error bound is $b_4=5/128$, eight times smaller. The bound from magnitudes ignores cancellation.]
+
+    #solution([6.13])[Write $1-x=(1-a)(1-(x-a)/(1-a))$. The geometric series gives $sum_(n=0)^infinity (x-a)^n/(1-a)^(n+1)$ for $abs(x-a)<abs(1-a)$. The radius is $abs(1-a)>0$.]
+
+    #solution([6.14])[Factor out 4 to obtain $1/4 sum_(k=0)^infinity (-1)^k((x-1)/2)^(2k)$. It converges for $-1<x<3$. At either endpoint the terms have magnitude $1/4$. The complex zeros $1 plus.minus 2i$ are both at distance 2 from 1.]
+  ]
+]
