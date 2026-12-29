@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" font-family="DejaVu Sans" font-size="16" fill="#183d5c">
+<text x="160" y="202" text-anchor="middle">A pause on a straight line</text>
+<text x="480" y="202" text-anchor="middle">A cusp with a horizontal tangent</text>
+<polyline points="43.0,90.0 277.0,90.0" stroke="#73899b" stroke-width="1.25" fill="none" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="160.0,7.0 160.0,173.0" stroke="#73899b" stroke-width="1.25" fill="none" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="160" cy="90" r="4" fill="#b84b12"/>
+<polyline points="363.0,90.0 597.0,90.0" stroke="#73899b" stroke-width="1.25" fill="none" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="480.0,7.0 480.0,173.0" stroke="#73899b" stroke-width="1.25" fill="none" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="480" cy="90" r="4" fill="#b84b12"/>
+<polyline points="86.0,164.0 234.0,16.0" stroke="#165688" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="201.2,40.1 212.0,38.0 209.9,48.8" stroke="#b84b12" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="576.0,166.0 572.2,161.5 568.5,157.2 564.8,153.1 561.3,149.2 557.8,145.4 554.3,141.8 551.0,138.3 547.7,135.0 544.6,131.9 541.4,128.9 538.4,126.1 535.4,123.4 532.6,120.8 529.8,118.4 527.0,116.1 524.4,113.9 521.8,111.8 519.3,109.9 516.9,108.1 514.6,106.4 512.3,104.8 510.1,103.3 508.0,102.0 506.0,100.7 504.0,99.5 502.1,98.4 500.3,97.4 498.6,96.5 496.9,95.6 495.4,94.9 493.9,94.2 492.4,93.5 491.1,93.0 489.8,92.5 488.6,92.1 487.5,91.7 486.5,91.3 485.5,91.1 484.6,90.8 483.8,90.6 483.1,90.4 482.5,90.3 481.9,90.2 481.4,90.1 481.0,90.1 480.6,90.0 480.3,90.0 480.2,90.0 480.0,90.0 480.0,90.0 480.0,90.0 480.2,90.0 480.3,90.0 480.6,90.0 481.0,89.9 481.4,89.9 481.9,89.8 482.5,89.7 483.1,89.6 483.8,89.4 484.6,89.2 485.5,88.9 486.5,88.7 487.5,88.3 488.6,87.9 489.8,87.5 491.1,87.0 492.4,86.5 493.9,85.8 495.4,85.1 496.9,84.4 498.6,83.5 500.3,82.6 502.1,81.6 504.0,80.5 506.0,79.3 508.0,78.0 510.1,76.7 512.3,75.2 514.6,73.6 516.9,71.9 519.3,70.1 521.8,68.2 524.4,66.1 527.0,63.9 529.8,61.6 532.6,59.2 535.4,56.6 538.4,53.9 541.4,51.1 544.6,48.1 547.7,45.0 551.0,41.7 554.3,38.2 557.8,34.6 561.3,30.8 564.8,26.9 568.5,22.8 572.2,18.5 576.0,14.0" stroke="#165688" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="430.0,90.0 594.0,90.0" stroke="#b84b12" stroke-width="2" fill="none" stroke-linejoin="round" stroke-dasharray="5 4"/>
+</svg>

@@ -64,3 +64,41 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([3.1])[Solving for $x$ gives $x=plus.minus sqrt(1/4-(y-1)^2)$. The domain is $1/2<=y<=3/2$. The branches meet at $(0,1/2)$ and $(0,3/2)$.]
+
+#solution([3.2])[At $x=1$ the points are $(1,plus.minus 2)$. Use $x=y^2/4$. Starting at $(4,-4)$, the point moves up and left to $(0,0)$, then up and right to $(4,4)$.]
+
+#solution([3.3])[Use $y=1-1/2 sin t$, leaving $x$ unchanged. At $pi/2$ the point is $(0,1/2)$. Stopping at $pi$ gives the lower half ending at $(-1/2,1)$.]
+
+#solution([3.4])[The angles are $0,pi,0$. The point travels from $(1/2,1)$ to $(-1/2,1)$ and back. It retraces the upper semicircle because $sin(pi-t)=sin t$.]
+
+#solution([3.5])[Now $x=4s^2$ and $y=6s-1$. At $s=1/2$ the velocity is $(4,6)$ and speed $2sqrt(13)$. Both have doubled. The slope $6/4=3/2$ is unchanged.]
+
+#solution([3.6])[The point is $(3sqrt(2)/2,sqrt(2))$. The ratio $2 cos t/(-3 sin t)$ gives $-2/3$. Implicit differentiation gives $2x/9+y y'/2=0$, so $y'=-4x/(9y)=-2/3$.]
+
+#solution([3.7])[The ratio $t^3/t^2=t$ tends to zero. The tangent is vertical, $x=0$. Since $x^2=y^3$, the left branch descends to the origin and the right branch rises from it.]
+
+#solution([3.8])[The points give $(3,3pi/2)$ and $(2sqrt(2),5pi/4)$. The first has $x=0$, so division by $x$ fails. Subtract $2pi$ for angles $-pi/2$ and $-3pi/4$.]
+
+#solution([3.9])[Use $(-3,11pi/6)$ and $(3,-7pi/6)$. The first adds half a turn and changes sign. The second subtracts a full turn. Both give $(-3sqrt(3)/2,3/2)$.]
+
+#solution([3.10])[The shift by $pi$ negates $r$, $cos theta$ and $sin theta$, leaving both products unchanged. Two circuits occur. The spiral radius increases by $pi$ instead of reversing sign.]
+
+#solution([3.11])[At $pi/3$, $r=-2$, giving $(-1,-sqrt(3))$, the tip at $4pi/3$. On $[-pi/6,5pi/6]$ the interior zeros are $pi/6$ and $pi/2$.]
+
+#solution([3.12])[Write $r=(3/2)/(1+1/2 cos theta)$. Thus $e=1/2$ and $d=3$. Angles 0 and $pi$ give $(1,0)$ and $(-3,0)$. Squaring $2r=3-x$ gives $(x+1)^2/4+y^2/3=1$. Since $x<=1$, the sign is valid.]
+
+#solution([3.13])[The integral of $1+cos(2theta)$ over a full turn is $2pi$. The points repeat after $pi$ and the squared values add on both visits.]
+
+#solution([3.14])[The adjacent zeros are 0 and $pi/3$. Integrating $1-cos(6theta)$ between them gives $pi/3$. Replacing $theta$ by $theta-pi/6$ in the cosine rose gives the sine rose.]
+
+#solution([3.15])[Subtract from $pi$ to obtain $2pi/3-sqrt(3)/2$. Doubling the upper half cancels the sector factor. Integrate 1 from 0 to $pi/3$, then $4cos^2 theta$ to $pi/2$. This gives $pi/3+(pi/3-sqrt(3)/2)$.]
+
+  ]
+]

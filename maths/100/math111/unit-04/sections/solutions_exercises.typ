@@ -64,3 +64,35 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 3]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([3.1])[Divide by 36 to obtain $x^2/9+y^2/4=1$. Thus $y=plus.minus 2sqrt(1-x^2/9)$ for $|x|<=3$. Use $(3 cos t,-2 sin t)$ on $[0,2pi]$. The initial velocity points down and the angle covers a full turn.]
+
+#solution([3.2])[Since $t=y/2$, $x=y^2/4-1$ for $-4<=y<=2$. Motion is upwards from $(3,-4)$ through $(-1,0)$ to $(0,2)$.]
+
+#solution([3.3])[Angles $t$ and $-3t$ give one anticlockwise and three clockwise circuits. The velocity lengths are $sqrt(sin^2 t+cos^2 t)=1$ and $3sqrt(sin^2(3t)+cos^2(3t))=3$.]
+
+#solution([3.4])[At 1 the point is $(2,-2)$ and velocity $(2t,3t^2-3)=(2,0)$. Speed is 2 and the tangent is $y=-2$. Only $t=0$ gives zero horizontal velocity, with vertical velocity $-3$. The tangent there is $x=1$.]
+
+#solution([3.5])[The times are $t=plus.minus 1$. The velocities $(2t,3t^2-1)$ are $(-2,2)$ and $(2,2)$. Hence $y=-x$ and $y=x$ describe the two branches locally to first order.]
+
+#solution([3.6])[The first point gives $(-2sqrt(3),-2)$, hence $(4,7pi/6)$ in polar form. For the second $r=2$, and the signs give quadrant IV, so use $(2,5pi/3)$.]
+
+#solution([3.7])[Multiplying by $r$ gives $x^2+(y-2)^2=4$. From 0 to $pi$ the radius is non-negative and the circle is traced once from the pole. The area is $8 integral_0^pi sin^2 theta dif theta=4pi$.]
+
+#solution([3.8])[Each interior ray is used once. Integrating $theta^2/8$ from 0 to $2pi$ gives $(2pi)^3/24=pi^3/3$.]
+
+#solution([3.9])[The right petal runs from $-pi/4$ to $pi/4$. Its area is $9/4$ times the integral of $1+cos(4theta)$ over that range, or $9pi/8$. The tips are $(plus.minus 3,0)$ and $(0,plus.minus 3)$, the latter from negative radii. Four petals give $9pi/2$.]
+
+#solution([3.10])[Normalise to $3/(1+(3/2)cos theta)$. Thus $e=3/2$, $d=2$. This hyperbola branch has directrix $x=2$. Positivity requires $|theta|<arccos(-2/3)$. At either end the denominator tends to zero from above and $r$ grows without bound.]
+
+#solution([3.11])[We require $cos theta>=0$. By symmetry the area equals the integral of $2cos theta+cos^2 theta$ from 0 to $pi/2$. The result is $2+pi/4$.]
+
+#solution([3.12])[Velocity $(-sin(2t),cos(2t))$ has length 1. In $2pi$ time units the cutter travels $2pi$, twice the circumference. Both turns cut the same rim. The opening occupies only $pi(1/2)^2=pi/4$ square unit.]
+
+  ]
+]
