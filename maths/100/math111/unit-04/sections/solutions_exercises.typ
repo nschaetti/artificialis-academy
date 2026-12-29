@@ -32,3 +32,35 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([2.1])[Each gap is 2 metres. The estimate is $2(9/2+12+14+10/2)=71$ cubic metres. This is exact if area varies linearly between stations. Linear variation of radius alone would not ensure this.]
+
+#solution([2.2])[The midpoint areas are $8.75,6.75,2.75$. Each width is 1, giving $18.25$. Integrating $9-z^2$ from 0 to 3 gives $27-9=18$. The midpoint sum exceeds it by $1/4$.]
+
+#solution([2.3])[Disks of radius $sqrt(x)$ give $pi integral_0^4 x dif x=8pi$. The cylinder of radius 2 and length 4 has volume $16pi$, twice the result.]
+
+#solution([2.4])[The segment touches the axis, so the face is a disk of radius $4-x^2$. Using symmetry gives $2pi integral_0^2 (16-8x^2+x^4) dif x=2pi(32-64/3+32/5)=512pi/15$.]
+
+#solution([2.5])[Radii are $5-x^2$ and 1. Subtract the previous squared radius from $(5-x^2)^2-1$ to get $2(4-x^2)$. The increase is $2pi$ times the region area $32/3$, or $64pi/3$.]
+
+#solution([2.6])[Up to 1 the segment touches or crosses the axis and $x+1$ reaches farther. Beyond 1 the hole radius is $x-1$. Hence $V/pi=integral_0^1 (x+1)^2 dif x+integral_1^3 4x dif x=7/3+16=55/3$.]
+
+#solution([2.7])[The height is $6-2x$. Integrate $2pi x(6-2x)$ from 0 to 3 to get $2pi(27-18)=18pi$. The cone has volume $pi dot 3^2 dot 6/3=18pi$.]
+
+#solution([2.8])[Radius $3-x$ and height $x^2$ give $2pi integral_0^2 (3x^2-x^3) dif x=8pi$. At height $y$, $x$ runs from $sqrt(y)$ to 2. Thus $V=pi integral_0^4 ((3-sqrt(y))^2-1) dif y$.]
+
+#solution([2.9])[The shell radius is $y$ and its length is $2sqrt(a^2-y^2)$. Put $u=a^2-y^2$ in $4pi integral_0^a y sqrt(a^2-y^2) dif y$. This gives $2pi integral_0^(a^2) sqrt(u) dif u=4pi a^3/3$.]
+
+#solution([2.10])[The diagonal $d=2sqrt(9-x^2)$ gives side $d/sqrt(2)$. Thus $A=2(9-x^2)$. Integrating from $-3$ to 3 gives $4(27-9)=72$.]
+
+#solution([2.11])[From the small end, the side grows linearly as $2+4z/3$. Set $u=2+4z/3$. Then $V=3/4 integral_2^6 u^2 dif u=(216-8)/4=52$ cubic metres.]
+
+#solution([2.12])[At axial distance $z$ from the centre the face area is $pi(25-z^2-9)$ for $|z|<=4$. Integration gives $2pi(64-64/3)=256pi/3$. For sphere radius $R$ and drill radius $r$, half the remaining height is $c=sqrt(R^2-r^2)$. The faces have area $pi(c^2-z^2)$ on $[-c,c]$, so only the height matters.]
+
+  ]
+]

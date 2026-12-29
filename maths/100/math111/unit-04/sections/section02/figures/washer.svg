@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 202" font-family="DejaVu Sans" font-size="16" fill="#153d5d">
+<path d="M55 164 L203 16 Q129 164 55 164 Z" fill="#dbeefd" stroke="#14558b" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M34 164 L249 164" fill="none" stroke="#577286" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M55 177 L55 11" fill="none" stroke="#577286" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text text-anchor="middle" x="42" y="184" fill="#14558b">0</text>
+<text text-anchor="middle" x="203" y="185" fill="#14558b">1</text>
+<text text-anchor="middle" x="39" y="22" fill="#14558b">1</text>
+<path d="M129 90 L129 127" fill="none" stroke="#bd4914" stroke-width="6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M129 127 L129 164" fill="none" stroke="#577286" stroke-width="2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text text-anchor="middle" x="97" y="194" fill="#bd4914">x = ½</text>
+<text text-anchor="middle" x="88" y="64" fill="#14558b">y = x</text>
+<text text-anchor="middle" x="224" y="115" fill="#14558b">y = x²</text>
+<ellipse cx="458" cy="97" rx="76" ry="76" fill="#dbeefd" stroke="#14558b" stroke-width="2"/>
+<ellipse cx="458" cy="97" rx="38" ry="38" fill="white" stroke="#14558b" stroke-width="2"/>
+<path d="M458 97 L534 97" fill="none" stroke="#bd4914" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M458 97 L458 59" fill="none" stroke="#14558b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none"/>
+<text text-anchor="middle" x="501" y="87" fill="#bd4914">½</text>
+<text text-anchor="middle" x="444" y="88" fill="#14558b">¼</text>
+<text text-anchor="middle" x="458" y="195" fill="#14558b">Washer at x = ½</text>
+</svg>

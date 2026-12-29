@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 202" font-family="DejaVu Sans" font-size="16" fill="#153d5d">
+<path d="M92 155 h132 v-132 h-132 Z" fill="#dbeefd" stroke="#14558b" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M92 155 L224 155" fill="none" stroke="#bd4914" stroke-width="5" stroke-linejoin="round" stroke-dasharray="none"/>
+<text text-anchor="middle" x="158" y="178" fill="#bd4914">w</text>
+<text text-anchor="middle" x="76" y="95" fill="#14558b">w</text>
+<path d="M392 155 A66 66 0 0 1 524 155 Z" fill="#dbeefd" stroke="#14558b" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M392 155 L524 155" fill="none" stroke="#bd4914" stroke-width="5" stroke-linejoin="round" stroke-dasharray="none"/>
+<text text-anchor="middle" x="458" y="178" fill="#bd4914">w</text>
+<path d="M458 155 L458 89" fill="none" stroke="#14558b" stroke-width="2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text text-anchor="middle" x="486" y="127" fill="#14558b">w/2</text>
+</svg>

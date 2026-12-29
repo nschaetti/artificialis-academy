@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 202" font-family="DejaVu Sans" font-size="16" fill="#153d5d">
+<path d="M42 164 Q152 -116 262 164 Z" fill="#dbeefd" stroke="#14558b" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M25 164 L284 164" fill="none" stroke="#577286" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M152 179 L152 7" fill="none" stroke="#577286" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<text text-anchor="middle" x="42" y="186" fill="#14558b">−2</text>
+<text text-anchor="middle" x="152" y="186" fill="#14558b">0</text>
+<text text-anchor="middle" x="262" y="186" fill="#14558b">2</text>
+<text text-anchor="middle" x="136" y="24" fill="#14558b">4</text>
+<path d="M207 164 L207 59" fill="none" stroke="#bd4914" stroke-width="6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text text-anchor="middle" x="260" y="113" fill="#bd4914">3</text>
+<text text-anchor="middle" x="207" y="186" fill="#bd4914">1</text>
+<path d="M392 48 V148 A74 22 0 0 0 540 148 V48" fill="#dbeefd" stroke="#14558b" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<ellipse cx="466" cy="48" rx="74" ry="22" fill="white" stroke="#14558b" stroke-width="2"/>
+<ellipse cx="466" cy="48" rx="65" ry="17" fill="#dbeefd" stroke="#14558b" stroke-width="2"/>
+<path d="M466 48 L535 48" fill="none" stroke="#bd4914" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none"/>
+<text text-anchor="middle" x="482" y="44" fill="#bd4914">1</text>
+<path d="M554 48 L554 148" fill="none" stroke="#bd4914" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none"/>
+<text text-anchor="middle" x="570" y="104" fill="#bd4914">3</text>
+<text text-anchor="middle" x="466" y="194" fill="#14558b">Shell at radius 1</text>
+</svg>

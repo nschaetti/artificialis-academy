@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 202" font-family="DejaVu Sans" font-size="16" fill="#153d5d">
+<path d="M85 13 L85 162" fill="none" stroke="#577286" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M76 108 L131 108" fill="none" stroke="#577286" stroke-width="2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<path d="M85 149 L85 26" fill="none" stroke="#bd4914" stroke-width="6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text text-anchor="middle" x="66" y="155" fill="#14558b">-1</text>
+<text text-anchor="middle" x="66" y="32" fill="#14558b">2</text>
+<text text-anchor="middle" x="66" y="114" fill="#14558b">0</text>
+<ellipse cx="218" cy="95" rx="64" ry="64" fill="#dbeefd" stroke="#14558b" stroke-width="2"/>
+<text text-anchor="middle" x="149" y="191" fill="#14558b">From −1 to 2</text>
+<path d="M405 13 L405 162" fill="none" stroke="#577286" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M396 108 L451 108" fill="none" stroke="#577286" stroke-width="2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<path d="M405 67 L405 26" fill="none" stroke="#bd4914" stroke-width="6" stroke-linejoin="round" stroke-dasharray="none"/>
+<text text-anchor="middle" x="386" y="73" fill="#14558b">1</text>
+<text text-anchor="middle" x="386" y="32" fill="#14558b">2</text>
+<text text-anchor="middle" x="386" y="114" fill="#14558b">0</text>
+<ellipse cx="538" cy="95" rx="64" ry="64" fill="#dbeefd" stroke="#14558b" stroke-width="2"/>
+<ellipse cx="538" cy="95" rx="32" ry="32" fill="white" stroke="#14558b" stroke-width="2"/>
+<text text-anchor="middle" x="469" y="191" fill="#14558b">From 1 to 2</text>
+</svg>

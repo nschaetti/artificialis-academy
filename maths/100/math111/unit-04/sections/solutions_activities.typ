@@ -32,3 +32,35 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 2]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([2.1])[The slope is $(16/3-32/3)/6=-8/9$. Hence $A(z)=32/3-8z/9$. Integrating from 0 to 6 gives $64-16=48$ cubic metres. Every later face is smaller than the entrance, so 64 is too large.]
+
+#solution([2.2])[The area increases. The left sum $1+2=3$ is a lower bound and the right sum $2+5=7$ an upper bound. Equal face areas give identical sums at all resolutions, hence equal volumes.]
+
+#solution([2.3])[The proposed radius is the diameter. Doubling a radius multiplies the disk area by four, giving $32pi$ cubic metres. This exceeds even the enclosing $16pi$ cylinder.]
+
+#solution([2.4])[Similar triangles give $R/b=z/H$. Thus $V=pi b^2 integral_0^H (z/H)^2 dif z=pi b^2 H/3$. The fraction of base area is $(z/H)^2$, smaller than the window's linear fraction $z/H$ at every interior relative height measured from the tip.]
+
+#solution([2.5])[The first gives $pi/16$, the area of a disk of radius $1/4$. The actual washer has area $3pi/16$, three times as large. The disk places the same radial width against the axis.]
+
+#solution([2.6])[At $1/2$ the parabola is $7/4$ from the axis and the line is $3/2$ away. Use $R=2-x^2$, $r=2-x$. The difference of squares is $4x-5x^2+x^4$. Integrating from 0 to 1 gives $pi(2-5/3+1/5)=8pi/15$ after multiplication by $pi$.]
+
+#solution([2.7])[At $x=2$ the distances agree. The volume is $pi(4 dot 2+(27-8)/3)=43pi/3$. Adding both disks counts the central disk of radius $min(x,2)$ twice at each position.]
+
+#solution([2.8])[The signed integral is zero by oddness. Using $abs(x)$ gives $16pi$, twice the answer. Opposite strips sweep the same shell. A negative coordinate cannot give a negative radius.]
+
+#solution([2.9])[Shells give $2pi integral_0^1 x(1-x^3) dif x=2pi(1/2-1/5)=3pi/5$. The disk radius is $(1-y)^(1/3)$. Integrate $pi(1-y)^(2/3)$ from 0 to 1 to obtain $3pi/5$.]
+
+#solution([2.10])[The length is $2-y$ and radius $1+y$. Shells give $2pi integral_0^2 (2+y-y^2) dif y=20pi/3$. The axis is one unit below the base. Washers give $pi integral_0^2 ((3-x)^2-1) dif x=pi(26/3-2)=20pi/3$.]
+
+#solution([2.11])[The altitude is $sqrt(w^2-w^2/4)=sqrt(3)w/2$. The face area is $sqrt(3)w^2/4$, giving $8sqrt(3)$ cubic metres. This exceeds $4pi$ since $2sqrt(3)>pi$.]
+
+#solution([2.12])[All dimensions halve, so the tip occupies $1/8$ of the volume. The remainder is $(b^2/H^2) integral_(H/2)^H z^2 dif z=7b^2 H/24$, seven eighths of the whole.]
+
+  ]
+]
