@@ -102,3 +102,35 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([4.1])[The endpoint is the starting point, so the displacement is zero. The full turn reaches the entire rim, of length $pi$ metres. The two quarter turns add $pi/2$, giving $3pi/2$ metres of travel.]
+
+#solution([4.2])[With $E_n=pi-n sin(pi/n)$ we get $E_8 approx 0.0801252$ and $E_16 approx 0.0201475$. Their ratio is about 3.977. Dividing $E_16$ by that ratio predicts 0.005066. The actual $E_32 approx 0.005044$ gives a ratio near 3.994. The factor is not constant.]
+
+#solution([4.3])[The integral gives $(3/4)4=3$, the accumulated vertical travel. It ignores horizontal movement. A horizontal segment from $x=0$ to 4 has length 4 but zero vertical travel.]
+
+#solution([4.4])[Each chord measures $sqrt(2^2+4^2)$, so the lower bound is $4sqrt(5)$. For $g(u)=sqrt(1+u^2)$ Simpson gives $(1+4sqrt(2)+2sqrt(5)+4sqrt(10)+sqrt(17))/3 approx 9.3004$. Add 4 to the exact curved length to obtain 13.29 metres to the nearest centimetre.]
+
+#solution([4.5])[The angular rates are $-2pi$ and $4pi$, giving speeds $pi$ and $2pi$. Distances are $pi$ and $2pi$ metres. Both displacements are zero. The absolute value changes the sign of the clockwise rate.]
+
+#solution([4.6])[The speed is $sqrt(4t^2+9t^4)=abs(t)sqrt(4+9t^2)$. Double the integral over $[0,1]$. With $u=4+9t^2$ the length is $1/9 integral_4^13 sqrt(u) dif u=2(13sqrt(13)-8)/27$. The branches have opposite signs of $y$, so no arc repeats.]
+
+#solution([4.7])[Since $r'=-2 sin theta$, the length factor is 2. The interval has width $pi$, giving $2pi$ for a circle of radius 1. Over a full turn each point is traced twice, giving $4pi$.]
+
+#solution([4.8])[The factor is $2a abs(sin(theta/2))$. The sine is non-negative throughout, giving $8a$ on integration. The cusp is at the pole for 0 and $2pi$. The curve is the earlier cardioid rotated by $pi$ and scaled by $a$.]
+
+#solution([4.9])[The slant length is $sqrt(15^2+8^2)=17$ cm. Area is $pi(6+14)17=340pi$ square centimetres. The shortfall relative to the true area is $100(17-15)/17 approx 11.76$ percent.]
+
+#solution([4.10])[The radius is $1+(3x)/4$. Integrating $2pi(1+(3x)/4)5/4$ from 0 to 4 gives $25pi$. The radii 1 and 4 and slant length 5 also give $pi(1+4)5$.]
+
+#solution([4.11])[Use $rho=sqrt(4-y)$ and $(dif x)/(dif y)=-1/(2sqrt(4-y))$. For $y<4$, the product $rho sqrt(1+((dif x)/(dif y))^2)$ equals $sqrt(17-4y)/2$. Take the limit at 4. The area $pi integral_0^4 sqrt(17-4y) dif y$ is $pi(17sqrt(17)-1)/6$.]
+
+#solution([4.12])[Put $t_0=arccos(1-h/a)$. The integral from 0 to $t_0$ gives $2pi a^2(1-cos t_0)=2pi a h$, equal to the cylinder band. The hemisphere gives $2pi a^2$ and the full sphere $4pi a^2$.]
+
+  ]
+]

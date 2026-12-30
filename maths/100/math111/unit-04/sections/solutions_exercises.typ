@@ -96,3 +96,35 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 4]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([4.1])[The fourth side closes the path, so the distance is 8 metres and displacement zero. The logger joins the three readings by two diagonals, each $2sqrt(2)$ metres, giving $4sqrt(2)$ metres.]
+
+#solution([4.2])[The endpoints give $sqrt(4+16)=2sqrt(5)$. The intermediate point $(1,1)$ gives $sqrt(2)+sqrt(10)$. Refinement increases the sum strictly because the three points are not collinear. Each chord can be refined again on this strictly convex graph.]
+
+#solution([4.3])[Since $y'=sqrt(x)$, integrate $sqrt(1+x)$ from 0 to 3 to get $2(8-1)/3=14/3$. The vertical rise is $2sqrt(3)$, so the chord is $sqrt(9+12)=sqrt(21)<14/3$.]
+
+#solution([4.4])[The slope is $-tan x$, so the factor is $abs(sec x)=sec x$ since cosine is positive. The primitive $ln(sec x+tan x)$ gives $ln(2+sqrt(3))$ after subtracting $ln 1$.]
+
+#solution([4.5])[The speed is $6abs(t)sqrt(1+t^2)$. Double the positive half and substitute $u=1+t^2$ to get $6 integral_1^2 sqrt(u) dif u=4(2sqrt(2)-1)$. The sign of $y$ distinguishes the branches.]
+
+#solution([4.6])[Speed 2 gives $5pi$ travelled. The first turn covers the full rim of length $4pi$. The final quarter turn repeats an arc. From $(2,0)$ to $(0,2)$ the displacement has magnitude $2sqrt(2)$.]
+
+#solution([4.7])[Both $r$ and $r'$ equal $e^theta$. The length is $sqrt(2) integral_0^(ln 2) e^theta dif theta=sqrt(2)$. The radius increases by only 1 because angular motion also contributes.]
+
+#solution([4.8])[The equation is $x^2+(y-3/2)^2=9/4$. The radius is positive between the two visits to the pole, with distinct rays. The length factor is $sqrt(9sin^2 theta+9cos^2 theta)=3$. This gives $3pi$, the circumference.]
+
+#solution([4.9])[The slant length is 5, so $S=pi(2+5)5=35pi$. The two disks add $pi(4+25)=29pi$, giving $64pi$ in total.]
+
+#solution([4.10])[With radius $x$, the area is $2pi integral_0^1 x sqrt(1+4x^2) dif x$. Put $u=1+4x^2$ for $pi(5sqrt(5)-1)/6$. The disk at $y=1$ of radius 1 adds $pi$.]
+
+#solution([4.11])[Both use $dif s=sqrt(5) dif x$. Integrating the radii $3-x$ and $2x+1$ from 0 to 2 gives 4 and 6. Multiply by $2pi sqrt(5)$ to obtain $8pi sqrt(5)$ and $12pi sqrt(5)$. The second average radius is larger.]
+
+#solution([4.12])[The speed is $a$ and radius $R+a cos t>0$. Thus $S=2pi a integral_0^(2pi) (R+a cos t) dif t=4pi^2 a R$. Each radius and height pair occurs once apart from the closing point, so the bands cover the torus once.]
+
+  ]
+]
