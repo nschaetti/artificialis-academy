@@ -168,3 +168,37 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([6.1])[Reversing the limits gives $-6$ J and the round trip gives zero. Adding both triangle magnitudes gives 10 J. That sum ignores the sign of the force.]
+
+#solution([6.2])[The change is $100(0.05^2-0.20^2)=-3.75$ J. The spring delivers 3.75 J and the agent does $-3.75$ J as it resists the return.]
+
+#solution([6.3])[Integrate $19620h$ from 1 to 4 to obtain $19620 dot 15/2=147150$ N. The extra pressure is 9810 Pa over 6 square metres, adding 58860 N.]
+
+#solution([6.4])[Integrating $2sqrt(h)$ from 0 to 1 gives area $4/3$, a fraction $1/8$. For force the common factor 9810 cancels. The fraction is $(4/5)/(128/5)=1/32$. The top strip also has lower pressure.]
+
+#solution([6.5])[Setting $20+8t-2t^2=26$ gives 1 and 3. The first filling occurs at 1 minute. The excess inflow from 1 to 2 is 2 litres, all lost. After 2 the level drops by 8 litres, leaving 18. The later root belongs to the unconstrained model.]
+
+#solution([6.6])[The three hours use 2, 3 and 3 kWh. The bill is $0.20(2+3)+0.35(3)=2.05$ Swiss francs.]
+
+#solution([6.7])[At hour 1 stock reaches zero. Until hour 2 all incoming material is used immediately. The lost demand is $integral_1^2 (4-2t) dif t=1$ square metre. From 2 to 4 the net gain is $integral_2^4 (2t-4) dif t=4$ square metres.]
+
+#solution([6.8])[The primitive $t^2/4$ gives cumulative values $0,1/16,4/16,9/16,1$. Differences give the four stated probabilities. The flat bar gives $(1/4)(1/8)=1/32$ and the curve gives $(1/4)^2/4=1/64$.]
+
+#solution([6.9])[Every nonzero constant leaves a negative part and zero gives no mass. The integral of $2abs(x)$ is 2, so use $abs(x)$ on $[-1,1]$ and zero elsewhere.]
+
+#solution([6.10])[The accumulated area fraction is $h^(3/2)/8$, equal to 1 at 4. The deepest metre has probability $1-3sqrt(3)/8 approx 0.3505$ compared with $1/4$ for uniform depth. More area lies at large depths.]
+
+#solution([6.11])[The exact mean is $integral_0^2 t^2/2 dif t=4/3$ minutes. The midpoint mean is $(1+9+25+49)/64=21/16$ minutes. Within each bin the density rises, placing more probability above its midpoint.]
+
+#solution([6.12])[Use density $1/2$. Integrating $t/2$ and $t^2/2$ gives 1 and $4/3$. Variance is $1/3$ square minute and standard deviation $1/sqrt(3)$ minutes. This exceeds $sqrt(2)/3$. Multiplying the variances by 3600 gives 1200 and 800 square seconds respectively.]
+
+#solution([6.13])[Integrate $2/x^3$ from 1 to $b$ to get $1-1/b^2$, tending to 1. The first moment gives $2-2/b$, tending to 2. The second moment gives $2 ln b$, which diverges. Thus the variance is infinite.]
+
+  ]
+]

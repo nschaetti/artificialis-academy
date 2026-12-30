@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 222" font-size="16" font-family="DejaVu Sans" fill="#153753">
+<text x="160" y="212" text-anchor="middle">Inflow and outflow (L/min)</text>
+<text x="480" y="212" text-anchor="middle">Water in the tank (L)</text>
+<polyline points="52.00,30.00 168.00,86.00 52.00,86.00" fill="#d5e9fa" stroke="#d5e9fa" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="168.00,86.00 284.00,142.00 284.00,86.00" fill="#ffd9b8" stroke="#ffd9b8" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="52.00,14.00 52.00,160.00" fill="none" stroke="#59758a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="48.00,156.00 295.00,156.00" fill="none" stroke="#59758a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="52.00,30.00 284.00,142.00" fill="none" stroke="#155889" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="52.00,86.00 284.00,86.00" fill="none" stroke="#b54d10" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="31" y="35" text-anchor="middle">18</text>
+<text x="31" y="91" text-anchor="middle">10</text>
+<text x="31" y="147" text-anchor="middle">2</text>
+<polyline points="372.00,14.00 372.00,160.00" fill="none" stroke="#59758a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="368.00,156.00 615.00,156.00" fill="none" stroke="#59758a" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="372.00,76.00 374.32,74.73 376.64,73.49 378.96,72.28 381.28,71.08 383.60,69.92 385.92,68.78 388.24,67.67 390.56,66.58 392.88,65.52 395.20,64.48 397.52,63.47 399.84,62.48 402.16,61.52 404.48,60.59 406.80,59.68 409.12,58.80 411.44,57.94 413.76,57.11 416.08,56.30 418.40,55.52 420.72,54.76 423.04,54.04 425.36,53.33 427.68,52.65 430.00,52.00 432.32,51.37 434.64,50.77 436.96,50.20 439.28,49.64 441.60,49.12 443.92,48.62 446.24,48.15 448.56,47.70 450.88,47.28 453.20,46.88 455.52,46.51 457.84,46.16 460.16,45.84 462.48,45.55 464.80,45.28 467.12,45.04 469.44,44.82 471.76,44.63 474.08,44.46 476.40,44.32 478.72,44.20 481.04,44.12 483.36,44.05 485.68,44.01 488.00,44.00 490.32,44.01 492.64,44.05 494.96,44.12 497.28,44.20 499.60,44.32 501.92,44.46 504.24,44.63 506.56,44.82 508.88,45.04 511.20,45.28 513.52,45.55 515.84,45.84 518.16,46.16 520.48,46.51 522.80,46.88 525.12,47.28 527.44,47.70 529.76,48.15 532.08,48.62 534.40,49.12 536.72,49.64 539.04,50.20 541.36,50.77 543.68,51.37 546.00,52.00 548.32,52.65 550.64,53.33 552.96,54.04 555.28,54.76 557.60,55.52 559.92,56.30 562.24,57.11 564.56,57.94 566.88,58.80 569.20,59.68 571.52,60.59 573.84,61.52 576.16,62.48 578.48,63.47 580.80,64.48 583.12,65.52 585.44,66.58 587.76,67.67 590.08,68.78 592.40,69.92 594.72,71.08 597.04,72.28 599.36,73.49 601.68,74.73 604.00,76.00" fill="none" stroke="#155889" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="488.00,44.00 488.00,156.00" fill="none" stroke="#59758a" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="348" y="82" text-anchor="middle">20</text>
+<text x="348" y="50" text-anchor="middle">28</text>
+<text x="52" y="178" text-anchor="middle">0</text>
+<text x="168" y="178" text-anchor="middle">2</text>
+<text x="284" y="178" text-anchor="middle">4</text>
+<text x="372" y="178" text-anchor="middle">0</text>
+<text x="488" y="178" text-anchor="middle">2</text>
+<text x="604" y="178" text-anchor="middle">4</text>
+</svg>

@@ -160,3 +160,35 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 6]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([6.1])[The force vanishes at 2. The first triangle contributes $2 dot 6/2=6$ J. The second contributes $-3 dot 9/2=-13.5$ J. Net work is $-7.5$ J.]
+
+#solution([6.2])[The stiffness is $15/0.06=250$ N per metre. The work is $125(0.12^2-0.04^2)=1.6$ J. Dividing by 0.08 m gives a mean force of 20 N.]
+
+#solution([6.3])[Integrate $9810 dot 1.5h$ from 2 to 5 to get $9810 dot 1.5 dot 21/2=154507.5$ N. The area is 4.5 square metres and the mean depth 3.5 m, giving the same product.]
+
+#solution([6.4])[Similar triangles give $w(h)=4h/3$. Integrate $9810 dot 4h^2/3$ from 0 to 3 to obtain $9810 dot 12=117720$ N. The base is the widest and deepest part.]
+
+#solution([6.5])[The volume is $12+6t-t^2$ litres. The rate changes from positive to negative at 3 minutes. Capacity must be at least $V(3)=21$ litres. At 6 minutes 12 litres remain.]
+
+#solution([6.6])[The primitive $2t+t^2/2$ gives 2.5 kWh at 1 hour and 10.5 kWh at 3. The cost is $0.30 dot 2.5+0.15 dot 8=1.95$ Swiss francs.]
+
+#solution([6.7])[The balance is $50+2t^2-12t$. Its rate changes from negative to positive at day 3. The minimum is 32 credits and the final balance is 40 credits.]
+
+#solution([6.8])[The triangle has area $2c$, so $c=1/2$. Integrating $1-x/2$ from $1/2$ to $3/2$ gives $1/2$. The mean is the integral of $x-x^2/2$ from 0 to 2, giving $2-4/3=2/3$.]
+
+#solution([6.9])[Divide width $4h/3$ by area 6 to get $2h/9$ on $[0,3]$, zero elsewhere. The probability is $1-4/9=5/9$. Integrating $2h^2/9$ gives mean depth 2 m. This also checks the force $9810 dot 6 dot 2$ N.]
+
+#solution([6.10])[Integrating $3x^3$ and $3x^4$ gives $3/4$ and $3/5$. The variance is $3/5-9/16=3/80$ and the standard deviation is $sqrt(3/80)$.]
+
+#solution([6.11])[The primitive $-e^(-2t)$ gives total probability 1 and tail probability $e^(-2)$. Integrate $2t e^(-2t)$ by parts. The endpoint term $-t e^(-2t)$ vanishes at zero and in the limit. The remaining integral of $e^(-2t)$ gives half a minute.]
+
+#solution([6.12])[The integral of $x^(-p)$ is $1/(p-1)$ over this range, so $c=p-1$. The first moment uses $x^(1-p)$ and converges for $p>2$. The second uses $x^(2-p)$ and converges for $p>3$, the condition for finite variance. At each threshold the corresponding integral diverges logarithmically.]
+
+  ]
+]
