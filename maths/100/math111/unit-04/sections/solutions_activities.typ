@@ -202,3 +202,39 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([7.1])[The accumulated change at minute 3 is $24-18=6$ litres, so the initial volume is 24. Adding the maximum gain of 8 gives 32 litres. Over four minutes the two signed triangular areas cancel.]
+
+#solution([7.2])[Use $V(t)=B+integral_1^t e^(-u^2) dif u$. At zero this is $B-integral_0^1 e^(-u^2) dif u$. For earlier times the reversed integral has a minus sign. Differentiating its variable lower bound cancels that sign, giving $e^(-t^2)$.]
+
+#solution([7.3])[The initial rate is $6-40/5=-2$ litres per minute. The orange curve starts at 40 and falls towards 30. The constant solution fails the starting condition.]
+
+#solution([7.4])[Differentiation gives $-(C/5)e^(-t/5)$, equal to $6-V/5$. At zero $V=30+C$, so $C=10$ for the 40-litre tank. Equilibrium requires $C=0$.]
+
+#solution([7.5])[Integrate to get $arctan y-pi/4=t^3$. Thus $y=tan(t^3+pi/4)$ and the first positive pole occurs at $(pi/4)^(1/3)$. At zero $y=1$. The derivative is $3t^2 sec^2(t^3+pi/4)=3t^2(1+y^2)$.]
+
+#solution([7.6])[First $y=0$ works. Otherwise $-1/y+1/2=t$, so $y=2/(1-2t)$ on $(-infinity,1/2)$. It grows without bound as $t$ approaches $1/2$ from below.]
+
+#solution([7.7])[Solving $2^(t/3)=2^(3-t/3)$ gives $t=4.5$ hours and amount $2sqrt(2)$. The one-hour fractional gain is $2^(1/3)-1 approx 0.260$, while $k approx 0.231$ per hour is the instantaneous relative rate. Growth continues on the added amount.]
+
+#solution([7.8])[Solve $6-V/4=0$ for 24 litres. The difference decays at rate $-1/4$, so $V=24+16e^(-t/4)$. For 26 litres $e^(-t/4)=1/8$, giving $4ln 8$ minutes.]
+
+#solution([7.9])[With $v=4-2t$ and $x=2+4t-t^2$, the turn is at 2 s and 6 m. At 5 s, $x=-3$ m. Displacement is $-5$ m and distance $4+9=13$ m.]
+
+#solution([7.10])[We have $y'=t y$, $y(1)=3$. Integrating $1/y$ gives $y=3e^((t^2-1)/2)$. The integrand has primitive $3e^((u^2-1)/2)$, so the integral adds $y(t)-3$ to 3.]
+
+#solution([7.11])[The updates are $1-t$, then $1-t+t^2/2$, then $1-t+t^2/2-t^3/6$. At 1 the cubic gives $1/3$. The next term is positive, so the sum is low by at most $1/24$.]
+
+#solution([7.12])[The first four terms give $1-1/3+1/10-1/42 approx 0.742857$. Adding $1/216$ gives 0.747487 approximately. These sums bracket the integral but round to different thousandths.]
+
+#solution([7.13])[The chain rule gives $-4sqrt(d)d'=4$. Thus the height rises at $-d'=1/sqrt(d)$ metres per minute. The rates are 0.5 and 1. As the horizontal area shrinks to zero the predicted rate diverges. The filling model ends at capacity.]
+
+#solution([7.14])[Use $9810 integral_d^4 2(h-d)sqrt(h) dif h$. At 4 the interval vanishes. At 0 this gives $9810 dot 128/5=251136$ N. At 1 the wet area is $integral_1^4 2sqrt(h) dif h=28/3$. Mean pressure is $151728/(28/3) approx 16257$ Pa and centroid depth is $58/35$ m.]
+
+  ]
+]

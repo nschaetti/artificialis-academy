@@ -192,3 +192,35 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 7]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([7.1])[The change since opening is $12t-3t^2/2$. At 2 it is 18 kg, giving 32 kg initially. The rate changes sign at 4, so the peak is $32+24=56$ kg. At 6 the stock is $32+18=50$ kg.]
+
+#solution([7.2])[Integrate from 1 to $t$ to get $Q(t)=5+arctan t-pi/4$. Since $arctan t$ tends to $pi/2$, the limit is $5+pi/4$.]
+
+#solution([7.3])[Both start at 1. The first has slope 0 at zero instead of 2. The second has derivative $2(1+t)=2abs(1+t)$ for $t>=0$. For $t<-1$ its derivative is negative, impossible for the given right side.]
+
+#solution([7.4])[The equilibrium $y=3$ gives zero on both sides. Otherwise $ln(abs(y-3)/2)=t^2$. Since $y(0)<3$, take $y=3-2e^(t^2)$. The derivative is $-4t e^(t^2)=2t(y-3)$ and the initial value is 1.]
+
+#solution([7.5])[With $m'=k m$, $e^(4k)=3/4$. Thus $m=80(3/4)^(t/4)$. Half-life is $(4ln(1/2))/ln(3/4) approx 9.64$ days. After three four-day periods the mass is 33.75 kg.]
+
+#solution([7.6])[The excess $D=T-20$ satisfies $D'=-k D$. It halves from 60 to 30 in ten minutes. Thus $D=60 dot 2^(-t/10)$. Set $D=5$ for $t=(10ln(12))/ln(2) approx 35.85$ minutes.]
+
+#solution([7.7])[Integrating twice gives $v=3-t^2$ and $x=1+3t-t^3/3$. The turn is at $sqrt(3)$ seconds and position $1+2sqrt(3)$ m. At 3 seconds the position is 1 m again. Total distance is $4sqrt(3)$ m.]
+
+#solution([7.8])[Use $y(t)=integral_0^t (2y(u)+1) dif u$. The updates are $t$, $t+t^2$ and $t+t^2+2t^3/3$. The proposed function starts at zero and has derivative $e^(2t)=2y+1$.]
+
+#solution([7.9])[Integrate $1-t^2+t^4/2$ to get $1/2-1/24+1/320 approx 0.4614583$ litre. The next term is negative with magnitude $1/5376$. The bounds lie between 0.46127 and 0.46146 litre, both rounding to 461 mL.]
+
+#solution([7.10])[Until full, $V'=8-V/5$ gives $V=40-30e^(-t/5)$. At 25 litres $t=5ln 2$ minutes. Then the outlet removes 5 litres per minute. The excess spills at 3 litres per minute, giving $3(8-5ln 2) approx 13.60$ litres.]
+
+#solution([7.11])[Set $2t+t^2/2=64/3$. The positive root is $-2+sqrt(140/3)$ minutes. At minute 2 the volume is 6, hence $d^(3/2)=8-18/8=23/4$. The height is $4-(23/4)^(2/3)$ m.]
+
+#solution([7.12])[Write $A=4/3(8-2sqrt(2))$ and $J=4/5(32-4sqrt(2))$ for wet area and its moment about the roof level. The force is $9810 integral_2^4 2(h-2)sqrt(h) dif h=9810(J-2A) approx 71453$ N. The mean depth is $J/A-2$, giving the same force. Solve $2t+t^2/2=2A$ for $t=-2+sqrt(4+4A) approx 3.62$ minutes.]
+
+  ]
+]
