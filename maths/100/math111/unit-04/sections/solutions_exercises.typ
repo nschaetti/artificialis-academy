@@ -128,3 +128,35 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Exercises — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([5.1])[The accumulated mass is $2x+x^3/3$ from the left end. At 3 this is 15 kg, giving 5 kg per metre on average. The final metre has $15-(4+8/3)=25/3$ kg.]
+
+#solution([5.2])[The speed is $sqrt(9sin^2 t+9cos^2 t)=3$. Thus $m=3 integral_0^pi (2+sin t) dif t=6pi+6$ kg. A radian corresponds to three metres of wire, so ignoring the length factor gives one third of the mass.]
+
+#solution([5.3])[The total mass is 6. The moment about 0 is $-4+1+12=9$ kg m. About 2 it is $9-2 dot 6=-3$ kg m. The centre lies at $9/6=1.5$ m.]
+
+#solution([5.4])[Integrating $k x$ gives $m=k L^2/2$, so $k=(2m)/L^2$. The first moment is $k L^3/3$. Dividing by the mass gives $2L/3$ from the light end.]
+
+#solution([5.5])[The beam acts at its midpoint 2. The combined centre is $(6 dot 2+2 dot 4)/8=2.5$ m from the left. About that support the moments are $-3$ and $+3$ kg m.]
+
+#solution([5.6])[Lengths 4 and 2 weight the midpoints $(2,0)$ and $(4,1)$. The common density cancels, giving $overline(x)=(8+8)/6=8/3$ and $overline(y)=2/6=1/3$.]
+
+#solution([5.7])[Intersections occur at 0 and 2. The line is above the parabola. Integrating $2x-x^2$ gives $A=4/3$. The horizontal numerator is $integral_0^2 (2x^2-x^3) dif x=4/3$. The vertical one is $1/2 integral_0^2 (4x^2-x^4) dif x=32/15$. The centroid $(1,8/5)$ lies between heights 1 and 2 there.]
+
+#solution([5.8])[The width is $sqrt(y)$, with midpoint $sqrt(y)/2$. The area is $16/3$. The horizontal numerator is $integral_0^4 y/2 dif y=4$. The vertical one is $integral_0^4 y^(3/2) dif y=64/5$. Division gives $(3/4,12/5)$.]
+
+#solution([5.9])[The cut removes material on the right, so the centre shifts left. Symmetry gives $overline(y)=2$. Subtracting the hole's moment gives $overline(x)=(72-4pi)/(24-pi)=3-pi/(24-pi)$.]
+
+#solution([5.10])[Odd terms integrate to zero. Thus $m=2$, $M_0=integral_(-1)^1 x^2 dif x=2/3$, and $overline(x)=1/3$. Integrating $x^2+x^3$ gives $I_0=2/3$ kg m². The numerical match with $M_0$ does not extend to the units.]
+
+#solution([5.11])[The offset from the centre is $L/4$. Thus $I=m L^2(1/12+1/16)=7m L^2/48$. Directly, integrate $(m/L)(x-L/4)^2$ from 0 to $L$ to obtain $m/(3L)((3L/4)^3+(L/4)^3)$, the same value.]
+
+#solution([5.12])[Every piece lies distance $R$ from the perpendicular axis, giving $m R^2$. For the horizontal diameter use $dif m=m/(2pi) dif t$ and distance $R abs(sin t)$. The integral of $sin^2 t$ over a full turn is $pi$, giving $m R^2/2$.]
+
+  ]
+]

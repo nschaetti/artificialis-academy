@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 205" font-size="16" font-family="DejaVu Sans" fill="#153753">
+<text x="160" y="194" text-anchor="middle">Two masses at distance a</text>
+<text x="480" y="194" text-anchor="middle">Two masses at distance 2a</text>
+<polyline points="107.00,94.00 213.00,94.00" fill="none" stroke="#155889" stroke-width="5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="160.00,21.00 160.00,158.00" fill="none" stroke="#59758a" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="107" cy="94" r="14" fill="#155889" stroke="none" stroke-width="2"/>
+<text x="107" y="69" text-anchor="middle">m</text>
+<circle cx="213" cy="94" r="14" fill="#155889" stroke="none" stroke-width="2"/>
+<text x="213" y="69" text-anchor="middle">m</text>
+<circle cx="160" cy="94" r="5" fill="#b54d10" stroke="none" stroke-width="2"/>
+<text x="160" y="16" text-anchor="middle">axis</text>
+<polyline points="374.00,94.00 586.00,94.00" fill="none" stroke="#155889" stroke-width="5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="480.00,21.00 480.00,158.00" fill="none" stroke="#59758a" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="374" cy="94" r="14" fill="#155889" stroke="none" stroke-width="2"/>
+<text x="374" y="69" text-anchor="middle">m</text>
+<circle cx="586" cy="94" r="14" fill="#155889" stroke="none" stroke-width="2"/>
+<text x="586" y="69" text-anchor="middle">m</text>
+<circle cx="480" cy="94" r="5" fill="#b54d10" stroke="none" stroke-width="2"/>
+<text x="480" y="16" text-anchor="middle">axis</text>
+</svg>

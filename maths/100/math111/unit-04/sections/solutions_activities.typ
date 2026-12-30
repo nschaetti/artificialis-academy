@@ -134,3 +134,37 @@
 
   ]
 ]
+
+#with-margin-notes(enabled: false)[
+  #h1(numbered: false, new-page: false)[Solutions to Activities — Section 5]
+  #set par(leading: 0.4em)
+  #columns(theme.solutions-columns, gutter: theme.solutions-column-gap)[
+
+#solution([5.1])[Integrating $1+x$ from 0 to 1 gives $3/2$ kg. The other half has $4-3/2=5/2$ kg, a fraction $5/8$ of the total. The mean density $4/2=2$ kg per metre equals $lambda(1)$ because the density is linear.]
+
+#solution([5.2])[Integrate $10+2 sin t$ over $[0,pi]$ and $[pi,2pi]$. The masses are $10pi+4$ and $10pi-4$ grams. Each upper piece outweighs its reflected lower piece away from the endpoints, so the centre shifts upwards.]
+
+#solution([5.3])[Write $-1+2(x-1)=0$. Thus $x=3/2$ metres. The contributions are $-1$ and $+1$ kg m.]
+
+#solution([5.4])[The primitive is $x^3/3-x$. The two contributions are $-2/3$ and $4/3$ kg m. The right magnitude is twice the left. Absolute offsets give 2 kg m instead of $2/3$, losing the opposing directions.]
+
+#solution([5.5])[Integrate to $b$ and set $b+b^2/2=2$. The admissible root $sqrt(5)-1 approx 1.236$ exceeds $7/6$. The equal masses have different mean distances from this dividing point, so their moments need not cancel.]
+
+#solution([5.6])[Vertical symmetry gives $overline(x)=0$. About $y=1$ the moment is the integral of $(sin t)/2 (10+2 sin t)$ over a full turn. The linear sine term cancels and the square contributes $pi$ gram metres. Divide by $20pi$ grams for an upward shift of 0.05 m.]
+
+#solution([5.7])[Multiply $(f-g)(f+g)/2$ to get $(f^2-g^2)/2$. For the symmetric strip this gives $(4-4)/2=0$. The equal contributions above and below have opposite signs.]
+
+#solution([5.8])[The answer shifts to $(4/3,-1/3)$. The height remains $x$, so the area and horizontal coordinate stay fixed. The other coordinate is $1/4 integral_0^2 (x^2-2x) dif x=(8/3-4)/4=-1/3$.]
+
+#solution([5.9])[The moment is $integral_0^R 2y sqrt(R^2-y^2) dif y=integral_0^(R^2) sqrt(u) dif u=2R^3/3$. Reflection gives $(0,-(4R)/(3pi))$ for the lower half.]
+
+#solution([5.10])[The disk lies in $0<=x<=1$, $1/2<=y<=3/2$, where the arch is at least 3 high. Subtracting the disk on the right moves the centre left. Thus $overline(x)=(-pi/8)/(32/3-pi/4) approx -0.0397$ m. The height stays 1.64769 m to five decimals.]
+
+#solution([5.11])[Solve $2/3+(x-1)=0$ for $x=1/3$ m. The largest available arm on the rail is 0.5 m. Hence the smallest load is $(2/3)/0.5=4/3$ kg at $x=0.5$.]
+
+#solution([5.12])[The inertia is $2(0.5)(0.4)^2=0.16$ kg m². The energy is $0.16 dot 3^2/2=0.72$ joules. Halving the distances divides both by four, giving 0.04 kg m² and 0.18 joules at the same speed.]
+
+#solution([5.13])[Integrating $x^2+x^3$ gives $8/3+4=20/3$. Subtract $4(7/6)^2$ to get $11/9$ kg m². Expanding the direct integral gives $20/3-2(7/6)(14/3)+4(7/6)^2=11/9$.]
+
+  ]
+]
