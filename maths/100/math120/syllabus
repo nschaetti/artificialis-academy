@@ -1,21 +1,11 @@
 # MATH120 — Linear Algebra
 
-**Status:** Initial four-unit outline; source-based and open to later additions.
+**Teaching syllabus · 1 January 2027**  
+Four units, 28 sections and eight companion labs. Section numbers below restart in each unit. Each section pairs a worked context with an independent transfer problem. The numbered sequence within a section specifies the subsection order.
 
-A gradual finite-dimensional course built around systems, vector spaces, linear maps, eigenstructure and inner-product geometry. Roman supplies a mathematical backbone; his compressed elementary review will be expanded into taught material.
+## Reading and assessment
 
-## Prerequisites
-
-- MATH001 and MATH002, or equivalent algebra, equations and functions.
-- Elementary proof reading from MATH003 is useful. Abstract algebra and choice principles are not prerequisites.
-
-## Initial learning outcomes
-
-- Solve and interpret small linear systems.
-- Work with spans, bases, dimension and coordinates.
-- Relate maps, matrices, kernels, images and change of basis.
-- Use eigenvalues and diagonalisation under explicit assumptions.
-- Compute projections and explain finite-dimensional spectral geometry.
+Use [Lay, Global 6](../../sources/lay-linear-algebra-global-6.md) for the elementary sequence. References are provisional until the supplied edition can be identified. Roman provides the proof strand. The Academy develops the sensitivity examples, batch conventions and reverse calculations independently. Use Adams and Essex, seventh edition, Ch. 10 for geometry and §13.4 for optional regression, and Vishnoi §2.3 to check optimisation prerequisites.
 
 ## Source basis
 
@@ -33,61 +23,464 @@ Steven Roman, *Advanced Linear Algebra*, first edition (1992), Graduate Texts in
 
 The ranges locate whole source chapters; each topic below uses selected material at the stated level. PDF pages are one-based viewer positions in the supplied 367-page file. Printed pagination is different and has no single fixed offset.
 
-## Initial four-unit progression
+For each section, solve the transfer problem without the worked numbers. Then change one assumption and justify what survives. End each unit with a short report containing the model and dimensions, a hand calculation, an independent check and one limitation. Assess each of these four criteria as missing, partial or secure. Revisit any missing criterion before proceeding. A manual check can replace a lab.
 
-### Unit 1 — Systems, Matrices and Vector Spaces
+## Purpose
 
-**Roman chapters:** 0, 1.
+Learn to move between a concrete problem, a geometric picture, a matrix calculation and a short mathematical argument. By the end, a student should be able to explain what information a linear model retains, what it loses, how it behaves under repetition and how to approximate data when no exact solution exists.
 
-1. Linear systems and row operations, starting with two and three unknowns.
-2. Matrix operations, invertibility and elementary determinants.
-3. Vector spaces, subspaces, spans and direct sums.
-4. Linear independence, bases, coordinates, row and column spaces.
+## Entry and progression
 
-**Anchor activity:** Solve a small system by hand, interpret its solution set and verify the result with exact computations.
+- **MATH001, Unit 4 §4.** Start with its printing receipts. Review substitution and elimination on two equations. Extend to row operations on rectangular systems. Check handling of fractions, signs and simultaneous equations.
+- **MATH002, Unit 2 §6.** Start with displacements, rotations, reflections and scaling. Ask why translations move the origin. Extend geometric vectors to coordinate arrays of arbitrary finite length.
+- **MATH003.** Recommend its proof and mapping material. Include a short refresher on implications, counterexamples, sets, functions, injectivity and surjectivity. Ask for a reason whenever a computation is used as evidence for a general claim.
+- **MATH110 and MATH111.** Keep calculus optional. Use sampled data throughout the core. Provide optional links to tangent maps, weighted integrals and continuous least squares once those courses are available to the learner.
+- **Computing.** No programming prerequisite for the mathematical units. The Computer Book starts with a guided Python and notebook introduction. Use real scalars by default. Supply a short introduction to complex numbers before complex eigenvalues.
 
-### Unit 2 — Linear Maps, Bases and Duality
+## Unit 1 — Systems, Matrices and Vector Spaces
 
-**Roman chapters:** 2, 3.
+### 1. From two equations to a system
 
-1. Linear maps, compositions and matrix representations.
-2. Kernels, images and rank-nullity.
-3. Change of basis and similarity.
-4. Finite-dimensional quotients and the first isomorphism theorem; dual bases, annihilators and finite-dimensional reflexivity.
+Recover fixed and marginal printing costs from receipts. Interpret a unique solution, a contradiction and redundant information as intersections. Check a solution in the original units.
 
-**Anchor activity:** Represent the same map in two bases and compare its kernel, image and dual coordinates.
+- 1.1 Unknowns and units
+- 1.2 Elimination and checking
+- 1.3 Lines in parameter space
+- 1.4 Repeated and conflicting observations
+- 1.5 Three unknowns
 
-### Unit 3 — Eigenvalues, Diagonalization and Applications
+**Transfer exercise.** Recover a tariff from two journeys. Decide whether a third fare changes the solution set.
 
-**Roman chapters:** 8.
+**Lay** §§1.1, 1.5–1.6.
+### 2. Vectors, coordinates and measurements
 
-1. Characteristic polynomials and real or complex eigenvectors.
-2. Algebraic and geometric multiplicity; criteria for an eigenbasis.
-3. Diagonalisation, projections and decompositions.
-4. Powers and simple recurrences; introduction to Cayley-Hamilton. Full module-based proofs and Jordan theory continue in MATH320.
+Combine planar displacements and multichannel sensor readings. Calculate dot products, lengths, angles and a weighted score. Distinguish a point, a displacement and a list of heterogeneous features.
 
-**Anchor activity:** Compare a diagonalizable matrix and a defective matrix through their powers and associated recurrences.
+- 2.1 Points and displacements
+- 2.2 Ordered measurements
+- 2.3 Scaling and addition
+- 2.4 Dot products and scores
+- 2.5 Lengths and angles
 
-### Unit 4 — Inner Products and Spectral Geometry
+**Transfer exercise.** Construct perpendicular displacements. Explain why adding metres to seconds needs a model.
 
-**Roman chapters:** 9, 10.
+**Lay** §§1.3, 6.1.
+### 3. Matrices acting on vectors
 
-1. Norms, orthogonality, Gram-Schmidt and finite-dimensional projection.
-2. Best approximation, with a small least-squares application developed from projection.
-3. Finite-dimensional Riesz representation, inner-product adjoints and real symmetric or complex Hermitian matrices.
-4. The real self-adjoint and complex normal spectral theorems, with their different hypotheses.
+Read a product as row scores and as a combination of columns. Predict shapes, transpose a data table and check the units of a manufacturing resource model.
 
-**Anchor activity:** Compute a projection and inspect small spectral decompositions, including a real rotation as a boundary case.
+- 3.1 Rows and columns
+- 3.2 Compatible shapes
+- 3.3 Row scores
+- 3.4 Column combinations
+- 3.5 Transposing a table
 
-## Course boundaries and coordination
+**Transfer exercise.** Build a 2 by 3 resource table. Read one output both ways and label its units.
 
-Keep arbitrary-dimensional basis existence out of the entry requirements. MATH320 owns full canonical forms; MATH331 owns Hilbert-space topology; MATH430 owns the advanced normal-operator chapter.
+**Lay** §§1.4, 2.1.
+### 4. Gaussian elimination
 
-## Further sources and programme decisions
+Reduce an augmented matrix, justify reversible operations, identify pivots and free variables, and describe every solution. Use flow conservation in a small transport network.
 
-- Add accessible references and worked examples for matrix arithmetic, systems and determinants, which Roman assumes.
-- Determine numerical linear algebra and SVD coverage from additional sources.
-- The source-based four-unit plan may be balanced further as books are integrated.
+- 4.1 Augmented arrays
+- 4.2 Three reversible moves
+- 4.3 Echelon and reduced forms
+- 4.4 Pivots and parameters
+- 4.5 Conservation at nodes
+
+**Transfer exercise.** Reduce a three-node flow system. Substitute the entire family and enforce nonnegative flow.
+
+**Lay** §§1.2, 1.5–1.6.
+### 5. Products, inverses and determinants
+
+Compose two transformations in both orders. Relate invertibility to pivots and interpret small determinants through area and orientation. Solve a system directly and explain why forming an inverse is unnecessary.
+
+- 5.1 Product columns
+- 5.2 Identity and inverse
+- 5.3 Solving with pivots
+- 5.4 Signed area and volume
+- 5.5 Expansion and row rules
+- 5.6 Invertibility tests
+
+**Transfer exercise.** Swap rows in a 3 by 3 example. Predict the sign, compute the determinant and solve without inversion.
+
+**Lay** §§2.1–2.3, 3.1–3.3.
+### 6. Vector spaces, subspaces and span
+
+Test closure with polynomials, sampled signals and solutions of homogeneous equations. Distinguish a subspace from its translate using a mixture with fixed total mass.
+
+- 6.1 Vector space axioms
+- 6.2 Closure and zero
+- 6.3 Span and homogeneous systems
+- 6.4 Translated sets
+- 6.5 Sums and direct sums
+
+**Transfer exercise.** Split a polynomial into even and odd parts and prove uniqueness using the intersection.
+
+**Lay** §§4.1–4.2, 2.8.
+### 7. Independence, bases and dimension
+
+Extract a basis from sensor channels. Identify independent columns using pivot positions in the original matrix. Explain redundancy and the number of degrees of freedom.
+
+- 7.1 Dependence relations
+- 7.2 Spanning bases
+- 7.3 Coordinates
+- 7.4 Dimension
+- 7.5 Row and column spaces
+
+**Transfer exercise.** Find pivot columns in the original data. Explain why a nonzero reduced row gives a row-space basis element.
+
+**Lay** §§1.7, 2.9, 4.3–4.5.
+
+**Exit task.** Model a set of receipts, solve the equations exactly, and explain what a duplicate observation can and cannot tell us. Predict the dimensions before computing anything.
+
+## Unit 2 — Linear Maps, Bases and Duality
+
+### 1. Linear and affine maps
+
+Test additivity and homogeneity. Contrast a camera rotation with a translation and a neuron with bias. Give a counterexample to the claim that every map preserving zero is linear.
+
+- 1.1 Domains and codomains
+- 1.2 Two linearity tests
+- 1.3 Zero and counterexamples
+- 1.4 Translations and bias
+
+**Transfer exercise.** Classify a reflection, a translation and squaring. Give a failed identity in each negative case.
+
+**Lay** §§1.8, 2.7, 8.1.
+### 2. Images of basis vectors
+
+Build the matrix of a transformation column by column. Recover a planar shear from a transformed grid and verify it on a new point.
+
+- 2.1 Standard directions
+- 2.2 Reconstructing by linearity
+- 2.3 Shears and grids
+- 2.4 Uniqueness
+
+**Transfer exercise.** Recover a map from two independent input-output pairs. Predict a third and explain why collinear tests fail.
+
+**Lay** §§1.9, 4.4.
+### 3. Composition and order
+
+Track a three-feature input through a two-stage colour transformation. Compute the composite matrix and offset. Identify when reversal is impossible.
+
+- 3.1 Compatible maps
+- 3.2 Ordered products
+- 3.3 Affine offsets
+- 3.4 Blocks and batches
+
+**Transfer exercise.** Compose a colour mix with a crop to two channels. Calculate the bias and test reversed dimensions.
+
+**Lay** §§2.1, 2.4, 2.7.
+### 4. Kernel, image and rank
+
+Characterise invisible perturbations in a measurement system. Use rank–nullity to count free parameters. Describe the full solution set as one particular solution plus the kernel.
+
+- 4.1 Kernel and image
+- 4.2 One-to-one and onto
+- 4.3 Extending a kernel basis
+- 4.4 Rank–nullity
+- 4.5 Fibres and quotients
+
+**Transfer exercise.** Find all inputs with the same two readings. Match each coset to a single output in the image.
+
+**Lay** §§4.2, 2.9.
+### 5. Coordinates and change of basis
+
+Describe one physical vector in two reference frames. Distinguish changing coordinates from moving the vector. Derive the similarity formula with the convention for the basis matrix stated explicitly.
+
+- 5.1 Basis columns P
+- 5.2 Coordinate recovery
+- 5.3 Two different frames
+- 5.4 Similarity
+
+**Transfer exercise.** Use x = P c to derive P⁻¹AP. Verify one output in both frames.
+
+**Lay** §§4.4, 4.6, 5.4.
+### 6. Linear functionals and dual bases
+
+Recover coordinates using a dual basis. Interpret a weighted measurement as a functional. Distinguish a vector from a function that consumes a vector.
+
+- 6.1 Weighted readings
+- 6.2 Linear functionals
+- 6.3 Dual coordinates
+- 6.4 Annihilators and evaluation
+
+**Transfer exercise.** Invert a nonorthogonal basis matrix. Check its rows on both basis vectors and identify a functional vanishing on one.
+
+**Lay** §§4.4, 8.4 (context).
+### 7. Transposes and reverse composition
+
+Derive the Euclidean identity between a forward product and its transposed action against a test vector. Trace a scalar score backwards through two maps and verify dimensions at each stage.
+
+- 7.1 Pairing and shapes
+- 7.2 Index proof
+- 7.3 Reverse composition
+- 7.4 Affine perturbations
+- 7.5 Batch convention
+
+**Transfer exercise.** Verify the transpose identity on a rectangular pair. Compute the change in a scalar score after an input shift.
+
+**Lay** §§2.1 (transpose only).
+
+**Exit task.** For a map from three inputs to two outputs, exhibit an invisible perturbation and propagate a two-component test vector back to the inputs. Derive the algebra without invoking derivatives.
+
+**Further study.** Use equal measurements to motivate cosets and the first isomorphism theorem. Retain finite-dimensional quotients, annihilators and reflexivity as guided extensions with examples and solutions. Coordinate formal quotient theory with MATH220 and MATH320.
+
+## Unit 3 — Eigenvalues, Diagonalization and Applications
+
+### 1. Iteration and invariant directions
+
+Apply a two-state population model repeatedly. Identify fixed directions and explain a negative eigenvalue geometrically.
+
+- 1.1 State updates
+- 1.2 Invariant lines
+- 1.3 Eigenpairs
+- 1.4 Negative and zero factors
+
+**Transfer exercise.** Draw two iterates on an invariant line. Separate a fixed vector from a reversed direction.
+
+**Lay** §§5.1, 5.6.
+### 2. Characteristic equations
+
+Connect singularity of A − λI to eigenvectors. Use trace and determinant to check a two-dimensional calculation.
+
+- 2.1 Singular shifts
+- 2.2 Characteristic polynomial
+- 2.3 Roots and checks
+- 2.4 Recovering vectors
+
+**Transfer exercise.** Use det(λI − A). Check both roots with trace and determinant, then solve for their directions.
+
+**Lay** §§5.2, 3.2.
+### 3. Eigenspaces and multiplicity
+
+Contrast the identity and a shear with repeated eigenvalue 1. Explain why a repeated root alone cannot settle diagonalizability.
+
+- 3.1 Kernels of shifts
+- 3.2 Root multiplicity
+- 3.3 Eigenspace dimension
+- 3.4 Defective matrices
+
+**Transfer exercise.** Compare the identity and a shear. Find a basis for each eigenspace and count missing directions.
+
+**Lay** §§5.1–5.3.
+### 4. Diagonalization
+
+Build an eigenbasis when possible, check AP = PD, and calculate powers. Test the recurrence on the first two time steps.
+
+- 4.1 Independent eigenvectors
+- 4.2 AP = PD
+- 4.3 Mode projections
+- 4.4 Powers and recurrences
+
+**Transfer exercise.** Express a recurrence as a two-state update. Check time zero and the first two steps by substitution.
+
+**Lay** §§5.3–5.4, 4.8.
+### 5. Transition models
+
+Use a column-stochastic matrix for customer or land-use transitions. Check conservation and a stationary state. Show why a two-state swap can oscillate forever.
+
+- 5.1 Column probabilities
+- 5.2 Total mass
+- 5.3 Stationary states
+- 5.4 Mixing and periodicity
+
+**Transfer exercise.** Construct a stationary distribution for a swap and an initial distribution that never settles.
+
+**Lay** §§5.9, 10.1–10.2, 10.4.
+### 6. Rotations and complex eigenvalues
+
+Introduce the complex plane, conjugates and modulus. Compare a real quarter-turn with its complex eigenvalues. Keep the scalar field explicit.
+
+- 6.1 Complex arithmetic
+- 6.2 Conjugate and modulus
+- 6.3 Plane rotations
+- 6.4 Complex eigenvectors
+
+**Transfer exercise.** Compute both eigenpairs for a quarter-turn. Explain why no real invariant line exists.
+
+**Lay** §§5.5.
+### 7. Modes and long-run behaviour
+
+Analyse two coupled signals and separate persistent from decaying modes in diagonalizable examples. Include a defective counterexample and a small Cayley–Hamilton calculation.
+
+- 7.1 Mode amplitudes
+- 7.2 Growth and decay
+- 7.3 Oscillation
+- 7.4 Shear powers
+- 7.5 Cayley–Hamilton in two dimensions
+
+**Transfer exercise.** Compare a diagonal matrix and a shear of spectral radius one. Derive a recurrence for their powers.
+
+**Lay** §§5.6, 4.8.
+
+**Exit task.** Compare a mixing system with a periodic one. Predict several iterates by hand, test them by simulation and explain why a stationary vector alone does not guarantee convergence.
+
+## Unit 4 — Inner Products and Spectral Geometry
+
+### 1. Inner products and orthogonality
+
+Compare ordinary and weighted distances for two sensors of unequal precision. Derive Cauchy–Schwarz in a finite-dimensional example and discuss how units affect comparisons.
+
+- 1.1 Inner product axioms
+- 1.2 Weighted readings
+- 1.3 Norm and distance
+- 1.4 Cauchy–Schwarz
+- 1.5 Orthogonal sets
+
+**Transfer exercise.** Minimise the squared length of x − ty for nonzero y. Identify equality and treat y = 0 separately.
+
+**Lay** §§6.1–6.2, 6.7.
+### 2. Projection and best approximation
+
+Derive the closest point on a line and a plane. Explain the orthogonal residual using a geometric decomposition of the squared error.
+
+- 2.1 Projection onto a line
+- 2.2 Orthogonal decomposition
+- 2.3 Projection onto a plane
+- 2.4 Pythagorean optimality
+
+**Transfer exercise.** Project a reading onto a plane. Compare squared errors after a displacement within the plane.
+
+**Lay** §§6.3, 6.8.
+### 3. Orthonormal bases and QR
+
+Construct a basis by Gram–Schmidt. Factor a small matrix, check reconstruction and discuss nearly parallel inputs.
+
+- 3.1 Removing components
+- 3.2 Normalising
+- 3.3 Thin QR
+- 3.4 Dependence and rounding
+
+**Transfer exercise.** Factor two columns in three dimensions. Verify QᵀQ and QR and diagnose failure on a duplicate.
+
+**Lay** §§6.2, 6.4, 2.5.
+### 4. Least squares
+
+Return to the printer with an inconsistent third receipt. Derive the normal equations from orthogonality. Distinguish uniqueness of the fitted vector from uniqueness of coefficients. Compare a direct least-squares computation with a hand solution.
+
+- 4.1 Inconsistent data
+- 4.2 Residual and normal equations
+- 4.3 Column rank and uniqueness
+- 4.4 QR solve
+- 4.5 Regression checks
+
+**Transfer exercise.** Fit three prices. Duplicate the intercept column and exhibit two coefficient vectors with identical predictions.
+
+**Lay** §§6.5–6.6.
+### 5. Adjoints and the spectral theorem
+
+Revisit transpose through inner products. Explain finite-dimensional representation of functionals. Diagonalize a real symmetric matrix orthogonally. Contrast real symmetric, complex Hermitian and normal hypotheses in a guided extension.
+
+- 5.1 Representing a functional
+- 5.2 Adjoint identity
+- 5.3 Symmetry
+- 5.4 Orthogonal diagonalisation
+- 5.5 Hermitian and normal cases
+
+**Transfer exercise.** Diagonalise a real symmetric matrix. Use a rotation to test the field and the normality hypothesis.
+
+**Lay** §§7.1, 6.7 (background).
+### 6. Quadratic forms and conditioning
+
+Classify positive definite and semidefinite examples. Connect squared lengths to Gram matrices. Use an ellipse and a nearly singular system to separate residual size from sensitivity.
+
+- 6.1 Level sets
+- 6.2 Principal axes
+- 6.3 Definiteness
+- 6.4 Gram matrices
+- 6.5 Singular sensitivity
+
+**Transfer exercise.** Find the extrema on the unit circle. Perturb the short axis of a diagonal system and compare residual and forward error.
+
+**Lay** §§7.2–7.3.
+### 7. Singular values and low-rank approximation
+
+Interpret a rectangular map through orthogonal directions and stretches. Construct a small SVD from a symmetric eigenproblem, retain only nonzero singular values for a pseudoinverse, and compare compressed greyscale images. Introduce principal directions of centred data without assuming probability theory.
+
+- 7.1 Right directions from AᵀA
+- 7.2 Nonzero stretches and left directions
+- 7.3 Thin SVD
+- 7.4 Pseudoinverse
+- 7.5 Truncation and storage
+- 7.6 Centred data
+
+**Transfer exercise.** Construct a rank-one rectangular example. Check minimum norm and compare r(m+n+1) with mn before claiming compression.
+
+**Lay** §§7.4–7.5.
+
+**Exit task.** Fit noisy data, check residual orthogonality and explain what changes when two columns become almost identical. Choose a rank for an image approximation and report both storage and error. Reserve proofs of optimal truncation and numerical SVD algorithms for later study.
+
+## Proof and extension track
+
+Unit 1 proves preservation of solutions by reversible row operations. Unit 2 proves rank–nullity by basis extension and the transpose identity by finite sums. In 2.4 and 2.6 give guided examples of the induced isomorphism V/ker T → im T, annihilators and the evaluation map into the double dual. Unit 3 proves independence for distinct eigenvalues and checks Cayley–Hamilton directly for order two. Unit 4 proves projection optimality and derives the normal equations. State the finite-dimensional spectral theorems over the appropriate fields. Include a guided Hermitian example with conjugate transpose. Reserve the full normal-operator proof for MATH430, canonical forms for MATH320 and Hilbert completeness for MATH331.
+
+## Interfaces with later courses
+
+| Destination     | Evidence a learner can supply                                                                             | Work left to that course                                                                      |
+| --------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| AI110           | Evaluate a weighted sum and a small affine layer with a bias, first by hand and then in a batch           | Activations, training, evaluation                                                             |
+| AI210           | Compute Av and Aᵀw with dimensions and check the dot-product identity. Reverse a composition              | Jacobians, automatic differentiation, tangent and cotangent propagation in nonlinear programs |
+| AI220 and AI310 | Interpret matrix iteration and the effect of repeated multiplication on selected modes                    | Nonlinear dynamics, implicit differentiation and sensitivity through iterations               |
+| MATH211         | Use a linear map to describe a perturbation between spaces of different dimensions                        | Derivative as local linear map, multivariable chain rule, gradients and Hessians              |
+| MATH260         | Distinguish the residual from solution error. Explain rank, singularity and sensitivity in a small system | Error bounds, stable factorizations, iterative solvers                                        |
+| MATH320         | Give short proofs about bases, kernels, images and coordinate changes. Read the quotient extension        | Modules, canonical forms and general algebraic structure                                      |
+| MATH360         | Recognise a positive semidefinite Gram matrix and interpret an orthogonal projection                      | Convexity, constraints and optimisation algorithms                                            |
+
+The MATH211 interface is proposed because its syllabus on main is empty. AI210 also requires differential calculus, multivariable differentiation and basic Python. Completing MATH120 alone does not supply those prerequisites.
+
+## Computer Book — Exploring Linear Algebra with NumPy
+
+Aim for eight guided labs of 30–45 minutes, two per unit. Use NumPy for arrays and arithmetic and a few Matplotlib commands for figures. Provide the data inline or generate it locally. A short preliminary lesson introduces running cells, variables, lists, functions, imports and reading an error message.
+
+| Lab | When      | Task and visual output                                                                                                                    | Essential tools                  |
+| --- | --------- | ----------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
+| 1   | After 1.3 | Compare a displacement with a feature vector. Draw two arrows and their sum. Predict the difference between shapes (3,), (3,1) and (1,3). | array, shape, reshape, @, quiver |
+| 2   | After 1.7 | Solve the printing problem, draw the lines, then duplicate an equation and inspect rank.                                                  | solve, matrix_rank, allclose     |
+| 3   | After 2.3 | Rotate and shear a grid in both orders. Add a translation separately.                                                                     | @, eye, plot, axis equal         |
+| 4   | After 2.7 | Compare one affine prediction with a batch. Check the transpose identity on a nonsquare example.                                          | .T, @, broadcasting, allclose    |
+| 5   | After 3.4 | Predict the next three states of a two-region population. Plot both time series and verify conservation.                                  | matrix_power, sum, plot          |
+| 6   | After 3.7 | Compare an eigenvector with a general direction. Contrast a contraction, a shear and a rotation.                                          | eig, norm, quiver                |
+| 7   | After 4.4 | Fit the three receipts and plot residuals. Perturb one price and explain the change.                                                      | lstsq, norm, scatter             |
+| 8   | After 4.7 | Compress a generated greyscale pattern at several ranks. Compare approximation error, appearance and storage.                             | svd, slicing, imshow             |
+
+Each lab opens with a hand prediction and a small worked example. Students then run a short cell, change one assumption, interpret one figure and answer one transfer question. Include complete solutions, expected numerical values and common shape errors at the end. Keep advanced Python, pandas, deep-learning frameworks and automatic differentiation outside the core labs.
+
+### Lab acceptance checks
+
+1. Compare shapes (3,), (3,1) and (1,3). Explain the shape of their broadcast sum.
+2. Recover both exact prices. Repeating the first row leaves rank two if the second remains, and rank one if it is replaced.
+3. Use a quarter-turn R and horizontal unit shear S. Check RS(1,0) = (0,1) and SR(1,0) = (1,1).
+4. Verify the rectangular example below both individually and on two stacked rows with bias.
+5. Use columns (0.8,0.2) and (0.1,0.9), starting at (100,0). Verify first coordinates 80, 66 and 56.2.
+6. Compare powers of half the identity, a unit shear and a quarter-turn on (0,1). At step four check lengths 1/16, √17 and 1.
+7. Reproduce the fit below. Increase the last price by CHF 0.30 and check that the slope increases by 0.0075.
+8. Generate a nonconstant 32 by 32 pattern. For ranks 1, 4, 16 and 32 check nonincreasing Frobenius error and count stored scalars. Rank 16 already costs 1040 entries.
+
+### Worked bridge from MATH001 to Unit 4
+
+MATH001 gives two receipts, CHF 4.70 for 10 pages and CHF 11.70 for 30. A constant setup charge plus a constant page rate gives CHF 1.20 and CHF 0.35 per page. Predict CHF 18.70 for 50 pages.
+
+Add a **fictional** third receipt for CHF 19.00. Ask which assumption the new observation challenges. Define the residual as observed minus fitted price.
+
+```python
+import numpy as np
+
+A = np.array([[1., 10.], [1., 30.], [1., 50.]])
+b = np.array([4.70, 11.70, 19.00])
+exact = np.linalg.solve(A[:2], b[:2])
+fit = np.linalg.lstsq(A, b, rcond=None)[0]
+residual = b - A @ fit
+print(exact, fit, residual)
+assert np.allclose(A.T @ residual, 0)
+```
+
+The fitted coefficients are 1.075 and 0.3575. The residuals are 0.05, −0.10 and 0.05 CHF. Their sum vanishes because the first column is constant. The residual is also orthogonal to the page counts. Discuss why the least-squares fit alone cannot identify whether the discrepancy comes from rounding, a surcharge or a changed tariff.
+
+### Worked bridge to AI210
+
+Let A have rows (1, 2, 0) and (0, −1, 3). For v = (2, 1, −1) and w = (3, 2), calculate Av = (4, −4) and Aᵀw = (3, 4, 6). Both inner products equal 4. Ask why A cannot accept w as an input. With observations stored as rows of X, check why the batch expression is X @ A.T + b. For a perturbation of the input the fixed bias cancels. These facts will reappear when AI210 introduces reverse mode.
 
 ## Teaching and authoring requirements
 
@@ -97,8 +490,9 @@ Keep arbitrary-dimensional basis existence out of the entry requirements. MATH32
 - End each section with a summary and exercises. Keep activity and exercise solutions in the separate end-of-unit solution files.
 - Use original exposition, examples and exercises. The source guides mathematical coverage and references; the Academy text is written independently.
 - Treat approximately 60 pages per unit as a planning guide, not a reason to omit explanations. Rebalance dense units as teaching material is authored.
-- The activities listed above are design anchors, not the final activity collection. This update defines a syllabus and does not write course bodies or solutions.
+- Keep solutions for guided extensions with the end-of-unit answers.
 
 ## Files
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
