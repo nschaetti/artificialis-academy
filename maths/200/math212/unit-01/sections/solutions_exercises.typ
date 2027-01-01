@@ -55,3 +55,22 @@
 #solution("3.7")[The velocity is $(-6 sin(2t),6 cos(2t),4)$, giving speed $sqrt(52)$ m/s. The force is $(-24 cos(2t),-24 sin(2t),0)$ N. Only the horizontal speed 6 m/s enters the circular formula. The vertical velocity is constant and adds no acceleration.]
 
 #solution("3.8")[For helix $r$ and clock $phi$, the acceleration is $r''(phi)(phi')^2+r'(phi) phi''$. The first term is normal since $r''$ is radial and perpendicular to $r'$. Both rates are $4 pi$, so both normal magnitudes are $2(4 pi)^2=32 pi^2$ m/min². At angles $2 pi$ and $3 pi/2$ the inward directions are $(-1,0,0)$ and $(0,1,0)$, perpendicular. Divide $4 pi L$ by $60^2$ to obtain about $0.00718$ m/s².]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 4]
+
+#solution("4.1")[The two chords each measure 5, giving 10 against an endpoint distance of 6. The new point replaces the first 5 by $sqrt(5)+sqrt(8)$. The increase is $sqrt(5)+sqrt(8)-5 approx 0.0645$. Different paths between samples give the same readings, so the exact length is undetermined.]
+
+#solution("4.2")[Each angle is $pi/n$, so the sum is $6n sin(pi/(2n))$. Write this as $3 pi sin(x)/x$ with $x=pi/(2n)$. Its limit is $3 pi$. The curve $(3 cos t,3 sin t)$ on $[0,pi]$ has speed 3 and length $3 pi$.]
+
+#solution("4.3")[The derivative is $(2,2t,t^2)$. Its squared length is $4+4t^2+t^4=(2+t^2)^2$, so the speed is $2+t^2$. Integrating from 0 to 2 gives $4+8/3=20/3$.]
+
+#solution("4.4")[For $(x,2x^(3/2)/3)$ the derivative is $(1,sqrt(x))$. The length is $integral_0^3 sqrt(1+x) dif x=2(4^(3/2)-1)/3=14/3$. The endpoint distance is $sqrt(9+(2 sqrt(3))^2)=sqrt(21)$, slightly smaller.]
+
+#solution("4.5")[Use $r(t)=(cos t,sin t,t/pi)$ on $[0,8 pi]$. Return along $q(t)=r(8 pi-t)$. Since $q'(t)=-r'(8 pi-t)$, both speeds equal $sqrt(1+1/pi^2)$. Both lengths are $8 pi sqrt(1+1/pi^2)=sqrt((8 pi)^2+8^2)$ m. The unrolled rectangle has width $8 pi$ m and height 8 m.]
+
+#solution("4.6")[The trace is the same unit circle. The speed is 1, so the length is $4 pi$ and the displacement is $(0,0)$. A monotone clock covering one lap preserves its length $2 pi$ and therefore cannot produce the two laps.]
+
+#solution("4.7")[Speed is $sqrt(36+16)=sqrt(52)$. Write $s=t sqrt(52)$. Then $q(s)=(3 cos(s/sqrt(13)),3 sin(s/sqrt(13)),2s/sqrt(13))$ for $0 <= s <= pi sqrt(52)$. The squared derivative length is $9/13+4/13=1$ by the sine and cosine identity.]
+
+#solution("4.8")[Velocity is $(1,2t)$. Its change from the start of any interval of width $1/n$ has length at most $2/n$. The bound is $2(2/n)(1)=4/n$, so $n=400$ suffices. This upper bound may overestimate the error. It gives no proof that fewer intervals fail.]

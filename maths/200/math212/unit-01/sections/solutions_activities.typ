@@ -45,3 +45,20 @@
 #solution("3.6")[The velocity $(3t^2,0)$ points right on both sides of zero. The speed $3t^2$ has derivative $6t$, including at zero. The projection formula still fails at zero because the velocity cannot be normalised there.]
 
 #solution("3.7")[At 1 the angle is again zero, but the angular velocity and its derivative are both $-2$ in their respective units. The radial term is unchanged. The force is $(-24,-12)$ N. Since $T=(0,-1)$, the projection of $(-8,-4)$ onto $T$ is $+4$ m/s². The object speeds up clockwise.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 4]
+
+#solution("4.1")[The angle is $(pi/2)/4=pi/8$ per chord. Each half-chord measures $2 sin(pi/16)$. Four complete chords give $16 sin(pi/16) approx 3.121445$. The shortfall is about $0.02015$, roughly a quarter of the previous error.]
+
+#solution("4.2")[Each half turn takes the robot to the opposite side of the tank, 4 m away horizontally and 1.5 m higher. Each chord has length $sqrt(4^2+1.5^2)$ m. Four give $2 sqrt(73) approx 17.088$ m. This is a lower bound. A lower bound below 25.5 m cannot establish that the cable will reach.]
+
+#solution("4.3")[The speed $1+t^2$ increases, so the second half must contribute more. The distance up to time $t$ is $t+t^3/3$. At $1/2$ this gives $1/2+1/24=13/24$. The remaining distance is $4/3-13/24=19/24$. The two distances add to the full length.]
+
+#solution("4.4")[Set $2 epsilon times 5 <= 0.05$. Thus $epsilon <= 0.005$ m/s suffices. Speed alone misses turns. A particle completing one lap at constant speed has zero speed variation, yet a single chord joining its first and last positions has length zero and misses the entire lap.]
+
+#solution("4.5")[The horizontal span grows while the total rise stays fixed. The longer diagonal measures $sqrt((12 pi)^2+6^2) approx 38.174$ m. Each turn now rises 2 m, so take $z=t/pi$ for $0 <= t <= 6 pi$. The speed per radian is $sqrt(4+1/pi^2)$. Multiplying by $6 pi$ gives the same result.]
+
+#solution("4.6")[The speed is $2 pi K(1+2s)$. Integration gives accumulated distance $2 pi K(s+s^2)$, hence $4 pi K$ in total. At halfway the distance is $3 pi K/2$, or $3/8$ of the cable. For the descending robot it is $4 pi K(1/2)^2=pi K$, or $1/4$ of the cable, measured from the top.]
+
+#solution("4.7")[The speed is $2 abs(t)$. Integrating separately on $[-1,0]$ and $[0,1]$ gives $1+1=2$. Both pens trace the same unit segment. The first goes from 1 to 0 and back to 1, whereas the second travels just once from 0 to 1. The clock $t^2$ changes direction and is not monotone on the full interval.]
