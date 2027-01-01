@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="204" viewBox="0 0 600 204">
+<line x1="78" y1="163" x2="78" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="110" y1="163" x2="110" y2="3" stroke="#163451" stroke-width="1" />
+<line x1="142" y1="163" x2="142" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="174" y1="163" x2="174" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="206" y1="163" x2="206" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="238" y1="163" x2="238" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="78" y1="163" x2="238" y2="163" stroke="#D5E3F0" stroke-width="1" />
+<line x1="78" y1="131" x2="238" y2="131" stroke="#163451" stroke-width="1" />
+<line x1="78" y1="99" x2="238" y2="99" stroke="#D5E3F0" stroke-width="1" />
+<line x1="78" y1="67" x2="238" y2="67" stroke="#D5E3F0" stroke-width="1" />
+<line x1="78" y1="35" x2="238" y2="35" stroke="#D5E3F0" stroke-width="1" />
+<line x1="78" y1="3" x2="238" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="78" y1="99" x2="142" y2="163" stroke="#215E9A" stroke-width="3" />
+<line x1="110" y1="131" x2="138.46446609406726" y2="159.46446609406726" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="142,163 137.7573593128807,154.51471862576145 133.51471862576145,158.7573593128807" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="110" y1="131" x2="81.53553390593274" y2="102.53553390593274" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="78,99 82.24264068711928,107.48528137423857 86.48528137423857,103.24264068711928" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<text x="142" y="111" font-size="13" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">(0, 0)</text>
+<text x="185" y="49" font-size="15" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">sum = 0</text>
+<text x="158" y="191" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Changes</text>
+<line x1="373" y1="163" x2="373" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="405" y1="163" x2="405" y2="3" stroke="#163451" stroke-width="1" />
+<line x1="437" y1="163" x2="437" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="469" y1="163" x2="469" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="501" y1="163" x2="501" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="533" y1="163" x2="533" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="373" y1="163" x2="533" y2="163" stroke="#D5E3F0" stroke-width="1" />
+<line x1="373" y1="131" x2="533" y2="131" stroke="#163451" stroke-width="1" />
+<line x1="373" y1="99" x2="533" y2="99" stroke="#D5E3F0" stroke-width="1" />
+<line x1="373" y1="67" x2="533" y2="67" stroke="#D5E3F0" stroke-width="1" />
+<line x1="373" y1="35" x2="533" y2="35" stroke="#D5E3F0" stroke-width="1" />
+<line x1="373" y1="3" x2="533" y2="3" stroke="#D5E3F0" stroke-width="1" />
+<line x1="373" y1="3" x2="533" y2="163" stroke="#B54B21" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="405" y1="35" x2="501" y2="131" stroke="#B54B21" stroke-width="5" />
+<circle cx="405" cy="35" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<circle cx="501" cy="131" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<circle cx="443.4" cy="73.4" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<text x="371" y="31" font-size="13" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">(0, 100)</text>
+<text x="501" y="151" font-size="13" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">(100, 0)</text>
+<text x="496" y="69" font-size="13" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">(40, 60)</text>
+<text x="453" y="191" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Recipes</text>
+</svg>

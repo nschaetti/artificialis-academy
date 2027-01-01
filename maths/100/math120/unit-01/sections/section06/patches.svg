@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="154" viewBox="0 0 600 154">
+<text x="100" y="18" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Lower endpoint</text>
+<rect x="24" y="36" width="50" height="50" stroke="#62768A" fill="rgb(0,0,0)"/><text x="49" y="105" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<rect x="75" y="36" width="50" height="50" stroke="#62768A" fill="rgb(178,178,178)"/><text x="100" y="105" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">70</text>
+<rect x="126" y="36" width="50" height="50" stroke="#62768A" fill="rgb(153,153,153)"/><text x="151" y="105" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">60</text>
+<text x="100" y="136" font-size="15" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">t = −20</text>
+<text x="300" y="18" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Starting patch</text>
+<rect x="224" y="36" width="50" height="50" stroke="#62768A" fill="rgb(51,51,51)"/><text x="249" y="105" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">20</text>
+<rect x="275" y="36" width="50" height="50" stroke="#62768A" fill="rgb(127,127,127)"/><text x="300" y="105" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">50</text>
+<rect x="326" y="36" width="50" height="50" stroke="#62768A" fill="rgb(204,204,204)"/><text x="351" y="105" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">80</text>
+<text x="300" y="136" font-size="15" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">t = 0</text>
+<text x="500" y="18" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Upper endpoint</text>
+<rect x="424" y="36" width="50" height="50" stroke="#62768A" fill="rgb(102,102,102)"/><text x="449" y="105" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">40</text>
+<rect x="475" y="36" width="50" height="50" stroke="#62768A" fill="rgb(76,76,76)"/><text x="500" y="105" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">30</text>
+<rect x="526" y="36" width="50" height="50" stroke="#62768A" fill="rgb(255,255,255)"/><text x="551" y="105" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">100</text>
+<text x="500" y="136" font-size="15" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">t = 20</text>
+</svg>

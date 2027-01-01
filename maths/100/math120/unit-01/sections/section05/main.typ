@@ -139,7 +139,7 @@ We can solve the two systems together by appending both right-hand sides to $G$.
 
 #pagebreak()
 #worked(8,"Two right-hand sides at once",[
-  Reduce $[G mid I_2]$ to find $G^(-1)$. Check both columns of the result.
+  Reduce $[G ∣ I_2]$ to find $G^(-1)$. Check both columns of the result.
 ],[
   Swap the rows and subtract twice the new first row from the second.
   $ mat(2,1,1,0;1,3,0,1,augment:#2)
@@ -155,7 +155,7 @@ We can solve the two systems together by appending both right-hand sides to $G$.
 
 Why does this method work for a general square matrix? Suppose row operations turn $A$ into $I$. For an arbitrary right-hand side $b$ the same operations then give a uniquely determined $x$. Applying the procedure separately to the columns of $I$ gives a matrix $X$ satisfying $A X=I$. For any input $v$, the equation $A x=A v$ has the unique solution $v$. Since $X A v$ also solves it, $X A v=v$ for every $v$. Thus $X A=I$ too.
 
-For one right-hand side, reduce $[A mid b]$ directly. Forming the full inverse solves a whole set of additional systems. When several readings are available, the same elimination steps can be applied to all their columns.
+For one right-hand side, reduce $[A ∣ b]$ directly. Forming the full inverse solves a whole set of additional systems. When several readings are available, the same elimination steps can be applied to all their columns.
 
 #pagebreak()
 #h2[Signed area and volume]
@@ -316,7 +316,7 @@ $ mat(a,b;c,d)^(-1)=1/(a d-b c) mat(d,-b;-c,a). $
 #h2(numbered:false,outlined:false)[Summary]
 - Column $j$ of $A B$ is $A b_j$. The rightmost factor acts first. A product may change if the order is reversed.
 - An inverse undoes a square matrix. Reverse the order of the factors when undoing a sequence.
-- Solve $A x=b$ directly by elimination. To construct an inverse, reduce $[A mid I]$ and check that the left block reaches $I$.
+- Solve $A x=b$ directly by elimination. To construct an inverse, reduce $[A ∣ I]$ and check that the left block reaches $I$.
 - A determinant measures signed scaling. Its absolute value gives the area or volume of the image of the unit square or cube.
 - A swap reverses the sign, scaling one row scales the determinant, and adding a multiple of another row leaves it unchanged.
 - For a square matrix, a nonzero determinant, a pivot in every column and unique solvability for every right-hand side are equivalent.
@@ -326,7 +326,7 @@ $ mat(a,b;c,d)^(-1)=1/(a d-b c) mat(d,-b;-c,a). $
 #prompt("5.2")[Use $S$ and $R$ from Example 5.3. Compute $R^2$, $R^4$ and $R^(-1)S R$. What does the last product do to the axes?]
 #prompt("5.3")[Let $T=mat(1,2;0,1)$. Describe its action on $(x,y)$. Undo the action in coordinates, write the inverse matrix and verify both products.]
 #prompt("5.4")[Solve $3x+y=8$ and $x+2y=6$ by elimination. Find the inverse of the coefficient matrix separately and check the result.]
-#prompt("5.5")[Use row operations on $[A mid I]$ for $A=mat(1,2;2,5)$. Check the candidate inverse by multiplication. What fails if the bottom right entry is changed to 4?]
+#prompt("5.5")[Use row operations on $[A ∣ I]$ for $A=mat(1,2;2,5)$. Check the candidate inverse by multiplication. What fails if the bottom right entry is changed to 4?]
 
 #pagebreak()
 #prompt("5.6")[The edges of a parallelogram are $(3,1)$ and $(-1,2)$. Compute its signed area, then the area of the triangle with vertices at the origin and the two tips. Predict the effect of exchanging the edges.]

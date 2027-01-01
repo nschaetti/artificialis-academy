@@ -12,7 +12,7 @@ Start with the printer. If the two prices are unknown, the receipts give
 $ mat(1,10;1,30) vec(f,p)=vec(4.70,11.70). $
 Keep the unknowns in the order $f,p$. We can store everything else in one rectangular array by attaching the right-hand side to the coefficient matrix.
 $ mat(1,10,4.70;1,30,11.70,augment:#2) $
-The vertical line separates the coefficients from the observed values. This is the *augmented matrix*, denoted by $[A mid b]$ for the system $A x=b$. Read each row as one equation. The last column is never an extra price to be found.
+The vertical line separates the coefficients from the observed values. This is the *augmented matrix*, denoted by $[A ∣ b]$ for the system $A x=b$. Read each row as one equation. The last column is never an extra price to be found.
 
 #worked(1,"A missing term",[
   Write $x+2z=7$ and $3y-x=4$ as an augmented matrix in the order $x,y,z$.

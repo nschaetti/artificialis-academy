@@ -1,3 +1,4 @@
+#let sp = math.op("span")
 #import "../../../../../template/unit.typ": *
 #import "../../../../../template/headings.typ": h1, h2
 #h1(numbered:false)[Solutions to activities]
@@ -62,12 +63,12 @@ This is a $2 times 4$ array. The second row says $x-3z=1$, equivalent to $x=3z+1
 #solution("4.2")[Six assemblies of one type would require $6(2)=12$, $6(3)=18$ or $6(1)=6$ clips. None equals 11. This excludes three candidates. It does not establish that any other candidate meets all three totals.]
 #solution("4.3")[Swap the rows, divide the new first row by $-2$ and the new second row by 2. This gives $x-2y=-5$ and $y=3$. Hence $x=1$. In the original order, $2(3)=6$ and $-2(1)+4(3)=10$.]
 #solution("4.4")[Use $R_2 arrow.l R_2-3R_1$. The second equation becomes $7y=7$. Undo the step by adding three copies of row 1 to row 2. The solution is $y=1$, $x=1+2=3$. Check $3-2=1$ and $9+1=10$.]
-#solution("4.5")[The pair $(5,0)$ satisfies $2(5)+4(0)=10$ but gives $5+2(0)=5$, which is not 10. The correct row is $(1,2 mid 5)$ because the right-hand side must also be halved.]
-#solution("4.6")[Add the unchanged row 1 to the new row 3. We get $(0,2,1 mid 7)+(1,1,1 mid 6)=(1,3,2 mid 13)$. The two forward replacements use the same unchanged source row and modify different target rows. Neither needs the other's result.]
+#solution("4.5")[The pair $(5,0)$ satisfies $2(5)+4(0)=10$ but gives $5+2(0)=5$, which is not 10. The correct row is $(1,2 ∣ 5)$ because the right-hand side must also be halved.]
+#solution("4.6")[Add the unchanged row 1 to the new row 3. We get $(0,2,1 ∣ 7)+(1,1,1 ∣ 6)=(1,3,2 ∣ 13)$. The two forward replacements use the same unchanged source row and modify different target rows. Neither needs the other's result.]
 
 #pagebreak()
 #solution("4.7")[The third right-hand side after subtracting row 1 is $16-6=10$. Subtracting twice row 2 gives $10-2(-1)=12$. Hence $3z=12$, $z=4$, $y=z-1=3$ and $x=6-3-4=-1$. Check $-2+9+4=11$ clips and $-1+9+8=16$ bolts. The equations are consistent over the reals, but a negative assembly count is impossible.]
-#solution("4.8")[The leading 2 in row 1 must become 1. The 4 above the second pivot must become zero. Halve row 1, obtaining $(1,2 mid 4)$, and subtract twice row 2. The result is
+#solution("4.8")[The leading 2 in row 1 must become 1. The 4 above the second pivot must become zero. Halve row 1, obtaining $(1,2 ∣ 4)$, and subtract twice row 2. The result is
 $ mat(1,0,-2;0,1,3,augment:#2). $
 The first equation checks as $2(-2)+4(3)=8$.]
 #solution("4.9")[The choices give $(3,0,2)$ and $(-1,2,2)$. For nonnegative entries we need $t >= 0$ and $3-2t >= 0$, so $0 <= t <= 3/2$. For integer entries $t$ is itself an integer since $y=t$. Only 0 and 1 remain, giving $(3,0,2)$ and $(1,1,2)$.]
@@ -120,3 +121,44 @@ $ det(G^(-1))=3/5 dot 2/5-(-1/5)(-1/5)=5/25=1/5. $
 $ vec(f,p)=1/(n-m) mat(n,-m;-1,1) vec(u,v)
   =vec((n u-m v)/(n-m),(v-u)/(n-m)). $
   If the counts agree, unequal bills contradict the model and equal bills give one constraint on two real unknowns.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 6]
+#solution("6.1")[The recorded signal is
+$ u+2v=(1,2,-1,0)+(2,-2,2,-2)=(3,0,1,-2). $
+The contributions at the second instant are 2 and $-2$. They cancel even though neither source is silent.]
+#solution("6.2")[For every index $i$, the left side has entry $(a+b)v_i$. By distributivity in $RR$ this equals $a v_i+b v_i$, the corresponding entry of $a v+b v$. The additive inverse of $u$ is $(-1,-2,1,0)$. Their sum is zero at all four instants.]
+#solution("6.3")[The coefficient triples are $(5,0,-3)$ and $(0,1,3)$. Their sum $(5,1,0)$ represents $5+t$. The two degree-two terms cancel. Polynomials of degree exactly two would therefore fail closure under addition. They would also exclude the zero polynomial.]
+#solution("6.4")[Examples are $(1,2,3,1)$ and $(-2,0,1,-2)$. The zero signal qualifies. For arbitrary qualifying signals $u,v$ we know $u_1=u_4$ and $v_1=v_4$. Thus
+$ (a u+b v)_1=a u_1+b v_1=a u_4+b v_4=(a u+b v)_4. $
+The combined test proves that the set is a subspace.]
+#solution("6.5")[
+  + The pair $(1,0)$ qualifies, but its negative does not. Scaling fails.
+  + Both $(1,1)$ and $(-1,1)$ lie on the parabola. Their sum $(0,2)$ fails because $2 != 0^2$.
+  + Every pair has the form $(t,2t)$. Zero occurs at $t=0$. A combination of $(s,2s)$ and $(t,2t)$ has form $(r,2r)$ with $r=a s+b t$. This is a subspace.
+]
+
+#pagebreak()
+#solution("6.6")[The zero polynomial takes value zero at 1, so the condition $p(1)=2$ excludes it. The equality $p(1)=p(-1)$ includes zero. For any two qualifying polynomials,
+$ (a p+b q)(1)=a p(-1)+b q(-1)=(a p+b q)(-1). $
+Thus the second condition defines a subspace. In $cal(P)_2$ it simply makes the coefficient of $t$ zero.]
+#solution("6.7")[Use $3u+4v=(3,4,7)$. For $(0,0,1)$ the first two components would force both gains to vanish, giving last entry zero. Since $w=u+v$, any expression $a u+b v+c w$ equals $(a+c)u+(b+c)v$. The extra recording gives no new outputs.]
+#solution("6.8")[Both $1+t$ and $t+t^2$ vanish at $-1$, so every combination does. Conversely, $r(-1)=c-d+e=0$ forces $d=c+e$. Substitution gives
+$ r(t)=c+(c+e)t+e t^2=c(1+t)+e(t+t^2). $
+This gives explicit coefficients for every polynomial satisfying the condition.]
+#solution("6.9")[The new matrix is $B=mat(1,1,0;0,1,1)$. A zero output requires $x_1=-x_2$ and $x_3=-x_2$. Setting $x_2=-t$ gives $x=t(1,-1,1)$, exactly the null space of $F$. Yet on $(1,0,0)$ the new readings are $(1,0)$ whereas $F$ gives $(1/4,-1)$. The cameras miss the same changes but report different numbers.]
+#solution("6.10")[At $t=-20$ we get $(0,70,60)$ and at $t=20$ we get $(40,30,100)$. The averages are $0+35+15=50$ and $10+15+25=50$. Both contrasts equal 60. The first endpoint has a zero entry. Since the first entry is $20+t$, integer brightness requires integer $t$, which also suffices. Counting both endpoints gives $20-(-20)+1=41$ patches.]
+
+#pagebreak()
+#solution("6.11")[The weighted recipe is
+$ 1/3 (40,60)+2/3 (70,30)=(60,40). $
+The two amounts sum to 100. For weights $a,b$ the new total is $100(a+b)$, so the exact requirement is $a+b=1$. For example, weights $-2$ and 3 give $(-80+210,-120+90)=(130,-30)$. The total is correct but the second amount is physically impossible.]
+#solution("6.12")[The first coordinate must come from $U$ and the last from $W$. Choose any real $t$ for the second coordinate of the first contribution. Then
+$ (2,5,3)=(2,t,0)+(0,5-t,3). $
+The triple belongs to neither space since its first and last coordinates are both nonzero. The union permits a choice of one space or the other. The sum permits one contribution from each.]
+#solution("6.13")[The mean is $(7+1+1)/3=3$, so
+$ (7,1,1)=(3,3,3)+(4,-2,-2). $
+After adding 4 to every component, the mean rises from 3 to 7 and the fluctuation remains $(4,-2,-2)$. In general adding 4 raises the sum by 12 and the mean by 4. Subtracting the new mean cancels the shift in every component.]
+#solution("6.14")[Replacing $t$ by $-t$ gives $-3t^3-2t^2-5t-7$. The half-sum is $e(t)=-2t^2-7$ and the half-difference is $o(t)=3t^3+5t$. At both test points the even part equals $-15$. The odd part equals 34 at 2 and $-34$ at $-2$. Thus $q(2)=19$ and $q(-2)=-49$, as direct substitution confirms.
+
+The even polynomials in $cal(P)_3$ have form $a+c t^2$, giving $sp(1,t^2)$. The odd ones have form $b t+d t^3$, giving $sp(t,t^3)$.]

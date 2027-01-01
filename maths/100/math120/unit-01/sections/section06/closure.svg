@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="170" viewBox="0 0 600 170">
+<line x1="40" y1="132" x2="40" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="70" y1="132" x2="70" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="100" y1="132" x2="100" y2="12" stroke="#163451" stroke-width="1" />
+<line x1="130" y1="132" x2="130" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="160" y1="132" x2="160" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="40" y1="132" x2="160" y2="132" stroke="#D5E3F0" stroke-width="1" />
+<line x1="40" y1="102" x2="160" y2="102" stroke="#D5E3F0" stroke-width="1" />
+<line x1="40" y1="72" x2="160" y2="72" stroke="#163451" stroke-width="1" />
+<line x1="40" y1="42" x2="160" y2="42" stroke="#D5E3F0" stroke-width="1" />
+<line x1="40" y1="12" x2="160" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="100" y1="72" x2="43.53553390593274" y2="128.46446609406726" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="40,132 48.485281374238575,127.75735931288072 44.242640687119284,123.51471862576143" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="100" y1="72" x2="156.46446609406726" y2="15.535533905932738" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="160,12 151.51471862576145,16.242640687119287 155.7573593128807,20.48528137423857" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<circle cx="100" cy="72" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<text x="100" y="158" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Line</text>
+<line x1="240" y1="132" x2="240" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="270" y1="132" x2="270" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="300" y1="132" x2="300" y2="12" stroke="#163451" stroke-width="1" />
+<line x1="330" y1="132" x2="330" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="360" y1="132" x2="360" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="240" y1="132" x2="360" y2="132" stroke="#D5E3F0" stroke-width="1" />
+<line x1="240" y1="102" x2="360" y2="102" stroke="#D5E3F0" stroke-width="1" />
+<line x1="240" y1="72" x2="360" y2="72" stroke="#163451" stroke-width="1" />
+<line x1="240" y1="42" x2="360" y2="42" stroke="#D5E3F0" stroke-width="1" />
+<line x1="240" y1="12" x2="360" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="300" y1="72" x2="356.4644660940673" y2="15.535533905932738" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="360,12 351.5147186257614,16.242640687119287 355.75735931288074,20.48528137423857" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<circle cx="300" cy="72" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<text x="300" y="158" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Ray</text>
+<line x1="440" y1="132" x2="440" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="470" y1="132" x2="470" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="500" y1="132" x2="500" y2="12" stroke="#163451" stroke-width="1" />
+<line x1="530" y1="132" x2="530" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="560" y1="132" x2="560" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="440" y1="132" x2="560" y2="132" stroke="#D5E3F0" stroke-width="1" />
+<line x1="440" y1="102" x2="560" y2="102" stroke="#D5E3F0" stroke-width="1" />
+<line x1="440" y1="72" x2="560" y2="72" stroke="#163451" stroke-width="1" />
+<line x1="440" y1="42" x2="560" y2="42" stroke="#D5E3F0" stroke-width="1" />
+<line x1="440" y1="12" x2="560" y2="12" stroke="#D5E3F0" stroke-width="1" />
+<line x1="500" y1="72" x2="500.0" y2="17.0" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="500,12 497.0,21.0 503.0,21.0" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="500" y1="72" x2="500.0" y2="127.0" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="500,132 503.0,123.0 497.0,123.0" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="500" y1="72" x2="445.0" y2="72.0" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="440,72 449.0,75.0 449.0,69.0" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="500" y1="72" x2="555.0" y2="72.0" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="560,72 551.0,69.0 551.0,75.0" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="530" y1="72" x2="530" y2="42" stroke="#B54B21" stroke-width="1.7" stroke-dasharray="4 4"/>
+<line x1="500" y1="42" x2="530" y2="42" stroke="#B54B21" stroke-width="1.7" stroke-dasharray="4 4"/>
+<circle cx="530" cy="42" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<circle cx="500" cy="72" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<text x="500" y="158" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Union</text>
+</svg>
