@@ -35,3 +35,21 @@
 #solution("2.7")[The last channel requires $0<=x+y<=1$, leaving the closed triangle with vertices $(0,0),(1,0),(0,1)$. The outputs are precisely the nonnegative triples with sum 1. For any such triple $(r,g,b)$ choose $(r,g)$ and get $1-r-g=b$. The point $(1/3,1/3)$ gives three equal channels.]
 
 #solution("2.8")[Substitute to obtain $4t^2+4(1-t)^2=8(t-1/2)^2+2$. The minimum 2 occurs at $t=1/2$. The greatest distance from $1/2$ on this interval is $1/2$, so the maximum 4 occurs at both endpoints. In general $t$ and $1-t$ give the same reading.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 3]
+#solution("3.1")[(a) Each input gives exactly one real value. (b) If $x+y<0$ there is no real height. If $x+y=0$ only zero works. If $x+y>0$ there are two heights $plus.minus sqrt(x+y)$. (c) Every real number has exactly one real cube root, so $z=root(3,x-y)$ is defined on the whole plane.]
+
+#solution("3.2")[The profiles are $4-x^2$, $2-x^2$ and $4-2y^2$. All open downwards. The first and third reach 4 at the origin. Since $x^2+2y^2>=0$, the height cannot exceed 4. Equality requires both coordinates to vanish. The highest graph point is $(0,0,4)$.]
+
+#solution("3.3")[The zero level is the origin. Levels 1 and 4 are first-quadrant quarter circles of radii 1 and 2, including their endpoints. The horizontal trace is $ { (x,y,4) : x^2+y^2=4, x>=0, y>=0 } $.]
+
+#solution("3.4")[The positive level $y=1/x$ lies in quadrants I and III, where the factors have the same sign. The negative level $y=-1/x$ lies in II and IV. At zero either factor can vanish, giving the coordinate axes. The saddle in the text has the diagonals as its zero level.]
+
+#solution("3.5")[For levels 18, 20 and 22 draw the parallel lines $y=2x+2$, $y=2x$ and $y=2x-2$. Going east gives $2x=2$, a distance of 1 km. Going south gives $-y=2$, a distance of 2 km. Any step proportional to $(1,2)$ preserves $2x-y$.]
+
+#solution("3.6")[The gaps are both 1 km. The rises are 300 m and 500 m, giving 300 and 500 metres per kilometre. With $x,y$ measured from the common centre in kilometres, $100(x^2+y^2)$ gives heights in metres and matches all three labels.]
+
+#solution("3.7")[Take $f(x,y)=2(((x+2)/3)^2+(y-1)^2)$. At height $c$ the semiaxes are $3sqrt(c/2)$ and $sqrt(c/2)$. Level 8 gives 6 and 2 as required. Level 18 gives 9 and 3, with the same centre and directions.]
+
+#solution("3.8")[The maximum is zero throughout $x^2+y^2<=1$. For $c>0$ the level is a circle of radius $sqrt(1+c)$. Along $y=0$ draw a flat segment of height zero for $abs(x)<=1$ and the two outer pieces of $z=x^2-1$ elsewhere. The circle alone omits every interior point of the flat disc.]

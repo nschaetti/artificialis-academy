@@ -29,3 +29,17 @@ Both sides are nonnegative, so taking square roots preserves the inequality. Set
 #solution("2.5")[Use $(x,y,(x+y)/2)$. From $0<=x+y<=2$ the last component lies in $[0,1]$. The input $(1,1)$ gives white. Pure blue would require $x=y=0$, which also forces blue to be zero.]
 
 #solution("2.6")[Substitution gives $(2x+y+1-x)/4=(1+x+y)/4$. This lies in $[1/4,3/4]$. Along the diagonal $x=y=t$ the result $(1+2t)/4$ covers that interval as $t$ goes from 0 to 1. The points $(1,0)$ and $(0,1)$ give red and cyan respectively, both with value $1/2$.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 3]
+#solution("3.1")[At $(1,-2)$ the height is $1+4=5$. At $(2,1)$ it is also 5, so the second triple fails. At $(-1,0)$ the height is 1. The first and third triples lie on the full graph. Only the first survives the restriction, since the third has negative $x$.]
+
+#solution("3.2")[For $y=x$ we get $x^2-x^2=0$. For $y=2x$ we obtain $-3x^2$, and for $y=x/2$ we obtain $3x^2/4$. The first path stays level, the second descends away from the origin and the third climbs away from it.]
+
+#solution("3.3")[At height zero the rim has radius 3. At height 2 the radius is $sqrt(9-4)=sqrt(5)$. At height 3 only the origin works. The square root is nonnegative, so the level $-2$ is empty. Squaring erases the sign restriction. Substitute a proposed point back into the original equation.]
+
+#solution("3.4")[At level 4, setting $y=0$ gives $(plus.minus 2,0)$. Setting $x=0$ would require $-y^2=4$, which is impossible. For $y=3$ we have $x^2=13$, giving $(plus.minus sqrt(13),3)$. At level $-4$ the only axis intersections are $(0,plus.minus 2)$.]
+
+#solution("3.5")[The first segment climbs $20/100=0.20$ metres per horizontal metre. The second climbs $10/(160-100)=1/6$, about 0.167. The first is steeper despite its greater horizontal length. The rises differ, so comparing the gaps alone is misleading.]
+
+#solution("3.6")[The original height at $(2,-1)$ is $(1/2)^2=1/4$. The modified height is $1/16$. On the rightward ray $y=-1$, the original level $1/4$ occurs at $x=2$. For the modified surface we need the original height $1/2$, giving $x=1+sqrt(2)$. Measuring the height at $(2,-1)$ distinguishes the two models.]
