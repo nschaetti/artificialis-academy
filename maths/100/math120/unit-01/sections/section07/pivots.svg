@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="179" viewBox="0 0 600 179">
+<text x="133" y="17" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Original data</text>
+<text x="66" y="41" font-size="13" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<polygon points="43,49 89,49 89,82 43,82" fill="#C6E1F5" stroke="white" stroke-width="1.4"/>
+<text x="66" y="71" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<polygon points="43,82 89,82 89,115 43,115" fill="#C6E1F5" stroke="white" stroke-width="1.4"/>
+<text x="66" y="104" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<polygon points="43,115 89,115 89,148 43,148" fill="#C6E1F5" stroke="white" stroke-width="1.4"/>
+<text x="66" y="137" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<text x="112" y="41" font-size="13" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<polygon points="89,49 135,49 135,82 89,82" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="112" y="71" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<polygon points="89,82 135,82 135,115 89,115" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="112" y="104" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<polygon points="89,115 135,115 135,148 89,148" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="112" y="137" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="158" y="41" font-size="13" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">3</text>
+<polygon points="135,49 181,49 181,82 135,82" fill="#C6E1F5" stroke="white" stroke-width="1.4"/>
+<text x="158" y="71" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<polygon points="135,82 181,82 181,115 135,115" fill="#C6E1F5" stroke="white" stroke-width="1.4"/>
+<text x="158" y="104" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<polygon points="135,115 181,115 181,148 135,148" fill="#C6E1F5" stroke="white" stroke-width="1.4"/>
+<text x="158" y="137" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<text x="204" y="41" font-size="13" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">4</text>
+<polygon points="181,49 227,49 227,82 181,82" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="204" y="71" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<polygon points="181,82 227,82 227,115 181,115" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="204" y="104" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<polygon points="181,115 227,115 227,148 181,148" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="204" y="137" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="133" y="169" font-size="14" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">Keep columns 1 and 3</text>
+<text x="463" y="17" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Reduced form</text>
+<text x="396" y="41" font-size="13" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<polygon points="373,49 419,49 419,82 373,82" fill="#F6CC91" stroke="white" stroke-width="1.4"/>
+<text x="396" y="71" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<polygon points="373,82 419,82 419,115 373,115" fill="#C6E1F5" stroke="white" stroke-width="1.4"/>
+<text x="396" y="104" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<polygon points="373,115 419,115 419,148 373,148" fill="#C6E1F5" stroke="white" stroke-width="1.4"/>
+<text x="396" y="137" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<text x="442" y="41" font-size="13" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<polygon points="419,49 465,49 465,82 419,82" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="442" y="71" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<polygon points="419,82 465,82 465,115 419,115" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="442" y="104" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<polygon points="419,115 465,115 465,148 419,148" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="442" y="137" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<text x="488" y="41" font-size="13" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">3</text>
+<polygon points="465,49 511,49 511,82 465,82" fill="#C6E1F5" stroke="white" stroke-width="1.4"/>
+<text x="488" y="71" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<polygon points="465,82 511,82 511,115 465,115" fill="#F6CC91" stroke="white" stroke-width="1.4"/>
+<text x="488" y="104" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<polygon points="465,115 511,115 511,148 465,148" fill="#C6E1F5" stroke="white" stroke-width="1.4"/>
+<text x="488" y="137" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<text x="534" y="41" font-size="13" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">4</text>
+<polygon points="511,49 557,49 557,82 511,82" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="534" y="71" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<polygon points="511,82 557,82 557,115 511,115" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="534" y="104" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<polygon points="511,115 557,115 557,148 511,148" fill="#EEF4F9" stroke="white" stroke-width="1.4"/>
+<text x="534" y="137" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<text x="463" y="169" font-size="14" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">Locate the pivots</text>
+<line x1="352" y1="97" x2="254.0" y2="97.0" stroke="#B54B21" stroke-width="2.6" />
+<polygon points="249,97 258.0,100.0 258.0,94.0" fill="#B54B21" stroke="#B54B21" stroke-width="1.4"/>
+<text x="300" y="81" font-size="14" fill="#B54B21" font-family="DejaVu Sans" text-anchor="middle">indices</text>
+</svg>

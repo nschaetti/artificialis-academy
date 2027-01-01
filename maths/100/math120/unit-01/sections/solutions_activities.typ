@@ -162,3 +162,39 @@ After adding 4 to every component, the mean rises from 3 to 7 and the fluctuatio
 #solution("6.14")[Replacing $t$ by $-t$ gives $-3t^3-2t^2-5t-7$. The half-sum is $e(t)=-2t^2-7$ and the half-difference is $o(t)=3t^3+5t$. At both test points the even part equals $-15$. The odd part equals 34 at 2 and $-34$ at $-2$. Thus $q(2)=19$ and $q(-2)=-49$, as direct substitution confirms.
 
 The even polynomials in $cal(P)_3$ have form $a+c t^2$, giving $sp(1,t^2)$. The odd ones have form $b t+d t^3$, giving $sp(t,t^3)$.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 7]
+#solution("7.1")[Use $u+2v+2w$. The first two entries are $1+2=3$ and $2+2=4$, and the third is $1+2+4=7$. For a general real gain $t$ on $w$ the recipe is
+$ (3-t)u+(4-t)v+t w. $
+Replacing $w$ by $u+v$ leaves $3u+4v$ for every $t$. Conversely, fixing the third gain forces the first two gains by comparing entries 1 and 2.]
+#solution("7.2")[If $a u+b w=0$, the second entry gives $b=0$. The first entry then forces $a=0$. The pair is independent. The full list still satisfies $u+v-w=0$. Independence of every pair does not rule out a relation among three vectors.]
+#solution("7.3")[The sum of the first two polynomials is 2. Hence $(1+t)+(1-t)-2(1)=0$. Each coefficient in this relation is nonzero, so each of the three polynomials can individually be expressed in terms of the other two. For instance $1=((1+t)+(1-t))/2$. Removing any one keeps the span.]
+#solution("7.4")[The first two operations now yield rows $(1,2,0)$, $(0,1,1)$ and $(0,1,2)$. Subtracting row 2 from row 3 gives $(0,0,1)$. All columns have pivots. The old coefficient vector $(2,-1,1)$ produces $(0,0,1)$ instead of zero. No nontrivial relation remains.]
+#solution("7.5")[Since $a u+b w=(a+b,b,a+2b)$, take $b=y$ and $a=x-y$. The last component becomes $x-y+2y=x+y$. This proves spanning. Independence was proved in Activity 7.2, so the pair is a basis of $W$.]
+
+#pagebreak()
+#solution("7.6")[Keep $1,1+t,t^2$. Every polynomial of degree at most two satisfies
+$ a+b t+c t^2=(a-b)(1)+b(1+t)+c t^2. $
+The coefficients on the right are forced. In a zero combination, first the quadratic coefficient vanishes, then the linear one, and finally the constant one. Thus the list spans and is independent.]
+#solution("7.7")[The vector $e_1=(1,0,0)$ fails $z=x+y$. Appending it preserves independence. In
+$ a u+b v+c e_1=(a+c,b,a+b), $
+choose $b=y$, $a=z-y$ and $c=x-z+y$. These values give any requested triple, proving spanning.]
+#solution("7.8")[Solve $c_1-c_2=4$ and $c_1+c_2=2$ to get $c_1=3$, $c_2=-1$. The negative coefficient means one step opposite to $b_2$, namely $(1,-1)$. Check $3(1,1)+(1,-1)=(4,2)$. Reversing the basis order gives the coordinate pair $(-1,3)$.]
+#solution("7.9")[Use Activity 7.5 with $x=5$ and $y=-2$. The coefficients become $5-(-2)=7$ and $-2$. The result is
+$ 7(1,0,1)-2(1,1,2)=(5,-2,3). $
+The same signal had coordinates $(5,-2)$ relative to $(u,v)$. The numerical pair alone is ambiguous without a basis.]
+#solution("7.10")[Put $s=t-1$. Then $t^2-1=(s+1)^2-1=2s+s^2$, giving $(0,2,1)$. In general, evaluating $a+b(t-1)+c(t-1)^2$ at 1 removes the last two terms. The remaining value is exactly $a$.]
+
+#pagebreak()
+#solution("7.11")[Each of the four polynomials contributes a column of three coefficients. The matrix has size $3 times 4$. At most three columns can contain pivots, so at least one coefficient is free. A nonzero homogeneous solution therefore exists even if every polynomial looks different.]
+#solution("7.12")[A general two-by-three matrix has six freely chosen entries. Use six matrices, each with a single 1 in a different position and zeros elsewhere. Each entry fixes its own coefficient, proving both existence and uniqueness.
+
+With equal rows only the first three entries can be chosen independently. A basis consists of
+$ mat(1,0,0;1,0,0), quad mat(0,1,0;0,1,0), quad mat(0,0,1;0,0,1). $
+The dimensions are 6 and 3 respectively.]
+#solution("7.13")[Yes. The old relations give $c_1=c_2/2$ and $c_3=c_4-c_2/2$. The pair $c_2,c_4$ thus spans the original column space. It is independent because the second entry of $a c_2+b c_4=0$ gives $b=0$ and then the first forces $a=0$. Channels 1 and 2 alone are insufficient since they are multiples.]
+#solution("7.14")[The reduced pivot columns are $(1,0,0)$ and $(0,1,0)$, so their plane is $z=0$. In the original plane we also require $z=x+y$. Together these conditions give $y=-x$. For example $(1,-1,0)$ belongs to both spaces. It is the difference between columns 1 and 3 in either matrix.]
+#solution("7.15")[At the new time $2=2(1)$ still holds but $3 != 1+1$. Subtract the first two original rows from the new row.
+$ (1,2,1,3)-(1,2,0,1)-(0,0,1,1)=(0,0,0,1). $
+Column 4 now has a pivot. The rank rises to 3 and the null-space dimension falls to $4-3=1$. The relation between channels 1 and 2 remains.]

@@ -199,3 +199,87 @@ These formulas give exactly one pair for every input, proving existence and uniq
 #solution("6.12")[The even part is $2t^4+3t^2-5$ and the odd part is $-t^3+4t$. The two spaces are
 $ E=sp(1,t^2,t^4), quad O=sp(t,t^3). $
 For every polynomial in $cal(P)_4$, grouping its even and odd powers gives a sum in $E+O$. If $r$ lies in both spaces, $r(t)=r(-t)=-r(t)$, so $r=0$. The intersection test gives $cal(P)_4=E ⊕ O$. In particular no nonzero polynomial can be transferred between the two parts without violating one of the parity conditions.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 7]
+#solution("7.1")[Twice $a$ plus $b$ is $(2+3,4-1)=(5,3)$. Thus $2a+b-c=0$. The matrix with columns $a,b$ has determinant $1(-1)-3(2)=-7$. It is invertible, so each target in the plane has a unique representation using these columns.]
+#solution("7.2")[Place the vectors in columns and subtract the first two rows from the third.
+$ mat(1,0,1;0,1,2;1,1,k) quad arrow.r quad mat(1,0,1;0,1,2;0,0,k-3). $
+There are three pivots precisely when $k != 3$. For $k=3$, the third vector equals the first plus twice the second, giving the relation with coefficients $(1,2,-1)$.]
+#solution("7.3")[The third polynomial is the first minus the second. Keep $1+t,t+t^2,1$. The constant 1 is present. Subtracting it from the first gives $t$, and subtracting $t$ from the second gives $t^2$. The three therefore span $cal(P)_2$. In a zero combination $a(1+t)+b(t+t^2)+c=0$, the quadratic coefficient forces $b=0$, the linear coefficient then gives $a=0$, and the constant gives $c=0$.]
+#solution("7.4")[The general combination is $(a,-a+b,-b)$. The entries sum to zero. Conversely, a triple in the specified plane satisfies $y=-x-z$. Choose $a=x$, $b=-z$. These choices give the required middle component and are forced by the outside components. Thus the list is a basis. The coordinates are $(2,5)$, and $2(1,-1,0)+5(0,1,-1)=(2,3,-5)$.]
+#solution("7.5")[Set $s=t-1$. Expanding $2(s+1)^2-3(s+1)+4$ gives $3+s+2s^2$. Check $3+(t-1)+2(t-1)^2=2t^2-3t+4$. The coordinates are $(3,1,2)$ and become $(2,1,3)$ after the exchange.]
+
+#pagebreak()
+#solution("7.6")[
+  + True. A four-element basis spans $V$. By the comparison principle, an independent list has at most four members.
+  + False. For any basis $b_1,b_2,b_3,b_4$, the list $b_1,2b_1,b_2,b_3$ contains four nonzero vectors but the first two are dependent.
+  + True. If a spanning list of four were dependent, one member could be deleted while retaining the span. A spanning list of three cannot support an independent list of four.
+]
+#solution("7.7")[Write $p(t)=a+b t+c t^2+d t^3$. The condition is $a+b+c+d=0$. Hence
+$ p(t)=b(t-1)+c(t^2-1)+d(t^3-1). $
+The three displayed polynomials span the space. In a zero combination, the coefficients of $t,t^2,t^3$ force all three multipliers to vanish. They form a basis, giving dimension 3.]
+#solution("7.8")[Use $1,t^2,t^4$ for $U$ and $t,t^3$ for $W$. The combined list spans because every polynomial splits into even and odd parts. If a combination is zero, its even contribution equals the negative of its odd contribution. Both belong to the intersection, which contains only zero. Independence of each list now forces every coefficient to vanish. The trivial intersection is what rules out cancellation between the lists.]
+#solution("7.9")[Subtract twice the first row from row 2 and three times the first from row 3. Both lower rows become $(0,0,-2,-2)$. Subtract row 2 from row 3. Divide row 2 by $-2$ and clear above its pivot.
+$ mat(1,2,1,3;0,0,-2,-2;0,0,0,0)
+  quad arrow.r quad mat(1,2,0,2;0,0,1,1;0,0,0,0). $
+Use $(1,2,0,2)$ and $(0,0,1,1)$ as a row-space basis. Columns 1 and 3 of the original matrix give $(1,2,3)$ and $(1,0,1)$ as a column-space basis. The other columns satisfy $c_2=2c_1$ and $c_4=2c_1+c_3$.]
+
+#pagebreak()
+#solution("7.10")[The reduced equations are $x_1+2x_2+2x_4=0$ and $x_3+x_4=0$. The free variables are $x_2=s$ and $x_4=t$. Thus a basis of the null space is
+$ h_1=(-2,1,0,0), quad h_2=(-2,0,-1,1). $
+The second and fourth entries prove independence. The target $(4,6,10)$ equals $3c_1+c_3$, giving the particular input $(3,0,1,0)$. All solutions are
+$ x=(3,0,1,0)+s h_1+t h_2, quad s,t in RR. $
+Both changes produce zero, by the column relations in Exercise 7.9. The two free parameters remain because the right-hand side is attainable.]
+#solution("7.11")[The row space has dimension 4 inside $RR^8$. The column space has dimension 4 inside $RR^5$, so it misses some targets. The null space has dimension $8-4=4$. Adding any nonzero null vector to a particular solution gives a second input. Thus no attainable output has a unique input.]
+#solution("7.12")[The first sampling matrix and the modified matrix are
+$ M=mat(1,-1,1;1,0,0;1,1,1), quad N=mat(1,-1,1;1,0,0;1,0,0). $
+Expansion along row 2 gives $det M=2$, so the original sampled columns are independent. The last two rows of $N$ agree. In fact the last two columns of $N$ sum to zero because $t+t^2$ vanishes at both $-1$ and 0. The sampled columns are dependent.
+
+The polynomial $t+t^2$ is not identically zero, as its value at 1 is 2. Removing the observation at 1 hides that difference. The formal polynomials $1,t,t^2$ remain independent because a polynomial that vanishes identically has all coefficients zero.]
+
+#pagebreak()
+#h2(numbered:false)[Unit 1 exit task — Solution]
+*What the three receipts establish*
+
+Use $f$ in centimes per job and $p$ in centimes per page. The unknown price column has two entries. Three receipts give a $3 times 2$ matrix $A$, a $3 times 1$ bill column $b$ and a $3 times 3$ augmented array. Rows are in $RR^2$, columns in $RR^3$. The rank is at most 2.
+
+#align(center,block(inset:8pt,fill:rgb("#EEF5FB"),width:100%)[
+  $ mat(1,10,470;1,30,1170;1,10,470,augment:#2)
+    quad arrow.r quad mat(1,10,470;0,20,700;0,0,0,augment:#2)
+    quad arrow.r quad mat(1,0,120;0,1,35;0,0,0,augment:#2). $
+])
+Subtract the first row from each of the other two. Divide row 2 by 20 and subtract ten times the result from row 1. The fixed fee is CHF 1.20 and each page costs CHF 0.35. The predicted bills in centimes are $120+350=470$, $120+1050=1170$ and $120+350=470$. Fifty pages would cost $120+1750=1870$ centimes, or CHF 18.70.
+
+*How much information do we have?*
+
+- Both columns contain pivots. A row-space basis is $(1,0),(0,1)$, giving dimension 2.
+- The original columns $(1,1,1)$ and $(10,30,10)$ form a column-space basis, also of size 2. All predicted bills satisfy $b_1=b_3$. Conversely any triple $(r,s,r)$ works over the reals by taking $p=(s-r)/20$ and $f=r-10p$. These prices need not be nonnegative for arbitrary $r,s$.
+- The null space is $\{0\}$, with dimension zero and empty basis. No nonzero change to both prices can preserve the observations.
+
+*Removing a receipt*
+
+Removing C leaves the two pivots and the same unique tariff. Removing B leaves two copies of $f+10p=470$. Rank falls to 1. All real tariffs in centimes have form $(470-10t,t)$ for real $t$. If both charges must be nonnegative, restrict $t$ to $[0,47]$.
+
+#pagebreak()
+*What if the third bill contradicts the first?*
+
+Changing C to CHF 4.80 leaves the counts unchanged. Hence the coefficient matrix still has rank 2. Subtracting row 1 from both later rows now gives
+$ mat(1,10,470;0,20,700;0,0,10,augment:#2). $
+The last row requires $0=10$. The augmented matrix has rank 3, so no common tariff fits the three bills exactly. The discrepancy is 10 centimes on two orders with the same recorded page count. The arithmetic cannot identify which entry, if any, was recorded incorrectly.
+
+*Recommendation to the shop*
+
+Order 50 pages under the same conditions and record the bill before comparing it with CHF 18.70. A repeat at 10 pages checks repeatability. A new count tests whether the rate inferred between 10 and 30 pages still predicts prices outside that range. Once the two price parameters are determined, another row cannot raise the coefficient rank above 2. It can still reveal a failure of the model.
+
+For example, a 50-page bill of CHF 19 would exceed the prediction by 30 centimes. Check for a surcharge, a change of tariff or a recording error. Agreement on the tested counts would support the model without proving that the same rule applies at every order size.
+
+#h2(numbered:false,outlined:false)[Checking your report]
+Before leaving Unit 1, make sure your report answers these questions in your own words.
+
+- Why do three receipts give only two independent constraints on the prices?
+- Why do we take the column-space basis from the original matrix?
+- How can a new observation test a model without increasing its rank?
+- Why does the contradictory bill change the augmented rank while leaving the coefficient rank unchanged?
+
+In Unit 4 the 50-page observation will return. We will ask how to fit prices when no tariff passes every check exactly.

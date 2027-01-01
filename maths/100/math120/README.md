@@ -1,7 +1,7 @@
 # MATH120 · Linear Algebra
 
 **Subject:** Maths  
-**Status:** Detailed syllabus and Computer Book plan complete. Unit 1 in progress.
+**Status:** Detailed syllabus and Computer Book plan complete. [Unit 1](unit-01/main.typ) complete (7 of 7 sections, including the exit task and solutions).
 
 A gradual finite-dimensional course built around systems, vector spaces, linear maps, eigenstructure and inner-product geometry. Roman supplies a mathematical backbone; his compressed elementary review will be expanded into taught material.
 
@@ -16,7 +16,7 @@ A gradual finite-dimensional course built around systems, vector spaces, linear 
 | 3 | Eigenvalues, Diagonalization and Applications | 8 |
 | 4 | Inner Products and Spectral Geometry | 9, 10 |
 
-[Lay allocation](../../sources/lay-2016-linear-algebra-5.md) · [Unit 1, Section 1](unit-01/sections/section01/main.typ) · [Section 2](unit-01/sections/section02/main.typ) · [Section 3](unit-01/sections/section03/main.typ) · [Section 4](unit-01/sections/section04/main.typ) · [Section 5](unit-01/sections/section05/main.typ) · [Section 6](unit-01/sections/section06/main.typ)
+[Lay allocation](../../sources/lay-2016-linear-algebra-5.md) · [Unit 1, Section 1](unit-01/sections/section01/main.typ) · [Section 2](unit-01/sections/section02/main.typ) · [Section 3](unit-01/sections/section03/main.typ) · [Section 4](unit-01/sections/section04/main.typ) · [Section 5](unit-01/sections/section05/main.typ) · [Section 6](unit-01/sections/section06/main.typ) · [Section 7](unit-01/sections/section07/main.typ)
 
 Build from the repository root with Typst 0.14 or later.
 

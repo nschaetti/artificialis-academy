@@ -137,7 +137,7 @@ Extract a basis from sensor channels. Identify independent columns using pivot p
 
 **Transfer exercise.** Find pivot columns in the original data. Explain why a nonzero reduced row gives a row-space basis element.
 
-**Lay** §§1.7, 2.9, 4.3–4.5.
+**Lay** §1.7, printed pp. 56–62 (PDF 73–79), §2.9, pp. 155–161 (PDF 172–178), and §§4.3–4.6, pp. 210–240 (PDF 227–257). Use §4.6 for the equality of row and column ranks. **Roman** Chapter 1 for the finite basis comparison argument.
 
 **Exit task.** Model a set of receipts, solve the equations exactly, and explain what a duplicate observation can and cannot tell us. Predict the dimensions before computing anything.
 
