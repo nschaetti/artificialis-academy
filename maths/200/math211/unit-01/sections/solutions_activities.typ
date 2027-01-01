@@ -79,3 +79,17 @@ for $s>0$. As $s$ tends to zero the right side tends to $1/2$. Assign $F(0,0)=1/
 (c) Taking limits in $y_n>=x_n^2$ gives $y>=x^2$. The region is closed. It contains $(0,n)$ for every positive integer $n$, so it is unbounded.]
 
 #solution("5.6")[The maximum is 20 at the origin. All readings exceed 19, but $S(1-1/n,0)$ tends to 19. There is no minimum. A constant function, for example $S=20$, attains both extrema everywhere. Compactness is sufficient for a guarantee. An individual function may still attain both extrema on an open disc.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 6]
+#solution("6.1")[The new position is $(2.5,2)$ and the pressure is $1012-5+2=1009$ hPa. The change is $+1$ hPa. Dividing by $-0.5$ km gives $-2$ hPa/km. The pressure rose while the east coordinate decreased, so the two changes have opposite signs.]
+
+#solution("6.2")[Here $h=1.8-2=-0.2$. The tangent gives $-1-3(-0.2)=-0.4$. The profile adds $-h^2=-0.04$, giving $-0.44$. The signed error is $-0.04$. Since $-h^2<0$ for every nonzero $h$, the tangent lies above this profile on both sides of the contact point.]
+
+#solution("6.3")[The one-variable chain rule gives $L_a=2b(a b+c)$, $L_b=2a(a b+c)$ and $L_c=2(a b+c)$. At the given point $a b+c=3$, so the three rates are $-6,12,6$. As a check, the profile $(2b+5)^2$ has derivative $4(2b+5)$, giving 12 at $b=-1$.]
+
+#solution("6.4")[The rate is $P/60=1/30$ kWh per minute at 2 kW. A step of $-20$ minutes changes the energy by $-20/30=-2/3$ kWh. The numerical rate and the numerical step both change when we switch time units. Their product is the same energy change.]
+
+#solution("6.5")[The forward quotient is $(999.0-1000.0)/2=-0.5$ hPa/km. The backward quotient is $(1000.0-1001.4)/2=-0.7$ hPa/km. Their mean is $-0.6$ hPa/km. The central reading cancels. Opposite errors at the two outer stations can change their difference by up to $0.2$ hPa, giving at most $0.2/4=0.05$ hPa/km. This bound excludes the error from using finite spacing.]
+
+#solution("6.6")[Absolute value and squaring are continuous, so their sum is continuous. Along the first axis the quotient $abs(h)/h$ gives 1 for positive steps and $-1$ for negative steps. Thus $g_x(0,0)$ does not exist. Along the second axis $h^2/h=h$ tends to zero, giving $g_y(0,0)=0$. Continuity need not imply existence of both partial derivatives.]

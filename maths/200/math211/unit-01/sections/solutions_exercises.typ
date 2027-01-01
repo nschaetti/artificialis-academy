@@ -89,3 +89,21 @@
 #solution("5.7")[By Cauchy–Schwarz, $abs(3x+4y)<=5sqrt(x^2+y^2)<=5$. The points $(3/5,4/5)$ and $(-3/5,-4/5)$ attain 5 and $-5$. On the open disc the bound is strict. Multiplying both points by $1-1/n$ approaches the two extreme values without reaching them. Neither is attained.]
 
 #solution("5.8")[The range is $[0,1)$ because $(sqrt(t),0)$ gives every $0<=t<1$ and the rim contributes only zero. The minimum is zero at the centre and on the rim. There is no maximum. At any rim point $p$, the interior sequence $(1-1/n)p$ gives values approaching 1, while $f(p)=0$. Continuity fails on the boundary.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 6]
+#solution("6.1")[The starting value is $-7$. At $(2+h,-1)$ the change is $-4h-h^2$. Dividing by $h$ gives $-4-h$, which tends to $-4$. At $(2,-1+h)$ the change is $7h$, giving a rate of 7. In general $f_x=2x y$ and $f_y=x^2+3$, confirming both answers.]
+
+#solution("6.2")[Keeping $y=2$ gives $(1+h,2,-1+4h)$. Keeping $x=1$ gives $(1,2+h,-1-3h)$. Both pass through $(1,2,-1)$ at $h=0$. Their direction vectors are $(1,0,4)$ and $(0,1,-3)$.]
+
+#solution("6.3")[The logarithm requires $x+2y>0$. By the chain rule $F_x=y e^(x y)+1/(x+2y)$ and $F_y=x e^(x y)+2/(x+2y)$. Substitution gives 1 and 3 respectively.]
+
+#solution("6.4")[At fixed height $V_r=2pi r h=60pi$ square centimetres. The estimate is $6pi$ cubic centimetres. Direct calculation gives $10pi(3.1^2-3^2)=6.1pi$ cubic centimetres. The missing term $pi h (0.1)^2=0.1pi$ is positive, so the tangent underestimates the increase.]
+
+#solution("6.5")[The residual is $2 times 3+1-8=-1$. Thus $E_a=2x(a x+b-t)=-6$ and $E_b=2(a x+b-t)=-2$. Increase $b$ slightly at fixed $a$. For instance $b=1.1$ gives squared error $0.81$ instead of 1.]
+
+#solution("6.6")[The centred estimate is $(999-1003)/4=-1$ hPa/km. The middle reading gives $c=1000$. The other two give $4a-2b=3$ and $4a+2b=-1$. Addition gives $a=1/4$ and subtraction gives $b=-1$. Hence $P'(x)=x/2-1$, agreeing at zero. The even quadratic terms cancel in the centred difference.]
+
+#solution("6.7")[Symmetry gives $f(h,0)-f(-h,0)=0$. The defining quotient instead compares to the centre and equals $abs(h)/h$. Its two one-sided limits are 1 and $-1$. The centred difference hides the corner by averaging slopes of opposite signs.]
+
+#solution("6.8")[Both axis profiles are identically zero, so both partial derivatives equal zero. For $y=m x$ with fixed $m!=0$, the output is $m x/(x^2+m^2)$ away from zero and tends to zero. The horizontal and vertical axes are already covered. Each line restriction is continuous at zero. On $y=x^2$ the output is $1/2$ for $x!=0$. The full function is discontinuous at the origin.]
