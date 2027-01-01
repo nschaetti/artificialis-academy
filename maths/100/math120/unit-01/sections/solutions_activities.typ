@@ -1,7 +1,7 @@
 #import "../../../../../template/unit.typ": *
 #import "../../../../../template/headings.typ": h1, h2
 #h1(numbered:false)[Solutions to activities]
-#h2(numbered:false)[Section 1]
+#h2(numbered:false,outlined:false)[Section 1]
 #solution("1.1")[Let $a$ denote the opening fee in CHF and $r$ the rate in CHF per hour. Then $a+3r=17$. Taking $r=4$ gives $a=5$, while $r=5$ gives $a=2$. Both cost CHF 17 over three hours.]
 #solution("1.2")[Expanding and collecting gives $3x-4y=2$, a linear equation. The square makes the second nonlinear. The third is a rational equation equivalent to $x-2y=0$ on $y != 0$. The linear equation alone admits the origin, where the fraction is undefined.]
 #solution("1.3")[The extra 6 km cost CHF 12, so the rate is CHF 2 per km. The opening charge is $14-4(2)=6$ CHF. Check $6+8=14$ and $6+20=26$. Seven kilometres cost CHF 20.]
@@ -12,7 +12,7 @@
 #solution("1.8")[Adding the original reports gives $x+2y+z=5+4=9$. Every schedule $(5-t,t,4-t)$ with $0 <= t <= 4$ remains. Replacing 9 by 10 requires $9=10$, leaving none.]
 
 #pagebreak()
-#h2(numbered:false)[Section 2]
+#h2(numbered:false,outlined:false)[Section 2]
 #solution("2.1")[The move is $Q-P=(2-5,5-1)=(-3,4)$. The reverse is $(3,-4)$. Starting at $R$ gives $(4,0)+(-3,4)=(1,4)$.]
 #solution("2.2")[Subtract $(2,1)$ from both positions. The new pairs are $(-1,1)$ and $(3,3)$, whose difference is $(4,2)$. The old midpoint is $((1+5)/2,(2+4)/2)=(3,3)$. In the new frame the average is $(1,2)$. Adding the new origin $(2,1)$ recovers $(3,3)$. Averaging subtracts the shift just once because the weights sum to one.]
 #solution("2.3")[The up reading is zero, followed by east and north. The column is $vec(0,2,-1)$. The third entry is the north reading. Its negative sign means south.]
@@ -29,3 +29,27 @@
 #solution("2.12")[The displacement is $(-4-2,9-1)=(-6,8)$ and its length is $sqrt(36+64)=10$. The unit direction is $(-3/5,4/5)$. Coincident endpoints give the zero vector. Division by its length is undefined and the endpoints select no direction.]
 #solution("2.13")[One choice is $(2,5)$. Its dot product with $(5,-2)$ is $10-10=0$ and both squared lengths are 29. For the angle question the dot product is 1 and the lengths are 1 and 2. Thus $cos theta=1/2$ and $theta=60 degree$. Doubling the second arrow doubles both numerator and denominator, preserving the angle.]
 
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 3]
+#solution("3.1")[Append the row $(1,16)$ because the order has a single setup and 16 pages. The enlarged matrix
+$ mat(1,10;1,30;1,50;1,16) $
+has size $4 times 2$. Entry $p_(4,2)$ records the 16 pages.]
+#solution("3.2")[The first row $(2,1,3)$ lists square metres per kit for A, B and C. The last column $vec(3,2)$ gives 3 square metres and 2 minutes for kit C. The numbers measure different quantities. To combine them in a cost, first convert both to CHF using their respective rates.]
+#solution("3.3")[Six channels give six columns. Four scores give four rows, hence a $4 times 6$ matrix. A vector of length six produces a vector of length four. Adding another score adds a row, giving size $5 times 6$.]
+#solution("3.4")[In A, B, C order the input is $(2,4,0)$. The sheet area is $2(2)+1(4)+3(0)=8$ square metres. In B, C, A order use
+$ mat(1,3,2;4,2,1) vec(4,0,2)=vec(8,18). $
+The first row gives $1(4)+3(0)+2(2)=8$ again. The second gives 18 minutes.]
+#solution("3.5")[The area is $2(2)+1(2)+3(2)=12$ square metres. Cutting takes $1(2)+4(2)+2(2)=14$ minutes. There is one spare square metre, but the cutting schedule is one minute short. Time limits production.]
+#solution("3.6")[The average is unchanged because the outside weights agree. The contrast changes sign. Directly, $80/4+50/2+20/4=50$ and $-80+20=-60$. On a constant patch the first row gives $(1/4+1/2+1/4)q=q$ and the second gives $-q+q=0$.]
+
+#pagebreak()
+#solution("3.7")[Use the row $mat(0,1/2,0,0,1/2)$. Its dot product with the input is $8/2+12/2=10$. The three zero coefficients remove all unwanted entries.]
+#solution("3.8")[Remove $c_1$ and add $c_3$. The net change is $(3,2)-(2,1)=(1,1)$, so the order now needs 12 square metres and 14 minutes. The revised counts are $(2,2,2)$. By rows, $4+2+6=12$ and $2+8+4=14$.]
+#solution("3.9")[Take $e_2=(0,1,0)$. Then $F e_2=(1/2,0)$. Raising the centre brightness by 10 adds ten copies of this column, so the local average rises by 5 and the contrast stays fixed.]
+#solution("3.10")[Put the three outputs into columns in the order tested. Multiplication by the all-ones vector adds them.
+$ mat(1,2,-1;0,1,3) vec(1,1,1)=vec(1+2-1,0+1+3)=vec(2,4). $]
+#solution("3.11")[Each original column becomes a row.
+$ P^top=mat(1,1,1;10,30,50). $
+It has two rows and three columns. The 30 moves from $(2,2)$ to $(2,2)$ because its indices agree. An input must have three entries, one per original order.]
+#solution("3.12")[The rate increases by CHF 1 per minute, so the increases in CHF per kit equal the second row $(1,4,2)$. The prices become $(13,17,21)$. Pricing by kit gives $3(13)+2(17)+21=94$ CHF. Pricing the resources gives $11(5)+13(3)=94$ CHF. The rise of CHF 13 agrees with the 13 minutes required.]

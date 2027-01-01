@@ -1,7 +1,7 @@
 #import "../../../../../template/unit.typ": *
 #import "../../../../../template/headings.typ": h1, h2
 #h1(numbered:false)[Solutions to exercises]
-#h2(numbered:false)[Section 1]
+#h2(numbered:false,outlined:false)[Section 1]
 #solution("1.1")[Three more parts cost $73-37=36$ CHF, so each costs CHF 12. The setup charge is $37-24=13$ CHF. Check $13+60=73$. Eight cost $13+96=109$ CHF. Doubling the job duplicates the variable cost only. Two separate orders incur an extra CHF 13.]
 #solution("1.2")[Add twice the second equation to the first. This gives $5x=15$, hence $x=3$ and $y=7-3=4$. Check $9-8=1$ and $3+4=7$.]
 #solution("1.3")[Plot $(0,4)$ and $(2,0)$ and join them. (a) Dividing by two reproduces the whole line. (b) The slope stays at $-2$ but the intercept rises by one. The lines never meet. (c) Equating the heights gives $4-2x=x+1$, so $3x=3$. The only intersection is $(1,2)$.]
@@ -12,7 +12,7 @@
 #solution("1.8")[Subtract $f+m p=u$ from $f+n p=v$. If $n != m$, then $p=(v-u)/(n-m)$ and $f=u-m p$. If $n=m$, equal prices repeat the constraint while unequal ones contradict it. An identical order can test repeatability. A different count determines the slope. A fixed error in the second price affects the slope by less when the counts are farther apart.]
 
 #pagebreak()
-#h2(numbered:false)[Section 2]
+#h2(numbered:false,outlined:false)[Section 2]
 #solution("2.1")[The legs are $B-A=(5,2)$ and $C-B=(-2,3)$. Their sum $(3,5)$ equals $C-A$. The travelled length is $sqrt(29)+sqrt(13) approx 8.99$ in map units. The direct length is $sqrt(34) approx 5.83$. The change of direction accounts for the extra distance.]
 #solution("2.2")[The reordered triple is $(80,40,10)$. Its score is $40+16+1=57$. In the original order use $(0.1,0.5,0.4)$, giving $1+40+16=57$. Each weight travels with its channel.]
 #solution("2.3")[The combination is $(2,-4,6)-(6,3,-3)=(-4,-7,9)$. The dot product is $2-2-3=-3$. The difference $(-1,-3,4)$ has length $sqrt(1+9+16)=sqrt(26)$. Only the combination is a vector among the three requested outputs.]
@@ -25,3 +25,34 @@
 #solution("2.8")[The dot products are $2-2=0$, $-1-4=-5$, $2+0=2$ and 0. The first is a right angle. The second arrow is exactly $-u$, giving $180 degree$. The third makes an acute angle. In the fourth case the denominator of the cosine formula vanishes. The zero vector is orthogonal to $u$, with no defined angle.]
 #solution("2.9")[The original score is $2-2+3=3$. A change $(1,b,0)$ produces $2-b$, so choose $b=2$. The new input $(2,4,1)$ still gives 3. Another change is $(0,3,1)$, whose score is $0-3+3=0$. Adding it to the original input gives $(1,5,2)$ and $2-5+6=3$.]
 #solution("2.10")[Use $(1,10)$ and $(1,30)$, where the first entry counts setups. Write the tariff change as $(a,b)$. The requirements are $a+10b=0$ and $a+30b=1$. Subtract to get $20b=1$, so $b=0.05$ and $a=-0.50$. The new tariff is $(0.70,0.40)$. The bills are $0.70+4=4.70$ CHF and $0.70+12=12.70$ CHF. Only the second has risen.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 3]
+#solution("3.1")[The size is $2 times 3$. We have $b_(2,1)=2$, first row $(3,-1,0)$ and second column $vec(-1,4)$. Entry $b_(1,3)=0$. Entry $b_(3,1)$ does not exist because there is no third row.]
+#solution("3.2")[The matrix $B$ accepts three entries and produces two. The transpose accepts two and produces three. Thus only the first and third products are defined.
+$ B vec(2,1,-1)=vec(6-1,4+4-5)=vec(5,3), quad
+  B^top vec(2,1)=vec(6+2,-2+4,0+5)=vec(8,2,5). $
+The two invalid products respectively supply too few and too many entries.]
+#solution("3.3")[For the initial prices we obtain
+$ mat(1,8;1,20;1,40) vec(1.20,0.35)=vec(4.00,8.20,15.20). $
+For the change, multiply the same matrix by $(-0.20,0.01)$. The changes are $-0.20+0.08=-0.12$, $-0.20+0.20=0$ and $-0.20+0.40=0.20$ CHF. The new bills are CHF 3.88, 8.20 and 15.40. At 20 pages the changes exactly offset one another.]
+#solution("3.4")[The average weights red and green equally. The difference subtracts green from blue. Hence
+$ mat(1/2,1/2,0;0,-1,1) vec(40,60,90)=vec(50,30). $
+For blue, green, red order reverse the first and last columns. The new rows are $(0,1/2,1/2)$ and $(1,-1,0)$. Applying them to $(90,60,40)$ still gives $(50,30)$.]
+#solution("3.5")[The rows give $(2-2-3,-3+12,4+1+3)=(-3,9,8)$. The columns give
+$ 2 vec(1,0,2)-vec(2,3,-1)+3 vec(-1,4,1)=vec(-3,9,8). $
+Twice the second column adds $(4,6,-2)$, giving $(1,15,6)$.]
+
+#pagebreak()
+#solution("3.6")[Place the measured columns side by side to get $M=mat(2,0,4;1,-1,3)$. The input $(0,0,1)$ selects the third column. Twice column 1 minus column 2 also gives $(4,2)-(0,-1)=(4,3)$. Hence $(2,-1,0)$ is another input. Their difference $(2,-1,-1)$ gives zero.]
+#solution("3.7")[Each row of the transpose contains the two station values at one time. Weight both by one half.
+$ T^top w=mat(11,12;14,13;9,8) vec(1/2,1/2)=vec(11.5,13.5,8.5). $
+The three outputs correspond to times, as required.]
+#solution("3.8")[The first row gives $1/4-1/2+1/4=0$ and the second gives $-1+1=0$. The second patch equals the first plus $10(1,-1,1)$, so the output change is zero. Directly, the two averages are $5+25+20=50$ and $7.5+20+22.5=50$. The differences are $80-20=60$ and $90-30=60$.]
+#solution("3.9")[Here $D^top=D$. The first application sends $(3,4)$ to $(6,4)$ and the second gives $(12,4)$. This counterexample disproves the universal claim. The input $(0,1)$ stays fixed because only the first coordinate is scaled. Success for one input cannot prove a statement about every input.]
+#solution("3.10")[
+  + The columns are stools, benches and shelves. The rows record metres of timber and numbers of screws. Use $R=mat(2,5,3;6,12,4)$.
+  + By rows the totals are $8+10+9=27$ metres and $24+24+12=60$ screws. By columns, $4(2,6)+2(5,12)+3(3,4)=(27,60)$.
+  + The prices are $R^top vec(4,0.25)=vec(9.50,23,13)$ CHF per item. Pricing the order gives $4(9.50)+2(23)+3(13)=123$ CHF. Pricing resources gives $27(4)+60(0.25)=123$ CHF.
+  + The change is $2(2,6)-(5,12)=(-1,0)$. The revised order uses 26 metres and 60 screws. It costs CHF 4 less, hence CHF 119.
+]
