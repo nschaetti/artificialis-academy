@@ -190,7 +190,7 @@ Take the angle between $0 degree$ and $180 degree$. For nonzero vectors the dot 
 #task(13)[Construct a vector perpendicular to $(5,-2)$ with the same length. Find the angle between $(1,0)$ and $(1,sqrt(3))$. Would doubling the second vector alter this angle?]
 
 #pagebreak()
-#h2(numbered:false)[Summary]
+#h2(numbered:false,outlined:false)[Summary]
 - A position refers to an origin. A displacement is a difference of positions and survives a change of origin.
 - The entries of a vector have an agreed order. Align channels and check units before calculating.
 - A linear combination scales and adds vectors. A vector equality gives one scalar equation for each component.
@@ -211,5 +211,5 @@ Take the angle between $0 degree$ and $180 degree$. For nonzero vectors the dot 
 #prompt("2.9")[A detector returns $w dot x$ with $w=(2,-1,3)$. Starting at $x=(1,2,1)$ increase the first component by one and leave the third unchanged. How must the second component change to keep the score fixed? Find another invisible change affecting the third component.]
 #prompt("2.10")[The printer from Section 1 has a tariff vector $t=(1.20,0.35)$. Construct two vectors whose dot products with $t$ give the 10-page and 30-page bills. Find a nonzero tariff change that leaves the first bill unchanged and raises the second by CHF 1. Check the new prices.]
 
-#h2(numbered:false)[Looking ahead]
+#h2(numbered:false,outlined:false)[Looking ahead]
 Each receipt asks for a different weighted sum of the same two unknowns. In Section 3 we will arrange these weights in a rectangular table and calculate several dot products in a single operation.

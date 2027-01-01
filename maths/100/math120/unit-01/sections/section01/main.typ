@@ -132,7 +132,7 @@ A studio records the hours spent editing, mixing and reviewing a podcast as $x,y
 
 Geometrically the first two planes meet along a line. The plane giving the seven-hour total cuts that line once. A plane containing the line would leave every candidate in place. A plane parallel to the line and disjoint from it would reject them all.
 
-#h2(numbered:false)[Summary]
+#h2(numbered:false,outlined:false)[Summary]
 - Choose the unknowns and state their units. A solution must satisfy every equation.
 - Preserve information by keeping enough equations to undo each elimination step.
 - A contradiction excludes all candidates. An identity adds no constraint. Check the remaining equations before counting solutions.

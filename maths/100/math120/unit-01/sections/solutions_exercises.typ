@@ -56,3 +56,56 @@ The three outputs correspond to times, as required.]
   + The prices are $R^top vec(4,0.25)=vec(9.50,23,13)$ CHF per item. Pricing the order gives $4(9.50)+2(23)+3(13)=123$ CHF. Pricing resources gives $27(4)+60(0.25)=123$ CHF.
   + The change is $2(2,6)-(5,12)=(-1,0)$. The revised order uses 26 metres and 60 screws. It costs CHF 4 less, hence CHF 119.
 ]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 4]
+#solution("4.1")[Use $-x+2y=-1$ for the middle equation. The array is
+$ mat(1,0,3,7;-1,2,0,-1;0,1,-1,0,augment:#3). $
+Add row 1 to row 2 to obtain $2y+3z=6$. Since $y=z$, we get $5z=6$. Hence $y=z=6/5$ and $x=7-18/5=17/5$. Check $18/5+17/5=7$, $12/5=17/5-1$ and $y-z=0$.]
+#solution("4.2")[Multiply row 2 by 3, then subtract twice row 1. To undo, add twice row 1 to the new row 2, then divide row 2 by 3. With a zero multiplier, the new row is just $-2R_1$. No trace of the old row 2 remains, so the operation cannot generally be undone.]
+#solution("4.3")[In the original order use $R_2 arrow.l R_2-2R_1$, giving $(0,-1 mid -2)$. Negate row 2 and subtract twice the resulting row from row 1.
+
+  After a swap, the top row is $(2,3 mid 8)$. Subtract half of it from the lower row to get $(0,1/2 mid 1)$. Double the lower row, subtract three times it from the upper row, then halve the upper row. Both routes give
+  $ mat(1,0,1;0,1,2,augment:#2). $
+  Thus $x=1$, $y=2$. The intermediate rows differ while the final array agrees.]
+#solution("4.4")[The first and fourth arrays are reduced. In the first, the 2 lies in a nonpivot column, where it is allowed. In the second array the leading entry of row 2 lies to the left of the one in row 1, violating echelon form. The third is in echelon form, but the first pivot is 2 and there is a nonzero entry above the second pivot.]
+
+#pagebreak()
+#solution("4.5")[Subtract twice row 1 from row 2 and add row 1 to row 3. Then subtract row 2 from row 3.
+$ mat(1,2,-1,3;0,1,3,6;0,1,2,5,augment:#3)
+  quad arrow.r quad mat(1,2,-1,3;0,1,3,6;0,0,-1,-1,augment:#3). $
+  Thus $z=1$, $y=6-3=3$ and $x=3-6+1=-2$. Substitution gives $-2+6-1=3$, $-4+15+1=12$ and $2-3+3=2$.]
+#solution("4.6")[The second row vanishes after subtracting twice row 1. Set $y=s$ and $z=t$, obtaining $x=4-2s+t$. The family is
+$ vec(x,y,z)=vec(4,0,0)+s vec(-2,1,0)+t vec(1,0,1). $
+  Setting $y=1$ fixes $s$ alone, so infinitely many solutions $(2+t,1,t)$ remain.]
+#solution("4.7")[The sum of the first two left-hand sides is $x+z$, so we need $k=2+5=7$. Equivalently row 3 minus rows 1 and 2 gives $0=k-7$. When $k=7$, choose $y=t$, giving $(2+t,t,5-t)$. The first difference is 2, the second sum is 5 and the last sum is 7 for every real $t$.]
+#solution("4.8")[Subtract twice row 1 and then row 2 from row 3. It becomes zero. The pivots are in columns 1 and 3. Let $x_2=s$, $x_4=t$. Then $x_1=-2s-t$ and $x_3=2t$, giving
+$ x=s vec(-2,1,0,0)+t vec(-1,0,2,1). $
+  In the original third row we get $2(-2s-t)+4s+2t=0$.]
+
+#pagebreak()
+#solution("4.9")[Many examples work. Here are three.
+  - For a unique solution take $x=1$, $y=2$, $x+y=3$. Subtract the first two rows from the last. The last row vanishes and both variables have pivots.
+  - For infinitely many solutions take $x+y=3$, $2x+2y=6$, $3x+3y=9$. Subtract two and three times row 1 from rows 2 and 3 respectively. Both vanish, leaving the family $(3-t,t)$.
+  - For no solution take $x=1$, $y=2$, $x+y=4$. Subtracting the first two rows from the third gives $0=1$.
+
+  The first two examples have the same final zero row. The other pivots distinguish them.]
+#solution("4.10")[Move $x+4y+2z=13$ to the top. Subtract twice this row from the other to obtain $-7y-z=-15$. Thus $7y+z=15$. Taking $z=t$ gives
+$ y=(15-t)/7, quad x=13-4y-2t=(31-10t)/7. $
+  This describes a real solution for every real $t$. Nonnegativity restricts $t$ to $0 <= t <= 31/10$. For integer orders, test $t=0,1,2,3$. Only $t=1$ makes $15-t$ divisible by 7. It gives $(3,2,1)$, which uses $6+2+3=11$ square metres and $3+8+2=13$ minutes. The equations alone leave a line of solutions. The physical restrictions select one point.]
+#solution("4.11")[Since $x=30+t=52$, we get $t=22$. Hence $y=60-22=38$ and $z=22$. A simultaneous reading of 40 would make $x+y=92$ at A, contradicting the stated inflow of 90. The two readings cannot both hold under the steady-flow model.]
+
+#pagebreak()
+#solution("4.12")[
+  + At A the balance is $x+y=120$. At B, the extra input joins the flow from A, so $x+20=z$, or $x-z=-20$. At C we have $y+z=140$. Subtract row 1 from row 2. The new row 2 is the negative of row 3.
+    $ mat(1,1,0,120;1,0,-1,-20;0,1,1,140,augment:#3)
+      quad arrow.r quad mat(1,1,0,120;0,-1,-1,-140;0,1,1,140,augment:#3). $
+    Add row 2 to row 3, negate row 2 and subtract it from row 1.
+    $ mat(1,0,-1,-20;0,1,1,140;0,0,0,0,augment:#3). $
+  + The reduced array gives $x=z-20$. We may use $x$ as the parameter because each $x$ determines exactly one $z=x+20$. The remaining flow is $y=120-x$. The family is
+    $ (x,120-x,x+20). $
+    Check the balances. At A, $x+(120-x)=120$. At B, the outgoing rate $x+20$ is exactly the sum of the two inflows. At C, $(120-x)+(x+20)=140$.
+  + The first road requires $0 <= x <= 80$. The second gives $0 <= 120-x <= 75$, or $45 <= x <= 120$. The third gives $0 <= x+20 <= 90$, or $-20 <= x <= 70$. All three conditions hold precisely for
+    $ 45 <= x <= 70. $
+    Taking $x=60$ gives $(60,60,80)$ vehicles per hour. At the lower endpoint the direct road to C is full. At the upper endpoint the road from B to C is full.
+]

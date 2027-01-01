@@ -220,7 +220,7 @@ The left side prices the resources consumed. The right side prices the individua
 The transpose does *not* generally recover an input from an output. For example, $A^top vec(11,13)$ starts with $2(11)+13=35$, whereas the original order starts with 3. The attempted calculation also combines an area and a time without cost rates. Checking the units exposes the mistake even before we see the numbers.
 
 #pagebreak()
-#h2(numbered:false)[Summary]
+#h2(numbered:false,outlined:false)[Summary]
 - An $m times n$ matrix acts on an input with $n$ components and returns $m$ components. Keep track of labels as well as sizes.
 - Read across row $i$ to compute output $i$. Read down column $j$ to see the effect of increasing input $j$ by one.
 - The row and column calculations agree in every component. In particular, $A e_j$ selects column $j$.
@@ -247,5 +247,5 @@ $ B vec(2,1,-1), quad B vec(2,1), quad B^top vec(2,1), quad B^top vec(2,1,-1). $
   + A customer replaces one bench by two stools. Use the columns to predict how the totals and cost change.
 ]
 
-#h2(numbered:false)[Looking ahead]
+#h2(numbered:false,outlined:false)[Looking ahead]
 We can now calculate $A x$ when we know $x$. If we observe only $b$, which inputs satisfy $A x=b$? Exercise 3.6 already shows that an answer need not be unique. In Section 4 we will use Gaussian elimination to find all the answers or explain why there are none.

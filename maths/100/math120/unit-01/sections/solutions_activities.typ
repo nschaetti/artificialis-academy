@@ -53,3 +53,34 @@ $ mat(1,2,-1;0,1,3) vec(1,1,1)=vec(1+2-1,0+1+3)=vec(2,4). $]
 $ P^top=mat(1,1,1;10,30,50). $
 It has two rows and three columns. The 30 moves from $(2,2)$ to $(2,2)$ because its indices agree. An input must have three entries, one per original order.]
 #solution("3.12")[The rate increases by CHF 1 per minute, so the increases in CHF per kit equal the second row $(1,4,2)$. The prices become $(13,17,21)$. Pricing by kit gives $3(13)+2(17)+21=94$ CHF. Pricing the resources gives $11(5)+13(3)=94$ CHF. The rise of CHF 13 agrees with the 13 minutes required.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 4]
+#solution("4.1")[Move $3z$ to the left in the second equation. In the order $x,y,z$ the two rows give
+$ mat(0,-1,2,5;1,0,-3,1,augment:#3). $
+This is a $2 times 4$ array. The second row says $x-3z=1$, equivalent to $x=3z+1$.]
+#solution("4.2")[Six assemblies of one type would require $6(2)=12$, $6(3)=18$ or $6(1)=6$ clips. None equals 11. This excludes three candidates. It does not establish that any other candidate meets all three totals.]
+#solution("4.3")[Swap the rows, divide the new first row by $-2$ and the new second row by 2. This gives $x-2y=-5$ and $y=3$. Hence $x=1$. In the original order, $2(3)=6$ and $-2(1)+4(3)=10$.]
+#solution("4.4")[Use $R_2 arrow.l R_2-3R_1$. The second equation becomes $7y=7$. Undo the step by adding three copies of row 1 to row 2. The solution is $y=1$, $x=1+2=3$. Check $3-2=1$ and $9+1=10$.]
+#solution("4.5")[The pair $(5,0)$ satisfies $2(5)+4(0)=10$ but gives $5+2(0)=5$, which is not 10. The correct row is $(1,2 mid 5)$ because the right-hand side must also be halved.]
+#solution("4.6")[Add the unchanged row 1 to the new row 3. We get $(0,2,1 mid 7)+(1,1,1 mid 6)=(1,3,2 mid 13)$. The two forward replacements use the same unchanged source row and modify different target rows. Neither needs the other's result.]
+
+#pagebreak()
+#solution("4.7")[The third right-hand side after subtracting row 1 is $16-6=10$. Subtracting twice row 2 gives $10-2(-1)=12$. Hence $3z=12$, $z=4$, $y=z-1=3$ and $x=6-3-4=-1$. Check $-2+9+4=11$ clips and $-1+9+8=16$ bolts. The equations are consistent over the reals, but a negative assembly count is impossible.]
+#solution("4.8")[The leading 2 in row 1 must become 1. The 4 above the second pivot must become zero. Halve row 1, obtaining $(1,2 mid 4)$, and subtract twice row 2. The result is
+$ mat(1,0,-2;0,1,3,augment:#2). $
+The first equation checks as $2(-2)+4(3)=8$.]
+#solution("4.9")[The choices give $(3,0,2)$ and $(-1,2,2)$. For nonnegative entries we need $t >= 0$ and $3-2t >= 0$, so $0 <= t <= 3/2$. For integer entries $t$ is itself an integer since $y=t$. Only 0 and 1 remain, giving $(3,0,2)$ and $(1,1,2)$.]
+#solution("4.10")[Let $y=s$ and $z=t$. Then $x=3-s/2+t/2$. Thus
+$ vec(x,y,z)=vec(3,0,0)+s vec(-1/2,1,0)+t vec(1/2,0,1). $
+The two homogeneous checks are $2(-1/2)+1-0=0$ and $2(1/2)+0-1=0$. The fixed vector gives $2(3)=6$.]
+#solution("4.11")[Subtract twice row 1 from row 2. The new row states $0=k-8$. For $k=8$ the solutions are $(4-t,t)$ for every real $t$. Otherwise there is no solution. Neither case gives a unique pair.]
+
+#pagebreak()
+#solution("4.12")[At B and C the equations would be $x-z=30$ and $y+z=65$. Adding gives $x+y=95$, whereas A requires $x+y=90$. The district would be losing five vehicles per hour. A queue that is shrinking could explain the difference. In that case the no-accumulation assumption fails. One could also check that the detectors recorded the same time interval.]
+#solution("4.13")[The first limit requires $30+t <= 70$, so $t <= 40$. The second gives $60-t <= 45$, so $t >= 15$. Intersect these bounds with $[0,60]$ to obtain $[15,40]$.
+  - At $t=15$ the flows are $(45,45,15)$. The direct road from A to C is full.
+  - At $t=40$ the flows are $(70,20,40)$. The road from A to B is full.
+
+  A count on the road from B to C measures $z=t$ directly. For instance a reading of 25 fixes $x=55$ and $y=35$. A reading outside the interval would conflict with at least one assumption or capacity.
+]
