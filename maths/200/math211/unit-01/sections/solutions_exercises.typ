@@ -107,3 +107,21 @@
 #solution("6.7")[Symmetry gives $f(h,0)-f(-h,0)=0$. The defining quotient instead compares to the centre and equals $abs(h)/h$. Its two one-sided limits are 1 and $-1$. The centred difference hides the corner by averaging slopes of opposite signs.]
 
 #solution("6.8")[Both axis profiles are identically zero, so both partial derivatives equal zero. For $y=m x$ with fixed $m!=0$, the output is $m x/(x^2+m^2)$ away from zero and tends to zero. The horizontal and vertical axes are already covered. Each line restriction is continuous at zero. On $y=x^2$ the output is $1/2$ for $x!=0$. The full function is discontinuous at the origin.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 7]
+#solution("7.1")[The displacement $(-3,4)$ has length 5. The direction is $(-3/5,4/5)$ and the position after two units is $(4/5,3/5)$. The rate per unit distance is $(2,-1) dot (-3/5,4/5)=-2$. Substitution in the given path yields $5-10t$, giving $-10$ per unit parameter because the speed is 5.]
+
+#solution("7.2")[Expand $(2+3s/5)(3-4s/5)=6+s/5-12s^2/25$. Subtract 6 and divide by $s$ to get $1/5-12s/25$, with limit $1/5$. The gradient $(3,2)$ gives $(9-8)/5=1/5$.]
+
+#solution("7.3")[The gradient $(2x-2y,-2x)$ becomes $(2,-4)$. Its norm is $2sqrt(5)$, the steepest rate. Divide by this norm to get $(1,-2)/sqrt(5)$. The two zero-rate unit directions are $plus.minus (2,1)/sqrt(5)$.]
+
+#solution("7.4")[Let $Y$ denote the second coordinate in kilometres. Since $y=1000Y$, the height is $100+30x+40Y$. The gradient now has comparable components. Its norm is 50 m/km and the unit direction is $(3/5,4/5)$ in the common kilometre scale.]
+
+#solution("7.5")[The gradient $(4,8)$ is orthogonal to $u=(-2,1)/sqrt(5)$. Substitution gives $(2-2s/sqrt(5))^2+4(1+s/sqrt(5))^2=8+8s^2/5$. Subtract the starting value 8 to get $8s^2/5$. The opposite tangent gives the same result.]
+
+#solution("7.6")[The gradients are $(2x,2y)$, $(-2x,-2y)$ and $(2x,-2y)$. All vanish at the origin. Every directional derivative there is zero. The signs of the functions show a strict minimum, a strict maximum and a saddle respectively. First-order rates alone cannot distinguish them.]
+
+#solution("7.7")[The residual is $-1$ and the gradient is $(-6,-2)$. The unit descent direction is $(3,1)/sqrt(10)$. Along that ray the residual is $-1+sqrt(10)s$, so the loss vanishes at $s=1/sqrt(10)$. Doubling the step gives residual 1 and loss 1, back to the starting loss.]
+
+#solution("7.8")[The actual change is $t/2$, while the vector of partial derivatives predicts $t$. The absolute error is $t/2$. Dividing by $sqrt(2)t$ gives $1/(2sqrt(2))$ for every $t>0$. This fixed positive ratio rules out differentiability.]

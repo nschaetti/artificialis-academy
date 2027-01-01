@@ -93,3 +93,19 @@ for $s>0$. As $s$ tends to zero the right side tends to $1/2$. Assign $F(0,0)=1/
 #solution("6.5")[The forward quotient is $(999.0-1000.0)/2=-0.5$ hPa/km. The backward quotient is $(1000.0-1001.4)/2=-0.7$ hPa/km. Their mean is $-0.6$ hPa/km. The central reading cancels. Opposite errors at the two outer stations can change their difference by up to $0.2$ hPa, giving at most $0.2/4=0.05$ hPa/km. This bound excludes the error from using finite spacing.]
 
 #solution("6.6")[Absolute value and squaring are continuous, so their sum is continuous. Along the first axis the quotient $abs(h)/h$ gives 1 for positive steps and $-1$ for negative steps. Thus $g_x(0,0)$ does not exist. Along the second axis $h^2/h=h$ tends to zero, giving $g_y(0,0)=0$. Continuity need not imply existence of both partial derivatives.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 7]
+#solution("7.1")[The displacement $C-A=(-4,3)$ has length 5. Divide by 5 to get $v=(-4/5,3/5)$. Half a kilometre takes us to $(3-0.4,4+0.3)=(2.6,4.3)$. The distance back to $A$ is $sqrt(0.4^2+0.3^2)=0.5$ km.]
+
+#solution("7.2")[The eastward profile is $500+5((3+s)^2+16)=625+30s+5s^2$. The quotient is $30+5s$, so the initial rate is 30 m/km. Use $s=0.2$ km for the finite step. The rise is $30(0.2)+5(0.2)^2=6.2$ m, giving $6.2/0.2=31$ m/km.]
+
+#solution("7.3")[The displacement is $(3,4)$, so $u=(3/5,4/5)$. The gradient at $(1,2)$ is $(4,-3)$. Its product with $u$ is $12/5-12/5=0$. Substitution gives
+$ f(1+3s/5,2+4s/5)=-1+(9+12-16)s^2/25=-1+s^2/5. $
+The linear term vanishes, confirming the zero initial rate.]
+
+#solution("7.4")[The steepest descent direction is $(-3/5,-4/5)$, giving $-50$ m/km. Equal eastward and northward components give the unit vector $(1,1)/sqrt(2)$. The rate is $70/sqrt(2)$, about 49.5 m/km. The sum 70 corresponds to the unnormalised vector $(1,1)$ of length $sqrt(2)$. It exceeds the maximum per kilometre.]
+
+#solution("7.5")[The gradient is $(0,50)$, so the two unit directions are $(1,0)$ and $(-1,0)$. Either step gives $500+5(0.25+25)=626.25$ metres. The linear prediction is the starting height of 625 metres. The exact rise is 1.25 metres.]
+
+#solution("7.6")[Both axis profiles vanish, giving two zero partial derivatives. For $u=(3/5,4/5)$, the value at $s u$ is $s(3/5)(4/5)^2=48s/125$. The directional derivative is $48/125$. A linear rule taking both coordinate vectors to zero would be zero everywhere, contradicting this result.]
