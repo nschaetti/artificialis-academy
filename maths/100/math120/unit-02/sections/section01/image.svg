@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="192" viewBox="0 0 600 192">
+<line x1="24" y1="96" x2="180" y2="96" stroke="#163451" stroke-width="1" />
+<line x1="34" y1="92" x2="34" y2="100" stroke="#163451" stroke-width="1" />
+<text x="34" y="118" font-size="12" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">-2</text>
+<line x1="68" y1="92" x2="68" y2="100" stroke="#163451" stroke-width="1" />
+<text x="68" y="118" font-size="12" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">-1</text>
+<line x1="102" y1="92" x2="102" y2="100" stroke="#163451" stroke-width="1" />
+<text x="102" y="118" font-size="12" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<line x1="136" y1="92" x2="136" y2="100" stroke="#163451" stroke-width="1" />
+<text x="136" y="118" font-size="12" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+<line x1="170" y1="92" x2="170" y2="100" stroke="#163451" stroke-width="1" />
+<text x="170" y="118" font-size="12" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="102" y="53" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Input s</text>
+<circle cx="136" cy="96" r="4.5" fill="#215E9A" stroke="white"/><line x1="196" y1="96" x2="274.0" y2="96.0" stroke="#163451" stroke-width="2.6" />
+<polygon points="279,96 270.0,93.0 270.0,99.0" fill="#163451" stroke="#163451" stroke-width="1.4"/>
+<text x="237" y="82" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">D</text>
+<line x1="314" y1="175" x2="314" y2="15" stroke="#D5E3F0" stroke-width="1" />
+<line x1="334" y1="175" x2="334" y2="15" stroke="#D5E3F0" stroke-width="1" />
+<line x1="354" y1="175" x2="354" y2="15" stroke="#D5E3F0" stroke-width="1" />
+<line x1="374" y1="175" x2="374" y2="15" stroke="#D5E3F0" stroke-width="1" />
+<line x1="394" y1="175" x2="394" y2="15" stroke="#D5E3F0" stroke-width="1" />
+<line x1="414" y1="175" x2="414" y2="15" stroke="#163451" stroke-width="1" />
+<line x1="434" y1="175" x2="434" y2="15" stroke="#D5E3F0" stroke-width="1" />
+<line x1="454" y1="175" x2="454" y2="15" stroke="#D5E3F0" stroke-width="1" />
+<line x1="474" y1="175" x2="474" y2="15" stroke="#D5E3F0" stroke-width="1" />
+<line x1="494" y1="175" x2="494" y2="15" stroke="#D5E3F0" stroke-width="1" />
+<line x1="514" y1="175" x2="514" y2="15" stroke="#D5E3F0" stroke-width="1" />
+<line x1="314" y1="175" x2="514" y2="175" stroke="#D5E3F0" stroke-width="1" />
+<line x1="314" y1="155" x2="514" y2="155" stroke="#D5E3F0" stroke-width="1" />
+<line x1="314" y1="135" x2="514" y2="135" stroke="#D5E3F0" stroke-width="1" />
+<line x1="314" y1="115" x2="514" y2="115" stroke="#D5E3F0" stroke-width="1" />
+<line x1="314" y1="95" x2="514" y2="95" stroke="#163451" stroke-width="1" />
+<line x1="314" y1="75" x2="514" y2="75" stroke="#D5E3F0" stroke-width="1" />
+<line x1="314" y1="55" x2="514" y2="55" stroke="#D5E3F0" stroke-width="1" />
+<line x1="314" y1="35" x2="514" y2="35" stroke="#D5E3F0" stroke-width="1" />
+<line x1="314" y1="15" x2="514" y2="15" stroke="#D5E3F0" stroke-width="1" />
+<line x1="374" y1="175" x2="454" y2="15" stroke="#215E9A" stroke-width="3" />
+<circle cx="434" cy="55" r="4.5" fill="#215E9A" stroke="white"/><text x="380" y="46" font-size="14" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">(1, 2)</text>
+<circle cx="474" cy="55" r="4.5" fill="#B54B21" stroke="white"/><text x="508" y="46" font-size="14" fill="#B54B21" font-family="DejaVu Sans" text-anchor="middle">(3, 2)</text>
+<text x="525" y="100" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">x</text>
+<text x="400" y="21" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">y</text>
+</svg>

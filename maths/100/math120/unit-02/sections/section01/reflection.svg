@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="185" viewBox="0 0 600 185">
+<line x1="160" y1="167" x2="160" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="185" y1="167" x2="185" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="210" y1="167" x2="210" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="235" y1="167" x2="235" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="260" y1="167" x2="260" y2="17" stroke="#163451" stroke-width="1" />
+<line x1="285" y1="167" x2="285" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="310" y1="167" x2="310" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="335" y1="167" x2="335" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="360" y1="167" x2="360" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="385" y1="167" x2="385" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="410" y1="167" x2="410" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="435" y1="167" x2="435" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="160" y1="167" x2="435" y2="167" stroke="#D5E3F0" stroke-width="1" />
+<line x1="160" y1="142" x2="435" y2="142" stroke="#D5E3F0" stroke-width="1" />
+<line x1="160" y1="117" x2="435" y2="117" stroke="#D5E3F0" stroke-width="1" />
+<line x1="160" y1="92" x2="435" y2="92" stroke="#163451" stroke-width="1" />
+<line x1="160" y1="67" x2="435" y2="67" stroke="#D5E3F0" stroke-width="1" />
+<line x1="160" y1="42" x2="435" y2="42" stroke="#D5E3F0" stroke-width="1" />
+<line x1="160" y1="17" x2="435" y2="17" stroke="#D5E3F0" stroke-width="1" />
+<line x1="260" y1="92" x2="305.5278640450004" y2="69.23606797749979" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="310,67 300.6085144945009,68.34164078649988 303.2917960675006,73.70820393249937" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="310" y1="67" x2="287.2360679774998" y2="21.47213595499958" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="285,17 286.34164078649985,26.391485505499116 291.7082039324994,23.70820393249937" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="260" y1="92" x2="285" y2="17" stroke="#215E9A" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="375" y="43" font-size="15" fill="#215E9A" font-family="DejaVu Sans" text-anchor="middle">u + v</text>
+<line x1="308" y1="40" x2="321" y2="40" stroke="#215E9A" stroke-width="1" />
+<line x1="260" y1="92" x2="305.5278640450004" y2="114.76393202250021" stroke="#B54B21" stroke-width="2.6" />
+<polygon points="310,117 303.2917960675006,110.29179606750063 300.6085144945009,115.65835921350012" fill="#B54B21" stroke="#B54B21" stroke-width="1.4"/>
+<line x1="310" y1="117" x2="287.2360679774998" y2="162.52786404500043" stroke="#B54B21" stroke-width="2.6" />
+<polygon points="285,167 291.7082039324994,160.29179606750063 286.34164078649985,157.60851449450087" fill="#B54B21" stroke="#B54B21" stroke-width="1.4"/>
+<line x1="260" y1="92" x2="285" y2="167" stroke="#B54B21" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="375" y="149" font-size="15" fill="#B54B21" font-family="DejaVu Sans" text-anchor="middle">R(u) + R(v)</text>
+<line x1="308" y1="144" x2="321" y2="144" stroke="#B54B21" stroke-width="1" />
+<text x="173" y="85" font-size="14" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Mirror</text>
+<text x="245" y="108" font-size="13" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">0</text>
+</svg>

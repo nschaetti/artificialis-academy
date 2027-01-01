@@ -96,7 +96,7 @@ The mathematics catalogue contains 60 courses, organised by level. Existing cour
 
 ### Linear Algebra and Its Applications — Lay, Lay and McDonald
 
-[Source allocation by section](sources/lay-2016-linear-algebra-5.md) · [MATH120 syllabus](100/math120/syllabus) · [Unit 1 complete](100/math120/unit-01/main.typ)
+[Source allocation by section](sources/lay-2016-linear-algebra-5.md) · [MATH120 syllabus](100/math120/syllabus) · [Unit 1 complete](100/math120/unit-01/main.typ) · [Unit 2 in progress](100/math120/unit-02/main.typ)
 
 The supplied Pearson fifth edition provides the section numbering. Chapters 9 and 10 are online supplements listed in the contents. The four units contain 28 planned sections with eight companion labs. Later courses develop the numerical, statistical, geometric and optimisation applications.
 
