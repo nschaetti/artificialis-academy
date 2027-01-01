@@ -17,3 +17,21 @@
 #solution("1.7")[(a) The ratio is $sqrt(r)$, so yes. (b) The absolute ratio is $abs(sin(1/r))$. Along $r_n=1/(pi/2+2pi n)$ it equals 1 even as $r_n$ tends to zero, so no. (c) The ratio is at most $r$, so yes.]
 
 #solution("1.8")[The gradient at $(1,2)$ is $(4,1)$. Take the perpendicular unit direction $(1,-4)/sqrt(17)$. The linear change is zero. Expansion gives residual $u v+u^2$ for increments $(u,v)$. Substituting $(s/sqrt(17),-4s/sqrt(17))$ gives $-3s^2/17$. Dividing by the predicted change would divide by zero. Dividing the absolute residual by $abs(s)$ gives $3abs(s)/17$ for $s!=0$.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 2]
+#solution("2.1")[The starting readings are $(24,20)$. The predicted change is $(4(0.2)+6(0.1),2(0.2)+2(0.1))=(1.4,0.6)$. Add these two pairs to predict $(25.4,20.6)$. The exact readings are $(6.2 times 4.1,20.6)=(25.42,20.6)$.]
+
+#solution("2.2")[At $(1+u,2+v)$ the components are $3+2u+v+u^2$ and $2+2u+v+u v$. Thus $L(u,v)=(2u+v,2u+v)$ and $R=(u^2,u v)$. For $r=sqrt(u^2+v^2)>0$, $norm(R)=abs(u)r$. Dividing by $r$ leaves $abs(u)<=r$, proving the claim.]
+
+#solution("2.3")[Write $(u,v)=u(1,0)+v(0,1)$. Linearity gives $L(u,v)=(u+3v,-2u+v,4v)$ and $L(-2,3)=(7,7,12)$. The expansion in the coordinate basis fixes the output at every input.]
+
+#solution("2.4")[Inside the disc the partials are $-x/sqrt(4-x^2-y^2)$ and $-y/sqrt(4-x^2-y^2)$. They are continuous near $(1,1)$, giving $D f(1,1)[(u,v)]=-(u+v)/sqrt(2)$. At $(2,0)$ the denominator vanishes and no open ball about the point lies inside the domain.]
+
+#solution("2.5")[The components are polynomials. Applying their partial derivatives gives $(2u+v+w,2u+v-2w)$. Setting $u=v=0$ gives $(w,-2w)$. Direct substitution of $z=-1+w$ gives the same change exactly.]
+
+#solution("2.6")[With the zero map the entire change is the residual. The defining limit gives the required bound for small nonzero steps, and equality holds at zero. For example $f(x)=x^2$ has derivative zero at zero but is not constant on any interval around zero.]
+
+#solution("2.7")[Move vertically first. The changes are $x v$ and $(y+v)u$. Horizontally first they are $y u$ and $(x+u)v$. Both sums give $y u+x v+u v$. The interaction appears in the second leg because the other coordinate has already changed.]
+
+#solution("2.8")[The inequality gives $abs(q)<=abs(x)/2$, proving continuity. For direction $(a,b)$ with $b!=0$, the quotient $q(t a,t b)/t=t a^3 b/(t^2 a^4+b^2)$ tends to zero. For $b=0$ it is zero. The sole candidate is therefore zero. Yet $q(t,t^2)=t/2$, so the residual ratio is $1/(2sqrt(1+t^2))$, tending to $1/2$. The total derivative does not exist.]

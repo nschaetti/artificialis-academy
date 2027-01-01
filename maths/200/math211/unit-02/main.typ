@@ -69,6 +69,7 @@
 
 // Numbered sections
 #include "sections/section01/main.typ"
+#include "sections/section02/main.typ"
 
 
 #include "sections/solutions_activities.typ"
