@@ -114,3 +114,22 @@ The limit is 3. Direct differentiation gives $3x^2+2y$, also 3 at $(1,0)$.]
 #solution("6.7")[We need $Q_y=-cos(x) cos(y)$. Integrating gives $Q=-cos(x) sin(y)+g(x)$. At $y=0$ this reduces to $g(x)=x$. Differentiating $x-cos(x) sin(y)$ in $y$ cancels $P_x$, as required.]
 
 #solution("6.8")[The outer vertical edges contribute $-2$ and $+2$. The horizontal edges contribute zero. Yet the divergence $2x$ is nonzero off the central line. On the right half the left edge has zero velocity and the right flux is 2. Dividing by area 2 gives 1. The left half gives the opposite balance.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 7]
+
+#solution("7.1")[Start at the lower left. The bottom contributes 0. The right contributes $6 times 3=18$, the top $-(-6) times 2=12$ and the left 0. The sum is 30 and the area is 6. The ratio 5 agrees with $Q_x-P_y=3-(-2)$.]
+
+#solution("7.2")[The horizontal edges contribute zero. The two vertical edges give $h((a+h/2)^3-(a-h/2)^3)$. Divide by $h^2$ and expand the cubes to obtain $3a^2+h^2/4$. The limit is $3a^2$, independent of $b$.]
+
+#solution("7.3")[A clockwise turn means $omega=-2 pi/4=-pi/2$ rad/s. Thus $F=(pi y/2,-pi x/2)$ and the curl is $-pi$ per second. Speed is nonnegative, giving $3 pi/2$ m/s.]
+
+#solution("7.4")[The shear has curl $-k$ and the rotation has curl 4, hence $k=-4$. In the shear $(1,0)$ stays fixed. In the rotation its path is $(cos(2t),sin(2t))$. The shear gives initial angular rates 0 and 4, the rotation 2 and 2. Both means equal 2.]
+
+#solution("7.5")[The cyclic differences give $(1,1,1)$. The unit normal $1/sqrt(3) (1,1,1)$ gives maximum component $sqrt(3)$. For zero use $1/sqrt(2) (1,-1,0)$, perpendicular to the curl. All diagonal derivatives vanish, so the field is divergence-free.]
+
+#solution("7.6")[The curl is $(2y-2y,0-0,2x-2x)=bold(0)$. Integrating in $x$ gives $f=x^2 y+g(y,z)$. Matching $f_y$ requires $g_y=2y z$, hence $g=y^2 z+h(z)$. Matching $f_z=y^2$ gives $h'=0$. Therefore $f=x^2 y+y^2 z+C$.]
+
+#solution("7.7")[We have $V=(x^2,-2x y,0)$. Its divergence is $2x-2x=0$. Its curl is $(0,0,-2y)$, nonzero for $y != 0$. This excludes a scalar potential on all of space.]
+
+#solution("7.8")[Write $b=3/(2 pi)$. The path $(2 cos t,2 sin t,b t)$ reaches $(2,0,3)$ at $2 pi$. Its speed is $sqrt(4+b^2)$, so the length is $sqrt(16 pi^2+9)$. Doubling $b$ gives $(2,0,6)$ and length $sqrt(16 pi^2+36)$. Both fields have zero divergence and curl $(0,0,2)$ because the added vertical velocity is constant.]

@@ -98,3 +98,20 @@ The diagonal sums to zero. Replacing $b$ by $3z$ changes only the bottom right e
 #solution("6.6")[At height 2 the velocity is $(2k,0)$. Over two seconds the horizontal displacement is $4k=-3$, so choose $F=(-3y/4,0)$. Both diagonal derivatives vanish. The new edges $(1,0)$ and $(-3,2)$ have determinant 2, so the area remains 2.]
 
 #solution("6.7")[The computed velocity gives $Q(x,1)=-2x$, which is nonzero throughout $0 < x < 1$. The required difference $Q(x,1)-Q(x,0)=-2x$ is fixed by integrating $Q_y=-2x$ through the layer. No choice of the integration function can make both wall values zero.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 7]
+
+#solution("7.1")[The lower and upper edges now lie at $y=5$ and $y=7$. The contributions are $5 times 3=15$ and $-7 times 3=-21$ m²/s. The difference stays $-6$ m²/s. Both speeds increased by the same amount, so their changes cancel around the circuit. Walking clockwise gives $+6$ m²/s.]
+
+#solution("7.2")[Solve $2x-3=0$ to get $x=3/2$. To the left the curl is negative and to the right it is positive. At $(3/2,0)$ the velocity is $(0,9/4)$ even though the curl vanishes.]
+
+#solution("7.3")[The angular velocity is $6/2=3$ rad/s anticlockwise. The period is $2 pi/3$ s and the speed at radius 2 m is $2 times 3=6$ m/s. With curl $-6$ the angular velocity is $-3$ rad/s. The motion is clockwise with unchanged period and speed.]
+
+#solution("7.4")[The rates are 0 and $-1$ rad/s, giving mean $-1/2$ rad/s. This predicts a clockwise turn. The bottom point stays at the origin and the top moves to $(t,1)$. By $t=1$ the line has turned clockwise through $pi/4$ radians. Its instantaneous angular rate at the start does not persist as it tilts.]
+
+#solution("7.5")[Dot $(2,0,2)$ with each normal in turn. The results are 0, $-2$ and $4/sqrt(2)=2 sqrt(2)$. The last is the length of the curl and hence the largest possible component along a unit vector.]
+
+#solution("7.6")[With $R=2y$, the first component becomes $R_y-Q_z=2-1=1$. The other two remain zero. The nonzero curl rules out a twice continuously differentiable scalar potential.]
+
+#solution("7.7")[Differentiating $psi=-(x^2+y^2)/2$ gives $V=(psi_y,-psi_x,0)=(-y,x,0)$. Its divergence is zero. The only nonzero curl component is $Q_x-P_y=1-(-1)=2$, so $nabla times V=(0,0,2)$. This is the rotating tank, extended unchanged in the vertical direction.]
