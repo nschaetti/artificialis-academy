@@ -28,3 +28,20 @@
 #solution("2.5")[The pen starts at $(1,0)$, reaches $(0,0)$ at zero and returns to $(1,0)$. The trace is the segment $0 <= x <= 1$, $y=0$. The velocity $(2t,0)$ changes sign in its first coordinate. The unit tangent changes from $(-1,0)$ to $(1,0)$. For the cubic pen it is $(1,0)$ on both sides. Neither unit tangent is defined by normalising the velocity at zero.]
 
 #solution("2.6")[At height 3 the angle is $2 pi$, so $s^2+s-1=0$. Only $(sqrt(5)-1)/2$ is in the interval. This gives $30(sqrt(5)-1) approx 37.1$ seconds. Use $4 pi(1-s)$ for the return. Its derivative is $-4 pi$, so the unit tangent at each point is the negative of the first robot's tangent there.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 3]
+
+#solution("3.1")[The new change is $(5,0)-(3,4)=(2,-4)$ m/s. Divide by 2 seconds to get $(1,-2)$ m/s². Its magnitude is $sqrt(5)$ m/s², unchanged. The arrow between the tips now points in the opposite direction.]
+
+#solution("3.2")[At $t=pi$, the position is $(-2,0,3/2)$, the velocity is $(0,-2,b)$ and the acceleration is $(2,0,0)$. The velocity and acceleration have zero dot product. The point on the axis is $(0,0,3/2)$. The displacement $(2,0,0)$ m points along the acceleration. The numerical agreement occurs because the angular speed is 1 rad/s. Acceleration carries an extra factor of angular speed squared.]
+
+#solution("3.3")[The required net force is unchanged. Subtract the fan force from the previous contact force to obtain $(-1,-8,29.4)$ N. Adding $(1,2,0)$ and $(0,0,-29.4)$ gives $(0,-6,0)$ N, as required.]
+
+#solution("3.4")[(a) With $u=3$, the tension is $0.5 times 9/4=1.125$ N. Doubling the radius halves the force at fixed speed. (b) The original angular speed is $3/2$ rad/s. The new speed is $4 times 3/2=6$ m/s. The tension is $0.5 times 36/4=4.5$ N. At fixed angular speed $m R omega^2$ grows in proportion to the radius.]
+
+#solution("3.5")[Projection gives $(-3+28)/5=5$. Subtract $(3,4)$ from $(-1,7)$ to get $(-4,3)$ again. Only the tangential component changes. Both total magnitudes are $sqrt(50)$ m/s². The magnitude alone cannot distinguish braking from speeding up.]
+
+#solution("3.6")[The velocity $(3t^2,0)$ points right on both sides of zero. The speed $3t^2$ has derivative $6t$, including at zero. The projection formula still fails at zero because the velocity cannot be normalised there.]
+
+#solution("3.7")[At 1 the angle is again zero, but the angular velocity and its derivative are both $-2$ in their respective units. The radial term is unchanged. The force is $(-24,-12)$ N. Since $T=(0,-1)$, the projection of $(-8,-4)$ onto $T$ is $+4$ m/s². The object speeds up clockwise.]

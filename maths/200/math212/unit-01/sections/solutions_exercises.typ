@@ -36,3 +36,22 @@
 #solution("2.7")[Both cover $[0,4 pi]$. The first clock increases with derivative $8 pi s$, zero at the start, so it fails regularity there. The second is regular and runs backwards with derivative $-4 pi$. At halfway both speeds are $4 pi sqrt(4+9/(4 pi^2))$, although the angles are $pi$ and $2 pi$.]
 
 #solution("2.8")[The endpoints are fixed at 0 and $4 pi$. The derivative $4 pi+2 pi k cos(2 pi s)$ has minimum $4 pi-2 pi abs(k)$. This is positive exactly for $-2 < k < 2$. At $k=2$ the robot stops momentarily at $s=1/2$. At $k=-2$ the derivative vanishes at both endpoints. Both limiting clocks still increase, but fail regularity.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 3]
+
+#solution("3.1")[The change $(0,6)-(6,0)=(-6,6)$ over 3 seconds gives $(-2,2)$ m/s² with magnitude $2 sqrt(2)$ m/s². Zero acceleration throughout would imply constant velocity, contradicting the readings.]
+
+#solution("3.2")[The velocity is $(8,12-10t)$ and the acceleration is $(0,-10)$. The height is maximal at $t=1.2$ s since the vertical velocity vanishes and the vertical acceleration is negative. There $v=(8,0)$, so $a_T=0$. The acceleration is entirely normal. The speed has zero instantaneous rate of change.]
+
+#solution("3.3")[Two differentiations give $a=(2,0)$, so the required resultant is $(8,0)$ N. The other force is $(8,0)-(10,-3)=(-2,3)$ N. Adding the horizontal forces gives $(8,0)$ N. Dividing by 4 kg recovers the acceleration.]
+
+#solution("3.4")[One turn takes 10 seconds, so $omega=2 pi/10=pi/5$ rad/s and $u=5 omega=pi$ m/s. The inward force has magnitude $2 pi^2/5$ N. Halving the period doubles the speed and quadruples the force to $8 pi^2/5$ N.]
+
+#solution("3.5")[The speed is 3, so $T=(2,-1,2)/3$. Projection gives $a_T=(2-2+6)/3=2$. Subtracting $2T$ gives $a_"perp"=(-1,8,5)/3$, whose length is $sqrt(90)/3=sqrt(10)$. Check $2^2+10=14=norm(a)^2$.]
+
+#solution("3.6")[At 1, $theta'=2$ and $theta''=-1$. The force is $2 dot 3(-4e_r-e_theta)=-24e_r-6e_theta$ N. At 3 the angular velocity vanishes. The position still fixes $e_theta$ and the acceleration is $-3e_theta$ m/s². The velocity is zero, so $T$ is undefined.]
+
+#solution("3.7")[The velocity is $(-6 sin(2t),6 cos(2t),4)$, giving speed $sqrt(52)$ m/s. The force is $(-24 cos(2t),-24 sin(2t),0)$ N. Only the horizontal speed 6 m/s enters the circular formula. The vertical velocity is constant and adds no acceleration.]
+
+#solution("3.8")[For helix $r$ and clock $phi$, the acceleration is $r''(phi)(phi')^2+r'(phi) phi''$. The first term is normal since $r''$ is radial and perpendicular to $r'$. Both rates are $4 pi$, so both normal magnitudes are $2(4 pi)^2=32 pi^2$ m/min². At angles $2 pi$ and $3 pi/2$ the inward directions are $(-1,0,0)$ and $(0,1,0)$, perpendicular. Divide $4 pi L$ by $60^2$ to obtain about $0.00718$ m/s².]
