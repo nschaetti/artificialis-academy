@@ -62,3 +62,20 @@
 #solution("4.6")[The speed is $2 pi K(1+2s)$. Integration gives accumulated distance $2 pi K(s+s^2)$, hence $4 pi K$ in total. At halfway the distance is $3 pi K/2$, or $3/8$ of the cable. For the descending robot it is $4 pi K(1/2)^2=pi K$, or $1/4$ of the cable, measured from the top.]
 
 #solution("4.7")[The speed is $2 abs(t)$. Integrating separately on $[-1,0]$ and $[0,1]$ gives $1+1=2$. Both pens trace the same unit segment. The first goes from 1 to 0 and back to 1, whereas the second travels just once from 0 to 1. The clock $t^2$ changes direction and is not monotone on the full interval.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 5]
+
+#solution("5.1")[At $(-2,1)$ draw $(-1,-2)$ for $F$ and $(-2,1)$ for $G$, both starting at the given point. The first points south-west and the second north-west. Everywhere, both squared lengths are $x^2+y^2$ and the dot product is $-y x+x y=0$. The zero vectors at the origin have no direction.]
+
+#solution("5.2")[Exclude only the origin. On the positive horizontal axis $J(x,0)=(0,1/x)$. At $x=1/2$ it gives $(0,2)$ while $F$ gives $(0,1/2)$. At $x=2$ the lengths exchange places. Since $J$ is a positive multiple of $F$ at every point of its domain, their unit arrows agree throughout that domain.]
+
+#solution("5.3")[The squared radius stays 4. We have $q'=(-6 sin(3t),6 cos(3t))=3F(q)$. Thus $q$ follows the same circle with the same orientation, but solves the equation for $3F$. One turn requires $3t=2 pi$, giving period $2 pi/3$.]
+
+#solution("5.4")[Take $r(t)=(2e^(-t),e^(-t))$. Its derivative is $-r(t)$ and its starting point is $(2,1)$. The radius is $sqrt(5)e^(-t)$, which halves at $t=ln 2$. It remains positive at every finite time because the exponential never vanishes.]
+
+#solution("5.5")[On the axis the path is $(0,0,5+b t)$ with speed $b=3/(2 pi)$. Both particles rise 3 units. The first travels exactly 3 units. The second also turns once, so its distance is $2 pi sqrt(4+b^2)=sqrt(16 pi^2+9)$, approximately 12.92 units.]
+
+#solution("5.6")[The contour is $x^2+2y^2=3$. The gradient $(2x,4y)$ becomes $(2,4)$, so the unit direction is $(1,2)/sqrt(5)$ and the maximum rate is $2 sqrt(5)$. One tangent is $(-2,1)$ because $-4+4=0$.]
+
+#solution("5.7")[The chain rule gives $nabla f dot (-nabla f)=-norm(nabla f)^2$. Here $-nabla f=-G$. Substitution of the path from Activity 5.4 gives $f(r(t))=5e^(-2t)/2$. Its derivative is $-5e^(-2t)$, exactly the negative squared radius.]

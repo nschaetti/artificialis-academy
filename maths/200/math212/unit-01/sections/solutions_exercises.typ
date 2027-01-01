@@ -74,3 +74,22 @@
 #solution("4.7")[Speed is $sqrt(36+16)=sqrt(52)$. Write $s=t sqrt(52)$. Then $q(s)=(3 cos(s/sqrt(13)),3 sin(s/sqrt(13)),2s/sqrt(13))$ for $0 <= s <= pi sqrt(52)$. The squared derivative length is $9/13+4/13=1$ by the sine and cosine identity.]
 
 #solution("4.8")[Velocity is $(1,2t)$. Its change from the start of any interval of width $1/n$ has length at most $2/n$. The bound is $2(2/n)(1)=4/n$, so $n=400$ suffices. This upper bound may overestimate the error. It gives no proof that fewer intervals fail.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 5]
+
+#solution("5.1")[Draw three rightward unit arrows on the top row and three leftward unit arrows on the bottom row. The entire line $y=0$ is stationary. Since $y'=0$, the particle keeps $y=-1$, hence $x'=-1$. Its path is $(2-t,-1)$.]
+
+#solution("5.2")[On the horizontal axis arrows point away from the origin. On the vertical axis they point towards it. Differentiating gives $(2e^t,-3e^(-t))=W(r(t))$. The product $x y=6$ is constant. Draw the branch $y=6/x$ for $x>0$, moving down and to the right through $(2,3)$.]
+
+#solution("5.3")[Take $r(t)=(-3 sin(2t),3 cos(2t))$. It starts at $(0,3)$ and $r'=(-6 cos(2t),-6 sin(2t))=(-2y,2x)$. Its speed is 6. The period is $2 pi/2=pi$. At radius 1 the speed is 2, but the circumference also falls by a factor of three, so the period is unchanged.]
+
+#solution("5.4")[Along the positive axis $G$ gives $x'=x$, hence $x=e^t$ and arrival at $ln 3$. For $H$ we have $x'=1$, hence $x=1+t$ and arrival at 2. Both follow the same outward ray. The streamline alone omits the speed.]
+
+#solution("5.5")[The path $(cos t,sin t,4-2t)$ has the required start and derivative. At $t=2$ it crosses $z=0$ at $(cos 2,sin 2,0)$. Its constant speed is $sqrt(1+4)=sqrt(5)$, so the distance is $2 sqrt(5)$.]
+
+#solution("5.6")[The gradient $(y,x,2z)$ becomes $(2,1,-2)$. Its dot product with $(1,0,1)/sqrt(2)$ is zero. The gradient is normal to the surface, giving $2(x-1)+(y-2)-2(z+1)=0$, or $2x+y-2z=6$.]
+
+#solution("5.7")[At time 1 the frozen velocity is $(1,1)$, so the requested line is $y=x$. The balloon obeys $x'=1$ and $y'=t$. Integration from the origin gives $(t,t^2/2)$. At time 1 it is at $(1,1/2)$, with tangent parallel to the snapshot line through the origin.]
+
+#solution("5.8")[Since $nabla f(p)=p$, the new point is $(1-eta)p$. Its loss is $(1-eta)^2 f(p)$. Strict decrease requires $abs(1-eta) < 1$, or $0 < eta < 2$. At 1 the step reaches the origin. At 2 it reaches $-p$ with unchanged loss.]
