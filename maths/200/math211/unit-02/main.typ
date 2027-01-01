@@ -1,0 +1,75 @@
+#import "../../../../template/unit.typ": *
+#import "../../../../template/cover.typ": unit-cover
+#import "../../../../template/front-page.typ": unit-front-page
+#import "../../../../template/license.typ": license-page
+#import "../../../../template/contents.typ": contents-page
+
+// Import the MATH211 colour palette (Level 200 — purple)
+#import "../theme.typ": palette
+
+
+// =========================================================
+// UNIT METADATA
+// =========================================================
+
+#let unit-info = (
+  course: "MATH211",
+  course-title: "Multivariable Calculus",
+  title: "Multivariable Differentiation",
+  unit-number: 2,
+)
+
+
+// =========================================================
+// DOCUMENT TEMPLATE
+// =========================================================
+
+#show: unit.with(
+  ..unit-info,
+  palette: palette,
+)
+
+
+// =========================================================
+// COVER
+// =========================================================
+
+#unit-cover(
+  ..unit-info,
+  ..palette.cover,
+  artwork: read("figures/cover.svg", encoding: none),
+)
+
+// =========================================================
+// INNER TITLE PAGE
+// =========================================================
+
+#unit-front-page(
+  course: unit-info.course,
+  course-title: unit-info.course-title,
+  unit-label: "Unit " + str(unit-info.unit-number),
+  title: unit-info.title,
+)
+
+#license-page()
+
+#contents-page(
+  palette: palette,
+  first-page: 3,
+  depth: 2,
+)
+
+
+// =========================================================
+// CONTENT
+// =========================================================
+
+// Unit introduction (unnumbered)
+#include "sections/introduction.typ"
+
+// Numbered sections
+#include "sections/section01/main.typ"
+
+
+#include "sections/solutions_activities.typ"
+#include "sections/solutions_exercises.typ"
