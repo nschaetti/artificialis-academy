@@ -37,3 +37,21 @@
 #solution("2.7")[The motor does 54 J on the direct climb. Returning via $D$ reverses the 48 J route, giving $54-48=6$ J. Retracing the ramp gives $54-54=0$ J. Both trips close, but only the second exactly retraces the climb.]
 
 #solution("2.8")[The fixed force gives $(3,0) dot (4,3)=12$ J out and $(3,0) dot (-4,-3)=-12$ J back. The sum is zero. Resistance changes direction to oppose both displacements, giving $-30$ J over the same trip.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 3]
+
+#solution("3.1")[The circuit $D A B D$ gives $-48+54+0=6$ J. Starting elsewhere merely changes the order of addition. For $D B A D$ all directions reverse, giving $0-54+48=-6$ J. Reversal changes the sign.]
+
+#solution("3.2")[The field $(R cos t,R sin t)$ is perpendicular to $(-R sin t,R cos t)$, so its circulation is zero. Its magnitude is $R$ all the way round, giving $integral_C norm(G) dif s=R(2 pi R)=2 pi R^2$. A radial field can be large while having zero tangential component.]
+
+#solution("3.3")[On the bottom the contribution is zero. The right side at $x=2$ gives $integral_0^1 2 dif y=2$. The top gives $integral_2^1 (-1) dif x=1$. The left side at $x=1$ now contributes $integral_1^0 1 dif y=-1$. The total is 2, as for the original square.]
+
+#solution("3.4")[Write $u=2-2t$. Along the diagonal $F=(u,u^2)$ and $r'=(-2,-2)$. The negative sign is in both components of the derivative. The integral becomes
+$ integral_0^1 (-12+20t-8t^2) dif t=-12+10-8/3=-14/3. $]
+
+#solution("3.5")[The outer sides give 0 along the bottom, 2 up the right, 2 along the top and 0 down the left. The sum is 4. If the right square alone is reversed, both copies of the internal edge go upwards. Their sum is $1+1=2$ and the internal edge no longer cancels.]
+
+#solution("3.6")[There are three vertical joins per row and four horizontal joins between rows, giving $2 times 3+4=10$ pairs. The boundary has $4+2+4+2=12$ unit edges. Thus $2 times 10+12=32$. One reversed reading replaces 2 by $-2$, lowering the sum by 4 from 16 to 12.]
+
+#solution("3.7")[The outward trip via $(0,1)$ gives $0+1=1$. The direct return gives $-1/2$, leaving $1/2$. Adding Example 3.7 gives 1. The two diagonal traversals cancel. The remaining circuit goes up the left edge, across the top, down the right and back along the bottom, clockwise.]

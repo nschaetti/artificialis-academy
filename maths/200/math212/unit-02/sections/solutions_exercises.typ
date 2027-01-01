@@ -37,3 +37,22 @@
 #solution("2.7")[Velocity is $(2t,3)$ and acceleration is $(2,0)$. The net force is $(4,0)$ N, so power is $8t$ W. Integration from 0 to 2 gives 16 J. The squared speed rises from 9 to 25, giving a kinetic energy change of $(2/2)(25-9)=16$ J.]
 
 #solution("2.8")[The field gives $54-48=6$ J. The weight gives $-60+60=0$ J. Resistance acts over $5+3+4=12$ m and contributes $-2 times 12=-24$ J. The three contributions sum to $-18$ J.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 3]
+
+#solution("3.1")[The first circuit gives $5-2+4=7$. The second gives $-2+4+5=7$. The third goes backwards and contributes $-4+2-5=-7$. Two forward laps and one backward lap give $7+7-7=7$.]
+
+#solution("3.2")[The field becomes $(-4 sin t,6 cos t)$ and the derivative is $(-2 sin t,2 cos t)$. The dot product is $8 sin^2 t+12 cos^2 t$. Each squared trigonometric function integrates to $pi$ over one full turn, so the circulation is $20 pi$. The clockwise value is $-20 pi$.]
+
+#solution("3.3")[The bottom gives $integral_0^1 x dif x=1/2$ and the right gives $integral_0^1 2 dif y=2$. On the top we have $integral_1^0 (x+1) dif x=-3/2$. On the left $x=0$, giving zero. The sum is 1. Reversal negates the three nonzero values and leaves the zero unchanged.]
+
+#solution("3.4")[The diameter contributes zero because $y=0$. The upper arc is $(2 cos t,2 sin t)$ with $0 <= t <= pi$. Its integral is $integral_0^pi (-4 sin^2 t) dif t=-2 pi$. This is also the total. The enclosed half-disc stays on the left, so the orientation is anticlockwise.]
+
+#solution("3.5")[The outer circulation is $7+(-3)=4$. The left cell contributes $7-5=2$ on its unshared edges. The right has shared contribution $-5$, leaving $-3-(-5)=2$ on its unshared edges. These also sum to 4.]
+
+#solution("3.6")[For a cell from $x=j$ to $x=j+1$, the horizontal sides give zero. The vertical sides give $(j+1)^2-j^2$. For $j=0,1,2$ this yields 1, 3 and 5. Their sum is 9. On the outer boundary the upward edge contributes $3^2=9$ and the downward edge contributes zero.]
+
+#solution("3.7")[The loops give $8-3=5$ and $3-6=-3$. The two traversals of $V$ cancel, leaving $U$ out and $W$ back. The combined circulation is therefore $8-6=2$.]
+
+#solution("3.8")[The large square has zero horizontal contributions. Its right side gives 2 and its left gives $-2$ since $x^2=1$ on both. The smaller square gives $1-0=1$ from its vertical sides. Thus a zero total on one boundary can hide nonzero circulation on a smaller circuit.]
