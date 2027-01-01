@@ -125,3 +125,7 @@ MATH130 owns extended combinatorial techniques. MATH240 develops multivariate la
 - This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
+## Complementary reading — [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md)
+
+In Unit 2, use 4.2 to compare an interval probability with density at a point. Plot a uniform density on an interval of length 1/2. Explain why its height can exceed one. Defer joint change of variables to MATH240.

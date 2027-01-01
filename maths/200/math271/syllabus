@@ -75,3 +75,7 @@ Roman's Chapter 11, despite its title Metric Vector Spaces, treats bilinear form
 ## Files
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
+## Complementary reading — [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md)
+
+Use 1.4–1.6 for the metric-space strand and A.17 for nested compact sets. Have students remove boundedness and closedness separately and construct counterexamples in the real line.

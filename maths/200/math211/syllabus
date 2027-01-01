@@ -8,56 +8,56 @@ By the end, students can justify differentiability, propagate perturbations, cla
 
 **AI210 readiness after Unit 2.** For a 2 by 3 matrix A, set r = Ax − b and L = rᵀr/2. Derive DL(x)[v] = rᵀAv and ∇L = Aᵀr. Check a directional prediction numerically. Repeat with a nonlinear intermediate map and label all dimensions. Basic Python is also required. Unit 3 supports optimisation. Leave automatic differentiation engines to AI210 and iterative implicit models to AI310.
 
-Each row gives the subsection sequence, a worked context and a transfer task. MT numbers identify readings. A plus marks additional Academy material. Include a worked example and a short activity in each subsection, a summary and exercises in each section, and solutions at the end of each unit.
+Each row gives the subsection sequence, a worked context and a transfer task. MT identifies Marsden and Tromba. HH identifies complementary readings from [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md). A dash leaves the MT or Academy plan unchanged. Appendix A is optional proof material and B supplies lab ideas. A plus marks additional Academy material. Include a worked example and a short activity in each subsection, a summary and exercises in each section, and solutions at the end of each unit.
 
 
 ## Unit 1 — Functions of Several Variables
 
-| Section | Ordered topics | MT | Example and transfer task |
-|---|---|---|---|
-| 1.1 Euclidean space and coordinates | Coordinates and units; distances and balls; inner products in Rⁿ | 1.1, 1.2, 1.5 | Locate a sensor from displacements. Explain how changing distance units affects a norm. |
-| 1.2 Scalar and vector outputs | Domains and ranges; components; input and output dimensions | 2.1 | Compare a pressure reading with a wind measurement. Specify a three-channel colour map. |
-| 1.3 Graphs and level sets | Graphs; cross-sections; contour spacing | 2.1 | Sketch a paraboloid from slices. Reconstruct a possible surface from nested ellipses. |
-| 1.4 Limits along paths | Neighbourhoods; paths; norm bounds | 2.2, 2.4 | Test xy/(x²+y²) at the origin. Prove a limit for x²y/(x²+y²) by bounding it. |
-| 1.5 Continuity | Component tests; composition; closed bounded domains and extrema | 2.2 | Extend a removable discontinuity. Decide whether a continuous temperature profile on an open disc must have a maximum. |
-| 1.6 Partial derivatives | One-coordinate increments; units; tangent slopes | 2.3 | Estimate pressure sensitivity from a grid. Construct a function with both partials at zero that fails continuity there. |
-| 1.7 Directional rates and gradients | Unit directions; directional difference quotients; steepest ascent under differentiability | 2.6 | Read a slope on a terrain map. Find a direction of zero first-order change and test it along a straight path. |
+| Section | Ordered topics | MT | HH | Example and transfer task |
+|---|---|---|---|---|
+| 1.1 Euclidean space and coordinates | Coordinates and units; distances and balls; inner products in Rⁿ | 1.1, 1.2, 1.5 | 1.1, 1.4 | Locate a sensor from displacements. Explain how changing distance units affects a norm. |
+| 1.2 Scalar and vector outputs | Domains and ranges; components; input and output dimensions | 2.1 | 1.2 | Compare a pressure reading with a wind measurement. Specify a three-channel colour map. |
+| 1.3 Graphs and level sets | Graphs; cross-sections; contour spacing | 2.1 | 3.1 | Sketch a paraboloid from slices. Reconstruct a possible surface from nested ellipses. |
+| 1.4 Limits along paths | Neighbourhoods; paths; norm bounds | 2.2, 2.4 | 1.5 | Test xy/(x²+y²) at the origin. Prove a limit for x²y/(x²+y²) by bounding it. |
+| 1.5 Continuity | Component tests; composition; closed bounded domains and extrema | 2.2 | 1.5, 1.6 | Extend a removable discontinuity. Decide whether a continuous temperature profile on an open disc must have a maximum. |
+| 1.6 Partial derivatives | One-coordinate increments; units; tangent slopes | 2.3 | 1.7, 1.9 | Estimate pressure sensitivity from a grid. Construct a function with both partials at zero that fails continuity there. |
+| 1.7 Directional rates and gradients | Unit directions; directional difference quotients; steepest ascent under differentiability | 2.6 | 1.9 | Read a slope on a terrain map. Find a direction of zero first-order change and test it along a straight path. |
 
 ## Unit 2 — Multivariable Differentiation
 
-| Section | Ordered topics | MT | Example and transfer task |
-|---|---|---|---|
-| 2.1 Local linear prediction | Affine approximation; residual; little-o criterion | 2.3 | Linearise the area of a plate. Test the residual when both dimensions change together. |
-| 2.2 The total derivative | Linear maps; uniqueness; continuous partials as a sufficient condition | 2.3, 2.5 | Prove uniqueness along rays. Test differentiability of the continuous extension of x³/(x²+y²) at zero. |
-| 2.3 Jacobian matrices | Basis increments; rows and columns; scalar differentials versus gradients | 2.3, 2.5 | Build a 2 by 3 sensor Jacobian. Predict an output displacement and check its units. |
-| 2.4 Composition and the chain rule | Velocity along a path; matrix products; transpose action on gradients | 2.4, 2.5, 2.6 | Differentiate temperature along a flight path. Compute the gradient of a scalar loss after a rectangular map. |
-| 2.5 Vector and matrix expressions | Bilinear products; perturbations of matrix inputs; Frobenius pairing | 2.5, + | Expand (A+H)x. Derive the gradient of half the squared residual with respect to A and check its shape. |
-| 2.6 Local inversion and implicit functions | Invertible derivative; solving a constraint locally; derivative of a solution branch | 3.5 | Express a circle locally as a graph. Change dependent variable where that representation fails. |
-| 2.7 Sensitivity and error propagation | First-order errors; directional amplification; limitations near singularity | 2.5, + | Propagate two measurement errors through a ratio. Compare a finite perturbation with the prediction near a small denominator. |
+| Section | Ordered topics | MT | HH | Example and transfer task |
+|---|---|---|---|---|
+| 2.1 Local linear prediction | Affine approximation; residual; little-o criterion | 2.3 | 1.7 | Linearise the area of a plate. Test the residual when both dimensions change together. |
+| 2.2 The total derivative | Linear maps; uniqueness; continuous partials as a sufficient condition | 2.3, 2.5 | 1.7, 1.9 | Prove uniqueness along rays. Test differentiability of the continuous extension of x³/(x²+y²) at zero. |
+| 2.3 Jacobian matrices | Basis increments; rows and columns; scalar differentials versus gradients | 2.3, 2.5 | 1.3, 1.7 | Build a 2 by 3 sensor Jacobian. Predict an output displacement and check its units. |
+| 2.4 Composition and the chain rule | Velocity along a path; matrix products; transpose action on gradients | 2.4, 2.5, 2.6 | 1.8, A.1 | Differentiate temperature along a flight path. Compute the gradient of a scalar loss after a rectangular map. |
+| 2.5 Vector and matrix expressions | Bilinear products; perturbations of matrix inputs; Frobenius pairing | 2.5, + | 1.8 | Expand (A+H)x. Derive the gradient of half the squared residual with respect to A and check its shape. |
+| 2.6 Local inversion and implicit functions | Invertible derivative; solving a constraint locally; derivative of a solution branch | 3.5 | 2.7, 2.9, A.4, A.5, B.1 | Express a circle locally as a graph. Change dependent variable where that representation fails. |
+| 2.7 Sensitivity and error propagation | First-order errors; directional amplification; limitations near singularity | 2.5, + | 2.7, 2.9 | Propagate two measurement errors through a ratio. Compare a finite perturbation with the prediction near a small denominator. |
 
 ## Unit 3 — Higher Derivatives and Optimisation
 
-| Section | Ordered topics | MT | Example and transfer task |
-|---|---|---|---|
-| 3.1 Repeated partial derivatives | Iteration; mixed derivatives; sufficient regularity for symmetry | 3.1 | Differentiate a two-input production function in both orders. Identify the hypothesis used to exchange them. |
-| 3.2 Hessians and curvature | Second differential; symmetric matrices; directional curvature | 3.1, 3.2 | Recover curvature on sections of a saddle. Find a direction missed by both coordinate axes. |
-| 3.3 Taylor approximation | Restriction to a line; quadratic polynomial; remainder estimates | 3.2 | Approximate exp(xy) near zero. Compare predicted errors after halving a step about a nonzero point. |
-| 3.4 Critical points and extrema | Stationarity; eigenvalue test; degenerate cases and boundaries | 3.3 | Classify a quadratic bowl. Compare x⁴+y⁴ with x⁴−y⁴ at zero. |
-| 3.5 Convexity | Line restrictions; positive semidefinite Hessians on open convex sets; global minima | 3.3, + | Prove convexity of least squares. Determine when the minimiser is unique. |
-| 3.6 Equality constraints | Feasible tangents; regular constraints; multiplier equations and candidate checks | 3.4, 3.5 | Maximise area at fixed perimeter. Inspect a constraint with vanishing gradient. |
-| 3.7 Gradient descent | Descent directions; step size on a quadratic; conditioning and stopping criteria | + | Compare two steps on an elongated bowl. Predict the stability interval from its eigenvalues. |
+| Section | Ordered topics | MT | HH | Example and transfer task |
+|---|---|---|---|---|
+| 3.1 Repeated partial derivatives | Iteration; mixed derivatives; sufficient regularity for symmetry | 3.1 | 3.3, A.6 | Differentiate a two-input production function in both orders. Identify the hypothesis used to exchange them. |
+| 3.2 Hessians and curvature | Second differential; symmetric matrices; directional curvature | 3.1, 3.2 | 3.3, 3.5 | Recover curvature on sections of a saddle. Find a direction missed by both coordinate axes. |
+| 3.3 Taylor approximation | Restriction to a line; quadratic polynomial; remainder estimates | 3.2 | 3.3, 3.4, A.7, A.8, A.9 | Approximate exp(xy) near zero. Compare predicted errors after halving a step about a nonzero point. |
+| 3.4 Critical points and extrema | Stationarity; eigenvalue test; degenerate cases and boundaries | 3.3 | 1.6, 3.6, A.10 | Classify a quadratic bowl. Compare x⁴+y⁴ with x⁴−y⁴ at zero. |
+| 3.5 Convexity | Line restrictions; positive semidefinite Hessians on open convex sets; global minima | 3.3, + | 3.5 | Prove convexity of least squares. Determine when the minimiser is unique. |
+| 3.6 Equality constraints | Feasible tangents; regular constraints; multiplier equations and candidate checks | 3.4, 3.5 | 2.5, 3.2, 3.7 | Maximise area at fixed perimeter. Inspect a constraint with vanishing gradient. |
+| 3.7 Gradient descent | Descent directions; step size on a quadratic; conditioning and stopping criteria | + | — | Compare two steps on an elongated bowl. Predict the stability interval from its eigenvalues. |
 
 ## Unit 4 — Multiple Integration
 
-| Section | Ordered topics | MT | Example and transfer task |
-|---|---|---|---|
-| 4.1 Rectangular domains | Cell sums; iterated integrals; average values | 5.1, 5.2 | Compute mean temperature on a plate. Check against bounds on the integrand. |
-| 4.2 General regions | Slicing; splitting a region; reversing order | 5.3, 5.4 | Integrate over a triangle. Reverse the order between a line and a parabola. |
-| 4.3 Triple integrals | Solid regions; cross-sections; nested bounds | 5.5 | Find the volume of a wedge. Integrate a height-dependent density. |
-| 4.4 Polar and spatial coordinates | Polar sectors; cylindrical shells; spherical angles and scale factors | 1.4, 6.3 | Compare a cylinder and a ball. Specify the angle convention and bounds for a spherical cap. |
-| 4.5 Change of variables | Local area scaling; absolute determinant; injectivity and exceptional sets | 6.1, 6.2 | Map a disc onto an ellipse. Explain the error made by covering the disc twice. |
-| 4.6 Mass and moments | Variable density; first moments; symmetry checks | 6.3 | Locate the centroid of a lamina. Predict its shift under a density gradient. |
-| 4.7 Improper integrals and probability | Truncation; convergence; joint densities and marginalisation | 6.4, + | Normalise a radial density on the plane. Find a marginal on a triangular support. |
+| Section | Ordered topics | MT | HH | Example and transfer task |
+|---|---|---|---|---|
+| 4.1 Rectangular domains | Cell sums; iterated integrals; average values | 5.1, 5.2 | 4.1, 4.3, 4.6 | Compute mean temperature on a plate. Check against bounds on the integrand. |
+| 4.2 General regions | Slicing; splitting a region; reversing order | 5.3, 5.4 | 4.5, A.13 | Integrate over a triangle. Reverse the order between a line and a parabola. |
+| 4.3 Triple integrals | Solid regions; cross-sections; nested bounds | 5.5 | 4.5 | Find the volume of a wedge. Integrate a height-dependent density. |
+| 4.4 Polar and spatial coordinates | Polar sectors; cylindrical shells; spherical angles and scale factors | 1.4, 6.3 | 4.10 | Compare a cylinder and a ball. Specify the angle convention and bounds for a spherical cap. |
+| 4.5 Change of variables | Local area scaling; absolute determinant; injectivity and exceptional sets | 6.1, 6.2 | 4.4, 4.9, 4.10, A.16 | Map a disc onto an ellipse. Explain the error made by covering the disc twice. |
+| 4.6 Mass and moments | Variable density; first moments; symmetry checks | 6.3 | — | Locate the centroid of a lamina. Predict its shift under a density gradient. |
+| 4.7 Improper integrals and probability | Truncation; convergence; joint densities and marginalisation | 6.4, + | 4.2, 4.11, B.2 | Normalise a radial density on the plane. Find a marginal on a triangular support. |
 
 ## Computer Book — Exploring Multivariable Calculus with Python
 
@@ -75,3 +75,11 @@ Use NumPy and Matplotlib. Introduce SciPy quadrature after the corresponding han
 ## Proofs and final assessment
 
 Prove uniqueness of the differential and the chain rule using remainders. Derive Taylor expansion on a line. State the inverse, implicit and change-of-variables theorems with hypotheses. For the final problem, fit a quadratic temperature field on an elliptical plate, locate extrema including the boundary and compute its mean by mapping a disc.
+
+## Complementary reading — [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md)
+
+### From a linear correction to an implicit derivative
+
+In Unit 2 §6 use F(x,y) = y² + x − 4 near (0,2). Predict y for x = 0.2 by solving 4 Δy = −0.2. The prediction 1.95 leaves a residual of 0.0025. Let students apply one Newton correction at fixed x and compare with √3.8. Explain why division by 2y fails at (4,0). Switch to solving for x there. In higher dimensions solve DᵧF Δy = −DₓF Δx. Use this example in Lab 4 before sensitivity analysis. MATH260 treats convergence and AI310 returns to differentiating solutions.
+
+In Unit 3 §6 compare the tangent space ker Dg with the gradient of the objective at a regular constrained extremum. In Unit 4 §5 distinguish the signed determinant from the absolute volume factor. For Lab 8 estimate the area of the unit disc by sampling a square, then compare repeated runs with polar quadrature. Keep the eight-lab structure.

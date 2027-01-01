@@ -80,3 +80,7 @@ MATH360 develops convex optimisation interpretation; MATH461 owns the advanced c
 ## Additional applications from [Lay, fifth edition](../../sources/lay-2016-linear-algebra-5.md)
 
 In the proposed direct solvers block (§2.5), contrast a zero leading pivot with singularity. In numerical eigenproblems (§5.8), compare power iteration on diag(3,1) and diag(1,−1) from (1,1).
+
+## Complementary reading — [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md)
+
+Use HH 2.7–2.8 after linear solvers. Solve J(xₖ)δ = −F(xₖ), record residuals and step norms, and compare initial points near and far from a regular root. Contrast with a multiple root. Read A.2–A.3 for sufficient conditions and B.1 for the algorithm. HH 4.6 and B.2 support a quadrature lab comparing fixed grids with Monte Carlo at equal evaluation budgets. Use B.3 to explain why expanding minors scales poorly.

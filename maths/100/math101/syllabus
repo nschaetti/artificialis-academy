@@ -73,3 +73,7 @@ Keep computational finite-dimensional linear algebra accessible without Zorn's l
 ## Files
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
+## Complementary reading — [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md)
+
+Use 0.1–0.5 selectively in the foundations and cardinality blocks. Rewrite a quantified claim, negate it and test the negation on a finite set before considering an infinite set. Keep Russell’s paradox as a motivation for restricting set formation.

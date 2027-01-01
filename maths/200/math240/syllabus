@@ -136,3 +136,7 @@ This course now includes general real-valued distributions and the iid finite-va
 - This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
+## Complementary reading — [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md)
+
+In Unit 1, use 4.2, 4.5 and 4.10 to transform a joint density on a triangle and check total mass by integration. In Unit 4, A.12 provides a worked symmetric binomial limit. Keep Feller for the general central limit theorem.

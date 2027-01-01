@@ -77,3 +77,7 @@ Feller's survey is tailored to probability, rather than a full proof-based measu
 - This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
+## Complementary reading — [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md)
+
+Use 4.4 to distinguish a null set from an empty set. Pair 4.11 and A.18 with the course’s measure-theoretic version of dominated convergence and compare the integration hypotheses. Use 5.6 as an optional scaling example. Derive log(4)/log(3) for the Koch construction and identify what a proof of Hausdorff dimension would still require.
