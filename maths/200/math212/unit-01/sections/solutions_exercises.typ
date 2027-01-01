@@ -93,3 +93,24 @@
 #solution("5.7")[At time 1 the frozen velocity is $(1,1)$, so the requested line is $y=x$. The balloon obeys $x'=1$ and $y'=t$. Integration from the origin gives $(t,t^2/2)$. At time 1 it is at $(1,1/2)$, with tangent parallel to the snapshot line through the origin.]
 
 #solution("5.8")[Since $nabla f(p)=p$, the new point is $(1-eta)p$. Its loss is $(1-eta)^2 f(p)$. Strict decrease requires $abs(1-eta) < 1$, or $0 < eta < 2$. At 1 the step reaches the origin. At 2 it reaches $-p$ with unchanged loss.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 6]
+
+#solution("6.1")[Left and right contribute $-3 times 2=-6$ and $5 times 2=10$ m²/s. Bottom and top contribute $-1 times 4=-4$ and $(-1) times 4=-4$ m²/s. Both vertical velocities point into the rectangle. The total is $-4$ m²/s. Dividing by 8 m² gives $-0.5$ per second, a balance over the whole box.]
+
+#solution("6.2")[The top and bottom fluxes cancel because the two values of $y^2$ agree. The vertical edges have length $h$. Dividing their combined flux by $h^2$ gives
+$ ((1+h/2)^3-(1-h/2)^3)/h=3+h^2/4. $
+The limit is 3. Direct differentiation gives $3x^2+2y$, also 3 at $(1,0)$.]
+
+#solution("6.3")[The three derivatives are $y$, $z$ and $x$. Their sum vanishes on the plane $x+y+z=0$. At $(1,-1,0)$ the velocity is $(-1,0,0)$, which is nonzero.]
+
+#solution("6.4")[The Jacobian is $mat(2,3;4,-1)$. Its diagonal gives $2-1=1$. The fractional growth rate is the same everywhere, so the initial area growth rate is $1 times 5=5$ area units per unit time. The entries 3 and 4 affect the motion but contribute nothing to the trace.]
+
+#solution("6.5")[Horizontal lengths scale by $e^(2t)$ and vertical lengths by $e^(-3t)$. Thus $A(t)=A_0 e^(-t)$. Solving $e^(-t)=1/2$ gives $t=ln 2$. The horizontal sides grow even while the area shrinks.]
+
+#solution("6.6")[A path starting at $(x_0,y_0)$ is $(x_0,y_0+t Q(x_0))$. We need $Q(0)=0$ and $Q(2)=2$. Both $Q=x$ and $Q=x^2/2$ work. In each case the displacement at $x=2$ is $3 times 2=6$ and the divergence is zero because $Q$ is independent of $y$.]
+
+#solution("6.7")[We need $Q_y=-cos(x) cos(y)$. Integrating gives $Q=-cos(x) sin(y)+g(x)$. At $y=0$ this reduces to $g(x)=x$. Differentiating $x-cos(x) sin(y)$ in $y$ cancels $P_x$, as required.]
+
+#solution("6.8")[The outer vertical edges contribute $-2$ and $+2$. The horizontal edges contribute zero. Yet the divergence $2x$ is nonzero off the central line. On the right half the left edge has zero velocity and the right flux is 2. Dividing by area 2 gives 1. The left half gives the opposite balance.]

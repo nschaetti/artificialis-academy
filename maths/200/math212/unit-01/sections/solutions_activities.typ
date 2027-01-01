@@ -79,3 +79,22 @@
 #solution("5.6")[The contour is $x^2+2y^2=3$. The gradient $(2x,4y)$ becomes $(2,4)$, so the unit direction is $(1,2)/sqrt(5)$ and the maximum rate is $2 sqrt(5)$. One tangent is $(-2,1)$ because $-4+4=0$.]
 
 #solution("5.7")[The chain rule gives $nabla f dot (-nabla f)=-norm(nabla f)^2$. Here $-nabla f=-G$. Substitution of the path from Activity 5.4 gives $f(r(t))=5e^(-2t)/2$. Its derivative is $-5e^(-2t)$, exactly the negative squared radius.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 6]
+
+#solution("6.1")[At the left edge the outward normal points west, giving $-5 times 3=-15$ m²/s. At the right edge we get $+15$ m²/s. The sum is zero. In four seconds $15 times 4=60$ m² pass through the right gate. A zero balance is compatible with substantial flow.]
+
+#solution("6.2")[The extra horizontal velocity adds $7k$ on the right and subtracts $7k$ on the left. The extra vertical velocity adds $4h$ at the top and subtracts $4h$ at the bottom. All four fluxes change, but the changes cancel in pairs. Equivalently, the derivatives of the added constants vanish.]
+
+#solution("6.3")[The rows are the gradients of $-y$, $x$ and $b$, giving
+$ J=mat(0,-1,0;1,0,0;0,0,0). $
+The diagonal sums to zero. Replacing $b$ by $3z$ changes only the bottom right entry to 3, so the new divergence is 3. The horizontal rotation is unchanged.]
+
+#solution("6.4")[The divergence is $2x-1$. It is positive for $x>1/2$, negative for $x < 1/2$ and zero on $x=1/2$. At $(1/2,1)$ the velocity is $(1/4,-1)$, even though the divergence vanishes. Stationarity concerns the velocity itself.]
+
+#solution("6.5")[At $t=ln 2$ the factors are $e^t=2$ and $e^(-t)=1/2$. The width is 6, the height is 1 and the area remains 6. Horizontal edge lengths have doubled and vertical ones have halved. The diagonal has changed from $sqrt(13)$ to $sqrt(37)$.]
+
+#solution("6.6")[At height 2 the velocity is $(2k,0)$. Over two seconds the horizontal displacement is $4k=-3$, so choose $F=(-3y/4,0)$. Both diagonal derivatives vanish. The new edges $(1,0)$ and $(-3,2)$ have determinant 2, so the area remains 2.]
+
+#solution("6.7")[The computed velocity gives $Q(x,1)=-2x$, which is nonzero throughout $0 < x < 1$. The required difference $Q(x,1)-Q(x,0)=-2x$ is fixed by integrating $Q_y=-2x$ through the layer. No choice of the integration function can make both wall values zero.]
