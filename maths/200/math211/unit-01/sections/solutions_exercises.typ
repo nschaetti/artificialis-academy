@@ -71,3 +71,21 @@
 #solution("4.7")[On the narrow region $0<=y/x<=x<=sqrt(x^2+y^2)$. Hence the limit is zero. In the larger region $(t,0)$ and $(t,t)$ with $t>0$ are both allowed. They yield 0 and 1 respectively, so the limit no longer exists.]
 
 #solution("4.8")[Only the sine term has a factor of $r$. Its magnitude is at most $r$. Along $theta=0$ the remaining term is 1 and along $theta=pi/2$ it is $-1$. The expression therefore has no limit. For $r(sin(1/r)+cos(2theta))$ the magnitude is at most $2r$ and $delta=epsilon/2$ proves a zero limit.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 5]
+#solution("5.1")[The limit is 12, so choose $b=12$. Then the error is $2r^2$ for $r=sqrt(x^2+y^2)$. Setting $delta=sqrt(epsilon/2)$ gives $2r^2<epsilon$ whenever $r<delta$.]
+
+#solution("5.2")[Put $s=x^2+y^2$. The one-variable limit of $(sin s)/s$ at zero is 1, with angles in radians. If the one-variable tolerance requires $0<s<eta$, use $0<norm((x,y))<sqrt(eta)$. This works in every direction. Set $f(0,0)=1$.]
+
+#solution("5.3")[The square root requires $x^2+y^2<=1$. Here $2+x>=1$, so the logarithm exists. It vanishes at $x=-1$, which on the disc means only $(-1,0)$. Remove that point. The quotient is continuous on the remaining domain, including $(0,0)$ and $(0,1)$. At $(0,1)$ the numerator is zero and the denominator is $ln 2$.]
+
+#solution("5.4")[The first component tends to zero. The second gives zero at $(t,0)$ and $1/2$ at $(t,t)$ for $t!=0$. It has no limit at the origin. Any continuous vector extension would give a continuous second component, so no pair works.]
+
+#solution("5.5")[The display reads $sqrt((2x-y)^2+(x+y)^2)$. The inner polynomial is nonnegative everywhere and the square root is continuous on its range. For zero output both squares must vanish. Thus $y=2x$ and $y=-x$, giving only $(0,0)$.]
+
+#solution("5.6")[(a) The rectangle is nonempty, closed and bounded, so both extrema are guaranteed. (b) The right edge is missing. The continuous function $f(x,y)=x$ approaches 1 but never reaches it. (c) The line is closed and unbounded. The same function grows without bound.]
+
+#solution("5.7")[By Cauchy–Schwarz, $abs(3x+4y)<=5sqrt(x^2+y^2)<=5$. The points $(3/5,4/5)$ and $(-3/5,-4/5)$ attain 5 and $-5$. On the open disc the bound is strict. Multiplying both points by $1-1/n$ approaches the two extreme values without reaching them. Neither is attained.]
+
+#solution("5.8")[The range is $[0,1)$ because $(sqrt(t),0)$ gives every $0<=t<1$ and the rim contributes only zero. The minimum is zero at the centre and on the rim. There is no maximum. At any rim point $p$, the interior sequence $(1-1/n)p$ gives values approaching 1, while $f(p)=0$. Continuity fails on the boundary.]

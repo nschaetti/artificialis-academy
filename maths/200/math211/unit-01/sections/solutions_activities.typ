@@ -59,3 +59,23 @@ Both sides are nonnegative, so taking square roots preserves the inequality. Set
 #solution("4.6")[The origin is the only point in this region with $x=0$, and it is excluded. Thus
 $ abs((x y)/(x^2+y^2)) <= (abs(x) abs(y))/x^2 <= abs(x) <= r. $
 Choose $delta=epsilon$. On the diagonal the restriction becomes $abs(x)<=x^2$, which fails for $0<abs(x)<1$.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 5]
+#solution("5.1")[The error at distance $r$ is $r^2$. Choose $delta=sqrt(0.04)=0.2$. Then $r<0.2$ gives $r^2<0.04$. If the central reading is $20.01$, the limit remains 20 and differs from the assigned value. Continuity requires agreement for arbitrarily small tolerances.]
+
+#solution("5.2")[Multiplying by the conjugate gives
+$ (sqrt(1+s)-1)/s = s/(s(sqrt(1+s)+1)) = 1/(sqrt(1+s)+1) $
+for $s>0$. As $s$ tends to zero the right side tends to $1/2$. Assign $F(0,0)=1/2$.]
+
+#solution("5.3")[The logarithm requires $x^2+y^2<4$, while the denominator requires $x!=y$. Remove the diagonal from the open disc of radius 2. The numerator and denominator are continuous there and the denominator never vanishes. On the circle the logarithm would be evaluated at zero, so no point on it belongs to the domain.]
+
+#solution("5.4")[The vector error is at most $sqrt(r^2+(2r)^2+(2r)^2)=3r$. Thus $delta=0.02$ suffices. Whenever $r<0.02$, the full error is strictly below $0.06$.]
+
+#solution("5.5")[(a) Both inequalities are preserved under limits and every point is at distance at most 2 from the origin. This annulus is closed and bounded.
+
+(b) The same distance bound holds. The sequence $(1/n,0)$ lies in the set and converges to the missing origin. The region is bounded but not closed.
+
+(c) Taking limits in $y_n>=x_n^2$ gives $y>=x^2$. The region is closed. It contains $(0,n)$ for every positive integer $n$, so it is unbounded.]
+
+#solution("5.6")[The maximum is 20 at the origin. All readings exceed 19, but $S(1-1/n,0)$ tends to 19. There is no minimum. A constant function, for example $S=20$, attains both extrema everywhere. Compactness is sufficient for a guarantee. An individual function may still attain both extrema on an open disc.]
