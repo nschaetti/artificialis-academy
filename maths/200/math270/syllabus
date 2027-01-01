@@ -98,3 +98,7 @@ The general field-dependent classification of bilinear forms and Witt theory bel
 ## Files
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
+## Additional applications from [Lay, fifth edition](../../sources/lay-2016-linear-algebra-5.md)
+
+Use §§8.1–8.2 in Unit 1 items 2–4 to test uniqueness of affine coordinates. Revisit §2.7 in Unit 3 item 2 by translating a point and a direction in homogeneous coordinates.

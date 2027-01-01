@@ -94,6 +94,12 @@ The mathematics catalogue contains 60 courses, organised by level. Existing cour
 
 ## Source-based programme development
 
+### Linear Algebra and Its Applications — Lay, Lay and McDonald
+
+[Source allocation by section](sources/lay-2016-linear-algebra-5.md) · [MATH120 syllabus](100/math120/syllabus) · [Unit 1 in progress](100/math120/unit-01/main.typ)
+
+The supplied Pearson fifth edition provides the section numbering. Chapters 9 and 10 are online supplements listed in the contents. The four units contain 28 planned sections with eight companion labs. Later courses develop the numerical, statistical, geometric and optimisation applications.
+
 ### Advanced Linear Algebra — Steven Roman (1992)
 
 The supplied first edition is allocated across twelve existing courses. MATH120 and MATH320 carry the main introductory and advanced algebraic sequences. The other contributions develop supporting strands without treating this book as a complete source for every course.
@@ -103,7 +109,7 @@ See the [chapter-by-chapter source register](sources/roman-1992-advanced-linear-
 | Course | Contribution | Status |
 | --- | --- | --- |
 | [MATH101 — Foundations of Mathematics](100/math101/syllabus) | Foundational language; equivalence, cardinality and optional maximality arguments. | Partial syllabus strand |
-| [MATH120 — Linear Algebra](100/math120/syllabus) | Main introductory linear algebra sequence, with selected finite-dimensional spectral results. | Initial four-unit outline |
+| [MATH120 — Linear Algebra](100/math120/syllabus) | Main introductory linear algebra sequence, with selected finite-dimensional spectral results. | Detailed syllabus with Lay and Roman |
 | [MATH220 — Abstract Algebra](200/math220/syllabus) | Algebraic structures, polynomial arithmetic, quotients and a first module viewpoint. | Initial four-unit outline |
 | [MATH270 — Geometry](200/math270/syllabus) | Affine, real quadratic and elementary projective geometry. | Initial four-unit outline |
 | [MATH271 — Topology](200/math271/syllabus) | Metric topology, completeness and completion. | Partial syllabus strand |
@@ -205,3 +211,4 @@ Each course directory contains the following files and directories. The scaffold
 The standard scaffold has `unit-01/` through `unit-04/`. MATH310 retains its existing plan of 20 units. Numbered sections will be added as each syllabus is developed. Empty figures directories contain an empty `.gitkeep` so that Git preserves them.
 
 Existing naming and content are preserved: MATH001 uses `course_syllabus`; MATH310 Unit 1 also has its existing `workbook.typ`. The shared templates remain in [`template/`](../template/).
+

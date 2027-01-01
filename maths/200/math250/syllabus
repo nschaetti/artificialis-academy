@@ -92,3 +92,7 @@ MATH240 owns the probability theory; MATH250 uses it for sample-based quantities
 - This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
+## Additional applications from [Lay, fifth edition](../../sources/lay-2016-linear-algebra-5.md)
+
+Use §7.5 in the proposed multivariate statistics block. Centre a two-feature sample, relate its covariance eigenvalues to squared singular values divided by n − 1 and discuss the effect of changing units.

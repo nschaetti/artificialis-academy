@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="246" viewBox="0 0 600 246">
+<g fill="none" stroke-width="3">
+<path stroke="#225B94" d="M134 173L276 66 M324 66L466 173 M140 190H457"/>
+<path stroke="#AD4B24" d="M12 190H80 M330 48H457 M512 190H582"/>
+</g>
+<g fill="#225B94">
+<path d="M276 66l-16 4 8 11z M466 173l-16-4 8-11z M457 190l-15-7v14z"/>
+</g>
+<g fill="#AD4B24"><path d="M80 190l-15-7v14z M457 48l-15-7v14z M582 190l-15-7v14z"/></g>
+<g fill="#103C65"><circle cx="110" cy="190" r="26"/><circle cx="300" cy="48" r="26"/><circle cx="487" cy="190" r="26"/></g>
+<g font-family="DejaVu Sans" font-size="21" text-anchor="middle">
+<g fill="white" font-weight="bold"><text x="110" y="197">A</text><text x="300" y="55">B</text><text x="487" y="197">C</text></g>
+<g fill="#225B94" font-style="italic"><text x="184" y="103">x</text><text x="300" y="219">y</text><text x="415" y="103">z</text></g>
+<g fill="#984720" font-size="18"><text x="44" y="172">90 in</text><text x="393" y="33">30 out</text><text x="552" y="172">60 out</text></g>
+</g></svg>

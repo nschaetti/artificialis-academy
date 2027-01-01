@@ -1,0 +1,111 @@
+#import "../../../../../template/unit.typ": *
+#import "../../../../../template/headings.typ": h1, h2
+#h1(numbered:false)[Solutions to exercises]
+#h2(numbered:false,outlined:false)[Section 1]
+#solution("1.1")[Three more parts cost $73-37=36$ CHF, so each costs CHF 12. The setup charge is $37-24=13$ CHF. Check $13+60=73$. Eight cost $13+96=109$ CHF. Doubling the job duplicates the variable cost only. Two separate orders incur an extra CHF 13.]
+#solution("1.2")[Add twice the second equation to the first. This gives $5x=15$, hence $x=3$ and $y=7-3=4$. Check $9-8=1$ and $3+4=7$.]
+#solution("1.3")[Plot $(0,4)$ and $(2,0)$ and join them. (a) Dividing by two reproduces the whole line. (b) The slope stays at $-2$ but the intercept rises by one. The lines never meet. (c) Equating the heights gives $4-2x=x+1$, so $3x=3$. The only intersection is $(1,2)$.]
+#solution("1.4")[The slope is $(23-11)/(7-3)=3$ and $a=11-9=2$. The predicted reading is $2+3(5)=17$, one higher than recorded. Repeat the measurement at 5 under the original conditions. A repeated reading of 16 would justify investigating systematic departures from the line, although it could also reflect an instrument fault.]
+#solution("1.5")[The identity leaves the other constraints intact. The second fixes $y=1$ and the first then fixes $x=3$. Only $(3,1)$ survives.]
+#solution("1.6")[Set $y=t$. The triple is $(80-t,t,65-t)$ with $0 <= t <= 65$. The third reading requires $145-2t=75$, giving $t=35$. The flows are 45, 35 and 30 vehicles per hour. Their pairwise sums are 80, 65 and 75 in the stated order.]
+#solution("1.7")[The rate is $(11-3)/(6-2)=2$ CHF per km and the fixed charge is $3-4=-1$ CHF. This gives $-1+12=11$ on the second trip. The equations have exactly one real solution. The nonnegative pricing model has none.]
+#solution("1.8")[Subtract $f+m p=u$ from $f+n p=v$. If $n != m$, then $p=(v-u)/(n-m)$ and $f=u-m p$. If $n=m$, equal prices repeat the constraint while unequal ones contradict it. An identical order can test repeatability. A different count determines the slope. A fixed error in the second price affects the slope by less when the counts are farther apart.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 2]
+#solution("2.1")[The legs are $B-A=(5,2)$ and $C-B=(-2,3)$. Their sum $(3,5)$ equals $C-A$. The travelled length is $sqrt(29)+sqrt(13) approx 8.99$ in map units. The direct length is $sqrt(34) approx 5.83$. The change of direction accounts for the extra distance.]
+#solution("2.2")[The reordered triple is $(80,40,10)$. Its score is $40+16+1=57$. In the original order use $(0.1,0.5,0.4)$, giving $1+40+16=57$. Each weight travels with its channel.]
+#solution("2.3")[The combination is $(2,-4,6)-(6,3,-3)=(-4,-7,9)$. The dot product is $2-2-3=-3$. The difference $(-1,-3,4)$ has length $sqrt(1+9+16)=sqrt(26)$. Only the combination is a vector among the three requested outputs.]
+#solution("2.4")[The equations $2a+b=7$ and $a+2b=8$ give $3a=6$ after subtracting the second from twice the first. Thus $a=2$, $b=3$. Check $(4,2)+(3,6)=(7,8)$. With the alternative command, every combination has form $(2a+4b,a+2b)$. Its first entry is twice its second, which fails for $(7,8)$.]
+#solution("2.5")[The scores are $3-14+11=0$ and $3-16+11=-2$. Generally $a-2(a+d)+(a+2d)=0$. The filter measures the second step minus the first. Equal steps cancel.]
+
+#pagebreak()
+#solution("2.6")[The raw totals in metres and seconds are 130 and 70. In kilometres and seconds they are 10.12 and 30.04. The ranking reverses. With distance in metres and time in seconds the agreed score in equivalent metres is $d+5t$. It gives $120+50=170$ and $40+150=190$. With kilometres use $1000d+5t$, giving the same two scores. The second route change now wins under either convention.]
+#solution("2.7")[The norm is $sqrt(4+1+4)=3$. The unit vector $(-2/3,1/3,2/3)$ has squared length $4/9+1/9+4/9=1$. A perpendicular vector $(a,b,0)$ must satisfy $-2a+b=0$. Take $(1,2,0)$ and check $-2+2+0=0$.]
+#solution("2.8")[The dot products are $2-2=0$, $-1-4=-5$, $2+0=2$ and 0. The first is a right angle. The second arrow is exactly $-u$, giving $180 degree$. The third makes an acute angle. In the fourth case the denominator of the cosine formula vanishes. The zero vector is orthogonal to $u$, with no defined angle.]
+#solution("2.9")[The original score is $2-2+3=3$. A change $(1,b,0)$ produces $2-b$, so choose $b=2$. The new input $(2,4,1)$ still gives 3. Another change is $(0,3,1)$, whose score is $0-3+3=0$. Adding it to the original input gives $(1,5,2)$ and $2-5+6=3$.]
+#solution("2.10")[Use $(1,10)$ and $(1,30)$, where the first entry counts setups. Write the tariff change as $(a,b)$. The requirements are $a+10b=0$ and $a+30b=1$. Subtract to get $20b=1$, so $b=0.05$ and $a=-0.50$. The new tariff is $(0.70,0.40)$. The bills are $0.70+4=4.70$ CHF and $0.70+12=12.70$ CHF. Only the second has risen.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 3]
+#solution("3.1")[The size is $2 times 3$. We have $b_(2,1)=2$, first row $(3,-1,0)$ and second column $vec(-1,4)$. Entry $b_(1,3)=0$. Entry $b_(3,1)$ does not exist because there is no third row.]
+#solution("3.2")[The matrix $B$ accepts three entries and produces two. The transpose accepts two and produces three. Thus only the first and third products are defined.
+$ B vec(2,1,-1)=vec(6-1,4+4-5)=vec(5,3), quad
+  B^top vec(2,1)=vec(6+2,-2+4,0+5)=vec(8,2,5). $
+The two invalid products respectively supply too few and too many entries.]
+#solution("3.3")[For the initial prices we obtain
+$ mat(1,8;1,20;1,40) vec(1.20,0.35)=vec(4.00,8.20,15.20). $
+For the change, multiply the same matrix by $(-0.20,0.01)$. The changes are $-0.20+0.08=-0.12$, $-0.20+0.20=0$ and $-0.20+0.40=0.20$ CHF. The new bills are CHF 3.88, 8.20 and 15.40. At 20 pages the changes exactly offset one another.]
+#solution("3.4")[The average weights red and green equally. The difference subtracts green from blue. Hence
+$ mat(1/2,1/2,0;0,-1,1) vec(40,60,90)=vec(50,30). $
+For blue, green, red order reverse the first and last columns. The new rows are $(0,1/2,1/2)$ and $(1,-1,0)$. Applying them to $(90,60,40)$ still gives $(50,30)$.]
+#solution("3.5")[The rows give $(2-2-3,-3+12,4+1+3)=(-3,9,8)$. The columns give
+$ 2 vec(1,0,2)-vec(2,3,-1)+3 vec(-1,4,1)=vec(-3,9,8). $
+Twice the second column adds $(4,6,-2)$, giving $(1,15,6)$.]
+
+#pagebreak()
+#solution("3.6")[Place the measured columns side by side to get $M=mat(2,0,4;1,-1,3)$. The input $(0,0,1)$ selects the third column. Twice column 1 minus column 2 also gives $(4,2)-(0,-1)=(4,3)$. Hence $(2,-1,0)$ is another input. Their difference $(2,-1,-1)$ gives zero.]
+#solution("3.7")[Each row of the transpose contains the two station values at one time. Weight both by one half.
+$ T^top w=mat(11,12;14,13;9,8) vec(1/2,1/2)=vec(11.5,13.5,8.5). $
+The three outputs correspond to times, as required.]
+#solution("3.8")[The first row gives $1/4-1/2+1/4=0$ and the second gives $-1+1=0$. The second patch equals the first plus $10(1,-1,1)$, so the output change is zero. Directly, the two averages are $5+25+20=50$ and $7.5+20+22.5=50$. The differences are $80-20=60$ and $90-30=60$.]
+#solution("3.9")[Here $D^top=D$. The first application sends $(3,4)$ to $(6,4)$ and the second gives $(12,4)$. This counterexample disproves the universal claim. The input $(0,1)$ stays fixed because only the first coordinate is scaled. Success for one input cannot prove a statement about every input.]
+#solution("3.10")[
+  + The columns are stools, benches and shelves. The rows record metres of timber and numbers of screws. Use $R=mat(2,5,3;6,12,4)$.
+  + By rows the totals are $8+10+9=27$ metres and $24+24+12=60$ screws. By columns, $4(2,6)+2(5,12)+3(3,4)=(27,60)$.
+  + The prices are $R^top vec(4,0.25)=vec(9.50,23,13)$ CHF per item. Pricing the order gives $4(9.50)+2(23)+3(13)=123$ CHF. Pricing resources gives $27(4)+60(0.25)=123$ CHF.
+  + The change is $2(2,6)-(5,12)=(-1,0)$. The revised order uses 26 metres and 60 screws. It costs CHF 4 less, hence CHF 119.
+]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 4]
+#solution("4.1")[Use $-x+2y=-1$ for the middle equation. The array is
+$ mat(1,0,3,7;-1,2,0,-1;0,1,-1,0,augment:#3). $
+Add row 1 to row 2 to obtain $2y+3z=6$. Since $y=z$, we get $5z=6$. Hence $y=z=6/5$ and $x=7-18/5=17/5$. Check $18/5+17/5=7$, $12/5=17/5-1$ and $y-z=0$.]
+#solution("4.2")[Multiply row 2 by 3, then subtract twice row 1. To undo, add twice row 1 to the new row 2, then divide row 2 by 3. With a zero multiplier, the new row is just $-2R_1$. No trace of the old row 2 remains, so the operation cannot generally be undone.]
+#solution("4.3")[In the original order use $R_2 arrow.l R_2-2R_1$, giving $(0,-1 mid -2)$. Negate row 2 and subtract twice the resulting row from row 1.
+
+  After a swap, the top row is $(2,3 mid 8)$. Subtract half of it from the lower row to get $(0,1/2 mid 1)$. Double the lower row, subtract three times it from the upper row, then halve the upper row. Both routes give
+  $ mat(1,0,1;0,1,2,augment:#2). $
+  Thus $x=1$, $y=2$. The intermediate rows differ while the final array agrees.]
+#solution("4.4")[The first and fourth arrays are reduced. In the first, the 2 lies in a nonpivot column, where it is allowed. In the second array the leading entry of row 2 lies to the left of the one in row 1, violating echelon form. The third is in echelon form, but the first pivot is 2 and there is a nonzero entry above the second pivot.]
+
+#pagebreak()
+#solution("4.5")[Subtract twice row 1 from row 2 and add row 1 to row 3. Then subtract row 2 from row 3.
+$ mat(1,2,-1,3;0,1,3,6;0,1,2,5,augment:#3)
+  quad arrow.r quad mat(1,2,-1,3;0,1,3,6;0,0,-1,-1,augment:#3). $
+  Thus $z=1$, $y=6-3=3$ and $x=3-6+1=-2$. Substitution gives $-2+6-1=3$, $-4+15+1=12$ and $2-3+3=2$.]
+#solution("4.6")[The second row vanishes after subtracting twice row 1. Set $y=s$ and $z=t$, obtaining $x=4-2s+t$. The family is
+$ vec(x,y,z)=vec(4,0,0)+s vec(-2,1,0)+t vec(1,0,1). $
+  Setting $y=1$ fixes $s$ alone, so infinitely many solutions $(2+t,1,t)$ remain.]
+#solution("4.7")[The sum of the first two left-hand sides is $x+z$, so we need $k=2+5=7$. Equivalently row 3 minus rows 1 and 2 gives $0=k-7$. When $k=7$, choose $y=t$, giving $(2+t,t,5-t)$. The first difference is 2, the second sum is 5 and the last sum is 7 for every real $t$.]
+#solution("4.8")[Subtract twice row 1 and then row 2 from row 3. It becomes zero. The pivots are in columns 1 and 3. Let $x_2=s$, $x_4=t$. Then $x_1=-2s-t$ and $x_3=2t$, giving
+$ x=s vec(-2,1,0,0)+t vec(-1,0,2,1). $
+  In the original third row we get $2(-2s-t)+4s+2t=0$.]
+
+#pagebreak()
+#solution("4.9")[Many examples work. Here are three.
+  - For a unique solution take $x=1$, $y=2$, $x+y=3$. Subtract the first two rows from the last. The last row vanishes and both variables have pivots.
+  - For infinitely many solutions take $x+y=3$, $2x+2y=6$, $3x+3y=9$. Subtract two and three times row 1 from rows 2 and 3 respectively. Both vanish, leaving the family $(3-t,t)$.
+  - For no solution take $x=1$, $y=2$, $x+y=4$. Subtracting the first two rows from the third gives $0=1$.
+
+  The first two examples have the same final zero row. The other pivots distinguish them.]
+#solution("4.10")[Move $x+4y+2z=13$ to the top. Subtract twice this row from the other to obtain $-7y-z=-15$. Thus $7y+z=15$. Taking $z=t$ gives
+$ y=(15-t)/7, quad x=13-4y-2t=(31-10t)/7. $
+  This describes a real solution for every real $t$. Nonnegativity restricts $t$ to $0 <= t <= 31/10$. For integer orders, test $t=0,1,2,3$. Only $t=1$ makes $15-t$ divisible by 7. It gives $(3,2,1)$, which uses $6+2+3=11$ square metres and $3+8+2=13$ minutes. The equations alone leave a line of solutions. The physical restrictions select one point.]
+#solution("4.11")[Since $x=30+t=52$, we get $t=22$. Hence $y=60-22=38$ and $z=22$. A simultaneous reading of 40 would make $x+y=92$ at A, contradicting the stated inflow of 90. The two readings cannot both hold under the steady-flow model.]
+
+#pagebreak()
+#solution("4.12")[
+  + At A the balance is $x+y=120$. At B, the extra input joins the flow from A, so $x+20=z$, or $x-z=-20$. At C we have $y+z=140$. Subtract row 1 from row 2. The new row 2 is the negative of row 3.
+    $ mat(1,1,0,120;1,0,-1,-20;0,1,1,140,augment:#3)
+      quad arrow.r quad mat(1,1,0,120;0,-1,-1,-140;0,1,1,140,augment:#3). $
+    Add row 2 to row 3, negate row 2 and subtract it from row 1.
+    $ mat(1,0,-1,-20;0,1,1,140;0,0,0,0,augment:#3). $
+  + The reduced array gives $x=z-20$. We may use $x$ as the parameter because each $x$ determines exactly one $z=x+20$. The remaining flow is $y=120-x$. The family is
+    $ (x,120-x,x+20). $
+    Check the balances. At A, $x+(120-x)=120$. At B, the outgoing rate $x+20$ is exactly the sum of the two inflows. At C, $(120-x)+(x+20)=140$.
+  + The first road requires $0 <= x <= 80$. The second gives $0 <= 120-x <= 75$, or $45 <= x <= 120$. The third gives $0 <= x+20 <= 90$, or $-20 <= x <= 70$. All three conditions hold precisely for
+    $ 45 <= x <= 70. $
+    Taking $x=60$ gives $(60,60,80)$ vehicles per hour. At the lower endpoint the direct road to C is full. At the upper endpoint the road from B to C is full.
+]

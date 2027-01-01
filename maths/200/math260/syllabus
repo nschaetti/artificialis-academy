@@ -76,3 +76,7 @@ MATH360 develops convex optimisation interpretation; MATH461 owns the advanced c
 - This update plans course content. It does not provide executable implementations or populate the Typst course bodies.
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
+## Additional applications from [Lay, fifth edition](../../sources/lay-2016-linear-algebra-5.md)
+
+In the proposed direct solvers block (§2.5), contrast a zero leading pivot with singularity. In numerical eigenproblems (§5.8), compare power iteration on diag(3,1) and diag(1,−1) from (1,1).

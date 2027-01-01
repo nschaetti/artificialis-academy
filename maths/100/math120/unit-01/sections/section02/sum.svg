@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="154" viewBox="0 0 600 154">
+<path d="M40 118 L40 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M65 118 L65 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M90 118 L90 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M115 118 L115 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M140 118 L140 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M165 118 L165 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M190 118 L190 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 118 L190 118" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 93 L190 93" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 68 L190 68" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 43 L190 43" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 18 L190 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M100 118 L146.1170986264234 48.82435206036491" stroke="#132F48" stroke-width="3" />
+<path d="M150 43l-10.82 7.21l8.32 5.55Z" fill="#132F48"/>
+<path d="M100 118 L168.3592169136464 95.21359436211786" stroke="#225B94" stroke-width="3" />
+<path d="M175 93l-12.97 -0.95l3.16 9.49Z" fill="#225B94"/>
+<path d="M175 93 L153.1304951684997 49.26099033699941" stroke="#B34922" stroke-width="3" />
+<path d="M150 43l0.89 12.97l8.94 -4.47Z" fill="#B34922"/>
+<text x="151" y="123" font-size="16" fill="#225B94" font-family="DejaVu Sans" text-anchor="middle">u</text>
+<text x="181" y="66" font-size="16" fill="#B34922" font-family="DejaVu Sans" text-anchor="middle">v</text>
+<text x="156" y="32" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">(2, 3)</text>
+<text x="100" y="140" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">(0, 0)</text>
+<path d="M340 118 L340 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M365 118 L365 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M390 118 L390 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M415 118 L415 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M440 118 L440 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M465 118 L465 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M490 118 L490 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 118 L490 118" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 93 L490 93" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 68 L490 68" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 43 L490 43" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 18 L490 18" stroke="#D1DFEA" stroke-width="1" />
+<path d="M400 118 L446.1170986264234 48.82435206036491" stroke="#132F48" stroke-width="3" />
+<path d="M450 43l-10.82 7.21l8.32 5.55Z" fill="#132F48"/>
+<path d="M400 118 L378.1304951684997 74.26099033699941" stroke="#B34922" stroke-width="3" />
+<path d="M375 68l0.89 12.97l8.94 -4.47Z" fill="#B34922"/>
+<path d="M375 68 L443.3592169136464 45.21359436211787" stroke="#225B94" stroke-width="3" />
+<path d="M450 43l-12.97 -0.95l3.16 9.49Z" fill="#225B94"/>
+<text x="373" y="103" font-size="16" fill="#B34922" font-family="DejaVu Sans" text-anchor="middle">v</text>
+<text x="408" y="46" font-size="16" fill="#225B94" font-family="DejaVu Sans" text-anchor="middle">u</text>
+<text x="456" y="32" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">(2, 3)</text>
+<text x="400" y="140" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">(0, 0)</text>
+</svg>

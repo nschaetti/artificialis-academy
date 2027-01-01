@@ -117,3 +117,7 @@ The Roman blocks remain abstract Hilbert-space foundations. Feller now supplies 
 - For probabilistic applications, distinguish laws, path properties and modes of convergence. Numerical experiments illustrate the theory and do not replace its hypotheses.
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
+## Additional applications from [Lay, fifth edition](../../sources/lay-2016-linear-algebra-5.md)
+
+Use §§6.7–6.8 in Orthogonal Expansions and Approximation. Compare a discrete sample projection with the corresponding integral projection and explain the dependence on the sampling grid.

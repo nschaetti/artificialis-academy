@@ -134,3 +134,7 @@ Volume II supplies renewal, kernel and diffusion material absent from the earlie
 - This update defines the programme and source coverage. Course bodies, executable examples and solutions remain to be authored in the existing Typst structure.
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
+## Additional applications from [Lay, fifth edition](../../sources/lay-2016-linear-algebra-5.md)
+
+Unit 2 items 1–4 extend MATH120 Unit 3 Section 5. Use §4.9 and online §§10.1–10.2 for a finite link graph, §§10.3–10.4 for communicating classes and periods, and §§10.5–10.6 for expected visits before absorption. State the row or column convention before forming powers.
