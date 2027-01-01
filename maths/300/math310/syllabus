@@ -126,3 +126,7 @@ Keep all twenty existing unit titles, their source-section references and all au
 ## Files
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
+
+## Complementary reading — [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md)
+
+Use 3.1 and 5.2 for charts in U1, then 2.9 and 3.2 to compute tangent spaces as kernels in U2. After the alternating algebra in U7, use 6.2, 6.7 and A.20–A.21 for a local pullback calculation. Revisit the local-to-global construction from U6 before the optional Stokes proof A.22. In U8 derive the volume factor √det(JᵀJ) for an immersion from 5.1 and 5.5. Use 5.3 in U9 and compare the extrinsic examples of 3.8 with intrinsic curvature in U12.

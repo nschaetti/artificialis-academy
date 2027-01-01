@@ -1,0 +1,5 @@
+# MATH230 — Real Analysis
+
+## Complementary reading — [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md)
+
+This partial allocation leaves the unit structure open. Start with completeness, compactness and extrema (0.4, 1.6). Compare the inverse and implicit arguments in A.4–A.5, then examine the Taylor remainder in A.9. Develop integrability via 4.1, 4.3–4.4 and 4.7. Use A.13–A.14 to test when iterated integration and changes of partition are justified. End the multivariable strand with A.16 and its local volume estimates.

@@ -94,6 +94,14 @@ The mathematics catalogue contains 60 courses, organised by level. Existing cour
 
 ## Source-based programme development
 
+### Vector Calculus, Linear Algebra, and Differential Forms — Hubbard and Hubbard
+
+[Chapter and appendix allocation](sources/hubbard-hubbard-vector-calculus.md) with printed and PDF page numbers. The MATH211 and MATH212 tables pair HH with Marsden and Tromba. MATH120 covers the linear foundations, MATH260 develops numerical methods and MATH310 revisits the geometry.
+
+### Vector Calculus — Marsden and Tromba (2012)
+
+[All 41 readings and eight reviews](sources/marsden-tromba-2012-vector-calculus.md) are mapped to [MATH211](200/math211/syllabus) and [MATH212](200/math212/syllabus). Each teaching plan has four units, 28 sections and eight Python labs.
+
 ### Linear Algebra and Its Applications — Lay, Lay and McDonald
 
 [Source allocation by section](sources/lay-2016-linear-algebra-5.md) · [MATH120 syllabus](100/math120/syllabus) · [Unit 1 in progress](100/math120/unit-01/main.typ)

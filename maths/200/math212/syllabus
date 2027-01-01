@@ -1,0 +1,83 @@
+# MATH212 — Vector Calculus
+
+Teaching plan · Four units, 28 sections · [Marsden & Tromba, sixth edition](../../sources/marsden-tromba-2012-vector-calculus.md)
+
+Entry from MATH211, including repeated integration and coordinate changes. Review determinants and inner products from MATH120. Cross products are taught here.
+
+Students learn to distinguish scalar accumulation from oriented transport, compute line and surface integrals, verify domain and orientation hypotheses, and select a boundary or interior calculation. Unit 4 introduces forms in Euclidean coordinates. MATH310 develops the intrinsic treatment.
+
+Each row gives the subsection sequence, a worked context and a transfer task. MT identifies Marsden and Tromba. HH identifies complementary readings from [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md). A dash leaves the MT or Academy plan unchanged. Appendix A is optional proof material and B supplies lab ideas. A plus marks additional Academy material. Include a worked example and a short activity in each subsection, a summary and exercises in each section, and solutions at the end of each unit.
+
+
+## Unit 1 — Curves and Vector Fields
+
+| Section | Ordered topics | MT | HH | Example and transfer task |
+|---|---|---|---|---|
+| 1.1 Orientation in space | Determinants; cross products; oriented normals | 1.3 | 4.8 | Compute a triangular face normal. Reverse the order of its vertices. |
+| 1.2 Parametrised curves | Trace; velocity; regular parametrisations | 2.4 | 3.1, 5.2 | Trace a helix. Change speed while preserving the trace. |
+| 1.3 Motion and force | Acceleration; Newton’s law; tangential and normal components | 4.1 | — | Derive the force for circular motion. Repeat for varying angular speed. |
+| 1.4 Arc length | Polygonal approximation; speed integral; reparametrisation | 4.2 | 5.3 | Measure a helical cable. Verify length after reversing direction. |
+| 1.5 Vector fields | Field plots; streamlines; gradient fields | 4.3 | — | Sketch a rotating fluid. Compare streamlines with radial flow. |
+| 1.6 Divergence | Local flux balance; sources; incompressibility | 4.4 | 6.8 | Analyse a linear expansion. Construct a divergence-free shear. |
+| 1.7 Curl | Local circulation; axis of rotation; derivative identities | 4.4 | 6.8 | Compute curl for rigid rotation. Compare with shear and test curl of a smooth gradient. |
+
+## Unit 2 — Paths, Work and Circulation
+
+| Section | Ordered topics | MT | HH | Example and transfer task |
+|---|---|---|---|---|
+| 2.1 Scalar path integrals | Weighted lengths; density; orientation independence | 7.1 | 5.3 | Weigh a nonuniform wire. Reverse the parametrisation. |
+| 2.2 Work along curves | Tangential component; directed increments; reversal | 7.2 | 6.1, 6.4 | Compute work on a ramp. Compare a bent route with the direct segment. |
+| 2.3 Circulation | Closed paths; piecewise curves; additivity | 7.2 | — | Measure circulation around a square. Predict cancellation on a shared edge. |
+| 2.4 Potential functions | Chain rule along a path; endpoint formula; reconstruction | 8.3 | 6.11 | Recover a potential from components. Verify it on a second route. |
+| 2.5 Path independence | Closed loops; domain restrictions; a punctured plane | 8.3 | 6.11 | Integrate a vortex field around a circle. Explain why a local curl test can fail globally. |
+| 2.6 Green’s theorem | Positive orientation; simple regions; cancellation under subdivision | 8.1 | 6.6, 6.10 | Convert planar circulation to a double integral. Repeat on a region with a hole. |
+| 2.7 Planar flux and area | Outward normals; flux form; area by boundary integration | 8.1 | — | Recover ellipse area from its boundary. Check outward flux for a source field. |
+
+## Unit 3 — Surfaces and Flux
+
+| Section | Ordered topics | MT | HH | Example and transfer task |
+|---|---|---|---|---|
+| 3.1 Surface patches | Two parameters; coverage; coordinate singularities | 7.3 | 3.1, 5.2 | Parametrise a cylinder. Identify duplication and degeneracy on a sphere. |
+| 3.2 Tangents and orientation | Rank; tangent plane; consistent normals | 7.3, 7.6 | 3.2, 6.5 | Find a graph normal. Choose the outward normal on a capped cylinder. |
+| 3.3 Surface area | Parallelogram scaling; area element; graphs | 7.4 | 4.9, 5.1, 5.4, 5.5, A.19 | Derive the cone area away from its tip. Compare two charts of a planar patch. |
+| 3.4 Scalar surface integrals | Surface density; mass; average values | 7.5 | 5.4 | Weigh a hemispherical shell. Check dimensions for a coated panel. |
+| 3.5 Vector flux | Normal component; signed area; orientation reversal | 7.6 | 6.3, 6.4 | Compute flow through an inclined panel. Find an orientation with zero flux. |
+| 3.6 Closed surfaces | Piecewise boundaries; outward convention; direct computation | 7.6 | 6.5 | Add flux through the sides and ends of a pipe. Account for the inner wall of a hollow solid. |
+| 3.7 Curvature and shape | Normal sections; surface curvature; physical examples | 7.7 | 3.8, A.11 | Compare a cylinder with a sphere. Interpret a saddle-shaped membrane. |
+
+## Unit 4 — Integral Theorems and Differential Forms
+
+| Section | Ordered topics | MT | HH | Example and transfer task |
+|---|---|---|---|---|
+| 4.1 Oriented boundaries | Induced traversal; inner boundaries; shared-edge cancellation | 8.1, 8.2 | 6.6 | Orient a punctured patch. Glue two patches and track the common edge. |
+| 4.2 Stokes’ theorem | Circulation; curl flux; smoothness requirements | 8.2 | 6.10 | Replace a circular line integral by a disc integral. Check the sign after reversing the normal. |
+| 4.3 Choosing a spanning surface | Common boundary; admissible domains; singularities | 8.2, 8.3 | 6.11 | Compare a hemisphere and a disc. Identify a singularity that invalidates a substitution. |
+| 4.4 Gauss’ theorem | Divergence integral; closed boundary; regularity | 8.4 | 6.10 | Check a radial field on a ball. Close an open cap and subtract its base. |
+| 4.5 Conservation laws | Sources; net transport; excision | 8.4 | — | Balance flux in a box. Remove a small sphere around a point source and track both normals. |
+| 4.6 Differential forms | Alternating products; one- and two-forms; exterior derivative | 8.5 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.7, 6.8, A.20 | Write work and flux as forms. Compute the derivative of a planar one-form. |
+| 4.7 A common integral identity | Degree and dimension; boundary integration; classical special cases | 8.5 | 6.9, 6.10, A.21, A.22 | Recover Green’s theorem in form notation. Choose and justify an integral theorem for a flow measurement. |
+
+## Computer Book — Exploring Fields and Flux with Python
+
+Use NumPy and Matplotlib. Introduce SciPy quadrature after the corresponding hand calculation. For each lab, predict the result, implement the experiment and explain an error or discrepancy.
+
+1. Unit 1 — Animate a curve at two speeds.
+2. Unit 1 — Plot divergence and curl for linear fields.
+3. Unit 2 — Compare work along two paths.
+4. Unit 2 — Check Green’s theorem on a polygon.
+5. Unit 3 — Inspect a surface mesh and its normals.
+6. Unit 3 — Integrate flux through a closed mesh.
+7. Unit 4 — Compare two spanning surfaces.
+8. Unit 4 — Verify flux balance under grid refinement.
+
+## Proofs and final assessment
+
+Prove the endpoint formula and Green’s theorem on a simple region. Derive Gauss’ theorem on a box. Explain cancellation for patches and state general Stokes without a manifold proof. For the final problem, compute the flux of (x,y,z) through an outward paraboloid cap z = 1 − x² − y² above z = 0 directly and by closing the surface. Both routes give 3π/2.
+
+## Complementary reading — [Hubbard & Hubbard](../../sources/hubbard-hubbard-vector-calculus.md)
+
+### One experiment across three units
+
+Start in Unit 2 with the counterclockwise unit circle and F = (−y,x). Work integrates to 2π. Reverse the path and compare with scalar arc length, which stays 2π. In Unit 3 give the disc an upward normal and extend the field by a zero third component. The curl flux is 2π. In Unit 4 write ω = −y dx + x dy and dω = 2 dx ∧ dy. Reverse the surface orientation and track the induced boundary. Ask which quantities change sign and why. Repeat with an ellipse of semiaxes 2 and 1 in Lab 7.
+
+Use HH 6.1–6.8 retrospectively once students have performed the vector calculations. Treat A.21–A.22 as instructor background. Reserve the proof using local charts and partitions of unity for advanced geometry.
