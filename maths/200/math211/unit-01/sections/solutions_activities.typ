@@ -43,3 +43,19 @@ Both sides are nonnegative, so taking square roots preserves the inequality. Set
 #solution("3.5")[The first segment climbs $20/100=0.20$ metres per horizontal metre. The second climbs $10/(160-100)=1/6$, about 0.167. The first is steeper despite its greater horizontal length. The rises differ, so comparing the gaps alone is misleading.]
 
 #solution("3.6")[The original height at $(2,-1)$ is $(1/2)^2=1/4$. The modified height is $1/16$. On the rightward ray $y=-1$, the original level $1/4$ occurs at $x=2$. For the modified surface we need the original height $1/2$, giving $x=1+sqrt(2)$. Measuring the height at $(2,-1)$ distinguishes the two models.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 4]
+#solution("4.1")[Write $r=sqrt(x^2+y^2)$. For $r>0$ the error is $3r$. Taking $delta=0.06/3=0.02$ gives $3r<0.06$ whenever $0<r<delta$. For any tolerance take $delta=epsilon/3$. The value 100 is never used because the centre is excluded.]
+
+#solution("4.2")[At $(t,0)$ the quotient is 1, while at $(0,t)$ it is $-1$ for $t!=0$. Thus there is no limit. On either diagonal the numerator vanishes, so the two diagonals alone would suggest zero as a candidate without proving it.]
+
+#solution("4.3")[Balance $x^6$ and $y^2$ by taking $y=x^3$. Along $(t,t^3)$ the value is $t^6/(2t^6)=1/2$ for $t!=0$. On $(t,0)$ it is zero. These paths approach the same point and the outputs disagree.]
+
+#solution("4.4")[For $r>0$ we have $3x^2 y^2/r^2 <= 3 y^2 <= 3r^2$. Choose $delta=sqrt(0.003/3)=sqrt(0.001)$, approximately $0.03162$. The smaller radius $0.03$ works because $3(0.03)^2=0.0027<0.003$.]
+
+#solution("4.5")[The first expression becomes $cos theta sin theta$. It gives zero for $theta=0$ and $1/2$ for $theta=pi/4$, so there is no limit. The second becomes $r cos theta sin theta$. Its absolute value is bounded by $r$, so it tends to zero independently of direction.]
+
+#solution("4.6")[The origin is the only point in this region with $x=0$, and it is excluded. Thus
+$ abs((x y)/(x^2+y^2)) <= (abs(x) abs(y))/x^2 <= abs(x) <= r. $
+Choose $delta=epsilon$. On the diagonal the restriction becomes $abs(x)<=x^2$, which fails for $0<abs(x)<1$.]

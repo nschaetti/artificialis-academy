@@ -53,3 +53,21 @@
 #solution("3.7")[Take $f(x,y)=2(((x+2)/3)^2+(y-1)^2)$. At height $c$ the semiaxes are $3sqrt(c/2)$ and $sqrt(c/2)$. Level 8 gives 6 and 2 as required. Level 18 gives 9 and 3, with the same centre and directions.]
 
 #solution("3.8")[The maximum is zero throughout $x^2+y^2<=1$. For $c>0$ the level is a circle of radius $sqrt(1+c)$. Along $y=0$ draw a flat segment of height zero for $abs(x)<=1$ and the two outer pieces of $z=x^2-1$ elsewhere. The circle alone omits every interior point of the flat disc.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 4]
+#solution("4.1")[Take $delta=min(0.2,sqrt(epsilon/5))$. Then $0<r<delta$ keeps the estimate valid and gives $5r^2<epsilon$. The two radii are $0.1$ and $0.2$ respectively. For the second tolerance, a larger radius would need more information about the model.]
+
+#solution("4.2")[The values on $(t,0)$ and $(0,t)$ are 2 and 3 for $t!=0$. The path limits disagree. The value at the origin is irrelevant, so assigning $2.5$ cannot produce a limit.]
+
+#solution("4.3")[Both axes give zero. Along $y=2x$ the ratio is $4x^4/(17x^4)=4/17$ for $x!=0$. This rules out a common limit. Both $y=x$ and $y=-x$ give $x^4/(2x^4)=1/2$.]
+
+#solution("4.4")[For fixed $m$, substituting $(t,m t)$ gives $m^2 t/(1+m^4 t^2)$, which tends to zero. The vertical line also gives zero. Balancing $x^2$ and $y^4$ suggests $x=y^2$. At $(t^2,t)$ the quotient is $t^4/(2t^4)=1/2$. There is no limit.]
+
+#solution("4.5")[Since $(x^2+y^2)^2=x^4+2x^2 y^2+y^4$, the numerator is at most $r^4$. The quotient lies between zero and $r^2$ for $r>0$. Taking $delta=sqrt(epsilon)$ ensures an error strictly below $epsilon$.]
+
+#solution("4.6")[Write $u=x-1$ and $v=y+2$. Then the expression is $u v/(u^2+v^2)$. The path $(1+t,-2)$ gives zero and $(1+t,-2+t)$ gives $1/2$ for $t!=0$. Both approach $(1,-2)$, so the limit fails.]
+
+#solution("4.7")[On the narrow region $0<=y/x<=x<=sqrt(x^2+y^2)$. Hence the limit is zero. In the larger region $(t,0)$ and $(t,t)$ with $t>0$ are both allowed. They yield 0 and 1 respectively, so the limit no longer exists.]
+
+#solution("4.8")[Only the sine term has a factor of $r$. Its magnitude is at most $r$. Along $theta=0$ the remaining term is 1 and along $theta=pi/2$ it is $-1$. The expression therefore has no limit. For $r(sin(1/r)+cos(2theta))$ the magnitude is at most $2r$ and $delta=epsilon/2$ proves a zero limit.]
