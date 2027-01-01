@@ -1,8 +1,8 @@
-# LAY-G6 · Linear Algebra and Its Applications
+# LAY2016 · Linear Algebra and Its Applications
 
-David C. Lay, Steven R. Lay and Judi J. McDonald. [Pearson, sixth Global Edition, official contents](https://www.pearson.com/en-gb/subject-catalog/p/Lay-Linear-Algebra-and-Its-Applications-Global-Edition-6th-Edition/P200000004712?view=educator).
+David C. Lay, Steven R. Lay and Judi J. McDonald. Fifth edition, Pearson, 2016. ISBN 978-0-321-98238-4. The supplied file, Linear Algebra and its Applications 5th Edition.pdf, has 579 pages. Its contents occupy PDF pages 6–8. Page numbers below use one-based PDF positions.
 
-This is a contents-based allocation. The personal copy was unavailable for edition and page verification. Match by topic if using another edition, particularly for Markov chains. The register covers the numbered sections listed by Pearson, including Chapter 10. Opening cases and review exercises follow the relevant chapter as background. Write original tasks.
+Chapters 1–8 and Appendices A and B are present. Chapters 9–10 are listed as online material. Their allocations use titles only and no assessed work depends on access to them. In this edition §4.6 develops rank, §4.7 changes coordinates and §4.9 introduces Markov chains.
 
 Numbers such as 2.4 mean Unit 2, Section 4 of the indicated course. [MATH120](../100/math120/syllabus) is the entry point. Elsewhere numbers identify current outline items. Named blocks without numbers are proposed placements pending a unit plan. Each row specifies a teaching task, including what to defer.
 
@@ -25,16 +25,16 @@ Numbers such as 2.4 mean Unit 2, Section 4 of the indicated course. [MATH120](..
 | 3.1–3.2 | MATH120 1.5, 3.2 | Use signed areas, row effects and small characteristic polynomials. |
 | 3.3 | MATH120 1.5 extension, 2.2 | Compare Cramer's rule for two variables with elimination. Interpret volume scaling. |
 | 4.1–4.3 | MATH120 1.6–1.7, 2.4 | Build bases of polynomial and solution spaces. |
-| 4.4–4.6 | MATH120 1.7, 2.5–2.6 | Recover coordinates and test the inverse frame change. |
-| 4.7 | MATH120 1.6 → MATH314 orthogonal expansions | Span two sampled signals, then expand in orthogonal modes. |
+| 4.4–4.5, 4.7 | MATH120 1.7, 2.5–2.6 | Recover coordinates and test the inverse frame change. |
+| 4.6 | MATH120 1.7, 2.4 | Relate pivot counts, row and column dimensions and the kernel. |
 | 4.8 | MATH120 3.4, 3.7 | Lift a recurrence into a state vector. |
+| 4.9 | MATH120 3.5 → MATH340 2.1 | Move from mass conservation to conditional transition probabilities. |
 | 5.1–5.2 | MATH120 3.1–3.3 | Find directions, roots and multiplicities. |
 | 5.3–5.4 | MATH120 2.5, 3.4 | Treat diagonalisation as a change of frame. |
 | 5.5 | MATH120 3.6 | Analyse a real rotation over two scalar fields. |
 | 5.6 | MATH120 3.1, 3.7 → MATH311 discrete dynamics | Compare linear modes before nonlinear stability. |
 | 5.7 | MATH210 coupled linear ODEs | Construct an exponential mode and verify by differentiation after calculus. |
 | 5.8 | MATH260 numerical eigenproblems | Test power iteration with and without a dominant magnitude. |
-| 5.9 | MATH120 3.5 → MATH340 2.1 | Move from mass conservation to conditional transition probabilities. |
 | 6.1–6.2 | MATH120 1.2, 4.1 | Extend Euclidean measurement to weighted orthogonality. |
 | 6.3–6.4 | MATH120 4.2–4.3 | Derive best approximation and construct QR. |
 | 6.5–6.6 | MATH120 4.4 → AI110 linear models | Fit a tariff, then evaluate held-out predictions. |
@@ -53,6 +53,23 @@ Numbers such as 2.4 mean Unit 2, Section 4 of the indicated course. [MATH120](..
 | 10.3–10.4 | MATH340 2.2–2.3 | Draw communicating classes and compute return periods. Reuse the swap from MATH120. |
 | 10.5 | MATH340 2.4 | Calculate expected visits before absorption using the transient block. |
 | 10.6 | MATH340 2.4 case study | Encode a sports inning as transient states and estimate duration. |
+| Appendix A | MATH120 1.4 extension | Compare two elimination paths and explain uniqueness of the reduced form. |
+| Appendix B | MATH120 3.6 | Introduce complex arithmetic before the quarter-turn example. |
+
+## Section locator
+
+The pairs below give printed and PDF starting pages respectively. Use the section number to locate the heading when two sections share a page.
+
+
+
+- Chapter 1 — §1.1 (2 / 19), §1.2 (12 / 29), §1.3 (24 / 41), §1.4 (35 / 52), §1.5 (43 / 60), §1.6 (50 / 67), §1.7 (56 / 73), §1.8 (63 / 80), §1.9 (71 / 88), §1.10 (81 / 98).
+- Chapter 2 — §2.1 (94 / 111), §2.2 (104 / 121), §2.3 (113 / 130), §2.4 (119 / 136), §2.5 (125 / 142), §2.6 (134 / 151), §2.7 (140 / 157), §2.8 (148 / 165), §2.9 (155 / 172).
+- Chapter 3 — §3.1 (166 / 183), §3.2 (171 / 188), §3.3 (179 / 196).
+- Chapter 4 — §4.1 (192 / 209), §4.2 (200 / 217), §4.3 (210 / 227), §4.4 (218 / 235), §4.5 (227 / 244), §4.6 (232 / 249), §4.7 (241 / 258), §4.8 (246 / 263), §4.9 (255 / 272).
+- Chapter 5 — §5.1 (268 / 285), §5.2 (276 / 293), §5.3 (283 / 300), §5.4 (290 / 307), §5.5 (297 / 314), §5.6 (303 / 320), §5.7 (313 / 330), §5.8 (321 / 338).
+- Chapter 6 — §6.1 (332 / 349), §6.2 (340 / 357), §6.3 (349 / 366), §6.4 (356 / 373), §6.5 (362 / 379), §6.6 (370 / 387), §6.7 (378 / 395), §6.8 (385 / 402).
+- Chapter 7 — §7.1 (397 / 414), §7.2 (403 / 420), §7.3 (410 / 427), §7.4 (416 / 433), §7.5 (426 / 443).
+- Chapter 8 — §8.1 (438 / 455), §8.2 (446 / 463), §8.3 (456 / 473), §8.4 (463 / 480), §8.5 (471 / 488), §8.6 (483 / 500).
 
 ## Source boundaries
 

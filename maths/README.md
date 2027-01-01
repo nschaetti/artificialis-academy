@@ -96,9 +96,9 @@ The mathematics catalogue contains 60 courses, organised by level. Existing cour
 
 ### Linear Algebra and Its Applications — Lay, Lay and McDonald
 
-[Source allocation by section](sources/lay-linear-algebra-global-6.md) · [MATH120 syllabus](100/math120/syllabus) · [Unit 1 in progress](100/math120/unit-01/main.typ)
+[Source allocation by section](sources/lay-2016-linear-algebra-5.md) · [MATH120 syllabus](100/math120/syllabus) · [Unit 1 in progress](100/math120/unit-01/main.typ)
 
-The Pearson Global sixth edition contents provide the provisional numbering. The four units contain 28 planned sections with eight companion labs. Later courses develop the numerical, statistical, geometric and optimisation applications.
+The supplied Pearson fifth edition provides the section numbering. Chapters 9 and 10 are online supplements listed in the contents. The four units contain 28 planned sections with eight companion labs. Later courses develop the numerical, statistical, geometric and optimisation applications.
 
 ### Advanced Linear Algebra — Steven Roman (1992)
 

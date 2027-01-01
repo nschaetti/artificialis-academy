@@ -110,6 +110,6 @@ MATH260 teaches numerical linear solves and root-finding behaviour. MATH461 deve
 
 [Course overview](README.md) · [Mathematics catalogue](../../README.md).
 
-## Additional applications from [Lay, Global 6](../../sources/lay-linear-algebra-global-6.md)
+## Additional applications from [Lay, fifth edition](../../sources/lay-2016-linear-algebra-5.md)
 
-Use §§8.3–8.5 and 9.2–9.3 in Unit 1 items 2 and 4 for a feasible polygon and one optional simplex pivot. In Unit 2 item 1, §§9.1 and 9.4 supply a game and a dual certificate. Revisit §7.3 in item 3 with a unit-sphere constraint.
+Use §§8.3–8.5 and optional online §§9.2–9.3 in Unit 1 items 2 and 4 for a feasible polygon and one optional simplex pivot. In Unit 2 item 1, online §§9.1 and 9.4 supply a game and a dual certificate. Revisit §7.3 in item 3 with a unit-sphere constraint.

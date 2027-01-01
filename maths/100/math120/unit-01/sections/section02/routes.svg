@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="195" viewBox="0 0 600 195">
+<path d="M40 157 L40 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M68 157 L68 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M96 157 L96 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M124 157 L124 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M152 157 L152 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M180 157 L180 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M208 157 L208 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M236 157 L236 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 157 L236 157" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 129 L236 129" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 101 L236 101" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 73 L236 73" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 45 L236 45" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 17 L236 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M40 157 L245 157" stroke="#132F48" stroke-width="1" />
+<path d="M40 157 L40 11" stroke="#132F48" stroke-width="1" />
+<text x="40" y="177" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<text x="96" y="177" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="152" y="177" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">4</text>
+<text x="208" y="177" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">6</text>
+<text x="25" y="106" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="25" y="50" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">4</text>
+<path d="M68 101 L173.7390096630006 48.130495168499706" stroke="#225B94" stroke-width="3" />
+<path d="M180 45l-12.97 0.89l4.47 8.94Z" fill="#225B94"/>
+<text x="58" y="95" font-size="16" fill="#225B94" font-family="DejaVu Sans" text-anchor="middle">A</text>
+<text x="192" y="41" font-size="16" fill="#225B94" font-family="DejaVu Sans" text-anchor="middle">B</text>
+<text x="118" y="56" font-size="16" fill="#225B94" font-family="DejaVu Sans" text-anchor="middle">(4, 2)</text>
+<path d="M340 157 L340 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M368 157 L368 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M396 157 L396 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M424 157 L424 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M452 157 L452 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M480 157 L480 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M508 157 L508 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M536 157 L536 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 157 L536 157" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 129 L536 129" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 101 L536 101" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 73 L536 73" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 45 L536 45" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 17 L536 17" stroke="#D1DFEA" stroke-width="1" />
+<path d="M340 157 L545 157" stroke="#132F48" stroke-width="1" />
+<path d="M340 157 L340 11" stroke="#132F48" stroke-width="1" />
+<text x="340" y="177" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">0</text>
+<text x="396" y="177" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="452" y="177" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">4</text>
+<text x="508" y="177" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">6</text>
+<text x="325" y="106" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="325" y="50" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">4</text>
+<path d="M396 157 L501.7390096630006 104.1304951684997" stroke="#B34922" stroke-width="3" />
+<path d="M508 101l-12.97 0.89l4.47 8.94Z" fill="#B34922"/>
+<text x="386" y="151" font-size="16" fill="#B34922" font-family="DejaVu Sans" text-anchor="middle">C</text>
+<text x="520" y="97" font-size="16" fill="#B34922" font-family="DejaVu Sans" text-anchor="middle">D</text>
+<text x="446" y="112" font-size="16" fill="#B34922" font-family="DejaVu Sans" text-anchor="middle">(4, 2)</text>
+</svg>

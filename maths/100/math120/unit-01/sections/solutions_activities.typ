@@ -10,3 +10,22 @@
 #solution("1.6")[The second equation is three times the first. The pairs $(6-2t,t)$ satisfy both for every real $t$. The inequalities $6-2t >= 0$ and $t >= 0$ leave $0 <= t <= 3$.]
 #solution("1.7")[CHF 20 agrees with the unique pair. CHF 21 eliminates that pair. Every solution of the enlarged system must already solve the first two equations, so no additional solution can appear.]
 #solution("1.8")[Adding the original reports gives $x+2y+z=5+4=9$. Every schedule $(5-t,t,4-t)$ with $0 <= t <= 4$ remains. Replacing 9 by 10 requires $9=10$, leaving none.]
+
+#pagebreak()
+#h2(numbered:false)[Section 2]
+#solution("2.1")[The move is $Q-P=(2-5,5-1)=(-3,4)$. The reverse is $(3,-4)$. Starting at $R$ gives $(4,0)+(-3,4)=(1,4)$.]
+#solution("2.2")[Subtract $(2,1)$ from both positions. The new pairs are $(-1,1)$ and $(3,3)$, whose difference is $(4,2)$. The old midpoint is $((1+5)/2,(2+4)/2)=(3,3)$. In the new frame the average is $(1,2)$. Adding the new origin $(2,1)$ recovers $(3,3)$. Averaging subtracts the shift just once because the weights sum to one.]
+#solution("2.3")[The up reading is zero, followed by east and north. The column is $vec(0,2,-1)$. The third entry is the north reading. Its negative sign means south.]
+#solution("2.4")[The ratios are $2/4=0.5$ and $6/10=0.6$. Humidity changes by a larger fraction of its reference. Using 2 °C gives $2/2=1$, which exceeds 0.6. The readings have stayed fixed. The judgement about their relative size depends on the chosen scales.]
+#solution("2.5")[The first two legs sum to $(-1,3)$. Adding the third gives $(0,0)$. If all legs pointed the same way and had positive lengths, their sum would have positive length. In fact the third move precisely reverses the combined first two.]
+#solution("2.6")[We have $u+3v=(3-3,1+6)=(0,7)$. Double this to get $2u+6v=(0,14)$. Example 2.6 gives $2u-v=(7,0)$, so multiply by $-1/2$ to obtain $-u+1/2 v=(-3.5,0)$.]
+
+#pagebreak()
+#solution("2.7")[The equations are $3a-b=1$ and $a+2b=5$. Twice the first plus the second gives $7a=7$, so $a=1$ and $b=2$. These are whole numbers. Indeed, $(3,1)+2(-1,2)=(1,5)$.]
+#solution("2.8")[The page charge is $12(0.20)+8(0.80)=2.40+6.40=8.80$ CHF. Adding setup gives CHF 10. Pair prices $(0.20,0.80,1.20)$ with counts $(12,8,1)$. The last entry counts one job.]
+#solution("2.9")[The weighted average is $20+25+5=50$. The second score is $-80+20=-60$. This sign reveals a decrease. For zero contrast the end values must agree, while the middle one is free. For example $(20,90,20)$ works.]
+#solution("2.10")[The change is $h=(4,0,-4)$. The average changes by $1+0-1=0$ and the contrast by $-4-4=-8$. The new triple $(24,50,76)$ gives $6+25+19=50$ and $76-24=52$, as predicted.]
+#solution("2.11")[The middle entry changes by $-a$. Requiring it to stay fixed forces $a=0$, so this extra measurement is sufficient. The sum of the first two changes by $a-a=0$ for every choice of $a$. That sum cannot distinguish the two triples in the example.]
+#solution("2.12")[The displacement is $(-4-2,9-1)=(-6,8)$ and its length is $sqrt(36+64)=10$. The unit direction is $(-3/5,4/5)$. Coincident endpoints give the zero vector. Division by its length is undefined and the endpoints select no direction.]
+#solution("2.13")[One choice is $(2,5)$. Its dot product with $(5,-2)$ is $10-10=0$ and both squared lengths are 29. For the angle question the dot product is 1 and the lengths are 1 and 2. Thus $cos theta=1/2$ and $theta=60 degree$. Doubling the second arrow doubles both numerator and denominator, preserving the angle.]
+

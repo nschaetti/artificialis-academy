@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="184" viewBox="0 0 600 184">
+<path d="M64 150 L154 150" stroke="#132F48" stroke-width="1" />
+<path d="M154 150 L154 30" stroke="#132F48" stroke-width="1" />
+<path d="M144 150 L144 140" stroke="#132F48" stroke-width="1" />
+<path d="M144 140 L154 140" stroke="#132F48" stroke-width="1" />
+<path d="M64 150 L149.8 35.6" stroke="#225B94" stroke-width="3" />
+<path d="M154 30l-11.20 6.60l8.00 6.00Z" fill="#225B94"/>
+<text x="109" y="171" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">3</text>
+<text x="170" y="94" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">4</text>
+<text x="93" y="83" font-size="16" fill="#225B94" font-family="DejaVu Sans" text-anchor="middle">5</text>
+<path d="M446 145 L516.8 50.6" stroke="#225B94" stroke-width="3" />
+<path d="M521 45l-11.20 6.60l8.00 6.00Z" fill="#225B94"/>
+<path d="M446 145 L351.6 74.2" stroke="#B34922" stroke-width="3" />
+<path d="M346 70l6.60 11.20l6.00 -8.00Z" fill="#B34922"/>
+<path d="M434 136 L443 124" stroke="#132F48" stroke-width="1" />
+<path d="M443 124 L455 133" stroke="#132F48" stroke-width="1" />
+<text x="519" y="30" font-size="16" fill="#225B94" font-family="DejaVu Sans" text-anchor="middle">(3, 4)</text>
+<text x="343" y="54" font-size="16" fill="#B34922" font-family="DejaVu Sans" text-anchor="middle">(−4, 3)</text>
+<text x="446" y="168" font-size="16" fill="#132F48" font-family="DejaVu Sans" text-anchor="middle">(0, 0)</text>
+</svg>

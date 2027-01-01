@@ -5,7 +5,7 @@ Four units, 28 sections and eight companion labs. Section numbers below restart 
 
 ## Reading and assessment
 
-Use [Lay, Global 6](../../sources/lay-linear-algebra-global-6.md) for the elementary sequence. References are provisional until the supplied edition can be identified. Roman provides the proof strand. The Academy develops the sensitivity examples, batch conventions and reverse calculations independently. Use Adams and Essex, seventh edition, Ch. 10 for geometry and §13.4 for optional regression, and Vishnoi §2.3 to check optimisation prerequisites.
+Use [Lay, fifth edition](../../sources/lay-2016-linear-algebra-5.md) for the elementary sequence. References follow the supplied 2016 fifth edition. Online supplements are optional. Roman provides the proof strand. The Academy develops the sensitivity examples, batch conventions and reverse calculations independently. Use Adams and Essex, seventh edition, Ch. 10 for geometry and §13.4 for optional regression, and Vishnoi §2.3 to check optimisation prerequisites.
 
 ## Source basis
 
@@ -39,6 +39,7 @@ Learn to move between a concrete problem, a geometric picture, a matrix calculat
 
 ## Unit 1 — Systems, Matrices and Vector Spaces
 
+
 ### 1. From two equations to a system
 
 Recover fixed and marginal printing costs from receipts. Interpret a unique solution, a contradiction and redundant information as intersections. Check a solution in the original units.
@@ -52,6 +53,7 @@ Recover fixed and marginal printing costs from receipts. Interpret a unique solu
 **Transfer exercise.** Recover a tariff from two journeys. Decide whether a third fare changes the solution set.
 
 **Lay** §§1.1, 1.5–1.6.
+
 ### 2. Vectors, coordinates and measurements
 
 Combine planar displacements and multichannel sensor readings. Calculate dot products, lengths, angles and a weighted score. Distinguish a point, a displacement and a list of heterogeneous features.
@@ -64,7 +66,8 @@ Combine planar displacements and multichannel sensor readings. Calculate dot pro
 
 **Transfer exercise.** Construct perpendicular displacements. Explain why adding metres to seconds needs a model.
 
-**Lay** §§1.3, 6.1.
+**Lay** §1.3, printed pp. 24–34 (PDF 41–51), and §6.1, printed pp. 332–339 (PDF 349–356). Revisit orthogonal complements in Unit 4.
+
 ### 3. Matrices acting on vectors
 
 Read a product as row scores and as a combination of columns. Predict shapes, transpose a data table and check the units of a manufacturing resource model.
@@ -78,6 +81,7 @@ Read a product as row scores and as a combination of columns. Predict shapes, tr
 **Transfer exercise.** Build a 2 by 3 resource table. Read one output both ways and label its units.
 
 **Lay** §§1.4, 2.1.
+
 ### 4. Gaussian elimination
 
 Reduce an augmented matrix, justify reversible operations, identify pivots and free variables, and describe every solution. Use flow conservation in a small transport network.
@@ -91,6 +95,7 @@ Reduce an augmented matrix, justify reversible operations, identify pivots and f
 **Transfer exercise.** Reduce a three-node flow system. Substitute the entire family and enforce nonnegative flow.
 
 **Lay** §§1.2, 1.5–1.6.
+
 ### 5. Products, inverses and determinants
 
 Compose two transformations in both orders. Relate invertibility to pivots and interpret small determinants through area and orientation. Solve a system directly and explain why forming an inverse is unnecessary.
@@ -105,6 +110,7 @@ Compose two transformations in both orders. Relate invertibility to pivots and i
 **Transfer exercise.** Swap rows in a 3 by 3 example. Predict the sign, compute the determinant and solve without inversion.
 
 **Lay** §§2.1–2.3, 3.1–3.3.
+
 ### 6. Vector spaces, subspaces and span
 
 Test closure with polynomials, sampled signals and solutions of homogeneous equations. Distinguish a subspace from its translate using a mixture with fixed total mass.
@@ -118,6 +124,7 @@ Test closure with polynomials, sampled signals and solutions of homogeneous equa
 **Transfer exercise.** Split a polynomial into even and odd parts and prove uniqueness using the intersection.
 
 **Lay** §§4.1–4.2, 2.8.
+
 ### 7. Independence, bases and dimension
 
 Extract a basis from sensor channels. Identify independent columns using pivot positions in the original matrix. Explain redundancy and the number of degrees of freedom.
@@ -136,6 +143,7 @@ Extract a basis from sensor channels. Identify independent columns using pivot p
 
 ## Unit 2 — Linear Maps, Bases and Duality
 
+
 ### 1. Linear and affine maps
 
 Test additivity and homogeneity. Contrast a camera rotation with a translation and a neuron with bias. Give a counterexample to the claim that every map preserving zero is linear.
@@ -148,6 +156,7 @@ Test additivity and homogeneity. Contrast a camera rotation with a translation a
 **Transfer exercise.** Classify a reflection, a translation and squaring. Give a failed identity in each negative case.
 
 **Lay** §§1.8, 2.7, 8.1.
+
 ### 2. Images of basis vectors
 
 Build the matrix of a transformation column by column. Recover a planar shear from a transformed grid and verify it on a new point.
@@ -160,6 +169,7 @@ Build the matrix of a transformation column by column. Recover a planar shear fr
 **Transfer exercise.** Recover a map from two independent input-output pairs. Predict a third and explain why collinear tests fail.
 
 **Lay** §§1.9, 4.4.
+
 ### 3. Composition and order
 
 Track a three-feature input through a two-stage colour transformation. Compute the composite matrix and offset. Identify when reversal is impossible.
@@ -172,6 +182,7 @@ Track a three-feature input through a two-stage colour transformation. Compute t
 **Transfer exercise.** Compose a colour mix with a crop to two channels. Calculate the bias and test reversed dimensions.
 
 **Lay** §§2.1, 2.4, 2.7.
+
 ### 4. Kernel, image and rank
 
 Characterise invisible perturbations in a measurement system. Use rank–nullity to count free parameters. Describe the full solution set as one particular solution plus the kernel.
@@ -184,7 +195,8 @@ Characterise invisible perturbations in a measurement system. Use rank–nullity
 
 **Transfer exercise.** Find all inputs with the same two readings. Match each coset to a single output in the image.
 
-**Lay** §§4.2, 2.9.
+**Lay** §§4.2, 4.6, 2.9.
+
 ### 5. Coordinates and change of basis
 
 Describe one physical vector in two reference frames. Distinguish changing coordinates from moving the vector. Derive the similarity formula with the convention for the basis matrix stated explicitly.
@@ -196,7 +208,8 @@ Describe one physical vector in two reference frames. Distinguish changing coord
 
 **Transfer exercise.** Use x = P c to derive P⁻¹AP. Verify one output in both frames.
 
-**Lay** §§4.4, 4.6, 5.4.
+**Lay** §§4.4, 4.7, 5.4.
+
 ### 6. Linear functionals and dual bases
 
 Recover coordinates using a dual basis. Interpret a weighted measurement as a functional. Distinguish a vector from a function that consumes a vector.
@@ -209,6 +222,7 @@ Recover coordinates using a dual basis. Interpret a weighted measurement as a fu
 **Transfer exercise.** Invert a nonorthogonal basis matrix. Check its rows on both basis vectors and identify a functional vanishing on one.
 
 **Lay** §§4.4, 8.4 (context).
+
 ### 7. Transposes and reverse composition
 
 Derive the Euclidean identity between a forward product and its transposed action against a test vector. Trace a scalar score backwards through two maps and verify dimensions at each stage.
@@ -221,13 +235,14 @@ Derive the Euclidean identity between a forward product and its transposed actio
 
 **Transfer exercise.** Verify the transpose identity on a rectangular pair. Compute the change in a scalar score after an input shift.
 
-**Lay** §§2.1 (transpose only).
+**Lay** §2.1 (transpose only).
 
 **Exit task.** For a map from three inputs to two outputs, exhibit an invisible perturbation and propagate a two-component test vector back to the inputs. Derive the algebra without invoking derivatives.
 
 **Further study.** Use equal measurements to motivate cosets and the first isomorphism theorem. Retain finite-dimensional quotients, annihilators and reflexivity as guided extensions with examples and solutions. Coordinate formal quotient theory with MATH220 and MATH320.
 
 ## Unit 3 — Eigenvalues, Diagonalization and Applications
+
 
 ### 1. Iteration and invariant directions
 
@@ -241,6 +256,7 @@ Apply a two-state population model repeatedly. Identify fixed directions and exp
 **Transfer exercise.** Draw two iterates on an invariant line. Separate a fixed vector from a reversed direction.
 
 **Lay** §§5.1, 5.6.
+
 ### 2. Characteristic equations
 
 Connect singularity of A − λI to eigenvectors. Use trace and determinant to check a two-dimensional calculation.
@@ -253,6 +269,7 @@ Connect singularity of A − λI to eigenvectors. Use trace and determinant to c
 **Transfer exercise.** Use det(λI − A). Check both roots with trace and determinant, then solve for their directions.
 
 **Lay** §§5.2, 3.2.
+
 ### 3. Eigenspaces and multiplicity
 
 Contrast the identity and a shear with repeated eigenvalue 1. Explain why a repeated root alone cannot settle diagonalizability.
@@ -265,6 +282,7 @@ Contrast the identity and a shear with repeated eigenvalue 1. Explain why a repe
 **Transfer exercise.** Compare the identity and a shear. Find a basis for each eigenspace and count missing directions.
 
 **Lay** §§5.1–5.3.
+
 ### 4. Diagonalization
 
 Build an eigenbasis when possible, check AP = PD, and calculate powers. Test the recurrence on the first two time steps.
@@ -277,6 +295,7 @@ Build an eigenbasis when possible, check AP = PD, and calculate powers. Test the
 **Transfer exercise.** Express a recurrence as a two-state update. Check time zero and the first two steps by substitution.
 
 **Lay** §§5.3–5.4, 4.8.
+
 ### 5. Transition models
 
 Use a column-stochastic matrix for customer or land-use transitions. Check conservation and a stationary state. Show why a two-state swap can oscillate forever.
@@ -288,7 +307,8 @@ Use a column-stochastic matrix for customer or land-use transitions. Check conse
 
 **Transfer exercise.** Construct a stationary distribution for a swap and an initial distribution that never settles.
 
-**Lay** §§5.9, 10.1–10.2, 10.4.
+**Lay** §4.9 and optional online §§10.1–10.2, 10.4.
+
 ### 6. Rotations and complex eigenvalues
 
 Introduce the complex plane, conjugates and modulus. Compare a real quarter-turn with its complex eigenvalues. Keep the scalar field explicit.
@@ -300,7 +320,8 @@ Introduce the complex plane, conjugates and modulus. Compare a real quarter-turn
 
 **Transfer exercise.** Compute both eigenpairs for a quarter-turn. Explain why no real invariant line exists.
 
-**Lay** §§5.5.
+**Lay** §5.5 and Appendix B.
+
 ### 7. Modes and long-run behaviour
 
 Analyse two coupled signals and separate persistent from decaying modes in diagonalizable examples. Include a defective counterexample and a small Cayley–Hamilton calculation.
@@ -319,6 +340,7 @@ Analyse two coupled signals and separate persistent from decaying modes in diago
 
 ## Unit 4 — Inner Products and Spectral Geometry
 
+
 ### 1. Inner products and orthogonality
 
 Compare ordinary and weighted distances for two sensors of unequal precision. Derive Cauchy–Schwarz in a finite-dimensional example and discuss how units affect comparisons.
@@ -332,6 +354,7 @@ Compare ordinary and weighted distances for two sensors of unequal precision. De
 **Transfer exercise.** Minimise the squared length of x − ty for nonzero y. Identify equality and treat y = 0 separately.
 
 **Lay** §§6.1–6.2, 6.7.
+
 ### 2. Projection and best approximation
 
 Derive the closest point on a line and a plane. Explain the orthogonal residual using a geometric decomposition of the squared error.
@@ -344,6 +367,7 @@ Derive the closest point on a line and a plane. Explain the orthogonal residual 
 **Transfer exercise.** Project a reading onto a plane. Compare squared errors after a displacement within the plane.
 
 **Lay** §§6.3, 6.8.
+
 ### 3. Orthonormal bases and QR
 
 Construct a basis by Gram–Schmidt. Factor a small matrix, check reconstruction and discuss nearly parallel inputs.
@@ -356,6 +380,7 @@ Construct a basis by Gram–Schmidt. Factor a small matrix, check reconstruction
 **Transfer exercise.** Factor two columns in three dimensions. Verify QᵀQ and QR and diagnose failure on a duplicate.
 
 **Lay** §§6.2, 6.4, 2.5.
+
 ### 4. Least squares
 
 Return to the printer with an inconsistent third receipt. Derive the normal equations from orthogonality. Distinguish uniqueness of the fitted vector from uniqueness of coefficients. Compare a direct least-squares computation with a hand solution.
@@ -369,6 +394,7 @@ Return to the printer with an inconsistent third receipt. Derive the normal equa
 **Transfer exercise.** Fit three prices. Duplicate the intercept column and exhibit two coefficient vectors with identical predictions.
 
 **Lay** §§6.5–6.6.
+
 ### 5. Adjoints and the spectral theorem
 
 Revisit transpose through inner products. Explain finite-dimensional representation of functionals. Diagonalize a real symmetric matrix orthogonally. Contrast real symmetric, complex Hermitian and normal hypotheses in a guided extension.
@@ -382,6 +408,7 @@ Revisit transpose through inner products. Explain finite-dimensional representat
 **Transfer exercise.** Diagonalise a real symmetric matrix. Use a rotation to test the field and the normality hypothesis.
 
 **Lay** §§7.1, 6.7 (background).
+
 ### 6. Quadratic forms and conditioning
 
 Classify positive definite and semidefinite examples. Connect squared lengths to Gram matrices. Use an ellipse and a nearly singular system to separate residual size from sensitivity.
@@ -395,6 +422,7 @@ Classify positive definite and semidefinite examples. Connect squared lengths to
 **Transfer exercise.** Find the extrema on the unit circle. Perturb the short axis of a diagonal system and compare residual and forward error.
 
 **Lay** §§7.2–7.3.
+
 ### 7. Singular values and low-rank approximation
 
 Interpret a rectangular map through orthogonal directions and stretches. Construct a small SVD from a symmetric eigenproblem, retain only nonzero singular values for a pseudoinverse, and compare compressed greyscale images. Introduce principal directions of centred data without assuming probability theory.
