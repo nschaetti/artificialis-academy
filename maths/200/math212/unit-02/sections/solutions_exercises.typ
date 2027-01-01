@@ -18,3 +18,22 @@
 #solution("1.7")[On the horizontal segment $dif s=dif x$ in the outward direction, so the contribution is $integral_0^2 (2+x) dif x=6$. On the vertical segment $x=2$ and the length is 1, giving 4. Each contribution repeats on the return. The total is $2(6+4)=20$.]
 
 #solution("1.8")[The parametrisation $(cos t,sin t)$ has unit speed. The upper semicircle contributes $integral_0^pi sin t dif t=2$ and the lower contributes $integral_pi^(2 pi) sin t dif t=-2$. The total and mean are zero. For $abs(y)$ both halves contribute 2. The total is 4 and the mean is $4/(2 pi)=2/pi$.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 2]
+
+#solution("2.1")[The displacement is $(6,8)$ and the length is 10 m. Thus $T=(3/5,4/5)$. The tangential force is $5(3/5)-2(4/5)=7/5$ N. The work is $10(7/5)=14$ J, also obtained as $30-16$.]
+
+#solution("2.2")[The ramp is $sqrt(12^2+5^2)=13$ m long. The cable contributes $25 times 13=325$ J and the weight contributes $-50 times 5=-250$ J. The normal reaction does zero work. Thus kinetic energy increases by 75 J.]
+
+#solution("2.3")[Along $r$, the dot product is $(t^2,2t) dot (1,2t)=5t^2$, giving $5/3$ J. Along $q$ it is $(u^4,2u^2) dot (2u,4u^3)=10u^5$. The integral is $10/6=5/3$ J again.]
+
+#solution("2.4")[On $(t,t)$ the integrand is $t+2t=3t$, giving $3/2$ J. Via $(1,0)$ the horizontal leg gives zero and the vertical leg gives 2 J. Via $(0,1)$ the vertical leg gives zero and the horizontal leg gives 1 J. In increasing order the values are $1 < 3/2 < 5/3 < 2$ J.]
+
+#solution("2.5")[Take $r(t)=(cos t,sin t)$ on $[0,pi]$. The force equals the unit tangent, so both integrals equal $pi$. In reverse the tangent changes sign. The work becomes $-pi$ J while the integral of the magnitude remains $pi$ in the same units.]
+
+#solution("2.6")[The horizontal dot product is $4 sin^2 t+4 cos^2 t=4$ and the vertical term is $-3$. The contributions are $8 pi$ and $-6 pi$ J, giving $2 pi$ J. Replace $2 sin t$ by $-2 sin t$ for a clockwise climb. The horizontal term reverses but the rise stays positive, giving $-8 pi-6 pi=-14 pi$ J.]
+
+#solution("2.7")[Velocity is $(2t,3)$ and acceleration is $(2,0)$. The net force is $(4,0)$ N, so power is $8t$ W. Integration from 0 to 2 gives 16 J. The squared speed rises from 9 to 25, giving a kinetic energy change of $(2/2)(25-9)=16$ J.]
+
+#solution("2.8")[The field gives $54-48=6$ J. The weight gives $-60+60=0$ J. Resistance acts over $5+3+4=12$ m and contributes $-2 times 12=-24$ J. The three contributions sum to $-18$ J.]

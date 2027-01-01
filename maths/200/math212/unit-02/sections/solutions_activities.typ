@@ -18,3 +18,22 @@
 #solution("1.7")[Forward, $integral_0^2 (x-1) dif x=0$. Backwards, $x=2-t$ gives unit speed and $integral_0^2 (1-t) dif t=0$. The left and right halves carry $-1/2$ C and $+1/2$ C respectively. Their charges cancel even though the density vanishes only at the midpoint.]
 
 #solution("1.8")[Both broken paths have length 2. The vertical part of each contributes $3/2$. Along the top edge the field equals 2 instead of 1 along the bottom. The new integral is $3/2+2=7/2$, one more than before.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 2]
+
+#solution("2.1")[The unit tangent is $(4/5,3/5)$. The vertical lift gives $(0,20) dot T=12$ N, so its work is $12 times 5=60$ J. A force along the ramp contributes its entire magnitude, giving $20 times 5=100$ J.]
+
+#solution("2.2")[Let the horizontal push have magnitude $p$. The work balance is $4p-60=0$, hence $p=15$ N. Along the ramp the push contributes $15(4/5)=12$ N and gravity contributes $-20(3/5)=-12$ N. The normal support contributes zero along the tangent.]
+
+#solution("2.3")[Each half has displacement $(2,1.5)$. The horizontal forces at the start, middle and end are 12, 13.5 and 15 N. Left endpoints give $2(12+13.5)=51$ J and right endpoints give $2(13.5+15)=57$ J. The force grows throughout each interval, so the first estimate is low and the second high. Their mean is exact here because the force varies linearly.]
+
+#solution("2.4")[Both forces have magnitude 2 N. The new force points radially outwards, perpendicular to the tangent. Indeed $(2 cos t,2 sin t) dot (-2 sin t,2 cos t)=0$ throughout. The work is zero.]
+
+#solution("2.5")[The vertical lift contributes zero. On the top segment the horizontal force is 15 N, giving $15 times 4=60$ J. Both broken routes have length $3+4=7$ m. The horizontal motion takes place at different heights, so the work differs by $60-48=12$ J.]
+
+#solution("2.6")[The third component of $q'$ is $1/pi$, so the work is $integral_0^(6 pi) (-20/pi) dif u=-120$ J. Constant speed means zero change in kinetic energy. The normal reaction does zero work, so the drive must supply $+120$ J.]
+
+#solution("2.7")[The motor does 54 J on the direct climb. Returning via $D$ reverses the 48 J route, giving $54-48=6$ J. Retracing the ramp gives $54-54=0$ J. Both trips close, but only the second exactly retraces the climb.]
+
+#solution("2.8")[The fixed force gives $(3,0) dot (4,3)=12$ J out and $(3,0) dot (-4,-3)=-12$ J back. The sum is zero. Resistance changes direction to oppose both displacements, giving $-30$ J over the same trip.]
