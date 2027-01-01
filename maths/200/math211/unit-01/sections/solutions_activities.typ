@@ -15,3 +15,17 @@
 #solution("1.6")[Expanding and bounding the middle term gives
 $ norm(u+v)^2 = norm(u)^2+2u dot v+norm(v)^2 <= (norm(u)+norm(v))^2. $
 Both sides are nonnegative, so taking square roots preserves the inequality. Set $u=x-a$ and $v=y-x$. Their sum is $y-a$, as required.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 2]
+#solution("2.1")[The wind is $(-3,4)$ m/s. Its speed is $sqrt(9+16)=5$ m/s, just as for $(3,4)$. The eastward component has changed sign. Another possible arrow with this speed is $(0,5)$ m/s.]
+
+#solution("2.2")[The logarithm requires $y>x^2$. The square root in the denominator requires $y<4$. Shade the region above the parabola and below the horizontal line, excluding both boundaries. Only $(0,1)$ is allowed. The other points give a logarithm of zero and a zero denominator respectively.]
+
+#solution("2.3")[The defining inequalities give $1<=q<4$. For each $t in [1,4)$ use $(sqrt(t),0)$. Thus the range is $[1,4)$. The unit circle gives 1. No allowed point gives 4.]
+
+#solution("2.4")[The triples are $(-2,1,3)$ and $(-2,1,-3)$. Exchange preserves product and sum and reverses the difference. To get a sum of 2 and difference of 0 we need $s=t=1$. Their product is 1, so $(0,2,0)$ is impossible.]
+
+#solution("2.5")[Use $(x,y,(x+y)/2)$. From $0<=x+y<=2$ the last component lies in $[0,1]$. The input $(1,1)$ gives white. Pure blue would require $x=y=0$, which also forces blue to be zero.]
+
+#solution("2.6")[Substitution gives $(2x+y+1-x)/4=(1+x+y)/4$. This lies in $[1/4,3/4]$. Along the diagonal $x=y=t$ the result $(1+2t)/4$ covers that interval as $t$ goes from 0 to 1. The points $(1,0)$ and $(0,1)$ give red and cyan respectively, both with value $1/2$.]
