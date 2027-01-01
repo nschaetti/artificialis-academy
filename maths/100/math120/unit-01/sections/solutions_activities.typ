@@ -84,3 +84,39 @@ The two homogeneous checks are $2(-1/2)+1-0=0$ and $2(1/2)+0-1=0$. The fixed vec
 
   A count on the road from B to C measures $z=t$ directly. For instance a reading of 25 fixes $x=55$ and $y=35$. A reading outside the interval would conflict with at least one assumption or capacity.
 ]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 5]
+#solution("5.1")[First $B x=(2-1,4)=(1,4)$. Applying $A$ gives $(2+4,12)=(6,12)$. The combined matrix gives $(4(2)-2(1),6(2))=(6,12)$ as well. This checks one input. The general argument uses all the columns.]
+#solution("5.2")[The new $B$ is $3 times 3$, so $A B$ is $2 times 3$. The new column is
+$ mat(2,1,3;1,4,2) vec(1,0,3)=vec(2+9,1+6)=vec(11,7). $
+  The reverse product would have inner dimensions 3 and 2. It is undefined even though the original $B A$ was defined.]
+#solution("5.3")[Stretching first gives $(2,1)$, then $(-1,2)$. Rotating first gives $(-1,1)$, then $(-2,1)$. For agreement at $(x,y)$ we need $(-y,2x)=(-2y,x)$. The first coordinate forces $y=0$ and the second forces $x=0$. Only the origin works.]
+#solution("5.4")[A clockwise quarter-turn sends $(x,y)$ to $(y,-x)$. Write $Q=mat(0,1;-1,0)$. The columns of $Q$ are sent by $R$ to $(1,0)$ and $(0,1)$ respectively. The same happens to the columns of $R$ under $Q$. Thus $R Q=Q R=I_2$. Three anticlockwise quarter-turns have the same effect as one clockwise quarter-turn.]
+#solution("5.5")[The inverse operation first rotates clockwise, then halves the first coordinate.
+$ S^(-1)R^(-1)=mat(1/2,0;0,1)mat(0,1;-1,0)=mat(0,1/2;-1,0). $
+  Applied to $(5,-6)$ this gives $(-3,-5)$. Stretch to $(-6,-5)$ and rotate to $(5,-6)$.]
+
+#pagebreak()
+#solution("5.6")[The vectors $(0,0)$ and $(-2,1)$ both give zero. In general $H(x,y)$ has components $x+2y$ and $2(x+2y)$. The second is twice the first, so $(0,1)$ cannot occur.]
+#solution("5.7")[Swap the rows to get $x+3y=7$ and $2x+y=4$. Subtracting twice the first from the second gives $-5y=4-14=-10$. Hence $y=2$ and $x=1$. The readings are $2+2=4$ and $1+6=7$. The coefficient entries and elimination multipliers stayed fixed. Only the right-hand sides changed.]
+#solution("5.8")[For the original readings the inverse gives
+$ 1/5 mat(3,-1;-1,2) vec(7,11)=1/5 vec(21-11,-7+22)=vec(2,3). $
+  The desired change in the readings is $e_1$. Select column 1 of the inverse to obtain $(3/5,-1/5)$. The first reading rises by $6/5-1/5=1$ and the second changes by $3/5-3/5=0$.]
+#solution("5.9")[The four images in order are $(0,0)$, $(2,1)$, $(1,3)$ and $(3,4)$. Swapping columns exchanges the second and third points. The final corner is the sum of the columns and stays put. The same four corners enclose the same parallelogram, traversed with opposite orientation when following the corresponding edges.]
+#solution("5.10")[The signed factors are $det S=2$, $det R=0-(-1)(1)=1$ and $det J=-1$. The rotation and reflection preserve ordinary area. Only the reflection reverses orientation. The stretch doubles area.]
+#solution("5.11")[The base area remains 6. The signed height is $-5$, giving determinant $-30$ and volume 30. With last coordinate zero all three columns lie in the horizontal coordinate plane. The image has zero volume even though none of its three edges is zero.]
+
+#pagebreak()
+#solution("5.12")[Column 3 contains $1,0,3$ with signs $+,-,+$. Deleting row 1 and column 3 leaves a determinant $1(0)-1(2)=-2$. Deleting row 3 and column 3 leaves $0(1)-2(1)=-2$. Thus
+$ det K=1(-2)+3(-2)=-8. $
+  The middle term is zero whatever its minor. Skipping that multiplication changes no other sign. Count signs using the original positions.]
+#solution("5.13")[Write $d=det D$. The swap changes $d$ to $-d$. Dividing a single row by 3 gives $-d/3$. The remaining replacements preserve this number. The triangular determinant is $1(2)(5)=10$, so $-d/3=10$ and $d=-30$.]
+#solution("5.14")[The identity has determinant 1. Thus $5 det(G^(-1))=1$. Using the actual entries,
+$ det(G^(-1))=3/5 dot 2/5-(-1/5)(-1/5)=5/25=1/5. $
+  Doubling a two-by-two matrix doubles its first row and then doubles its second row, giving a factor $2 times 2=4$.]
+#solution("5.15")[The two equations in the first case are $x_1+2x_2=4$ and $3x_1+6x_2=12$. Subtracting three times row 1 leaves zero. All pairs $(4-2s,s)$ work. Replacing 12 by 11 gives the contradiction $0=-1$. Both systems have the same singular coefficient matrix. Consistency depends on the right-hand side as well.]
+#solution("5.16")[With $m$ and $n$ pages the determinant is $n-m$. If $m != n$, the inverse gives
+$ vec(f,p)=1/(n-m) mat(n,-m;-1,1) vec(u,v)
+  =vec((n u-m v)/(n-m),(v-u)/(n-m)). $
+  If the counts agree, unequal bills contradict the model and equal bills give one constraint on two real unknowns.]

@@ -16,7 +16,7 @@ A gradual finite-dimensional course built around systems, vector spaces, linear 
 | 3 | Eigenvalues, Diagonalization and Applications | 8 |
 | 4 | Inner Products and Spectral Geometry | 9, 10 |
 
-[Lay allocation](../../sources/lay-2016-linear-algebra-5.md) · [Unit 1, Section 1](unit-01/sections/section01/main.typ) · [Section 2](unit-01/sections/section02/main.typ) · [Section 3](unit-01/sections/section03/main.typ) · [Section 4](unit-01/sections/section04/main.typ)
+[Lay allocation](../../sources/lay-2016-linear-algebra-5.md) · [Unit 1, Section 1](unit-01/sections/section01/main.typ) · [Section 2](unit-01/sections/section02/main.typ) · [Section 3](unit-01/sections/section03/main.typ) · [Section 4](unit-01/sections/section04/main.typ) · [Section 5](unit-01/sections/section05/main.typ)
 
 Build from the repository root with Typst 0.14 or later.
 

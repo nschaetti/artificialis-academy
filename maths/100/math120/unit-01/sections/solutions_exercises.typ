@@ -109,3 +109,46 @@ $ y=(15-t)/7, quad x=13-4y-2t=(31-10t)/7. $
     $ 45 <= x <= 70. $
     Taking $x=60$ gives $(60,60,80)$ vehicles per hour. At the lower endpoint the direct road to C is full. At the upper endpoint the road from B to C is full.
 ]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 5]
+#solution("5.1")[The products have sizes $2 times 2$ and $3 times 3$ respectively. For $A B$, take each column of $B$ in turn.
+$ A vec(2,1,0)=vec(4,3), quad A vec(1,0,-1)=vec(2,-1). $
+  Thus $A B=mat(4,2;3,-1)$. Column 2 of $B A$ is $B vec(2,3)=vec(7,2,-3)$. The remaining columns are unnecessary.]
+#solution("5.2")[Two quarter-turns give $R^2=mat(-1,0;0,-1)$, and four give $R^4=I_2$. Track $(x,y)$ under the remaining product. First $R$ gives $(-y,x)$, then $S$ gives $(-2y,x)$, then the clockwise turn gives $(x,2y)$. Thus $R^(-1)S R=mat(1,0;0,2)$. The horizontal axis is fixed point by point and vertical lengths are doubled.]
+#solution("5.3")[The action is $(x,y) arrow.r (x+2y,y)$. To undo it, subtract twice the second coordinate from the first. Hence $T^(-1)=mat(1,-2;0,1)$. Both products have diagonal entries 1 and lower left entry 0. Their upper right entries are $-2+2=0$ and $2-2=0$ respectively.]
+#solution("5.4")[Put $x+2y=6$ first. Subtract three copies of that equation from $3x+y=8$ to obtain $-5y=-10$. Thus $y=2$ and $x=2$. The determinant in the original order is $3(2)-1=5$. The inverse check gives
+$ 1/5 mat(2,-1;-1,3)vec(8,6)=1/5 vec(16-6,-8+18)=vec(2,2). $]
+
+#pagebreak()
+#solution("5.5")[Subtract twice row 1 from row 2, then twice the new row 2 from row 1.
+$ mat(1,2,1,0;2,5,0,1,augment:#2)
+  quad arrow.r quad mat(1,2,1,0;0,1,-2,1,augment:#2)
+  quad arrow.r quad mat(1,0,5,-2;0,1,-2,1,augment:#2). $
+  The right block is the inverse. Indeed
+$ mat(1,2;2,5)mat(5,-2;-2,1)=mat(5-4,-2+2;10-10,-4+5)=I_2. $
+  With 4 in place of 5, the left side of the second row becomes zero after the first move. There is no second pivot, so the matrix is singular.]
+#solution("5.6")[Use the two given edges as columns. The determinant is $3(2)-(-1)(1)=7$. A diagonal splits the parallelogram into two triangles of equal area, so the requested area is $7/2$. Exchanging the edges gives determinant $-7$ and leaves both ordinary areas unchanged.]
+#solution("5.7")[The matrix is triangular, giving $2(-3)(5)=-30$. The volume is 30. A row interchange gives determinant 30. Multiplying one row of that new matrix by $-2$ yields $-60$, hence volume 60.]
+#solution("5.8")[The first-row expansion gives
+$ 1(6-3)-1(4-1)+1(6-3)=3-3+3=3. $
+  In particular, deleting the first row and third column leaves $mat(2,3;1,3)$, with determinant $2(3)-3(1)=3$.
+
+  For elimination subtract twice row 1 from row 2 and once from row 3. The lower rows become $(0,1,-1)$ and $(0,2,1)$. Subtract twice the new row 2 from row 3 to get $(0,0,3)$. All moves preserve the determinant, so it is $1(1)(3)=3$. Every right-hand side has exactly one real solution. Physical restrictions still need checking.]
+
+#pagebreak()
+#solution("5.9")[The two product determinants are $(-2)(5)=-10$ and $5(-2)=-10$. Scaling all three rows gives $det(2A)=2^3(-2)=-16$. Finally $det(A^(-1)B)=5/(-2)=-5/2$. Equality of signed scale factors does not imply equality of matrices. The two products in Example 5.3 both have determinant 2 but act differently. To obtain a three-dimensional example, let each transformation also leave a third coordinate fixed.]
+#solution("5.10")[Expand down column 1. The determinant is $2t-4$, so only $t=2$ is exceptional. The equations for a zero output become $x+2y=0$, $2y+z=0$ and $4y+2z=0$. Taking $y=1$ gives the nonzero input $(-2,1,-2)$. Direct substitution gives zero in all three rows.]
+#solution("5.11")[Two pivots occupy both rows, so there is no row available for a contradiction in an augmented system. Every two-component output is attainable. Only two of the three coefficient columns have pivots, leaving one free variable. Every attainable output therefore has infinitely many real inputs. The matrix is rectangular, so its determinant and a two-sided inverse are unavailable.]
+#solution("5.12")[
+  *(a)* Example 5.12 gave $det K=-8$, so one swap should give a positive determinant. Swap the first two rows, subtract twice the new first row from the third and then add the second row to the third.
+  $ mat(1,1,0,3;0,2,1,7;2,0,3,11,augment:#3)
+    quad arrow.r quad mat(1,1,0,3;0,2,1,7;0,0,4,12,augment:#3). $
+    The swapped coefficient matrix has determinant $1(2)(4)=8$.
+ 
+  *(b)* The last equation gives $z=3$. Then $2y+3=7$ gives $y=2$, and $x+y=3$ gives $x=1$. The original readings are $2(2)+3=7$, $1+2=3$ and $2(1)+3(3)=11$.
+ 
+  *(c)* Replace column 3 in the original order. The new determinant is
+    $ det mat(0,2,7;1,1,3;2,0,11)=-2(11-6)+7(0-2)=-24. $
+    Divide by the original determinant to obtain $z=(-24)/(-8)=3$.
+]

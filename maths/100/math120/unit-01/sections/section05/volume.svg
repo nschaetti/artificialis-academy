@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="193" viewBox="0 0 600 193">
+<polygon points="67,158 165,158 227,123 129,123" fill="#EAF1F7" stroke="#215E9A" stroke-width="1.4"/>
+<polygon points="67,158 165,158 165,59 67,59" fill="#CEE3F5" stroke="#215E9A" stroke-width="1.4"/>
+<polygon points="165,158 227,123 227,24 165,59" fill="#AACCE6" stroke="#215E9A" stroke-width="1.4"/>
+<polygon points="67,59 165,59 227,24 129,24" fill="#EAF3FA" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="67" y1="59" x2="67" y2="158" stroke="#B54B21" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="55" y="111" font-size="15" fill="#B54B21" font-family="DejaVu Sans" text-anchor="middle">4</text>
+<text x="116" y="178" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="212" y="159" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">3</text>
+<polygon points="352,158 450,158 512,123 414,123" fill="#EAF1F7" stroke="#215E9A" stroke-width="1.4"/>
+<polygon points="352,158 450,158 492,59 394,59" fill="#CEE3F5" stroke="#215E9A" stroke-width="1.4"/>
+<polygon points="450,158 512,123 554,24 492,59" fill="#AACCE6" stroke="#215E9A" stroke-width="1.4"/>
+<polygon points="394,59 492,59 554,24 456,24" fill="#EAF3FA" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="394" y1="59" x2="394" y2="158" stroke="#B54B21" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="382" y="111" font-size="15" fill="#B54B21" font-family="DejaVu Sans" text-anchor="middle">4</text>
+<text x="401" y="178" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">2</text>
+<text x="497" y="159" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">3</text>
+<line x1="352" y1="59" x2="394" y2="59" stroke="#163451" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="373" y="49" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">1</text>
+</svg>

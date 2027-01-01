@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180">
+<line x1="30" y1="146" x2="30" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="65" y1="146" x2="65" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="100" y1="146" x2="100" y2="6" stroke="#163451" stroke-width="1" />
+<line x1="135" y1="146" x2="135" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="170" y1="146" x2="170" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="30" y1="146" x2="170" y2="146" stroke="#D5E3F0" stroke-width="1" />
+<line x1="30" y1="111" x2="170" y2="111" stroke="#163451" stroke-width="1" />
+<line x1="30" y1="76" x2="170" y2="76" stroke="#D5E3F0" stroke-width="1" />
+<line x1="30" y1="41" x2="170" y2="41" stroke="#D5E3F0" stroke-width="1" />
+<line x1="30" y1="6" x2="170" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<polygon points="100,111 135,111 135,76 100,76" fill="#C9E1F5" stroke="#215E9A" stroke-width="1.4"/>
+<circle cx="135" cy="111" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<text x="100" y="169" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Start</text>
+<line x1="230" y1="146" x2="230" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="265" y1="146" x2="265" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="300" y1="146" x2="300" y2="6" stroke="#163451" stroke-width="1" />
+<line x1="335" y1="146" x2="335" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="370" y1="146" x2="370" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="230" y1="146" x2="370" y2="146" stroke="#D5E3F0" stroke-width="1" />
+<line x1="230" y1="111" x2="370" y2="111" stroke="#163451" stroke-width="1" />
+<line x1="230" y1="76" x2="370" y2="76" stroke="#D5E3F0" stroke-width="1" />
+<line x1="230" y1="41" x2="370" y2="41" stroke="#D5E3F0" stroke-width="1" />
+<line x1="230" y1="6" x2="370" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<polygon points="300,111 300,41 265,41 265,111" fill="#C9E1F5" stroke="#215E9A" stroke-width="1.4"/>
+<circle cx="300" cy="41" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<text x="300" y="169" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Stretch, then turn</text>
+<line x1="430" y1="146" x2="430" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="465" y1="146" x2="465" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="500" y1="146" x2="500" y2="6" stroke="#163451" stroke-width="1" />
+<line x1="535" y1="146" x2="535" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="570" y1="146" x2="570" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<line x1="430" y1="146" x2="570" y2="146" stroke="#D5E3F0" stroke-width="1" />
+<line x1="430" y1="111" x2="570" y2="111" stroke="#163451" stroke-width="1" />
+<line x1="430" y1="76" x2="570" y2="76" stroke="#D5E3F0" stroke-width="1" />
+<line x1="430" y1="41" x2="570" y2="41" stroke="#D5E3F0" stroke-width="1" />
+<line x1="430" y1="6" x2="570" y2="6" stroke="#D5E3F0" stroke-width="1" />
+<polygon points="500,111 500,76 430,76 430,111" fill="#C9E1F5" stroke="#215E9A" stroke-width="1.4"/>
+<circle cx="500" cy="76" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<text x="500" y="169" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Turn, then stretch</text>
+</svg>
