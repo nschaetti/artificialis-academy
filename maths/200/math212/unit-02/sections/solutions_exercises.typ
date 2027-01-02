@@ -56,3 +56,22 @@
 #solution("3.7")[The loops give $8-3=5$ and $3-6=-3$. The two traversals of $V$ cancel, leaving $U$ out and $W$ back. The combined circulation is therefore $8-6=2$.]
 
 #solution("3.8")[The large square has zero horizontal contributions. Its right side gives 2 and its left gives $-2$ since $x^2=1$ on both. The smaller square gives $1-0=1$ from its vertical sides. Thus a zero total on one boundary can hide nonzero circulation on a smaller circuit.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 4]
+
+#solution("4.1")[Substitution gives $1-2t+2t^2-t^3$ with derivative $-2+4t-3t^2$. The gradient is $(y,x+2y)$. Its dot product with $(2t,-1)$ along the path is $2t(1-t)-(t^2+2-2t)$, the same expression. Integration gives $-2+2-1=-1$, matching $f(1,0)-f(0,1)=0-1$.]
+
+#solution("4.2")[The endpoint difference is $-4-1=-5$. The field is $(2x,-2y)$. Along the first leg $integral_1^0 2x dif x=-1$. Along the second $integral_0^2 (-2y) dif y=-4$. The sum is $-5$.]
+
+#solution("4.3")[The first leg contributes $-12(9-4)=-60$ J. The descent gives $-12(1-9)=96$ J. Gravity does 36 J in total, so the potential energy decreases by 36 J.]
+
+#solution("4.4")[Integration gives $f=x^3+2x y+g(y)$. The second component requires $g'=cos y$, so $g=sin y+5$ after imposing the initial value. The integral is $(1+pi+1+5)-5=2+pi$.]
+
+#solution("4.5")[Integrating the first component gives $f=x^2 y+x y^2+g(y)$. Matching the second gives $g'=0$. The endpoint difference is 2. Along the curve the dot product is $(2t^3+t^4)+(t^2+2t^3)2t=4t^3+5t^4$. Integration from 0 to 1 gives $1+1=2$.]
+
+#solution("4.6")[Integrate $y z$ in $x$ to get $x y z+g(y,z)$. The last two components give $g_y=1$ and $g_z=2z$, so take $f=x y z+y+z^2$. The endpoints are $(1,0,0)$ and $(1,0,2 pi)$, giving $4 pi^2$. The horizontal projection closes but the space curve does not.]
+
+#solution("4.7")[Matching $P_y$ and $Q_x$ requires $k=3$. In that case $f=3x y+x^2+2y^2$ works. For general $k$ the contributions from the bottom, right, top and left are $1,5,-k-1,-2$. Their sum is $3-k$, nonzero whenever $k != 3$.]
+
+#solution("4.8")[The endpoints both have value 1, so the gradient integral is zero. In fact the gradient is radial and perpendicular to the tangent everywhere. Its magnitude is 2 and the arc has length $pi$, giving $2 pi$ for the scalar integral. Only the signed tangential integral is an endpoint difference.]

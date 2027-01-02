@@ -55,3 +55,20 @@ $ integral_0^1 (-12+20t-8t^2) dif t=-12+10-8/3=-14/3. $]
 #solution("3.6")[There are three vertical joins per row and four horizontal joins between rows, giving $2 times 3+4=10$ pairs. The boundary has $4+2+4+2=12$ unit edges. Thus $2 times 10+12=32$. One reversed reading replaces 2 by $-2$, lowering the sum by 4 from 16 to 12.]
 
 #solution("3.7")[The outward trip via $(0,1)$ gives $0+1=1$. The direct return gives $-1/2$, leaving $1/2$. Adding Example 3.7 gives 1. The two diagonal traversals cancel. The remaining circuit goes up the left edge, across the top, down the right and back along the bottom, clockwise.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 4]
+
+#solution("4.1")[The three heights are 2, 1 and 2. The derivative $2t-2$ is negative before $t=1$ and positive afterwards. The walker loses one unit and regains one unit. The signed change is zero, while the uphill gain is one unit.]
+
+#solution("4.2")[The recorded height is $4u^2+1$. Its derivative is $8u$, so the rate at $C$ is 8, twice the previous rate. The change from $B$ to $C$ is still $5-1=4$. The walker covers the same climb in half the time.]
+
+#solution("4.3")[The values at $A,D,B$ are 7, 0 and 7. The two contributions are $-7$ and $+7$, giving zero. Adding 50 raises all three readings by the same amount, which cancels in each difference.]
+
+#solution("4.4")[Take $U=20(z-3)$ and $f=-U=20(3-z)$. The energy increases from $-20$ J to 40 J, giving $Delta U=60$ J. The mathematical potential falls from 20 J to $-40$ J. Thus $Delta f=-60$ J, equal to the work of gravity.]
+
+#solution("4.5")[Integration in $y$ gives $f=x^2 y+2y^2+h(x)$. Comparing $2x y+h'(x)$ with $2x y+3$ gives $h=3x+c$. At $(1,1)$ the sum is $1+2+3+c$, so choose $c=-6$.]
+
+#solution("4.6")[Along the segment, $F=(4t^2+3,4t^2+4t)$ and $r'=(2,1)$. The dot product is $12t^2+4t+6$. Integration from 0 to 1 gives $4+2+6=12$. The route via $D$ in reverse contributes $-12$, so the circulation is zero.]
+
+#solution("4.7")[The first two components still give $f=x y z+x^2+y^2+h(z)$. The last requires $h'(z)=3z^2+x$, impossible for a function of $z$ alone. Indeed $P_z=y$ while $R_x=y+1$. These would be equal mixed derivatives of a smooth potential.]
