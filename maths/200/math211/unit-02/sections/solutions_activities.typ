@@ -61,3 +61,21 @@ Applying the display row gives $(-5/3)0.52+5.2/6=0$. Grouping the factors differ
 #solution("4.6")[The residuals become $2+s$ and $-1+2s$. The loss is
 $ 1/2 ((2+s)^2+(-1+2s)^2)=5/2+5/2 s^2. $
 Every nonzero step in this parameter alone increases the loss. Reducing $a$ by 0.01 instead predicts a decrease of 0.01. The new residuals are 1.99 and $-1.01$, giving $1/2 (1.99^2+1.01^2)=2.4901$, a decrease of 0.0099.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 5]
+#solution("5.1")[The linear change is $2(-0.1)-0.05=-0.25$. The remainder is $1/2 (0.1^2+0.05^2)=0.00625$. The exact change is therefore $-0.24375$. Halving the step halves the linear part to $-0.125$ and divides the remainder by four, giving $0.0015625$.]
+
+#solution("5.2")[The two cross terms in $x^T K x=4x_1 x_2-4x_2 x_1$ cancel for every $x$. At the given point, $S x=(4,7)^T$, so both values are $1(4)+2(7)=18$. Both gradients are $2S x=(8,14)^T$ because $K+K^T=0$.]
+
+#solution("5.3")[The correction multiplies the last column by 0.01, giving $W h=(-0.01,0.02)^T$. The residual becomes $(1.99,-0.98)^T$. The predicted loss is $2.5-0.04=2.46$, while direct calculation gives
+$ 1/2 (1.99^2+0.98^2)=2.46025. $
+The difference is $1/2 norm(W h)^2=0.00025$.]
+
+#solution("5.4")[The last column gives $W h=(-0.1,0.2)^T$ and the change in the coefficient still gives $H x=(-0.2,0)^T$. The only changed coefficient multiplies the second input, which has zero increment. Thus $H h=0$ and the exact change equals the predicted $(-0.3,0.2)^T$.]
+
+#solution("5.5")[The two entries give $4(0.01)-1(0.04)=0$. But $H x=(0.02,0.04)^T$ is nonzero. It is perpendicular to the residual. The loss therefore increases by the quadratic term alone, $1/2 (0.02^2+0.04^2)=0.001$, giving 2.501.]
+
+#solution("5.6")[The original $H$ has a zero in position $(1,1)$, so this gradient entry contributes nothing to the test. Choose a matrix with a single 1 there. The residual becomes $(2+2s,-1)^T$, so
+$ phi(s)=2.5+4s+2s^2. $
+The two losses are 2.5402 and 2.4602. Their difference divided by 0.02 gives 4, the first entry of the gradient. A directional test checks only the weighted sum selected by its direction.]

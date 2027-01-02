@@ -75,3 +75,23 @@ The outputs simplify to $x^2-y^2$ and $(x+y)^2$. Their rows are $(2x,-2y)$ and $
 #solution("4.7")[The inner Jacobian is diagonal with entries 1 and 2. The student uses $(0,2)$ as the outer row and obtains $(0,4)$. In fact $F(0,1)=(1,2)$, so the row is $(2,4)$ and the product is $(2,8)$. Both points have two coordinates, so the shapes agree.]
 
 #solution("4.8")[On both axes $G$ is zero, so both partial derivatives at zero are zero. But $G(t,t)=1/2$ for every nonzero $t$. The composition jumps at zero and has no derivative there. The outer map fails even continuity at $F(0)$, hence fails the differentiability hypothesis.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 5]
+#solution("5.1")[The gradient is $2x=(2,-4,6)^T$ and the Jacobian is the row $(2,-4,6)$. Its product with $h$ is $0.2-0.6=-0.4$. The remainder $norm(h)^2=0.02$ gives an exact change of $-0.38$, from 14 to 13.62.]
+
+#solution("5.2")[Multiplying $mat(2,4;4,4)$ by $(2,-1)^T$ gives $(0,4)^T$. Directly, the partial derivatives of $x_1^2+4x_1 x_2+2x_2^2$ are $2x_1+4x_2$ and $4x_1+4x_2$, again giving 0 and 4. The shortcut gives $(-4,-4)^T$ because it incorrectly treats $A$ as symmetric.]
+
+#solution("5.3")[Set $h_3=1$. The second row gives $h_2=-2$ and the first gives $h_1=5$. Then $W(x+s h)=W x$ for every $s$, so the loss remains 2.5. The gradient check gives $(2,3,-4) dot (5,-2,1)=10-6-4=0$. The exact identity establishes constancy beyond first order.]
+
+#solution("5.4")[Expansion gives $X^2+X H+H X+H^2$. The last term has Frobenius norm at most $norm(H)_"F"^2$ by applying the matrix–vector bound to each column. Hence $D P(X)[H]=X H+H X$. Here $X H=H$ and $H X=2H$. Their sum is $3H$, whereas the shortcut gives $2H$.]
+
+#solution("5.5")[The change $u^T H v$ has coefficients $u_i v_j$, so the gradient is $u v^T=mat(3,0,1;-6,0,-2)$. Since $v_2=0$, the second column never enters the value.]
+
+#solution("5.6")[The residual is $(3,-2)^T$. The input gradient is $W^T r=(3,4,-7)^T$, the weight gradient is $mat(6,-3,3;-4,2,-2)$ and the bias gradient is $(3,-2)^T$. The predicted change is $3(-0.02)-2(0.01)=-0.08$.]
+
+#solution("5.7")[Each penalty term $lambda W_(i j)^2/2$ contributes $lambda W_(i j)$. The gradient becomes $r x^T+lambda W$. Entry $(1,2)$ is $-2+0.1(2)=-1.8$.]
+
+#solution("5.8")[Add the two outer products:
+$ mat(1,2;-1,-2)+mat(-2,-1;4,2)=mat(-1,1;3,0). $
+The mean gives half this matrix. The product of the sums would also pair each residual with the other observation’s input, adding two cross terms absent from the loss.]
