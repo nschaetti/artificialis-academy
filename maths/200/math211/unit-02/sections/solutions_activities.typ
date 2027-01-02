@@ -79,3 +79,21 @@ The difference is $1/2 norm(W h)^2=0.00025$.]
 #solution("5.6")[The original $H$ has a zero in position $(1,1)$, so this gradient entry contributes nothing to the test. Choose a matrix with a single 1 there. The residual becomes $(2+2s,-1)^T$, so
 $ phi(s)=2.5+4s+2s^2. $
 The two losses are 2.5402 and 2.4602. Their difference divided by 0.02 gives 4, the first entry of the gradient. A directional test checks only the weighted sum selected by its direction.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 6]
+#solution("6.1")[We need $(w-5)^2=25-A$. For 24.96 the right side is 0.04, giving $(4.8,5.2)$ and $(5.2,4.8)$. At 25 the two branches meet at $(5,5)$. For 25.04 the right side is negative, so there is no real solution.]
+
+#solution("6.2")[For a unit area step at fixed perimeter, $u+v=0$ and $4u+6v=1$, giving $u=-1/2$ and $v=1/2$. For a unit perimeter step at fixed area, $u+v=1/2$ and $4u+6v=0$, giving $u=3/2$ and $v=-1$. Thus
+$ J_G(24,20)=mat(-1/2,3/2;1/2,-1). $
+Multiply the first column by 0.19 and add the result to $(6,4)^T$. The predicted dimensions are $(5.905,4.095)$. The predicted width exceeds the exact width by 0.005 cm.]
+
+#solution("6.3")[The diagonal entries are $3x^2$ and 1, so the determinant is zero at $(0,2)$. The inverse is $(u,v) mapsto (root(3,u),v)$. Along the first coordinate the first component has difference quotient $root(3,s)/s$ at zero. Taking $s=t^3$ gives $1/t^2$, which has no finite limit.]
+
+#solution("6.4")[At $Q$, $F_x=10$ and $F_y=0$. We may solve for $x$ and obtain $(dif x)/(dif y)=-F_y/F_x=0$. The predicted value is 5. The positive root is $sqrt(25-0.1^2)=sqrt(24.99) approx 4.999$. The horizontal change is invisible to first order.]
+
+#solution("6.5")[Since $B=-I_2$, the two columns solve systems with right sides $(1,0)^T$ and $(0,1)^T$. Inverting the state block gives
+$ J_g(2,5)=1/4 mat(3,-1;-2,2). $
+For an increase in $p$ alone, $u$ increases and $v$ decreases. Keeping $2u+3v$ fixed requires the increase in $2u$ to be offset by a decrease in $3v$.]
+
+#solution("6.6")[Here $c=(0,1)^T$, so $2lambda_1+2lambda_2=0$ and $lambda_1+3lambda_2=1$. The settings gradient is $lambda=(-1/2,1/2)^T$, the transpose of the second row above. The predicted score change is $-0.04/2+0.02/2=-0.01$, exactly the predicted change in $v$.]

@@ -95,3 +95,23 @@ The outputs simplify to $x^2-y^2$ and $(x+y)^2$. Their rows are $(2x,-2y)$ and $
 #solution("5.8")[Add the two outer products:
 $ mat(1,2;-1,-2)+mat(-2,-1;4,2)=mat(-1,1;3,0). $
 The mean gives half this matrix. The product of the sums would also pair each residual with the other observation’s input, adding two cross terms absent from the loss.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 6]
+#solution("6.1")[The readings are $(21,20)$. The forward Jacobian has rows $(3,7)$ and $(2,2)$, with determinant $-8$. Hence
+$ J_G(21,20)=mat(-1/4,7/8;1/4,-3/8). $
+Multiplying by $(-0.08,0)^T$ gives $(0.02,-0.02)^T$. The predicted dimensions are 7.02 cm and 2.98 cm.]
+
+#solution("6.2")[The columns are $e^x (cos y,sin y)^T$ and $e^x (-sin y,cos y)^T$. The determinant $e^(2x)$ is positive everywhere, but $(0,0)$ and $(0,2pi)$ both map to $(1,0)$. At $(0,pi/2)$ the forward matrix is $mat(0,-1;1,0)$. The inverse Jacobian at $(0,1)$ on this branch is $mat(0,1;-1,0)$.]
+
+#solution("6.3")[The square map identifies $(1,s)$ with $(1,-s)$ for arbitrarily small nonzero $s$. The cube map has continuous inverse $(u,v) mapsto (u,root(3,v))$. Both forward Jacobians have a zero second column at $(1,0)$, so neither inverse can be differentiable there.]
+
+#solution("6.4")[Subtract 7 to form $F$. At $(1,2)$ we have $F=0$, $F_x=2x+y=4$ and $F_y=x+2y=5$. Thus $y$ is locally a function of $x$, with slope $-4/5$. The tangent line $y=2-4/5 (x-1)$ gives 1.96 at 1.05.]
+
+#solution("6.5")[The equation holds at the given point and $F_z=3z^2+x=5$. The parameter row is $(z,1)=(1,1)$. Thus $J_z$ for the solution function is $(-1/5,-1/5)$. The predicted change is $-(0.03-0.08)/5=0.01$, giving $z approx 1.01$.]
+
+#solution("6.6")[Substitution of $v=2-u^2$ gives $3u^2-2u-1=(3u+1)(u-1)=0$. The second state is $(-1/3,17/9)$. The determinant $6u-2$ equals 4 at the original state and $-4$ at the other. Each state is isolated in its own neighbourhood.]
+
+#solution("6.7")[Take $F=z-x-alpha z^2$. The state derivative is $1-2alpha z=0.6$. The parameter derivatives of the solution are $1/(1-2alpha z)$ and $z^2/(1-2alpha z)$, both $5/3$ here. The test fails at $alpha z=1/2$.]
+
+#solution("6.8")[Direct dependence on the settings contributes $(p,0)^T$. Adding this to the indirect gradient gives $(7/4,3/4)^T$. The predicted change is $0.07+0.015=0.085$. The state calculation alone gives 0.005 and misses $2(0.04)=0.08$.]
