@@ -56,3 +56,48 @@ The same displacement always raises the affine score by 2. Its effect after clip
 #solution("1.12")[Set $x=0_V$. The hypothesis gives $T(h)-T(0_V)=L(h)$ for every $h$. Rearranging,
 $ T(h)=L(h)+T(0_V). $
 This is affine with the specified linear part. If $T(0_V)=0_W$, it reduces to $T=L$ and is linear. The earlier counterexample assumed only preservation of zero. Squaring fails the additional displacement hypothesis since a step of one produces a change of $2x+1$.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 2]
+#solution("2.1")[Place the three pairs in order as columns to obtain $A=mat(1,3,-1;-2,0,4)$. The column calculation is
+$ 2(1,-2)-(3,0)+3(-1,4)=(-4,8). $
+The first row gives $2-3-3=-4$ and the second gives $-4+0+12=8$. Both methods give the same output.]
+#solution("2.2")[The standard images are $(1,2,0)$ and $(-1,1,3)$. The product
+$ mat(1,-1;2,1;0,3) vec(-1,4)=vec(-5,2,12) $
+agrees with direct evaluation of $(-1-4,2(-1)+4,3(4))$.]
+#solution("2.3")[Since $(0,1)=(1,1)-(1,0)$, its image is $(5,3)-(2,-1)=(3,4)$. Hence
+$ A=mat(2,3;-1,4), quad A vec(-2,3)=vec(5,14). $
+Alternatively $(-2,3)=-5(1,0)+3(1,1)$, giving $-5(2,-1)+3(5,3)=(5,14)$.]
+#solution("2.4")[The images of $1,t,t^2$ are $(1,1)$, $(0,2)$ and $(0,4)$. The matrix is
+$ mat(1,0,0;1,2,4). $
+The polynomial $t^2-2t$ vanishes at both inputs. Its coordinate vector $(0,-2,1)$ therefore maps to zero. Several polynomials may have the same readings, but each basis polynomial has one specified output. These outputs uniquely fix the matrix.]
+#solution("2.5")[The shift of 6 at height 4 gives $k=3/2$. The corners $(0,0),(1,0),(1,1),(0,1)$ become $(0,0),(1,0),(5/2,1),(3/2,1)$. The matrix $mat(1,3/2;0,1)$ has determinant 1, so the image area is one square unit.]
+
+#pagebreak()
+#solution("2.6")[The unit inputs become $(1,k)$ and $(0,1)$. The matrix is $mat(1,0;k,1)$. For $k=-2$, the point $(3,5)$ becomes $(3,5-6)=(3,-1)$. To reverse the operation, add twice the horizontal coordinate to the vertical one. This gives $(3,-1+6)=(3,5)$.]
+#solution("2.7")[A horizontal shear with $k=1$ has determinant 1, yet it sends the vertical unit step to $(1,1)$ of length $sqrt(2)$. A reflection in the horizontal axis has matrix $mat(1,0;0,-1)$ and determinant $-1$. Its absolute determinant is 1, so it preserves area while reversing orientation.]
+#solution("2.8")[The offset is $b=(-1,3)$. The image differences are $(1,4)-b=(2,1)$ and $(-2,5)-b=(-1,2)$. Thus
+$ G(x,y)=mat(2,-1;1,2) vec(x,y)+vec(-1,3). $
+The predicted image of $(2,-1)$ is $(5,0)+(-1,3)=(4,3)$. The later measurement differs by $(0,1)$. No single affine map can fit all four observations exactly.]
+#solution("2.9")[The second reading is twice the first and adds no new constraint. Choose column 2 freely as $w=(a,b)$. Column 1 must then be $(3,1)-2w$. All compatible matrices are
+$ mat(3-2a,a;1-2b,b), quad a,b in RR. $
+Measuring $(0,1)$ fixes $w$ directly. Measuring any direction outside the line through $(1,2)$ would also complete a basis.]
+#solution("2.10")[Construct the matrix with columns $w_1,dots.c,w_n$. Multiplication by this matrix is linear and selecting column $j$ gives the required $w_j$, proving existence. Any other linear map with these images agrees on every combination of the standard inputs, hence everywhere. If all columns vanish, the result is the unique zero map. Uniqueness of the rule does not require independence of the outputs.]
+
+#pagebreak()
+#solution("2.11")[Take $L(x,y)=(x,y)$ and $H(x,y)=(x,y+x y)$. The first is the identity. The product $x y$ vanishes at the origin and both standard unit points. Thus the two maps agree on the specified tests. At $(1,1)$ their outputs are $(1,1)$ and $(1,2)$. The failed identity is
+$ H(e_1+e_2)=(1,2) != (1,1)=H(e_1)+H(e_2). $]
+#solution("2.12")[
+  *(a) Check the directions.* The two input columns give determinant $2(1)-1(1)=1$. They form a basis of the plane. Every input is a unique combination of these directions. Applying the same coefficients to the measured outputs defines a linear candidate and forces its value everywhere.
+
+  *(b) Recover the standard images.* Subtract the second input from the first to obtain $e_1$. Subtract this vector from the second input to obtain $e_2$.
+  $ T(e_1)&=(5,1)-(3,2)=(2,-1), \
+    T(e_2)&=(3,2)-(2,-1)=(1,3). $
+  The standard matrix is $A=mat(2,1;-1,3)$. Check the calibration by computing $2(2,-1)+(1,3)=(5,1)$ and $(2,-1)+(1,3)=(3,2)$.
+
+  *(c) Test a new input.* The prediction is
+  $ T(3,-1)=3(2,-1)-(1,3)=(5,-6). $
+  This agrees with the reading. All three observations are consistent with the candidate. They do not prove that the device behaves linearly for every possible input.
+
+  *(d) Compare a repeated direction.* A test at $(4,2)$ would have to give $(10,2)$ by homogeneity. If it did, the second observation would only repeat the first constraint. To see the freedom explicitly, choose the first column $w$ arbitrarily and set the second column to $(5,1)-2w$. Every such matrix fits both collinear tests.
+]

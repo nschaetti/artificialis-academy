@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="186" viewBox="0 0 600 186">
+<line x1="39" y1="165" x2="39" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="75" y1="165" x2="75" y2="21" stroke="#163451" stroke-width="1" />
+<line x1="111" y1="165" x2="111" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="147" y1="165" x2="147" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="183" y1="165" x2="183" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="39" y1="165" x2="183" y2="165" stroke="#D5E3F0" stroke-width="1" />
+<line x1="39" y1="129" x2="183" y2="129" stroke="#163451" stroke-width="1" />
+<line x1="39" y1="93" x2="183" y2="93" stroke="#D5E3F0" stroke-width="1" />
+<line x1="39" y1="57" x2="183" y2="57" stroke="#D5E3F0" stroke-width="1" />
+<line x1="39" y1="21" x2="183" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<polygon points="75,129 111,129 111,93 75,93" fill="#C9E1F5" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="75" y1="129" x2="106.0" y2="129.0" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="111,129 102.0,126.0 102.0,132.0" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="75" y1="129" x2="75.0" y2="98.0" stroke="#B54B21" stroke-width="2.6" />
+<polygon points="75,93 72.0,102.0 78.0,102.0" fill="#B54B21" stroke="#B54B21" stroke-width="1.4"/>
+<text x="109" y="17" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Input</text>
+<line x1="239" y1="165" x2="239" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="275" y1="165" x2="275" y2="21" stroke="#163451" stroke-width="1" />
+<line x1="311" y1="165" x2="311" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="347" y1="165" x2="347" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="383" y1="165" x2="383" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="239" y1="165" x2="383" y2="165" stroke="#D5E3F0" stroke-width="1" />
+<line x1="239" y1="129" x2="383" y2="129" stroke="#163451" stroke-width="1" />
+<line x1="239" y1="93" x2="383" y2="93" stroke="#D5E3F0" stroke-width="1" />
+<line x1="239" y1="57" x2="383" y2="57" stroke="#D5E3F0" stroke-width="1" />
+<line x1="239" y1="21" x2="383" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<polygon points="275,129 347,93 347,57 275,93" fill="#C9E1F5" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="275" y1="129" x2="342.5278640450004" y2="95.23606797749979" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="347,93 337.6085144945009,94.34164078649988 340.2917960675006,99.70820393249937" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="275" y1="129" x2="275.0" y2="98.0" stroke="#B54B21" stroke-width="2.6" />
+<polygon points="275,93 272.0,102.0 278.0,102.0" fill="#B54B21" stroke="#B54B21" stroke-width="1.4"/>
+<text x="309" y="17" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Map A</text>
+<line x1="439" y1="165" x2="439" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="475" y1="165" x2="475" y2="21" stroke="#163451" stroke-width="1" />
+<line x1="511" y1="165" x2="511" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="547" y1="165" x2="547" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="583" y1="165" x2="583" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<line x1="439" y1="165" x2="583" y2="165" stroke="#D5E3F0" stroke-width="1" />
+<line x1="439" y1="129" x2="583" y2="129" stroke="#163451" stroke-width="1" />
+<line x1="439" y1="93" x2="583" y2="93" stroke="#D5E3F0" stroke-width="1" />
+<line x1="439" y1="57" x2="583" y2="57" stroke="#D5E3F0" stroke-width="1" />
+<line x1="439" y1="21" x2="583" y2="21" stroke="#D5E3F0" stroke-width="1" />
+<polygon points="475,129 547,93 511,57 439,93" fill="#C9E1F5" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="475" y1="129" x2="542.5278640450005" y2="95.23606797749979" stroke="#215E9A" stroke-width="2.6" />
+<polygon points="547,93 537.6085144945009,94.34164078649988 540.2917960675006,99.70820393249937" fill="#215E9A" stroke="#215E9A" stroke-width="1.4"/>
+<line x1="475" y1="129" x2="442.53553390593277" y2="96.53553390593274" stroke="#B54B21" stroke-width="2.6" />
+<polygon points="439,93 443.24264068711926,101.48528137423857 447.4852813742386,97.24264068711928" fill="#B54B21" stroke="#B54B21" stroke-width="1.4"/>
+<text x="509" y="17" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">Map B</text>
+</svg>

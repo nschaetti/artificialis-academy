@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="177" viewBox="0 0 600 177">
+<line x1="100" y1="138" x2="16" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="100" y1="138" x2="184" y2="138" stroke="#215E9A" stroke-width="1.6" />
+<line x1="121" y1="138" x2="37" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="79" y1="107" x2="163" y2="107" stroke="#215E9A" stroke-width="1.6" />
+<line x1="142" y1="138" x2="58" y2="14" stroke="#163451" stroke-width="2.6" />
+<line x1="58" y1="76" x2="142" y2="76" stroke="#163451" stroke-width="2.6" />
+<line x1="163" y1="138" x2="79" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="37" y1="45" x2="121" y2="45" stroke="#215E9A" stroke-width="1.6" />
+<line x1="184" y1="138" x2="100" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="16" y1="14" x2="100" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<circle cx="100" cy="45" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<text x="100" y="164" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">k = −1</text>
+<line x1="258" y1="138" x2="258" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="258" y1="138" x2="342" y2="138" stroke="#215E9A" stroke-width="1.6" />
+<line x1="279" y1="138" x2="279" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="258" y1="107" x2="342" y2="107" stroke="#215E9A" stroke-width="1.6" />
+<line x1="300" y1="138" x2="300" y2="14" stroke="#163451" stroke-width="2.6" />
+<line x1="258" y1="76" x2="342" y2="76" stroke="#163451" stroke-width="2.6" />
+<line x1="321" y1="138" x2="321" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="258" y1="45" x2="342" y2="45" stroke="#215E9A" stroke-width="1.6" />
+<line x1="342" y1="138" x2="342" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="258" y1="14" x2="342" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<circle cx="321" cy="45" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<text x="300" y="164" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">k = 0</text>
+<line x1="416" y1="138" x2="500" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="416" y1="138" x2="500" y2="138" stroke="#215E9A" stroke-width="1.6" />
+<line x1="437" y1="138" x2="521" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="437" y1="107" x2="521" y2="107" stroke="#215E9A" stroke-width="1.6" />
+<line x1="458" y1="138" x2="542" y2="14" stroke="#163451" stroke-width="2.6" />
+<line x1="458" y1="76" x2="542" y2="76" stroke="#163451" stroke-width="2.6" />
+<line x1="479" y1="138" x2="563" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="479" y1="45" x2="563" y2="45" stroke="#215E9A" stroke-width="1.6" />
+<line x1="500" y1="138" x2="584" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<line x1="500" y1="14" x2="584" y2="14" stroke="#215E9A" stroke-width="1.6" />
+<circle cx="542" cy="45" r="4.8" fill="#B54B21" stroke="white" stroke-width="1"/>
+<text x="500" y="164" font-size="15" fill="#163451" font-family="DejaVu Sans" text-anchor="middle">k = 1</text>
+</svg>
