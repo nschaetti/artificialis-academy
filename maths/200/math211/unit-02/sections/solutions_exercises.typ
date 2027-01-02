@@ -115,3 +115,21 @@ Multiplying by $(-0.08,0)^T$ gives $(0.02,-0.02)^T$. The predicted dimensions ar
 #solution("6.7")[Take $F=z-x-alpha z^2$. The state derivative is $1-2alpha z=0.6$. The parameter derivatives of the solution are $1/(1-2alpha z)$ and $z^2/(1-2alpha z)$, both $5/3$ here. The test fails at $alpha z=1/2$.]
 
 #solution("6.8")[Direct dependence on the settings contributes $(p,0)^T$. Adding this to the indirect gradient gives $(7/4,3/4)^T$. The predicted change is $0.07+0.015=0.085$. The state calculation alone gives 0.005 and misses $2(0.04)=0.08$.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 7]
+#solution("7.1")[The partials are $1/y=1/4$ and $-x/y^2=-1/2$. Multiplying by the respective inputs and dividing by the output 2 gives 1 and $-1$. The predicted fractional change is $0.02-0.02=0$. The common factor 1.02 cancels exactly in the quotient.]
+
+#solution("7.2")[The largest linear magnitude is $3(0.04)+8(0.01)=0.20$ square centimetres. The product of increments contributes at most $0.04(0.01)=0.0004$. Taking both errors at their positive limits gives an increase of 0.2004 square centimetres, so the bound is sharp.]
+
+#solution("7.3")[On the disk, the coefficient vector has length $sqrt(9+16)=5$. The step $(3/5,-4/5)$ attains 5. On the square choose $(1,-1)$ to get $3+4=7$, the sum of the absolute coefficients. Negating either maximiser gives the negative extreme in its own region.]
+
+#solution("7.4")[The identity $(s+t)^2+(s-t)^2=2(s^2+t^2)$ gives operator norm $sqrt(2)$. The first row reaches its positive maximum at $(1,1)/sqrt(2)$ and the second at $(1,-1)/sqrt(2)$. The directions differ, so no step gives both positive maxima.]
+
+#solution("7.5")[The predicted width change is $-Delta A/2+3 Delta P/2$. The bound is $0.04/2+3(0.02)/2=0.05$ cm. The largest increase occurs for an underestimated area and an overestimated perimeter, with errors $-0.04$ and $+0.02$.]
+
+#solution("7.6")[The variance is $4(0.02)^2+(0.03)^2-4(0.0003)=0.0013$, giving a standard deviation of about 0.0361. Zero covariance would give $sqrt(0.0025)=0.05$. Positive covariance reduces the spread because the two errors enter with opposite signs.]
+
+#solution("7.7")[The input limits are 0.1 and 0.0999. Opposite signs attain an absolute error of 0.1999. The nominal difference is 0.1, giving a relative error of 1.999 or 199.9%. Taking the first input low and the second high gives $99.9-99.9999=-0.0999$, reversing the sign.]
+
+#solution("7.8")[The slope magnitude increases with area. Its maximum is $1/(2sqrt(0.009))$, so the width error is at most $0.001/(2sqrt(0.009)) approx 0.0052705$ cm. At the endpoints the magnitudes are $sqrt(0.011)-0.1 approx 0.004881$ and $0.1-sqrt(0.009) approx 0.005132$ cm. The second is the exact maximum.]

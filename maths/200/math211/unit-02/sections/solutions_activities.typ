@@ -97,3 +97,19 @@ $ J_g(2,5)=1/4 mat(3,-1;-2,2). $
 For an increase in $p$ alone, $u$ increases and $v$ decreases. Keeping $2u+3v$ fixed requires the increase in $2u$ to be offset by a decrease in $3v$.]
 
 #solution("6.6")[Here $c=(0,1)^T$, so $2lambda_1+2lambda_2=0$ and $lambda_1+3lambda_2=1$. The settings gradient is $lambda=(-1/2,1/2)^T$, the transpose of the second row above. The predicted score change is $-0.04/2+0.02/2=-0.01$, exactly the predicted change in $v$.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 7]
+#solution("7.1")[The relative sensitivities to current and resistance are 2 and 1. The linear prediction is $2(0.01)-0.02=0$. The exact energy factor is $1.01^2 times 0.98=0.999698$, a decrease of 0.0302%. The square of the current increment and the products of increments survive the cancellation of the linear terms.]
+
+#solution("7.2")[The linear area change is $4(0.03)+6(-0.02)=0$. The exact change is the corner term $0.03(-0.02)=-0.0006$ square centimetres. The perimeter increases by $2(0.03-0.02)=0.02$ cm. The step lies in the kernel of the area row alone, so an area check misses this perimeter change.]
+
+#solution("7.3")[The squared length is $9s^2+t^2=1+8s^2$. It ranges from 1 to 9. The largest length is 3, attained at $(1,0)$ and $(-1,0)$. The smallest is 1, attained at $(0,1)$ and $(0,-1)$. The operator norm is therefore 3.]
+
+#solution("7.4")[On this branch the largest area gives the smallest width. The interval in centimetres is
+$ [5+sqrt(0.0064),5+sqrt(0.0136)] approx [5.08,5.11662]. $
+The endpoints round to 5.08 and 5.12. A positive area error of 0.011 gives 25.001, above the maximum for this perimeter. There is then no real pair of dimensions consistent with both readings.]
+
+#solution("7.5")[The linear change is $4U+6(-2/3 U)=0$ on every trial. The exact change is $U V=-(2/3)U^2$. Its mean is $-(2/3)(0.03)^2=-0.0006$ square centimetres. Despite zero linear spread, the area is underestimated on every trial for which $U!=0$.]
+
+#solution("7.6")[The derivative has magnitude 0.5, suggesting $0.01/0.5=0.02$ square centimetres. The permitted widths run from 5.99 to 6.01. Their areas are $25-0.99^2=24.0199$ and $25-1.01^2=23.9799$. Relative to 24, the allowable increase is 0.0199 and the allowable decrease is 0.0201. The guaranteed symmetric tolerance is 0.0199 square centimetres.]
