@@ -101,3 +101,43 @@ $ H(e_1+e_2)=(1,2) != (1,1)=H(e_1)+H(e_2). $]
 
   *(d) Compare a repeated direction.* A test at $(4,2)$ would have to give $(10,2)$ by homogeneity. If it did, the second observation would only repeat the first constraint. To see the freedom explicitly, choose the first column $w$ arbitrarily and set the second column to $(5,1)-2w$. Every such matrix fits both collinear tests.
 ]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 3]
+#solution("3.1")[The intermediate triple gives one real number. From $RR^2$ to $RR$ we obtain $(u+v)-2v+(u-v)=2u-2v$, represented by $mat(2,-2)$. The reverse would supply a single number to a two-input rule.]
+#solution("3.2")[For the single reading, $L D=mat(1/2,1/2)vec(1,1)=1$. For a pair,
+$ D L=vec(1,1)mat(1/2,1/2)=mat(1/2,1/2;1/2,1/2). $
+Only the first is an identity. The pairs $(2,0)$ and $(0,2)$ both give $(1,1)$ under the second product.]
+#solution("3.3")[Applying $B$ to the columns gives $(1,4)$ and $(2,-1)$. Hence
+$ B A=mat(1,2;4,-1), quad (B A)vec(2,-1)=vec(0,9). $
+As a check, $A(2,-1)=2(1,2,0)-(-1,1,3)=(3,3,-3)$. Applying $B$ gives $(3-3,6+3)=(0,9)$.]
+#solution("3.4")[Write $J(x,y)=(x,-y)$ and $S(x,y)=(x+2y,y)$. Reflection first gives $S J=mat(1,-2;0,-1)$. Shearing first gives $J S=mat(1,2;0,-1)$. The unit vertical vector goes to $(-2,-1)$ and $(2,-1)$ respectively. The horizontal components agree exactly when $4y=0$, giving the entire horizontal axis.]
+#solution("3.5")[Each entry costs as many multiplications as the shared dimension. Forming $B A$ costs $3 dot 80 dot 4=960$ and multiplying by $C$ costs $2 dot 80 dot 3=480$, for 1440. Forming $C B$ costs $2 dot 4 dot 3=24$, followed by $2 dot 80 dot 4=640$, for 664. Associativity guarantees the same result in exact arithmetic because both groupings have the same action on every basis vector.]
+
+#pagebreak()
+#solution("3.6")[Substitute the first output pair into the second rule in each order.
+$ G(F(x,y)) &= (-(y-3)+2,2x+1+4)=(5-y,2x+5), \
+  F(G(x,y)) &= (2(-y+2)+1,x+4-3)=(5-2y,x+1). $
+Zero travels via $(1,-3)$ to $(5,5)$ in the first order and via $(2,4)$ to $(5,1)$ in the second.]
+#solution("3.7")[Translation first gives $B(x+a)=B x+B a$. Translation last gives $B x+a$. Equality for all $x$ implies $B a=a$ by setting $x=0$. Conversely, substitution of this condition proves equality everywhere. Reflection swaps the coordinates, so the fixed shifts are $(t,t)$ for any real $t$.]
+#solution("3.8")[Expand to get $2(u+2v-1)+3u-v+2-3=5u+3v-3$. With the threshold, take $(0,0),(1,0),(2,0)$. The first hidden coordinate before thresholding is $-1,0,1$ respectively. The scores become $-1,2,7$. The increments 3 and 5 differ even though the input steps are identical.]
+#solution("3.9")[The two contributions are
+$ mat(1,0;2,1)vec(2,-1)=vec(2,3), quad mat(2,-1;0,3)vec(3,1)=vec(5,3). $
+Their sum is $(7,6)$. Removing the second contribution changes the result by $(-5,-3)$, leaving $(2,3)$.]
+#solution("3.10")[Use a column for each pair. Then
+$ mat(1,2;1,-1)mat(1,0,1;0,1,1)+mat(1,1,1;-2,-2,-2)=mat(2,3,4;-1,-3,-2). $
+Subtract column two from column three to get $(1,1)$. The input difference is $(1,0)$, so this agrees with the first matrix column.]
+
+#pagebreak()
+#solution("3.11")[Row $j$ of $Z$ is $x_j^T$. Each output entry $i$ is the sum of the products of that row with the entries of row $i$ of $A$, plus $a_i$. To use ordinary matrix multiplication, make row $i$ of $A$ into column $i$ of $A^T$. Thus
+$ Y=Z A^T+bold(1)_q a^T. $
+Both terms have shape $q times m$. The second repeats one row of biases. If $m=n$, then $Z A$ also fits. For example, take $A=mat(1,2;0,1)$ and a row $(1,0)$ with zero bias. The correct result is $(1,0)$ from the first column of $A$. Multiplication by $A$ on the right would return $(1,2)$.]
+#solution("3.12")[Read the coefficients in red, green, blue order. The first stage has
+$ A=mat(1,1,0;0,1,1;1,0,-1), quad a=vec(2,-1,3). $
+The selector and its offset are
+$ B=mat(0,1,0;0,0,1), quad b=vec(4,-2). $
+Left multiplication selects the last two rows. It also selects the last two entries of the first bias, so
+$ B A=mat(0,1,1;1,0,-1), quad B a+b=vec(-1,3)+vec(4,-2)=vec(3,1). $
+The single rule is $(g+b_"blue"+3,r-b_"blue"+1)$, where $b_"blue"$ denotes the input blue channel. At $(2,5,1)$ it gives $(9,2)$. The first stage alone gives $(9,5,4)$. Keeping $(5,4)$ and adding $(4,-2)$ confirms $(9,2)$.
+
+Reversing the same stages would feed two channels to a three-channel mixer. Even redesigning the mixer cannot compensate for discarding red first. For example, $(2,5,1)$ and $(3,5,1)$ have identical green and blue readings but different required outputs $(9,2)$ and $(9,3)$.]

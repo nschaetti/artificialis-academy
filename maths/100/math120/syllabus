@@ -181,7 +181,7 @@ Track a three-feature input through a two-stage colour transformation. Compute t
 
 **Transfer exercise.** Compose a colour mix with a crop to two channels. Calculate the bias and test reversed dimensions.
 
-**Lay** §§2.1, 2.4, 2.7.
+**Lay** §2.1, printed pp. 94–103 (PDF 111–120), §2.4, pp. 119–124 (PDF 136–141), and §2.7, pp. 140–147 (PDF 157–164). Connect composition with partitioned products. Use column batches throughout Lab 3.
 
 ### 4. Kernel, image and rank
 

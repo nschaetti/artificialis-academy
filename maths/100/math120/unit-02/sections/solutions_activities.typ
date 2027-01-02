@@ -58,3 +58,25 @@ The weights have moved with their corresponding columns. Only the order of the c
 $ T(3,2)=5/2 (3,1)+1/2 (1,3)=(8,4). $
 Using the measured images with standard coordinates $(3,2)$ would produce $3(3,1)+2(1,3)=(11,9)$. This is the image of $3u+2v=(5,1)$, a different input.]
 #solution("2.12")[None. Homogeneity requires $T(2,0)=2T(1,0)=(4,2)$. The recorded $(4,3)$ violates that identity. Repeating a direction can disprove a model even when it cannot identify the whole map.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 3]
+#solution("3.1")[Green enters each retained channel once. The predicted change is $(3,3)$. The new pixel $(4,5,1)$ becomes $(9,5,6)$, then $(9,6)$. Subtracting $(6,3)$ confirms the change.]
+#solution("3.2")[Both outputs equal the mean, so an unchanged pair must have equal entries. Every $(t,t)$ indeed returns unchanged. The pair $(3,-3)$ has sum zero and returns as $(0,0)$. The sum does not record the difference between the channels.]
+#solution("3.3")[The first test gives $H(1,2)=2$. Doubling would predict 4. In fact $F(2)=(2,4)$ gives $H(2,4)=8$. The composite is $2t^2$, so the second stage has invalidated the linearity argument.]
+#solution("3.4")[Subtract the middle row of $M$ from its first and last rows.
+$ Q M=mat(1,-1,0;0,-1,1)mat(1,1,0;0,1,0;0,1,1)=mat(1,0,0;0,0,1). $
+The green contribution cancels. A redesigned program can return $(r,b)$ directly. Simply feeding two entries into the original mixer would still fail.]
+#solution("3.5")[The product $B A$ is $50 times 50$ with 2500 entries. The product $C B$ is $3 times 3$ with nine entries. Use $(C B)A$ for the smaller intermediate. Either grouping produces $3 times 50$.]
+#solution("3.6")[Equating $(-y,x+y)$ and $(x-y,x)$ gives $x=0$ from the first component and $y=0$ from the second. Only the origin works. For doubling, linearity gives $R(2x,2y)=2R(x,y)$ for every point, so the two operations commute.]
+
+#pagebreak()
+#solution("3.7")[The reversed composite is $F(G(x))=R x+(0,3)+(2,1)=R x+(2,4)$. Zero now goes to $(2,4)$ and $(1,0)$ to $(2,5)$, compared with $(-1,5)$ and $(-1,6)$. The linear part is still $R$ because the other linear part is the identity.]
+#solution("3.8")[For $a=(h,k)$ we require $(-k,h)=(h,k)$. Thus $h=k$ and $h=-k$, forcing both to vanish. Only a zero first offset permits direct addition here.]
+#solution("3.9")[Collect terms in $(2u+v+1)+2(u-v-2)-1=4u-v-4$. The weights are $(4,-1)$ and the bias is $-4$. At $(2,-1)$ the intermediate pair is $(4,1)$, giving $4+2-1=5$. The new rule gives $8+1-4=5$.]
+#solution("3.10")[For $t<=1$ the threshold returns zero, so $s=1$. The average of the endpoint scores is $(1+7)/2=4$, different from the midpoint score 1. All tests within $[2,4]$ see only the affine branch $6t-5$.]
+#solution("3.11")[The last coordinate increases by 3. Add three times the last column, or $(9,6)$, to $(0,-7)$ to get $(9,-1)$. Directly the two readings are $4+2+3=9$ and $-4+1+2=-1$.]
+#solution("3.12")[The row is $mat(-1,0,1)$. Stacking gives
+$ mat(1,2,3;-1,1,2;-1,0,1)vec(4,1,-2)=vec(0,-7,-6). $]
+#solution("3.13")[The shapes become $3 times 4$ and $2 times 4$. The last output is $(1,-2)$ because the matrix sends zero to zero. This isolates a missing, repeated or misplaced bias.]
+#solution("3.14")[The output difference is $(2,2)-(2,0)=(0,2)$. The input difference is $(-1,1,1)$ and the two sums give $(0,2)$. A common extra shift cancels under subtraction. Test a black pixel as well to detect it.]
