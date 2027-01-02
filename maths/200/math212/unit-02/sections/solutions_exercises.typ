@@ -75,3 +75,22 @@
 #solution("4.7")[Matching $P_y$ and $Q_x$ requires $k=3$. In that case $f=3x y+x^2+2y^2$ works. For general $k$ the contributions from the bottom, right, top and left are $1,5,-k-1,-2$. Their sum is $3-k$, nonzero whenever $k != 3$.]
 
 #solution("4.8")[The endpoints both have value 1, so the gradient integral is zero. In fact the gradient is radial and perpendicular to the tangent everywhere. Its magnitude is 2 and the arc has length $pi$, giving $2 pi$ for the scalar integral. Only the signed tangential integral is an endpoint difference.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 5]
+
+#solution("5.1")[We have $I(W)=2$, $I(V)=2+4=6$ and $I(U)=6$. Go out on $V$ and return on $W$. The loop gives $6-2=4$, ruling out path independence.]
+
+#solution("5.2")[The horizontal integral gives $x^2$ and the vertical integral gives $x y+y^2$. Hence $f=x^2+x y+y^2$. The endpoint difference is $7-1=6$. On the first leg $integral_1^2 (2x-1) dif x=2$. On the second $integral_(-1)^1 (2+2y) dif y=4$. The sum agrees.]
+
+#solution("5.3")[The disc and the half-plane are convex, so the straight-line contraction to a fixed interior point stays inside each domain. Zero curl suffices on both. In the punctured disc the vortex is a counterexample. Its circulation on the circle of radius $1/2$ is $2 pi$.]
+
+#solution("5.4")[The logarithm is defined since $x^2+y^2>0$. Differentiating gives $f_x=x/(x^2+y^2)$ and $f_y=y/(x^2+y^2)$. Thus the integral along any allowed route is $(ln 4-ln 1)/2=ln 2$. The direct line passes through the excluded origin. A semicircle of radius 1 followed by a segment on the negative axis works.]
+
+#solution("5.5")[Both trips end at $(0,3)$ because the angles differ by $4 pi$. The dot product with the angular derivative is 1, so the integrals are $5 pi/2$ and $-3 pi/2$. Their difference represents two anticlockwise turns.]
+
+#solution("5.6")[The added field is the gradient of $x^2+y^2$. Its integral around any closed path is zero. The circulation therefore remains $2 pi$, so the sum cannot be path independent.]
+
+#solution("5.7")[On $y>0$, differentiation gives $g_x=-y/(x^2+y^2)$ and $g_y=x/(x^2+y^2)$. In the first quadrant the two positive acute angles $arctan(y/x)$ and $arctan(x/y)$ are complementary. Thus $f-g=pi/2$. Adding a constant does not change the gradient.]
+
+#solution("5.8")[Dividing by $pi R^2$ gives 2 for rigid rotation and $2/R^2$ for the vortex. The second ratio grows without bound as $R$ tends to zero. These circles shrink towards the origin, where the vortex has no value. At every allowed point sufficiently small circles centred there avoid the singularity and lie with their interiors in a rectangle supporting a local potential.]

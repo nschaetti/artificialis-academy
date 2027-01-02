@@ -72,3 +72,20 @@ $ integral_0^1 (-12+20t-8t^2) dif t=-12+10-8/3=-14/3. $]
 #solution("4.6")[Along the segment, $F=(4t^2+3,4t^2+4t)$ and $r'=(2,1)$. The dot product is $12t^2+4t+6$. Integration from 0 to 1 gives $4+2+6=12$. The route via $D$ in reverse contributes $-12$, so the circulation is zero.]
 
 #solution("4.7")[The first two components still give $f=x y z+x^2+y^2+h(z)$. The last requires $h'(z)=3z^2+x$, impossible for a function of $z$ alone. Indeed $P_z=y$ while $R_x=y+1$. These would be equal mixed derivatives of a smooth potential.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 5]
+
+#solution("5.1")[If the second forward integral is $J$, we have $5-J=-3$. Thus $J=8$. Going backwards around the loop exchanges the two routes and gives $8-5=3$. The forward integral on the second route is still 8.]
+
+#solution("5.2")[On the first segment $y=2$, so the contribution is $2(x-1)$. On the second, the horizontal coordinate is $x$, giving $x(y-2)$. Their sum is $x y-2$. This sets the value at $(1,2)$ to zero. Differentiation removes the constant, leaving $(y,x)$.]
+
+#solution("5.3")[The circle of radius 2 centred at the origin lies in the annulus. It surrounds the excluded central disc and cannot contract in the annulus. Nevertheless $F=(1,0)$ has the potential $f=x$ on this domain. A hole does not rule out a potential.]
+
+#solution("5.4")[Both cross derivatives equal $2y$. The horizontal integral is $integral_0^x 2u dif u=x^2$. The vertical one is $integral_0^y (2x v+1) dif v=x y^2+y$. Thus $f=x^2+x y^2+y$. Ignoring the dependence of the second integral on $x$ would lose $y^2$ from $f_x$.]
+
+#solution("5.5")[The vortex speeds are 1 and $1/2$. The rigid rotation speeds are 1 and 2. For the rotation $Q_x-P_y=1-(-1)=2$. Both fields have anticlockwise circular streamlines away from the origin. Their speeds and the behaviour at the centre distinguish them.]
+
+#solution("5.6")[Use $(cos t,sin t)$ with angle running from 0 to $pi$ on the upper arc and from 0 to $-pi$ on the lower arc. The integrand with respect to the angle is 1. The integrals are $pi$ and $-pi$. Following the upper arc and reversing the lower gives one anticlockwise lap with circulation $2 pi$.]
+
+#solution("5.7")[The derivative of the segment is $(0,1)$, selecting the second component. The integral is $integral_0^1 1/(1+t^2) dif t=pi/4$. The extra lap adds $2 pi$, giving $9 pi/4$. That lap leaves the right half-plane, so the local angle potential cannot be used for the entire trip.]
