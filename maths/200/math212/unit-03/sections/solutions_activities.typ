@@ -18,3 +18,20 @@ $ r_v=(R cos v cos u,R cos v sin u,-R sin v). $
 Its squared length is $R^2(cos^2 v+sin^2 v)=R^2$. At the north pole the two departures have velocities $(R,0,0)$ and $(0,R,0)$. Each follows a different meridian from the same point.]
 
 #solution("1.7")[Take $s(p,q)=(p,q,-sqrt(4-p^2-q^2))$ on $p^2+q^2<=3$. The centre of the domain gives $(0,0,-2)$. The height derivatives are $p/sqrt(4-p^2-q^2)$ and $q/sqrt(4-p^2-q^2)$, both zero there. The velocities are $(1,0,0)$ and $(0,1,0)$. A positive root would put the whole cap above the equator.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 2]
+
+#solution("2.1")[The columns are $(1,1,0)$ and $(1,-1,0)$. Their cross product is $(0,0,-2)$, so the rank is 2. Adding $u+v=3$ and $u-v=1$ gives $2u=4$, hence $u=2$ and $v=1$.]
+
+#solution("2.2")[The velocities are $(1,0,0)$ and $(0,3v^2,0)$. The rank is 1 on $v=0$ and 2 elsewhere. Every $(x,y,0)$ has the unique address $(x,root(3,y))$, using the real cube root. The patch $(u,v,0)$ covers the same plane with rank 2 everywhere.]
+
+#solution("2.3")[The velocity is $3(-2,0,0)-(0,0,1)=(-6,0,-1)$. Every possible velocity has zero second component, ruling out $(1,1,0)$. At $(2,0,1)$ the cross product is $(2,0,0)$, giving $2(x-2)=0$ and hence $x=2$.]
+
+#solution("2.4")[The bowl has height $1+2h+h^2+k^2$ and the plate has height $1+2h$. The gap $h^2+k^2$ is non-negative and becomes one quarter as large when both steps are halved. The plane touches the bowl only at $P$ and never lies above it.]
+
+#solution("2.5")[At the point, $f_x=y=-1$ and $f_y=x=2$. The upward unit normal is $(1,-2,1)/sqrt(6)$. Its numerator has dot products $1-1=0$ and $-2+2=0$ with $(1,0,-1)$ and $(0,1,2)$. A camera below the panel looks along the upward normal towards the point.]
+
+#solution("2.6")[At $a=pi/2$ the point is $(0,-2,b)$. The velocities $(-2,0,0)$ and $(0,0,1)$ give cross product $(0,2,0)$ and unit normal $(0,1,0)$. This is opposite to the outward vector $(0,-1,0)$. Increasing the angle now moves clockwise when viewed from above.]
+
+#solution("2.7")[At $(1,0,2)$ use $(-1,0,0)$. On the inner wall use $(-x,-y,0)$, already of length 1. A step of length $epsilon$ with $0<epsilon<1$ leaves radius $1-epsilon$, inside the hole and outside the material.]
