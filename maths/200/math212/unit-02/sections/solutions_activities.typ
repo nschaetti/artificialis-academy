@@ -89,3 +89,24 @@ $ integral_0^1 (-12+20t-8t^2) dif t=-12+10-8/3=-14/3. $]
 #solution("5.6")[Use $(cos t,sin t)$ with angle running from 0 to $pi$ on the upper arc and from 0 to $-pi$ on the lower arc. The integrand with respect to the angle is 1. The integrals are $pi$ and $-pi$. Following the upper arc and reversing the lower gives one anticlockwise lap with circulation $2 pi$.]
 
 #solution("5.7")[The derivative of the segment is $(0,1)$, selecting the second component. The integral is $integral_0^1 1/(1+t^2) dif t=pi/4$. The extra lap adds $2 pi$, giving $9 pi/4$. That lap leaves the right half-plane, so the local angle potential cannot be used for the entire trip.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 6]
+
+#solution("6.1")[Face west at the top of the outer circle and east at the top of the inner circle. In each case the annulus lies to your left. Starting on the positive horizontal axis, use $(3 cos t,3 sin t)$ outside and $(cos t,-sin t)$ inside for $0 <= t <= 2 pi$.]
+
+#solution("6.2")[The curl is $-1-3=-4$. Multiplying by the area gives $-4 dot 8=-32$ anticlockwise and hence $32$ clockwise. The positive orientation specifies a direction of travel. The field can oppose that direction on average.]
+
+#solution("6.3")[Along the upper arc $y=x^2$ and $x$ decreases from 1 to 0. Hence $integral_1^0 x^4 dif x=-1/5$. The bottom has $P=0$ and the vertical side has $dif x=0$. Integrating $-2y$ from 0 to $x^2$ gives $-x^4$, whose integral from 0 to 1 is indeed $-1/5$.]
+
+#solution("6.4")[Vertical slices give
+$ integral_0^1 integral_0^x (2x-1) dif y dif x=2/3-1/2=1/6. $
+Horizontal slices give
+$ integral_0^1 integral_y^1 (2x-1) dif x dif y=integral_0^1 (y-y^2) dif y=1/6. $
+The area increases from $1/3$ to $1/2$. The added strip has width in the vertical direction $x-x^2$, symmetric about $x=1/2$. At reflected positions the curl has opposite signs, so the added contributions cancel.]
+
+#solution("6.5")[On the left, integrate $2x$ over height 2 to get $integral_0^1 4x dif x=2$. On the right the height is 1, giving $integral_1^3 2x dif x=8$. On the shared edge $x^2=1$. The left piece goes up from $y=0$ to 1, contributing 1. The right piece goes down, contributing $-1$.]
+
+#solution("6.6")[Reverse the first team's inner reading to obtain $25-7=18$. The second team has already followed the positive inner direction. Add its signed reading directly to get $25+(-7)=18$.]
+
+#solution("6.7")[Remove a disc of radius $1/2$ centred at the origin. The curl vanishes on the remaining region, so the outer circulation plus the clockwise inner circulation $-2 pi$ is zero. The rectangle therefore gives $2 pi$. The second rectangle avoids the origin throughout. Green's theorem applies directly and gives zero.]

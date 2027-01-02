@@ -94,3 +94,25 @@
 #solution("5.7")[On $y>0$, differentiation gives $g_x=-y/(x^2+y^2)$ and $g_y=x/(x^2+y^2)$. In the first quadrant the two positive acute angles $arctan(y/x)$ and $arctan(x/y)$ are complementary. Thus $f-g=pi/2$. Adding a constant does not change the gradient.]
 
 #solution("5.8")[Dividing by $pi R^2$ gives 2 for rigid rotation and $2/R^2$ for the vortex. The second ratio grows without bound as $R$ tends to zero. These circles shrink towards the origin, where the vortex has no value. At every allowed point sufficiently small circles centred there avoid the singularity and lie with their interiors in a rectangle supporting a local potential.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 6]
+
+#solution("6.1")[Reverse both inner readings, including the negative one. The result is $14-5-(-2)=11$. Reversing every component changes the total to $-11$.]
+
+#solution("6.2")[The curl is $2x-x=x$, giving $integral_0^2 3x dif x=6$. Starting at the origin, the bottom contributes zero since $y=0$. The right side contributes $integral_0^3 4 dif y=12$. The top gives $integral_2^0 3x dif x=-6$ and the left gives zero since $x=0$. The sum is 6.]
+
+#solution("6.3")[The sloping edge has $x=2(1-y)$. At height $y$ the curl $3-2y$ is constant across that width. The anticlockwise circulation is
+$ integral_0^1 (3-2y) 2(1-y) dif y=6-5+4/3=7/3. $
+Reverse the direction for the requested clockwise value $-7/3$.]
+
+#solution("6.4")[The lower arc $y=x^2$ runs from left to right, keeping the region above it on the left. The curl is $2x+1$. Integrating over the slice height gives
+$ integral_0^1 (2x+1)(x-x^2) dif x=1/2+1/3-1/2=1/3. $]
+
+#solution("6.5")[The curl $2x$ changes sign under reflection in the vertical axis. The two halves contribute $integral_(-1)^0 4x dif x=-2$ and $integral_0^1 4x dif x=2$. The total is zero although the curl is nonzero everywhere off the vertical axis.]
+
+#solution("6.6")[The curl is 2 everywhere. The hole lies entirely inside the larger disc since $2+1<4$. The remaining area is $16 pi-pi=15 pi$, so the circulation is $30 pi$. Moving the hole within the disc preserves this value because the curl is constant.]
+
+#solution("6.7")[On the annulus the vortex has zero curl and the rotation has curl 2. The full boundary gives $2 pi (4-1)=6 pi$. On the outer circle the vortex contributes $2 pi$. The rotation has speed 2 along a circle of length $4 pi$, adding $8 pi$. The outer total is $10 pi$. The clockwise inner circle contributes $-2 pi-2 pi=-4 pi$, as required.]
+
+#solution("6.8")[Integrate the two constant bounds over the unit disc. By Green's theorem the anticlockwise circulation lies between $2 pi$ and $5 pi$ inclusive. Since $4<2 pi$, the proposed reading is impossible.]
