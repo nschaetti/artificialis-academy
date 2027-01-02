@@ -58,7 +58,8 @@
 
 // Separate the section groups in the outline.
 #show outline.entry: it => {
-  if it.level == 1 { v(6mm) }
+  set text(size: 9.5pt)
+  if it.level == 1 { v(2mm) }
   it
 }
 #contents-page(
@@ -80,6 +81,7 @@
 #include "sections/section02/main.typ"
 #include "sections/section03/main.typ"
 #include "sections/section04/main.typ"
+#include "sections/section05/main.typ"
 
 #include "sections/solutions_activities.typ"
 #include "sections/solutions_exercises.typ"

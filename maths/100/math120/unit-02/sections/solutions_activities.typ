@@ -104,3 +104,38 @@ $ mat(1,2,3;-1,1,2;-1,0,1)vec(4,1,-2)=vec(0,-7,-6). $]
 #solution("4.15")[Two descriptions are $(-1,0)+t(1,-1)$ and $(0,-1)+s(1,-1)$ for real $s,t$. They agree when $s=t-1$. Neither contains the origin because the coordinate sum is always $-1$. Adding any vector with coordinate sum 1 gives sum zero, so the result belongs to the kernel.]
 #solution("4.16")[The difference $(3,4,2)-(2,5,1)=(1,-1,1)$ is in the kernel, so the classes coincide. The doubled inputs are $(4,10,2)$ and $(6,8,4)$. Both give $(12,2)$ under the linear part. If the camera offset is restored once, both give $(15,3)$.]
 #solution("4.17")[For the sensor $T(x,y)=(x-y,2x-2y)$ the inverse on its image sends $(s,2s)$ to $[(s,0)]$. Every representative $(s+t,t)$ gives the requested pair. Conversely, $(x,y)$ and $(x-y,0)$ differ by $(y,y)$ in the kernel, so the inverse recovers the original class. A target such as $(0,1)$ in the full plane has no associated class. The induced map would fail to be onto.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 5]
+#solution("5.1")[The command gives $3(2,1)-2(1,1)=(4,1)$. With the cables exchanged it gives $3(1,1)-2(2,1)=(-1,1)$. The first coefficient always acts on the first listed direction, so the ordering matters.]
+#solution("5.2")[The correct array gives
+$ mat(2,0;1,3)vec(2,-1)=vec(4,-1). $
+Indeed $2(2,1)-(0,3)=(4,-1)$. With the two steps as rows we obtain $(2 dot 2-1,3 dot (-1))=(3,-3)$.]
+#solution("5.3")[The determinant is $2k-4$. The columns are independent and the command is unique for every displacement exactly when $k != 2$. At $k=2$ the second motor duplicates two steps of the first.]
+#solution("5.4")[Substitution gives $(-3-2,2 dot 2-(-3))=(-5,7)$. Reconstructing gives $-5(2,1)+7(1,1)=(-3,2)$. The recovery rule applied to $(2,1)$ gives $(1,0)$ and applied to $(1,1)$ gives $(0,1)$. Each motor step is produced by its own unit command. This also checks both columns of $P^(-1)P$.]
+#solution("5.5")[Expand the numerator by linearity to obtain
+$ (x dot b_1)/(b_1 dot b_1)=c_1+c_2 (b_2 dot b_1)/(b_1 dot b_1). $
+The extra term is $3c_2/5$ here. For the shortcut to work for all choices of $c_2$, the two basis vectors must have zero dot product. Conversely that condition eliminates the extra term.]
+#solution("5.6")[The last equation gives $c_3=1$. The middle equation gives $c_2-2=-4$ and the first gives $c_1-c_2+1=1$. Hence $[q]_H=(-2,-2,1)$. Expanding $-2-2(t-1)+(t-1)^2$ gives $t^2-4t+1$. Only the last basis element contains a quadratic term, whose coefficient is 1.]
+
+#pagebreak()
+#solution("5.7")[The last row gives $c_1=-1$. From $-1+c_2=0$ and $1+c_3=7$ we get $(-1,1,6)$. Compared with $(1,1,6)$ only the first entry has changed. The pixel has moved by $-2k=(-2,2,-2)$, so the two linear readings remain $(6,1)$.]
+#solution("5.8")[The displacement is $b_1-b_2=(1,0)$. Solve $a+b=1$, $a-b=0$ to obtain $(1/2,1/2)$. A half step along each diagonal cancels the northward components. The inverse of the integer matrix $Q$ contains halves because its determinant is $-2$.]
+#solution("5.9")[The displacement is $2(1,1)-(1,-1)=(1,3)$. Its motor command is $(1-3,6-1)=(-2,5)$. Reconstructing gives $-2(2,1)+5(1,1)=(1,3)$. Taking half the sum and half the difference gives $(2,-1)$ again.]
+#solution("5.10")[We have $d_1=b_2$ and $d_2=2b_1-3b_2$. The product in round-trip order is
+$ mat(0,2;1,-3)mat(3/2,1;1/2,0)=mat(1,0;0,1). $
+The first column says that a pure first-motor command returns unchanged. The second says the same for a pure second-motor command. By linearity this verifies every command.]
+#solution("5.11")[Physically rotating $(0,2)$ gives $(-2,0)$. To keep the arrow fixed, solve $(-c_2,c_1)=(0,2)$ to get $(2,0)$. The new first direction points north, so two steps along it still point north. The active motion multiplies by $R$. To express the fixed arrow we undo the reconstruction matrix $R$ using $R^(-1)$.]
+
+#pagebreak()
+#solution("5.12")[The standard matrix swaps entries. Applying it to the two columns of $Q$ and converting back gives
+$ Q^(-1)A Q=1/2 mat(1,1;1,-1)mat(1,-1;1,1)=mat(1,0;0,-1). $
+The column $(4,1)$ becomes $(4,-1)$. Reconstructing gives $4(1,1)-(1,-1)=(3,5)$, as required.]
+#solution("5.13")[For the first column of $P D$ take $-b_1+3b_2=(1,2)$. The second column is $b_2=(1,1)$. These are exactly the swapped columns of $P$ in the sense that each column has had its own entries exchanged. Thus $P D=A P$. Also
+$ D^2=mat(-1,0;3,1)mat(-1,0;3,1)=mat(1,0;0,1). $
+Reflecting twice restores every vector. The direction $b_2$ lies on the mirror, so even an incorrect identity rule passes a test using only that direction.]
+#solution("5.14")[Start in survey coordinates $(4,1)$. After three steps we have $(2^3 dot 4,1/2^3)=(32,1/8)$. Reconstruct to get $(32+1/8,32-1/8)=(257/8,255/8)$. The two standard entries are close because the second diagonal contribution has shrunk.]
+#solution("5.15")[Apply the inverse survey matrix to the output of Example 5.13.
+$ 1/2 mat(1,1;1,-1)mat(0,0,1;0,1,0)=1/2 mat(0,1,1;0,-1,1). $
+On $(1,1,6)$ this gives $(7/2,5/2)$. The sum and difference of those entries are 6 and 1, recovering the standard pair.]
+#solution("5.16")[Multiplying $Q^(-1)A P c=0$ by $Q$ gives $A P c=0$. Conversely applying $Q^(-1)$ to zero gives zero. The map $c mapsto P c$ thus sends the new kernel bijectively onto the original kernel, with inverse $P^(-1)$. This linear bijection preserves dimension.]

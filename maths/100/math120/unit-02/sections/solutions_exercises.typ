@@ -184,3 +184,46 @@ For $(5,2)$ one representative is $(5,2,0,0)$. Taking $u=v=1$ gives $(4,0,1,1)$ 
 The inverse of the induced map sends $(s,t)$ to $[(s,t,0,0)]$. Applying the induced map returns $(s,t)$. In the other order we start with $[x]$ and get $[(a+c,b+c+d,0,0)]$. The original representative minus this one is $(-c,-c-d,c,d)$, a member of $K$. We have recovered $[x]$.
 
 With three readings the rank is at most 3. Four input coordinates therefore leave nullity at least 1. One extra linear reading cannot suffice.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 5]
+#solution("5.1")[The vector is $2(1,2)-(3,1)=(-1,3)$. When the directions exchange places the coefficients must move with them, giving $(-1,2)$. Keeping the numbers unchanged instead gives $2(3,1)-(1,2)=(5,0)$.]
+#solution("5.2")[Solve $a+2b=u$ and $a-b=v$. Subtracting gives $3b=u-v$, then $a=v+b$. Thus
+$ [x]_B=1/3 vec(u+2v,u-v). $
+At $(7,1)$ we get $(3,2)$. Indeed $3(1,1)+2(2,-1)=(7,1)$. Substituting $(1,1)$ and $(2,-1)$ gives $(1,0)$ and $(0,1)$ respectively.]
+#solution("5.3")[The determinant is $h$, so the two columns form a basis exactly when $h != 0$. The first coordinate gives $a+b=0$ and the second then gives $h b=1$. The command is $(-1/h,1/h)$. For the two specified values this gives $(-10,10)$ and $(-100,100)$. A unit of the second motor paired with a reversed unit of the first produces only $(0,h)$. Small $h$ demands many such pairs.]
+#solution("5.4")[Expand $t-2$ and $(t-2)^2$ to build the matrix. Solve from the bottom upwards.
+$ mat(1,-2,4;0,1,-4;0,0,1)vec(a,b,c)=vec(4,-5,3). $
+We get $c=3$, $b=-5+12=7$ and $a=4+14-12=6$. At 2 the original polynomial gives $12-10+4=6$. Expanding $6+7(t-2)+3(t-2)^2$ gives $3t^2-5t+4$.]
+#solution("5.5")[Here $b_1=d_2$ and $b_2=d_2-d_1$, where $d_1,d_2$ denote the two directions of $C$. Conversely $d_1=b_1-b_2$ and $d_2=b_1$. Thus
+$ M_(C arrow.l B)=mat(0,-1;1,1), quad M_(B arrow.l C)=mat(1,1;-1,0). $
+The first takes $(3,-2)$ to $(2,1)$. The second returns $(3,-2)$. Both descriptions reconstruct $(3,1)$.]
+
+#pagebreak()
+#solution("5.6")[Solve $a(0,-1)+b(1,0)=(4,-2)$ to get $(a,b)=(2,4)$. A physical clockwise turn instead gives $4(0,-1)-2(1,0)=(-2,-4)$ in the original axes. The first pair describes the unchanged displacement, while the second describes a new displacement.]
+#solution("5.7")[The basis images are $2-1=1$ and $4-0=4$. In units of 3 the matrix is $mat(1/3,4/3)$. It sends $(3,-1)$ to $-1/3$, representing a physical output of $-1$. The input itself is $3(1,1)-(2,0)=(1,3)$ and $2-3=-1$.]
+#solution("5.8")[The first basis vector is fixed. The second maps to $(3,2)=2(1,0)+(1,2)$. Hence
+$ D=mat(1,2;0,1), quad P D=mat(1,3;0,2)=A P. $
+Each step adds twice the second coordinate to the first. In three steps $(0,1)$ becomes $(6,1)$ in this basis, representing $(7,2)$ in standard coordinates.]
+#solution("5.9")[From $D=P^(-1)A P$ we obtain
+$ A=P D P^(-1)=1/2 mat(1,1;1,-1)mat(3,0;0,1)mat(1,1;1,-1)=mat(2,1;1,2). $
+The standard input $(2,0)$ has basis coordinates $(1,1)$. Two steps give $(9,1)$ in that basis, hence $(10,8)$ in standard coordinates. Direct multiplication goes via $(4,2)$ to the same result.]
+#solution("5.10")[Cancel the middle factors to obtain
+$ D^2=P^(-1)A P P^(-1)A P=P^(-1)A^2 P=P^(-1)A P=D. $
+If $P^(-1)A P=I$, multiply by $P$ on the left and $P^(-1)$ on the right. Then $A=P I P^(-1)=I$. Only the identity is similar to the identity.]
+
+#pagebreak()
+#solution("5.11")[Start with $C$ coordinates $z$. The arrow $N$ goes from $B$ to $C$, so first apply $N^(-1)$ to obtain the input for $D$. The result $D N^(-1)z$ is still in $B$. Converting it back gives $N D N^(-1)z$. Thus the operator matrix in $C$ is $N D N^(-1)$.
+
+For the motor and survey frames we obtain
+$ mat(3/2,1;1/2,0)mat(-1,0;3,1)mat(0,2;1,-3)=mat(1,0;0,-1). $
+The result keeps the coordinate along the mirror and reverses the other, agreeing with the geometric calculation.]
+#solution("5.12")[Write $d$ for the stored output. Its physical displacement is $P d$. Applying the instrument directly to the physical input gives $A x=A P c$. Equating the two descriptions yields
+$ P d=A P c, quad d=P^(-1)A P c. $
+Therefore the stored matrix is
+$ D=mat(1,-1;0,1)mat(2,1;1,2)mat(1,1;0,1)=mat(1,0;1,3). $
+For the first column, $A(1,0)=(2,1)$ is the sum of the two basis vectors. For the second, $A(1,1)=(3,3)$ is three times the second basis vector. These give $(1,1)$ and $(0,3)$ as stored columns.
+
+With the supplied coordinates the stored result is $D vec(2,-1)=vec(2,-1)$. Reconstructing gives $(1,-1)$. The physical input was also $(1,-1)$, and applying $A$ yields $(2-1,1-2)=(1,-1)$. This test vector happens to be fixed.
+
+For the programmer's rule the first unit vector is unchanged by $P^(-1)$, then becomes $(2,1)$ under $A$ and $(3,1)$ under $P$. The correct stored output was $(1,1)$. The failed unit test identifies the reversed conversions.]
