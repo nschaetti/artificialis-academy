@@ -116,3 +116,24 @@ $ integral_0^1 (2x+1)(x-x^2) dif x=1/2+1/3-1/2=1/3. $]
 #solution("6.7")[On the annulus the vortex has zero curl and the rotation has curl 2. The full boundary gives $2 pi (4-1)=6 pi$. On the outer circle the vortex contributes $2 pi$. The rotation has speed 2 along a circle of length $4 pi$, adding $8 pi$. The outer total is $10 pi$. The clockwise inner circle contributes $-2 pi-2 pi=-4 pi$, as required.]
 
 #solution("6.8")[Integrate the two constant bounds over the unit disc. By Green's theorem the anticlockwise circulation lies between $2 pi$ and $5 pi$ inclusive. Since $4<2 pi$, the proposed reading is impossible.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 7]
+
+#solution("7.1")[Turn the displacement $(3,-4)$ clockwise and divide by 5 to obtain $n=(-4,-3)/5$. The flux is $(2,-1) dot (-4,-3)=-5$. The flow is into the region.]
+
+#solution("7.2")[The curl and divergence are both 2. Each integral therefore gives $2 dot 9 pi=18 pi$. On the circle $(x,y)$ is outward with magnitude 3 and $(-y,x)$ is positively tangent with magnitude 3. Each relevant component acts over length $6 pi$.]
+
+#solution("7.3")[The divergence is $3x$, so the flux is
+$ integral_0^2 3x(1-x/2) dif x=6-4=2. $
+The coordinate axes contribute zero. Along the slope $y=1-x/2$, take $x$ from 2 to 0. Then $x^2 dif y-x y dif x=(-x^2/2-x(1-x/2)) dif x=-x dif x$, giving 2 again.]
+
+#solution("7.4")[Remove the open unit disc. The remaining divergence is zero, while the clockwise inner boundary contributes $-2 pi$. The square therefore contributes $2 pi$. The second square avoids the singularity and its flux is zero.]
+
+#solution("7.5")[The intersections have $y=0,2$. Travel up the right arc $x=2y$ and down the left arc $x=y^2$. Thus $integral.cont x dif y=integral_0^2 (2y-y^2) dif y=4-8/3=4/3$.]
+
+#solution("7.6")[Here $x y'-y x'=-12$ and the lap is clockwise. The signed result is $-12 pi$ and the area is $12 pi$. The divergence is $2+1=3$, so outward flux is $36 pi$ regardless of the boat's direction.]
+
+#solution("7.7")[The successive edge terms are $0,4,2,4,6,0$. Half the sum is 8. The lower strip has area $4 dot 1=4$ and the upper rectangle has area $2 dot 2=4$, confirming the result.]
+
+#solution("7.8")[The water covers $15 pi-pi=14 pi$. Both divergence and curl equal 2, giving $28 pi$ for each integral. Omitting the inner boundary gives the full ellipse result $30 pi$ in each case, an overestimate of $2 pi$.]

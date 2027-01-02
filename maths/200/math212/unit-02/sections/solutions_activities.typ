@@ -110,3 +110,22 @@ The area increases from $1/3$ to $1/2$. The added strip has width in the vertica
 #solution("6.6")[Reverse the first team's inner reading to obtain $25-7=18$. The second team has already followed the positive inner direction. Add its signed reading directly to get $25+(-7)=18$.]
 
 #solution("6.7")[Remove a disc of radius $1/2$ centred at the origin. The curl vanishes on the remaining region, so the outer circulation plus the clockwise inner circulation $-2 pi$ is zero. The rectangle therefore gives $2 pi$. The second rectangle avoids the origin throughout. Green's theorem applies directly and gives zero.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 7]
+
+#solution("7.1")[The displacement is $(4,3)$ so the outward normal multiplied by length is $(3,-4)$. The first field is tangent and gives $4 dot 3-3 dot 4=0$. The second gives $0-2 dot 4=-8$. The upward flow enters the region.]
+
+#solution("7.2")[The field is tangent in the direction of travel. With $x=2 cos t$ and $y=2 sin t$, circulation has integrand $-y x'+x y'=4$. Flux has integrand $-y y'-x x'=0$ because $x^2+y^2$ is constant. One lap gives circulation $8 pi$ and zero flux.]
+
+#solution("7.3")[The right edge contributes $b^2$ and the top contributes $-b$. The equation $b(b-1)=0$ has just one positive solution, $b=1$. One unit leaves through the right edge and one enters through the top.]
+
+#solution("7.4")[At radius 3 the field points out of the water with speed 3, giving $3 dot 6 pi=18 pi$. At radius 1 it points into the water with speed 1, giving $-2 pi$. The divergence is 2 and the area is $9 pi-pi=8 pi$, confirming the total $16 pi$.]
+
+#solution("7.5")[The bottom has $dif y=0$. On the returning arc $dif y=(2-2x) dif x$, giving
+$ integral_2^0 x(2-2x) dif x=0-(4-16/3)=4/3. $
+The parameter $x$ decreases throughout. The factor $2-2x$ in $dif y$ automatically accounts for the change in vertical direction.]
+
+#solution("7.6")[Since $y'=2 cos t$, the integrand is $10 cos t+6 cos^2 t$. The first term integrates to zero over a full period. The mean of $cos^2 t$ is $1/2$, so the area is $6 pi$. Reversing the trip gives $-6 pi$.]
+
+#solution("7.7")[Omitting the last term gives $(-4+11+9)/2=8$. Reversing the complete route negates each edge contribution, giving $-7$. Taking absolute values separately gives $(4+11+9+2)/2=13$, destroying the cancellation needed to obtain the area 7.]
