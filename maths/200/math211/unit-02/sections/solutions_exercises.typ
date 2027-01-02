@@ -35,3 +35,23 @@
 #solution("2.7")[Move vertically first. The changes are $x v$ and $(y+v)u$. Horizontally first they are $y u$ and $(x+u)v$. Both sums give $y u+x v+u v$. The interaction appears in the second leg because the other coordinate has already changed.]
 
 #solution("2.8")[The inequality gives $abs(q)<=abs(x)/2$, proving continuity. For direction $(a,b)$ with $b!=0$, the quotient $q(t a,t b)/t=t a^3 b/(t^2 a^4+b^2)$ tends to zero. For $b=0$ it is zero. The sole candidate is therefore zero. Yet $q(t,t^2)=t/2$, so the residual ratio is $1/(2sqrt(1+t^2))$, tending to $1/2$. The total derivative does not exist.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 3]
+#solution("3.1")[The Jacobian is $2 times 3$. Entry $(2,3)$ is the rate of change of the second image coordinate per metre along the third position coordinate, with the other two position coordinates fixed. Its unit is pixels per metre.]
+
+#solution("3.2")[The rows are $(1,1)$, $(y,x)$ and $(2x,-2y)$. At $(2,1)$ the predicted change is
+$ mat(1,1;1,2;4,-2) mat(-0.1;0.2)=-0.1 mat(1;1;4)+0.2 mat(1;2;-2)=mat(0.1;0.3;-0.8). $]
+
+#solution("3.3")[The rows are $(y,x,1)$ and $(2x,-z,-y)$. At the given point they become $(2,1,1)$ and $(2,1,-2)$. Multiplication gives $(2u+v+w,2u+v-2w)^T$, the linear rule of Exercise 2.5.]
+
+#solution("3.4")[Exchanging the readings swaps rows. Exchanging the first and third inputs swaps columns. The two results, each starting from the original matrix, are
+$ mat(0,3,4;1,2,-1) quad "and" quad mat(-1,2,1;4,3,0). $]
+
+#solution("3.5")[The Jacobian is $mat(6/25,8/25)$ and the gradient is its transpose. The predicted change is $(6(0.04)-8(0.03))/25=0$. The squared distance changes from 25 to $3.04^2+3.97^2=25.0025$. The exact increase is $ln(25.0025/25)=ln(1.0001)>0$.]
+
+#solution("3.6")[Substitution gives $J_F=mat(4,1,0;16,2,4)$. Multiplication by $(2,-3,-5)^T$ gives $(5,6)^T$. The old direction no longer lies in the kernel. The operating point matters.]
+
+#solution("3.7")[The rows $(2x,-2y)$ and $(2y,2x)$ both vanish at zero. Expanding gives $norm(G)^2=(x^2-y^2)^2+4x^2 y^2=(x^2+y^2)^2$. The error for the zero rule is $x^2+y^2$. Dividing by step length leaves $sqrt(x^2+y^2)$, which tends to zero.]
+
+#solution("3.8")[Write $d=(u,v,w)^T$. The equations $u+2w=3$ and $v-w=1$ give $d=(3,1,0)^T+w(-2,1,1)^T$ for any real $w$. The second vector lies in the kernel. Adding any multiple of it leaves both predicted readings unchanged.]
