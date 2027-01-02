@@ -18,7 +18,7 @@ A gradual finite-dimensional course built around systems, vector spaces, linear 
 
 [Lay allocation](../../sources/lay-2016-linear-algebra-5.md) · [Unit 1, Section 1](unit-01/sections/section01/main.typ) · [Section 2](unit-01/sections/section02/main.typ) · [Section 3](unit-01/sections/section03/main.typ) · [Section 4](unit-01/sections/section04/main.typ) · [Section 5](unit-01/sections/section05/main.typ) · [Section 6](unit-01/sections/section06/main.typ) · [Section 7](unit-01/sections/section07/main.typ)
 
-[Unit 2, Section 1 — Linear and affine maps](unit-02/sections/section01/main.typ) · [Section 2 — Images of basis vectors](unit-02/sections/section02/main.typ) · [Section 3 — Composition and order](unit-02/sections/section03/main.typ)
+[Unit 2, Section 1 — Linear and affine maps](unit-02/sections/section01/main.typ) · [Section 2 — Images of basis vectors](unit-02/sections/section02/main.typ) · [Section 3 — Composition and order](unit-02/sections/section03/main.typ) · [Section 4 — Kernel, image and rank](unit-02/sections/section04/main.typ)
 
 Build from the repository root with Typst 0.14 or later.
 

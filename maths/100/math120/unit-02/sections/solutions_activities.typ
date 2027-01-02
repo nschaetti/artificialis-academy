@@ -80,3 +80,27 @@ The green contribution cancels. A redesigned program can return $(r,b)$ directly
 $ mat(1,2,3;-1,1,2;-1,0,1)vec(4,1,-2)=vec(0,-7,-6). $]
 #solution("3.13")[The shapes become $3 times 4$ and $2 times 4$. The last output is $(1,-2)$ because the matrix sends zero to zero. This isolates a missing, repeated or misplaced bias.]
 #solution("3.14")[The output difference is $(2,2)-(2,0)=(0,2)$. The input difference is $(-1,1,1)$ and the two sums give $(0,2)$. A common extra shift cancels under subtraction. Test a black pixel as well to detect it.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 4]
+#solution("4.1")[Two steps give $(4,3,3)$ and the reading is $(3+3+3,4-3+1)=(9,2)$. Along the line the entries are $2+t,5-t,1+t$. Nonnegativity requires $t>=-2$, $t<=5$ and $t>=-1$. Together these give $-1<=t<=5$. The algebraic line is infinite, but only a segment is physically allowed under this constraint.]
+#solution("4.2")[We need $x-y=-2$. Three choices are $(-2,0),(-1,1),(0,2)$. Subtracting the first gives $(1,1)$ and $(2,2)$. Both lie in the kernel because their two coordinates agree.]
+#solution("4.3")[With blue zero, the pair is $(g,r)$. Choose $(r,g,b)=(t,s,0)$. This reaches any $(s,t)$, so the image is $RR^2$.]
+#solution("4.4")[Row three of the original matrix is the sum of the first two rows. Thus $y_3=y_1+y_2$. The vector $(1,0,0)$ fails the test, while $(2,3,5)$ passes. Set $x_2=0$ and $x_1=2$. Then $4+x_3=3$ gives $x_3=-1$. Indeed $A(2,0,-1)$, using column notation, gives $(2,3,5)$.]
+#solution("4.5")[The necessary condition is $c=a-b$. It suffices because $(a,b)$ then gives the requested triple. The first two readings still determine the input uniquely.]
+#solution("4.6")[Every pair is reached by appending a zero. The projection is onto but cannot distinguish $(0,0,0)$ from $(0,0,1)$. We have $P(J(x,y))=(x,y)$ and $J(P(a,b,c))=(a,b,a+b)$. The first is the identity on the plane. The second fixes precisely the triples for which $c=a+b$.]
+
+#pagebreak()
+#solution("4.7")[Subtract twice the first equation from the second. This leaves $(c-4)y=0$. When $c=4$, choose $y=t$ freely and $x=3-2t$. When $c=5$, only $y=0$ and $x=3$ work. The target lies on the line of attainable readings at $c=4$ and remains attainable when the image becomes the whole plane.]
+#solution("4.8")[The derivative of a quadratic has degree at most one, so $t^2$ is unreachable. The kernel still consists of constants. Changing the target did not change which inputs differentiate to zero.]
+#solution("4.9")[The coefficients in the order $k,e_1,e_2$ are $(b,r-b,g+b)$. The first pixel has coordinates $(1,1,6)$ and the second $(2,1,6)$. Only the kernel coefficient changes. In each case the surviving terms give $1(0,1)+6(1,0)=(6,1)$. Adding $(3,1)$ gives $(9,2)$.]
+#solution("4.10")[In $a k+b e_1+c e_3=0$, the green entry gives $-a=0$. The other two entries now give $b=c=0$. The surviving images are $(0,1)$ and $(1,-1)$. Their first entries force the second coefficient of a vanishing combination to be zero, then the first coefficient must also vanish.]
+#solution("4.11")[The derivative kills 1 and sends $t,t^2$ to $1,2t$. Any $u+v t$ is $u(1)+(v/2)(2t)$. If this is the zero polynomial, both coefficients vanish. These two images are a basis.]
+#solution("4.12")[The kernel dimension is $4-3=1$. There are three independent output directions and the image is short of the target dimension by $6-3=3$. A nonzero kernel rules out injectivity and rank below 6 rules out surjectivity.]
+
+#pagebreak()
+#solution("4.13")[Take $E(x,y,z,u,v)=(x,y,z)$ and $D(a,b,c)=(a,b,c,0,0)$. The composite $D compose E$ recovers each allowed input. In the full space $E$ still has the two-dimensional kernel consisting of $(0,0,0,u,v)$. In the allowed subspace only zero has this form. Rank plus nullity is $3+2=5$ on the full space and $3+0=3$ on the restriction.]
+#solution("4.14")[Solve the constraint for the missing coordinate. The decoder sends $(r,g)$ to $(r,g,(r+2g)/3)$. For $(4,1)$ this gives $(4,1,2)$. The check is $4+2-6=0$, and projecting the recovered triple returns the supplied pair.]
+#solution("4.15")[Two descriptions are $(-1,0)+t(1,-1)$ and $(0,-1)+s(1,-1)$ for real $s,t$. They agree when $s=t-1$. Neither contains the origin because the coordinate sum is always $-1$. Adding any vector with coordinate sum 1 gives sum zero, so the result belongs to the kernel.]
+#solution("4.16")[The difference $(3,4,2)-(2,5,1)=(1,-1,1)$ is in the kernel, so the classes coincide. The doubled inputs are $(4,10,2)$ and $(6,8,4)$. Both give $(12,2)$ under the linear part. If the camera offset is restored once, both give $(15,3)$.]
+#solution("4.17")[For the sensor $T(x,y)=(x-y,2x-2y)$ the inverse on its image sends $(s,2s)$ to $[(s,0)]$. Every representative $(s+t,t)$ gives the requested pair. Conversely, $(x,y)$ and $(x-y,0)$ differ by $(y,y)$ in the kernel, so the inverse recovers the original class. A target such as $(0,1)$ in the full plane has no associated class. The induced map would fail to be onto.]

@@ -141,3 +141,46 @@ $ B A=mat(0,1,1;1,0,-1), quad B a+b=vec(-1,3)+vec(4,-2)=vec(3,1). $
 The single rule is $(g+b_"blue"+3,r-b_"blue"+1)$, where $b_"blue"$ denotes the input blue channel. At $(2,5,1)$ it gives $(9,2)$. The first stage alone gives $(9,5,4)$. Keeping $(5,4)$ and adding $(4,-2)$ confirms $(9,2)$.
 
 Reversing the same stages would feed two channels to a three-channel mixer. Even redesigning the mixer cannot compensate for discarding red first. For example, $(2,5,1)$ and $(3,5,1)$ have identical green and blue readings but different required outputs $(9,2)$ and $(9,3)$.]
+
+#pagebreak()
+#h2(numbered:false,outlined:false)[Section 4]
+#solution("4.1")[Set $y=t$. Zero output requires $x=-2t$ and $z=t$, giving the kernel basis $(-2,1,1)$. The first and third standard inputs give $(1,0)$ and $(0,-1)$. These form an image basis, so $1+2=3$. For $(4,1)$ we need $(4-2t,t,t-1)$. Taking $t=0,1$ gives $(4,0,-1)$ and $(2,1,0)$.]
+#solution("4.2")[Write the output as $(u,v,w)$. It must satisfy $v=2u$ and $w=-u$. Conversely, $(u,0)$ produces every such triple. For $(2,4,-2)$ solve $x-y=2$ to get the line $(2,0)+t(1,1)$. The second target violates $w=-u$, so its fibre is empty.]
+#solution("4.3")[Subtract twice row one from row two and three times row one from row three. The last two rows both become $(0,0,1,1)$. Subtract one from the other and clear the third entry of row one.
+$ mat(1,2,0,2;0,0,1,1;0,0,0). $
+With $x_2=s$ and $x_4=t$ the solutions are
+$ x=s(-2,1,0,0)+t(-2,0,-1,1). $
+The two free entries show that these vectors are independent. Original columns 1 and 3 give $(1,2,3)$ and $(1,3,4)$ as an image basis. The original third row is the sum of the first two, so every output satisfies $w=u+v$. The reduced pivot columns $(1,0,0)$ and $(0,1,0)$ both violate this relation.]
+#solution("4.4")[Write $p(t)=a+b t+c t^2$. Vanishing at 0 and 1 gives $a=0$ and $b=-c$. The kernel consists of all multiples of $t^2-t$. For any pair $(u,v)$ take $p(t)=u+(v-u)t$. This already belongs to $cal(P)_1$, where the kernel contains only zero. The restricted map is therefore bijective.]
+
+#pagebreak()
+#solution("4.5")[Zero output forces $x=y=-z$. Take $k=(-1,-1,1)$ and append $e_1,e_2$. The third coordinate of a combination fixes the coefficient of $k$, and the first two then determine the remaining coefficients uniquely. In particular
+$ (2,-1,4)=4k+6e_1+3e_2. $
+Since $T(k)=0$, the output is $6(1,0)+3(0,1)=(6,3)$. Direct substitution gives $(2+4,-1+4)$ as expected.]
+#solution("4.6")[With nullity 3 the rank is $7-3=4$, the full target dimension. Every output occurs and each fibre has three parameters. With nullity 4 the rank is 3, so some outputs have empty fibres. Each attainable output has a four-parameter fibre.]
+#solution("4.7")[Suppose $F(u)=F(v)$. Applying $G$ gives equal composite outputs. Injectivity of the composite yields $u=v$. For the second assertion, choose any target $w$. Surjectivity of the composite gives some $u$ with $G(F(u))=w$. Thus $F(u)$ is a preimage under $G$.
+
+Take $F(t)=(t,0)$ from the line to the plane and $G(x,y)=x$ back to the line. The composite is the identity. Yet $G$ identifies $(0,0)$ and $(0,1)$, and $F$ misses $(0,1)$.]
+#solution("4.8")[Subtract twice the first reading from the second to obtain $a z$. When $a != 0$ the two rows are independent, so rank is 2 and nullity 1. The target requires $x+y=1$ and $a z=3-2=1$. All solutions are $(1-t,t,1/a)$.
+
+When $a=0$ the second reading is twice the first. Rank is 1 and nullity 2. The requested pair violates this constraint and has no preimage.]
+#solution("4.9")[The change $(u,v)$ produces $(u-2v,2u-4v)$. The invisible changes are $t(2,1)$. For $(5,3)$ both equations reduce to $x-2y=2$, so the fibre is $(2,0)+t(2,1)$. For zero they would require both $x-2y=-3$ and $x-2y=1/2$. The zero output is impossible.]
+
+#pagebreak()
+#solution("4.10")[Two pairs have the same class precisely when their coordinate differences agree. The first two give 1 and the third gives $-1$. Calculating with representatives gives
+$ 2[(2,1)]-[(1,2)]=[(4,2)-(1,2)]=[(3,0)]. $
+This is the line $x-y=3$. Its label also follows from $2 dot 1-(-1)=3$.]
+#solution("4.11")[If $F(u)=0$ then $G(F(u))=G(0)=0$. This proves kernel inclusion. Every composite output is $G(v)$ for $v=F(u)$, proving image inclusion. Thus the composite rank is at most the rank of $G$. Using rank–nullity on the common domain $U$,
+$ dim U-dim(ker(G compose F)) <= dim U-dim(ker F). $
+This bounds the composite rank by the rank of $F$ as well.
+
+On the plane take $F(x,y)=(x,0)$ and $G(x,y)=(0,y)$. Each has rank 1. The first image lies entirely in the second kernel, so the composite has rank 0.]
+#solution("4.12")[Set $c=u,d=v$. To reach $(s,t)$ solve $a=s-u$ and $b=t-u-v$. Hence all inputs have the form
+$ (s,t,0,0)+u(-1,-1,1,0)+v(0,-1,0,1). $
+The final two coordinates show independence of the two directions. Taking $s=t=0$ shows that they span the kernel $K$. Taking $u=v=0$ shows that every pair is reached.
+
+For $(5,2)$ one representative is $(5,2,0,0)$. Taking $u=v=1$ gives $(4,0,1,1)$ and indeed $(4+1,0+1+1)=(5,2)$.
+
+The inverse of the induced map sends $(s,t)$ to $[(s,t,0,0)]$. Applying the induced map returns $(s,t)$. In the other order we start with $[x]$ and get $[(a+c,b+c+d,0,0)]$. The original representative minus this one is $(-c,-c-d,c,d)$, a member of $K$. We have recovered $[x]$.
+
+With three readings the rank is at most 3. Four input coordinates therefore leave nullity at least 1. One extra linear reading cannot suffice.]
