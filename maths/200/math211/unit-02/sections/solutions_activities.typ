@@ -43,3 +43,21 @@ One millisecond is 0.001 seconds. The first column becomes $(0,0.012)^T$ per mil
 #solution("3.5")[The row is $mat(-2,1,6)$ and the gradient is $(-2,1,6)^T$. The prediction is $-0.2-0.3=-0.5$. The actual change is $1.1(-2)+2.95^2-7=-0.4975$. The discrepancy $0.0025$ comes from the square of the last increment.]
 
 #solution("3.6")[At $s=0.05$ we get $6(0.9975)=5.985$ V and $60(0.9975)^2=59.700375$ J. The voltage error drops from 0.06 V to 0.015 V, a factor of four. The energy error drops from 1.194 J to 0.299625 J, a factor of about 3.985. The energy formula contains a fourth-power term as well as a quadratic term.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 4]
+#solution("4.1")[The voltage route contributes $(-5/3)3=-5$ C/A and the energy route contributes $(1/6)60=10$ C/A. Their sum is 5 C/A. We predict an increase of $5(0.04)=0.2$ C. Indeed, $2.04 times 5=10.2$ C. The prediction is exact because the duration is fixed and the charge is linear in current.]
+
+#solution("4.2")[The sensor predicts the changes
+$ A h=mat(3(0.04)+2(0.2);60(0.04)+20(0.2)-12(0.1))=mat(0.52;5.2). $
+Applying the display row gives $(-5/3)0.52+5.2/6=0$. Grouping the factors differently gives the same result. Reversing them gives a $2 times 2$ matrix, since $A$ is $2 times 3$ and $B$ is $1 times 2$. That matrix cannot take a three-component control step as input.]
+
+#solution("4.3")[The inner derivative is zero at the origin, so the composite linear prediction is zero. The exact remainder is $3h^2+h^4$. The first error carried forward is $3h^2$, while the outer error is $h^4$. Their ratio in the order outer to carried is $h^2/3$, tending to zero. The carried error dominates.]
+
+#solution("4.4")[At $(u,v)=(2,6)$ the row for multiplication is $(v,u)=(6,2)$. The path through $u$ contributes $6 times 1=6$ to the first partial. The route through $v$ contributes $2 times 3=6$. Only the second route contributes to the other partial, giving $2 times 2=4$. The row is $(12,4)$, as differentiation of $x^2 y$ confirms.]
+
+#solution("4.5")[The velocity must satisfy $-4(3)+3y'=0$, giving $y'=4$ km/h. The velocity $(3,4)^T$ is tangent to the temperature contour. When the field warms at 2 degrees per hour, the spatial contribution is still zero at this point. The observed rate is therefore 2 degrees Celsius per hour.]
+
+#solution("4.6")[The residuals become $2+s$ and $-1+2s$. The loss is
+$ 1/2 ((2+s)^2+(-1+2s)^2)=5/2+5/2 s^2. $
+Every nonzero step in this parameter alone increases the loss. Reducing $a$ by 0.01 instead predicts a decrease of 0.01. The new residuals are 1.99 and $-1.01$, giving $1/2 (1.99^2+1.01^2)=2.4901$, a decrease of 0.0099.]

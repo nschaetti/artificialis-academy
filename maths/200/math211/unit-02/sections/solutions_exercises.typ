@@ -55,3 +55,23 @@ $ mat(0,3,4;1,2,-1) quad "and" quad mat(-1,2,1;4,3,0). $]
 #solution("3.7")[The rows $(2x,-2y)$ and $(2y,2x)$ both vanish at zero. Expanding gives $norm(G)^2=(x^2-y^2)^2+4x^2 y^2=(x^2+y^2)^2$. The error for the zero rule is $x^2+y^2$. Dividing by step length leaves $sqrt(x^2+y^2)$, which tends to zero.]
 
 #solution("3.8")[Write $d=(u,v,w)^T$. The equations $u+2w=3$ and $v-w=1$ give $d=(3,1,0)^T+w(-2,1,1)^T$ for any real $w$. The second vector lies in the kernel. Adding any multiple of it leaves both predicted readings unchanged.]
+
+#pagebreak(weak:true)
+#h2(numbered:false)[Section 4]
+#solution("4.1")[Write $b=F(a)$ and $c=G(b)$. The product $J_K(c) J_G(b) J_F(a)$ has successive shapes $(1 times 4)(4 times 3)(3 times 2)$. It gives a $1 times 2$ row, as required for a scalar function of two inputs.]
+
+#solution("4.2")[At $(3,1)$ the intermediate point is $(4,2)$. The product is
+$ mat(2,4;8,0) mat(1,1;1,-1)=mat(6,-2;8,8). $
+The outputs simplify to $x^2-y^2$ and $(x+y)^2$. Their rows are $(2x,-2y)$ and $(2(x+y),2(x+y))$, giving the same matrix.]
+
+#solution("4.3")[At the operating point $E=60$ and $E_t=12$. Through the numerator the contribution is $(1/5)12=2.4$ W/s. Through the denominator it is $-60/5^2=-2.4$ W/s. The sum is zero. The power $I^2 R$ is independent of duration for constant current and resistance.]
+
+#solution("4.4")[Here $u=-1$ and $v=0$. The outer row is $(e^u cos v,-e^u sin v)=(e^(-1),0)$. Multiplication by the inner rows $(y,x)=(-1,1)$ and $(1,1)$ gives $(-e^(-1),e^(-1))$. Both routes through $v$ vanish because the cosine has zero slope at zero.]
+
+#solution("4.5")[Motion contributes $y(-sin t)+x cos t=cos^2 t-sin^2 t$, which vanishes at $pi/4$. Explicit time dependence contributes $2t=pi/2$. Thus the moving and stationary probes at that point have the same instantaneous rate $pi/2$.]
+
+#solution("4.6")[The residual column is $(-1,1)^T$. Working backwards gives $mat(1,1;1,2) mat(-1;1)=mat(0;1)$, predicting $-0.01$. Working forwards, $J_F h=(0.01,0)^T$. Its dot product with the residual column also gives $-0.01$.]
+
+#solution("4.7")[The inner Jacobian is diagonal with entries 1 and 2. The student uses $(0,2)$ as the outer row and obtains $(0,4)$. In fact $F(0,1)=(1,2)$, so the row is $(2,4)$ and the product is $(2,8)$. Both points have two coordinates, so the shapes agree.]
+
+#solution("4.8")[On both axes $G$ is zero, so both partial derivatives at zero are zero. But $G(t,t)=1/2$ for every nonzero $t$. The composition jumps at zero and has no derivative there. The outer map fails even continuity at $F(0)$, hence fails the differentiability hypothesis.]
